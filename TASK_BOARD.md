@@ -70,3 +70,17 @@ Deliverable: [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATI
 | QGR-009 | IN_PROGRESS | [Phase 1](research_tracks/QGR-009_PHASE1_NEWTONIAN_LIMIT_AND_EFT_2026-12-17.md): Newtonian limit, EFT foundations and neutral approach map. | Expand tensor derivation, EFT correction and candidate evidence matrix. |
 
 **Operating rule:** Advance all active tracks in parallel during each research session. A task can remain open while bounded work is completed in other tracks. Do not label plans as results or preprints as consensus.
+
+ 
+## Parallel research update — 2026-12-17
+| Track | New work this session | Evidence/status | Next reproducible action |
+|---|---|---|---|
+| QGR-001 | Cross-checked Paṭṭhāna enumeration against U Nārada, PTS guide, Nyanatiloka and Abhidhammatthasaṅgaha; added Cambridge/Ward/Donoghue and Casimir reviews. | IN_PROGRESS; source audit, not specialist peer review. | Record bibliographic metadata, page/section loci and translation variants in a source ledger. |
+| QGR-002 | Expanded linearized connection, Ricci tensor and trace-reversed Newtonian limit. | IN_PROGRESS; standard derivation, sign audit open. | Independently expand R_00 and reconcile convention packages across references. |
+| QGR-003 | Refined candidate comparison criteria: dynamics, semiclassical limit, observables and empirical contact. | IN_PROGRESS; first-pass taxonomy only. | Compare two approaches criterion-by-criterion using primary review papers. |
+| QGR-004 | Formal verification target narrowed to symbolic identities and known GR limits; no unsupported AI theorem claims. | OPEN / preparatory. | Build a benchmark with known identities, axioms, counterexamples and proof-placeholder checks. |
+| QGR-005 | Casimir ideal estimate calculated for A=1 cm² and a=1 μm: E≈−4.33×10⁻¹⁴ J, F≈−1.30×10⁻⁷ N. | IN_PROGRESS; ideal model only. | Reproduce in a versioned notebook; add realistic optical response and uncertainty before physical interpretation. |
+| QGR-006 | Observational channels retained: gravitational waves, black-hole imaging/spectroscopy, pulsar timing and Solar-System tests. | IN_PROGRESS; no new constraint fit yet. | Choose one parameterized deviation and fit/compare against published data with systematics. |
+| QGR-007 | Black-hole information remains independent; no entropy result claimed this session. | OPEN. | Reproduce Bekenstein-Hawking entropy formula and one carefully bounded information argument. |
+| QGR-008 | [Phase 9](research_tracks/QGR-008_PHASE9_PATTHANA_SOURCE_AUDIT_AND_CASIMIR_SCALE_2026-12-17.md): translation audit, canonical/manual separation, ideal Casimir scale check. | IN_PROGRESS; Pāli specialist and real-material physics review open. | Encode three sourced Paṭṭhāna examples; study realistic Lifshitz corrections. |
+| QGR-009 | [Phase 2](research_tracks/QGR-009_PHASE2_LINEARIZED_EINSTEIN_AND_NEWTONIAN_LIMIT_2026-12-17.md): first-order tensor expansion and Newtonian limit. | IN_PROGRESS; sign-convention audit open. | Independent R_00 derivation and reproducible symbolic check. |
