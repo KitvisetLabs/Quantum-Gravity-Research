@@ -82,3 +82,8 @@ The [Phase 3 report](QGR-008_PHASE3_PALI_EDITION_COLLATION_AND_LEXICON_2026-12-1
 ## 10. Phase 4 — commentarial and empirical findings
 
 The [Phase 4 report](QGR-008_PHASE4_COMMENTARY_ABHIDHAMMA_AND_PSYCHOLOGY_2026-12-17.md) finds that the *Atthasālinī*'s description of *māna* (self-praise and self-display like a banner) closely matches the practical concern with “ความสำคัญตน.” The later *Abhidhammattha Saṅgaha* classifies *māna* as occasional, not universal, and distinct from wrong view. Psychological research on intellectual humility, social dominance orientation and motivational focus offers testable adjacent constructs but does not establish equivalence with *anattā* or spiritual attainment. Self-focused motivation can support both prosocial and antisocial outcomes, so the project must not condemn ordinary self-care, agency or boundaries.
+
+
+## 11. Phase 5 — ninefold comparison and practical refinement
+
+The [Phase 5 report](QGR-008_PHASE5_NINEFOLD_MANA_AND_NONDOMINATION_2026-12-17.md) shows that *māna* covers a 3×3 set of comparisons: one may position oneself as superior, equal or inferior relative to a superior, equal or inferior person. The commentary distinguishes accurate diagonal matches from six inaccurate comparisons; even accurate comparison remains *māna* when appropriated as self-ranking. The practical gloss is therefore refined as **ลดการยึดการจัดอันดับตนเองและผู้อื่นเป็นแกนกลางของคุณค่า**. This does not prohibit accurate evaluation of competence, role or responsibility, and does not replace the broader meaning of *anattā*.
