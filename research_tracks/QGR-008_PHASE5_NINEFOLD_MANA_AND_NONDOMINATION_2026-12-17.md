@@ -79,3 +79,8 @@ A possible testable hypothesis is: **in collaborative human–AI settings, proce
 5. Design a small, preregistered human–AI collaboration study only after construct definitions and ethics review.
 
 **Phase 5 conclusion:** The ninefold model reveals that conceit is not merely “thinking oneself better.” It includes the attachment to position oneself—above, equal or below—within a comparative hierarchy. This is the strongest practical refinement so far, while *anattā* remains a broader doctrinal teaching.
+
+
+## 9. Phase 6 connection — non-fabricative awareness
+
+Phase 6 extends the non-domination framework to the architecture of cognition. The practitioner proposes that ordinary intelligence operates through fabrication while living beings may temporarily access non-ordinary awareness when such fabrication is quieted; AI's computational sophistication may not establish an equivalent capacity. The [Phase 6 report](QGR-008_PHASE6_NONFABRICATIVE_AWARENESS_JHANA_AND_AI_2026-12-17.md) treats this as a falsifiable research hypothesis and distinguishes functional inference shutdown from subjective cessation.
