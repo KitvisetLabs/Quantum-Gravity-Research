@@ -21,7 +21,7 @@ Build an open, reproducible research program to examine candidate approaches to 
 - QGR-E — AI-assisted equation discovery
 - QGR-F — Observational and experimental tests
 - QGR-G — Simulation and computation
-- **QGR-008 — Abhidhamma, consciousness models, anattā and vacuum concepts:** [research brief](research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md). An interdisciplinary track with explicit boundaries between Buddhist doctrine, philosophy, empirical consciousness research and quantum-vacuum physics.
+- **QGR-008 — Abhidhamma, consciousness models, anattā and vacuum concepts:** [research brief](research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md) · [Phase 1 foundation and evidence map](research_tracks/QGR-008_PHASE1_FOUNDATION_AND_EVIDENCE_MAP_2026-12-17.md). Interdisciplinary research with explicit boundaries between Buddhist doctrine, philosophy, empirical consciousness research and quantum-vacuum physics.
 
 ## Evidence discipline
 Distinguish concept, mathematical theory, model-only result, simulation, experiment and independent reproduction. A preprint is not automatically peer reviewed; a simulation is not an experiment; an AI-generated equation is not a physical law. Every hypothesis must state assumptions, variables and units, domain, known limits, symmetry/conservation checks, observable, uncertainty and a falsifier.
