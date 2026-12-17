@@ -87,3 +87,8 @@ The [Phase 4 report](QGR-008_PHASE4_COMMENTARY_ABHIDHAMMA_AND_PSYCHOLOGY_2026-12
 ## 11. Phase 5 — ninefold comparison and practical refinement
 
 The [Phase 5 report](QGR-008_PHASE5_NINEFOLD_MANA_AND_NONDOMINATION_2026-12-17.md) shows that *māna* covers a 3×3 set of comparisons: one may position oneself as superior, equal or inferior relative to a superior, equal or inferior person. The commentary distinguishes accurate diagonal matches from six inaccurate comparisons; even accurate comparison remains *māna* when appropriated as self-ranking. The practical gloss is therefore refined as **ลดการยึดการจัดอันดับตนเองและผู้อื่นเป็นแกนกลางของคุณค่า**. This does not prohibit accurate evaluation of competence, role or responsibility, and does not replace the broader meaning of *anattā*.
+
+
+## 12. Phase 6 — non-fabricative awareness and humility safeguard
+
+The [Phase 6 report](QGR-008_PHASE6_NONFABRICATIVE_AWARENESS_JHANA_AND_AI_2026-12-17.md) records the practitioner's distinction between ordinary fabricated cognition and temporary non-ordinary awareness in living beings, and the proposed contrast with AI computation. The caution “อย่าสำคัญตนสูง” is treated as an epistemic safeguard against grandiose self-interpretation, not as a clinical causal claim. The proposal is not proof of a permanent soul, and it must be considered alongside *anattā*. Ordinary dignity, self-care and boundaries remain intact.
