@@ -61,3 +61,8 @@ This practical interpretation does not imply self-erasure, worthlessness, submis
 5. Seek independent review by a Pāli/Buddhist-studies specialist.
 
 **Phase 3 is preliminary, not a completed critical edition study.**
+
+
+## Phase 4 follow-up
+
+Phase 4 compares the canonical *Dhammasaṅgaṇī* with the *Atthasālinī* commentary and the later *Abhidhammattha Saṅgaha*, then maps empirical constructs such as intellectual humility and social dominance orientation. See [QGR-008 Phase 4 report](QGR-008_PHASE4_COMMENTARY_ABHIDHAMMA_AND_PSYCHOLOGY_2026-12-17.md). Key nuance: the later manual treats *māna* as occasional and not identical to wrong view; psychological self-focus is not uniformly antisocial.
