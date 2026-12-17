@@ -72,3 +72,8 @@ The dedicated [Phase 2 Pāli textual map](QGR-008_PHASE2_PALI_TERMS_ANATTA_MANA_
 The strongest textual affinity for “ความสำคัญตน” is with *māna* (including superior/equal/inferior comparison), *asmimāna* (“I am” conceit), *ahaṅkāra* (I-making) and *mamaṅkāra* (mine-making). SN 22.59 gives *anattā* a wider doctrinal scope by applying the not-mine/not-I/not-self analysis to all five aggregates; SN 22.89 shows that a residual “I am” conceit may remain after explicit identity-view has been abandoned.
 
 The practical gloss “ไม่มีความสำคัญตน” is retained as the practitioner's ethical interpretation, not adopted as a complete literal translation. Next work: collate Pāli editions, verify dictionary entries, compare canonical and commentarial strata, and review empirical literature on humility, self-focus and domination.
+
+
+## 9. Phase 3 lexical and edition check
+
+The [Phase 3 report](QGR-008_PHASE3_PALI_EDITION_COLLATION_AND_LEXICON_2026-12-17.md) strengthens the distinction: *anattā* is applied to all five aggregates in SN 22.59; SN 22.89 separately names *asmīti māna*, *asmīti chando* and *asmīti anusayo*; Dhammasaṅgaṇī repeats superior/equal/inferior comparison; and the PTS lexicon glosses *mamaṅkāra* in the range of selfish attachment/self-interest. These findings strengthen the connection of the practice gloss to conceit and I-making, not the claim that it is a complete literal translation of *anattā*. Edition collation remains preliminary and specialist review is still needed.
