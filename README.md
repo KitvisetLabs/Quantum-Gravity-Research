@@ -51,3 +51,9 @@ The repository's name is an ongoing research commitment: **quantum gravity itsel
 - **QGR-009 core physics:** [Phase 1 derivation](research_tracks/QGR-009_PHASE1_NEWTONIAN_LIMIT_AND_EFT_2026-12-17.md) records the weak-field Newtonian limit, EFT power-counting logic, candidate-framework comparison and observational interface.
 - **QGR-008 interdisciplinary research:** [Phase 8 Paṭṭhāna/vacuum audit](research_tracks/QGR-008_PHASE8_PATTHANA_MATRIX_AND_VACUUM_ENERGY_AUDIT_2026-12-17.md) records the 24-condition working lexicon, typed graph rules, and Casimir/vacuum-energy accounting cautions.
 - Both tracks are advanced in the same work session. Neither track is considered complete; specialist review and further reproducible calculations remain open.
+
+ 
+## Parallel research update — 2026-12-17 (Phase 2 / Phase 9)
+- **QGR-009:** [Phase 2 — Linearized Einstein Equations and Newtonian Limit](research_tracks/QGR-009_PHASE2_LINEARIZED_EINSTEIN_AND_NEWTONIAN_LIMIT_2026-12-17.md) expands the first-order connection/Ricci/Einstein tensor and trace-reversed Newtonian limit, with sign and dimensional checks.
+- **QGR-008:** [Phase 9 — Paṭṭhāna Source Audit and Casimir Scale](research_tracks/QGR-008_PHASE9_PATTHANA_SOURCE_AUDIT_AND_CASIMIR_SCALE_2026-12-17.md) versions translation differences for anantara/samanantara, separates the later fourfold manual summary from the canonical 24, and computes an illustrative ideal Casimir scale.
+- The two tracks remain independent; no equivalence between paccaya and physical interactions is inferred.
