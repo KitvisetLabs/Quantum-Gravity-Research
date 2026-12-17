@@ -116,3 +116,8 @@ Initial source review identifies a close textual relationship between the practi
 ## 12. Phase 3 — preliminary Pāli edition and lexicon check
 
 See [QGR-008 Phase 3 — Pāli Edition Check and Lexical Evidence](QGR-008_PHASE3_PALI_EDITION_COLLATION_AND_LEXICON_2026-12-17.md). The review confirms that SN 22.59 applies *anattā* to the five aggregates; SN 22.89 explicitly names residual *asmīti māna*; Dhammasaṅgaṇī 3.1121/3.1239 define conceit through superior/equal/inferior comparison; and SN 18.21 groups I-making, mine-making and the underlying tendency to conceit. PTS provides digital access to the Critical Pali Dictionary, A Dictionary of Pali and Pali-English Dictionary. This is not yet a complete critical collation: SN 18.21 direct Pāli and independent variant apparatus checks remain open.
+
+
+## 13. Phase 4 — commentary, later manual and psychology
+
+See [QGR-008 Phase 4 — Commentarial Abhidhamma and Empirical Evidence Map](QGR-008_PHASE4_COMMENTARY_ABHIDHAMMA_AND_PSYCHOLOGY_2026-12-17.md). The *Atthasālinī* describes *māna* through haughtiness, self-praise and self-display; the *Abhidhammattha Saṅgaha* classifies it as an occasional unwholesome cetasika in four greed-rooted consciousnesses dissociated from wrong view. Initial psychological reviews distinguish intellectual humility, social dominance orientation and self-/other-focused motivations; none is identical to Buddhist doctrine.
