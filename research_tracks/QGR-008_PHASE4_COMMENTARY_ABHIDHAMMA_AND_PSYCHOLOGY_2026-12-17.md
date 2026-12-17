@@ -107,3 +107,8 @@ A useful practical principle is to distinguish **self-worth**, **self-importance
 5. Seek independent Pāli/Buddhist-studies review.
 
 **Phase 4 conclusion:** The user's practical formulation has a particularly strong textual connection to *māna* as self-importance and self-display. The doctrinal meaning of *anattā* remains broader. Empirical psychology offers testable adjacent constructs, not a scientific verification of Buddhist doctrine.
+
+
+## 10. Phase 5 follow-up — ninefold māna
+
+Phase 5 documents Vibhaṅga 962's 3×3 matrix and the Mohavicchedanī commentary's distinction between three factually congruent diagonal comparisons (*yāthāvamāna*) and six incongruent comparisons (*ayāthāvamāna*). The diagonal cases remain *māna* in the doctrinal account, but factual competence assessment is not automatically conceit. See [Phase 5 report](QGR-008_PHASE5_NINEFOLD_MANA_AND_NONDOMINATION_2026-12-17.md).
