@@ -45,3 +45,9 @@ See [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATICS_AND_SC
 
 ## Parallel core research lane — QGR-009
 The repository's name is an ongoing research commitment: **quantum gravity itself is researched continuously in parallel with every interdisciplinary track**, not only when explicitly mentioned in a conversation. See [QGR-009 Core Quantum Gravity Research](research_tracks/QGR-009_QUANTUM_GRAVITY_CORE_RESEARCH_2026-12-17.md). It covers GR/QFT foundations, mathematical consistency, candidate approaches, black-hole information, cosmology, observational tests and AI-assisted proof/reproduction. Cross-track synthesis requires an explicit derivation and evidence; no assumed equivalence between consciousness, Buddhist emptiness and physical vacuum.
+
+
+## Parallel execution update — 2026-12-17
+- **QGR-009 core physics:** [Phase 1 derivation](research_tracks/QGR-009_PHASE1_NEWTONIAN_LIMIT_AND_EFT_2026-12-17.md) records the weak-field Newtonian limit, EFT power-counting logic, candidate-framework comparison and observational interface.
+- **QGR-008 interdisciplinary research:** [Phase 8 Paṭṭhāna/vacuum audit](research_tracks/QGR-008_PHASE8_PATTHANA_MATRIX_AND_VACUUM_ENERGY_AUDIT_2026-12-17.md) records the 24-condition working lexicon, typed graph rules, and Casimir/vacuum-energy accounting cautions.
+- Both tracks are advanced in the same work session. Neither track is considered complete; specialist review and further reproducible calculations remain open.
