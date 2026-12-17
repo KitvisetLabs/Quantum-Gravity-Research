@@ -176,3 +176,8 @@ The relevant research must distinguish psychological constructs (self-focused at
 
 ---
 **Phase 2 conclusion:** The user's “ไม่มีความสำคัญตน” formulation has a strong and useful connection to the canonical analysis of conceit and I-making. The texts also show why it must be distinguished from the wider teaching of *anattā*: non-self concerns the nature and non-appropriation of the five aggregates, while conceit and self-importance are related but analytically distinct dimensions.
+
+
+## Phase 3 follow-up
+
+Phase 3 added a preliminary edition/lexicon check in [QGR-008 Phase 3 — Pāli Edition Check and Lexical Evidence](QGR-008_PHASE3_PALI_EDITION_COLLATION_AND_LEXICON_2026-12-17.md). It confirms the distinct textual roles of *anattā*, *māna*, *asmīti māna*, *ahaṅkāra* and *mamaṅkāra*, and records the limits of the edition comparison: SN 18.21 still needs direct Pāli collation; SN 22.59 and SN 22.89 have not yet been checked against a full independent variant apparatus. The PTS dictionary portal provides digital access to multiple Pāli dictionaries; lexical glosses remain context-dependent.
