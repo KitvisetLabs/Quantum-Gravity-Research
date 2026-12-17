@@ -63,3 +63,12 @@ The project must not claim that any residual sense of self inevitably causes mad
 “อัตตา = ความสำคัญตน / อนัตตา = ไม่มีความสำคัญตน” is retained as a concise **practice-oriented interpretive proposal** because it expresses a clear ethical aim: reduce self-centeredness, superiority-seeking and domination. It is not adopted as the sole or literal scholarly translation of *atta/anattā*. The next phase must test its textual fit, distinguish related Pāli concepts and evaluate its psychological and ethical implications.
 
 **No claim of spiritual attainment, clinical effect, or scientific proof is made by this addendum.**
+
+
+## 8. Phase 2 textual findings
+
+The dedicated [Phase 2 Pāli textual map](QGR-008_PHASE2_PALI_TERMS_ANATTA_MANA_AND_I_MAKING_2026-12-17.md) records initial checks of Dhammasaṅgaṇī 3.1121 / 3.1239, SN 22.59, SN 22.89 and SN 18.21.
+
+The strongest textual affinity for “ความสำคัญตน” is with *māna* (including superior/equal/inferior comparison), *asmimāna* (“I am” conceit), *ahaṅkāra* (I-making) and *mamaṅkāra* (mine-making). SN 22.59 gives *anattā* a wider doctrinal scope by applying the not-mine/not-I/not-self analysis to all five aggregates; SN 22.89 shows that a residual “I am” conceit may remain after explicit identity-view has been abandoned.
+
+The practical gloss “ไม่มีความสำคัญตน” is retained as the practitioner's ethical interpretation, not adopted as a complete literal translation. Next work: collate Pāli editions, verify dictionary entries, compare canonical and commentarial strata, and review empirical literature on humility, self-focus and domination.
