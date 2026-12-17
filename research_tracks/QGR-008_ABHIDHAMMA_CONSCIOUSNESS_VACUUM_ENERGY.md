@@ -102,3 +102,12 @@ The interpretation generates research questions:
 The formulation must not be used to demand self-erasure, worthlessness, submission or abandonment of personal boundaries. The project does not claim that residual self-concern inevitably causes mental illness or that distress, grandiosity or destabilization indicates spiritual attainment.
 
 See the dedicated [QGR-008 anattā and self-importance addendum](QGR-008_ANATTA_SELF_IMPORTANCE_AND_NON_DOMINATION.md) for the full research plan and safeguards.
+
+
+## 11. Phase 2 textual verification — anattā and self-importance
+
+Phase 2 has added a focused Pāli textual map: [QGR-008 Phase 2 — Pāli Textual Map: Anattā, Māna and I-Making](QGR-008_PHASE2_PALI_TERMS_ANATTA_MANA_AND_I_MAKING_2026-12-17.md).
+
+Initial source review identifies a close textual relationship between the practitioner's practical formulation “อัตตา = ความสำคัญตน / อนัตตา = ไม่มีความสำคัญตน” and the distinct concepts *māna*, *asmimāna*, *ahaṅkāra* and *mamaṅkāra*. Dhammasaṅgaṇī 3.1121 / 3.1239 describes conceit through “I am superior,” “I am equal” and “I am inferior.” SN 22.59 applies “not mine, not I, not my self” to the five aggregates. SN 22.89 distinguishes the relinquishment of identity-view from a residual “I am” conceit.
+
+**Current research position:** retain “ไม่มีความสำคัญตน” as a meaningful practice-oriented gloss aimed at relinquishing self-centeredness, comparison and domination. Do not treat it as the sole literal translation of *anattā*, whose doctrinal scope concerns non-self and non-appropriation of the five aggregates. Further Pāli collation and specialist review remain open.
