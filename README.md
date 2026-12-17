@@ -21,12 +21,13 @@ Build an open, reproducible research program to examine candidate approaches to 
 - QGR-E — AI-assisted equation discovery
 - QGR-F — Observational and experimental tests
 - QGR-G — Simulation and computation
+- **QGR-008 — Abhidhamma, consciousness models, anattā and vacuum concepts:** [research brief](research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md). An interdisciplinary track with explicit boundaries between Buddhist doctrine, philosophy, empirical consciousness research and quantum-vacuum physics.
 
 ## Evidence discipline
 Distinguish concept, mathematical theory, model-only result, simulation, experiment and independent reproduction. A preprint is not automatically peer reviewed; a simulation is not an experiment; an AI-generated equation is not a physical law. Every hypothesis must state assumptions, variables and units, domain, known limits, symmetry/conservation checks, observable, uncertainty and a falsifier.
 
 ## Initial priority
-Start with QGR-001 (verify primary sources and claims) and QGR-002 (build the sourced mathematical baseline). Then select a bounded published calculation for independent reproduction. Verify AI-assisted quantum-gravity claims at primary-source level.
+Start with QGR-001 (verify primary sources and claims) and QGR-002 (build the sourced mathematical baseline). Then select a bounded published calculation for independent reproduction. Verify AI-assisted quantum-gravity claims at primary-source level. QGR-008 is an open interdisciplinary literature task and does not establish a physical connection between Buddhist concepts and quantum gravity.
 
 ## Provenance
 Initial task definitions were migrated from [the former QGR lane in UQPU](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/tree/main/research_lanes/I_foundational_physics_quantum_gravity). The original repository remains intact as the source of record during migration.
