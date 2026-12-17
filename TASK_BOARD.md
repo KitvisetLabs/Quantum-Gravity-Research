@@ -53,3 +53,20 @@ Deliverable: [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATI
 | QGR-009 | **Core quantum gravity research [IN_PROGRESS]** | Continuously investigate quantum gravity itself: GR/QFT foundations, mathematical consistency, candidate approaches, black-hole information, cosmology, observations and AI-assisted formal/reproducible mathematics. Run alongside QGR-008 and all other tracks. | [QGR-009 research plan](research_tracks/QGR-009_QUANTUM_GRAVITY_CORE_RESEARCH_2026-12-17.md); sourced derivations, candidate comparison matrix and reproducible calculations. | Coordinate with QGR-001 through QGR-007; independent work can proceed immediately. |
 
 **Operating rule:** Every repository must continuously research the subject named by its own repository identity while also advancing explicitly requested subprojects. Update README, TASK_BOARD and WORKLOG for substantive commits. Integrate tracks only where a mathematical or empirical bridge is demonstrated.
+
+
+## Parallel execution — 2026-12-17
+
+| ID | Status | This session's deliverable | Next action |
+|---|---|---|---|
+| QGR-001 | IN_PROGRESS | Sources added to Phase 1/8 reports for claims and evidence tracking. | Build primary-source bibliography and publication-status matrix. |
+| QGR-002 | IN_PROGRESS | QGR-009 Phase 1 records conventions, Einstein equation, Newtonian limit and EFT rationale. | Expand linearized tensor derivation line by line and independently check signs. |
+| QGR-003 | IN_PROGRESS | First neutral comparison of EFT, string/holography, LQG, asymptotic safety, CDT, causal sets and GFT. | Add primary references, observable claims and maturity criteria per approach. |
+| QGR-004 | OPEN | Formal-proof/AI methodology retained in QGR-008 Phase 7. | Create benchmark suite with known equations, held-out cases and counterexamples. |
+| QGR-005 | IN_PROGRESS | Newtonian limit and Casimir ideal-formula targets defined. | Produce reproducible notebook and independent numeric/unit checks. |
+| QGR-006 | IN_PROGRESS | Gravitational-wave and black-hole observational channels identified. | Select one discriminating parameterized test with nuisance/systematics. |
+| QGR-007 | OPEN | Black-hole information/thermodynamics remains a distinct core lane. | Select a bounded entropy or information derivation for reproduction. |
+| QGR-008 | IN_PROGRESS | [Phase 8](research_tracks/QGR-008_PHASE8_PATTHANA_MATRIX_AND_VACUUM_ENERGY_AUDIT_2026-12-17.md): 24 paccaya working matrix, typed graph constraints, vacuum/Casimir energy ledger. | Collate canonical passages and reproduce Casimir formula with realistic corrections. |
+| QGR-009 | IN_PROGRESS | [Phase 1](research_tracks/QGR-009_PHASE1_NEWTONIAN_LIMIT_AND_EFT_2026-12-17.md): Newtonian limit, EFT foundations and neutral approach map. | Expand tensor derivation, EFT correction and candidate evidence matrix. |
+
+**Operating rule:** Advance all active tracks in parallel during each research session. A task can remain open while bounded work is completed in other tracks. Do not label plans as results or preprints as consensus.
