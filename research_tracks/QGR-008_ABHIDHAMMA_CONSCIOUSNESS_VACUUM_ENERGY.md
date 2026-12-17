@@ -1,0 +1,87 @@
+# QGR-008 — Abhidhamma, Consciousness Models, and the Physics of Vacuum
+
+**Status:** OPEN / exploratory interdisciplinary research.  
+**Evidence class at inception:** CONCEPTUAL_FRAMEWORK / LITERATURE_REVIEW_PENDING.  
+**Date opened:** 2026-12-17.  
+**Scope note:** This workstream studies conceptual and methodological interfaces. It does not assume that Buddhist Abhidhamma is a neuroscience model, that consciousness is a computer circuit, or that philosophical emptiness is identical to physical vacuum.
+
+## 1. Research purpose
+
+Develop a careful, source-grounded comparative framework for:
+1. Abhidhamma accounts of mind and mental factors;
+2. cognitive science, neuroscience, information processing and AI architectures;
+3. causality, emergence and the physical concept of quantum vacuum energy;
+4. non-self (anattā), reduced ego-identification, epistemic humility and psychological safeguards in advanced contemplative or consciousness-related inquiry.
+
+The motivating question is whether detailed descriptions of mental processes can be compared productively with computational architectures, while preserving the differences between doctrinal, phenomenological, psychological and physical explanations.
+
+## 2. Core research questions
+
+- **QGR-008-A — Abhidhamma taxonomy:** What do primary Buddhist textual traditions and reputable scholarly translations say about citta, cetasika, rūpa, conditionality and nibbāna? Record differences among traditions and avoid flattening contested interpretations.
+- **QGR-008-B — Process comparison:** Which limited structural analogies can be drawn between mental-process descriptions and information-processing systems? Identify where the analogy breaks. Do not equate citta with a CPU, cetasika with software modules, or subjective experience with computation without an independently justified theory.
+- **QGR-008-C — Consciousness evidence:** Compare Abhidhamma claims with empirical work in cognitive science and neuroscience. Separate first-person reports, philosophical arguments, computational models, correlational findings and causal experimental evidence.
+- **QGR-008-D — Emptiness and vacuum:** Distinguish śūnyatā / Buddhist emptiness, conventional philosophical “nothingness,” quantum vacuum states, vacuum fluctuations and vacuum energy. Define each term in its own framework. Test whether any proposed bridge is mathematically meaningful; do not infer that energy is created from absolute nothing.
+- **QGR-008-E — Emergence and causality:** Examine what physics actually permits concerning energy conservation, quantum fields, cosmological boundary conditions and emergence. State the system boundary, assumptions and relevant conservation laws for every energy claim.
+- **QGR-008-F — Anattā and epistemic safety:** Study non-self as a philosophical and contemplative framework, including its relationship to attachment and self-view. Separately review evidence-informed safeguards for intense contemplative practice and unusual experiences. Do not treat fear, grandiosity, distress or destabilization as evidence of spiritual attainment or discovery.
+
+## 3. Working definitions and boundaries
+
+| Term | Working treatment |
+|---|---|
+| Citta / cetasika | Abhidhamma categories to be defined from primary texts and scholarly sources; not assumed to be literal neural or digital components. |
+| Anattā | Non-self / not-self: a doctrinal analysis challenging identification and clinging; “not considering oneself important” may be a practical ethical gloss, not a literal translation. |
+| Śūnyatā | Emptiness in its relevant Buddhist philosophical context; not a synonym for a physical vacuum. |
+| Quantum vacuum | A physical state defined within quantum field theory, not absolute philosophical nothingness. |
+| Vacuum energy | A technical physical concept whose interpretation, renormalization and cosmological implications require precise treatment. |
+| Consciousness | A contested umbrella term; specify whether the task concerns phenomenal experience, access, attention, reportability, self-model or another operational definition. |
+
+## 4. Research method
+
+1. Start with primary Buddhist sources, reputable critical editions and peer-reviewed scholarship; record school, text, translator, edition and page/section.
+2. For science, prioritize peer-reviewed reviews and primary studies; capture DOI, version, date, methods, sample/data, limitations and replication status.
+3. Build a term-by-term comparison matrix before proposing a unified model.
+4. Label every statement as **TEXTUAL/DOCTRINAL**, **PHILOSOPHICAL**, **EMPIRICAL**, **MATHEMATICAL**, **MODEL_ONLY**, **HYPOTHESIS** or **SPECULATION**.
+5. For computational analogies, specify the mapping, predicted explanatory gain, counterexamples and conditions under which the analogy fails.
+6. For physical energy claims, provide equations, units, system boundaries, assumptions, conservation-law accounting and a falsifiable observable.
+7. Invite independent review from relevant Buddhist-studies, philosophy-of-mind, neuroscience and theoretical-physics perspectives.
+
+## 5. Psychological and ethical safeguards
+
+- Maintain ordinary sleep, nutrition, relationships and daily functioning; do not intensify contemplative practices as an experiment without appropriate qualified guidance.
+- Treat persistent fear, inability to sleep, marked agitation, grandiosity, confusion, impaired functioning or distressing perceptual experiences as reasons to pause the inquiry and seek qualified health support—not as proof of exceptional insight.
+- Avoid claims of supernatural power, personal superiority, privileged access to ultimate truth or guaranteed spiritual attainment.
+- The research process must reward uncertainty, correction, peer criticism and willingness to abandon unsupported hypotheses.
+- No researcher or AI system should encourage a person to disregard medical or mental-health support.
+
+## 6. Initial deliverables
+
+- **D1:** Glossary of Abhidhamma and Buddhist philosophical terms with primary-source references.
+- **D2:** Comparison matrix: Abhidhamma process descriptions vs. cognitive science / computational models, including non-equivalences.
+- **D3:** Evidence map of contemporary consciousness theories and empirical findings.
+- **D4:** Conceptual distinction paper: emptiness, nothingness, quantum vacuum and vacuum energy.
+- **D5:** Safety and epistemic-humility protocol for consciousness-related research.
+- **D6:** A reviewable synthesis identifying what is supported, unresolved, metaphorical or falsified.
+
+## 7. Acceptance criteria
+
+This workstream may not be marked complete unless:
+- every doctrinal claim is traceable to a named text/edition or qualified scholarly source;
+- every scientific claim has a traceable source and evidence classification;
+- conceptual analogies are explicitly marked as analogies, not identities;
+- physical claims include dimensional consistency and conservation-law analysis;
+- counterarguments, uncertainties and negative findings are recorded;
+- psychological safeguards are included in all future practical guidance;
+- an independent reviewer can reproduce the source trail and understand the limits.
+
+## 8. First next actions
+
+1. Build the primary-source bibliography for Abhidhamma categories (citta, cetasika, rūpa, conditional relations and nibbāna).
+2. Build a neutral glossary for śūnyatā, anattā, quantum vacuum and vacuum energy, using sources from their respective disciplines.
+3. Select one consciousness model for a bounded comparison; do not attempt a grand unified theory at the outset.
+4. Create a claim/evidence table and list at least three counterarguments or failure modes for each proposed analogy.
+
+## 9. Relationship to the wider project
+
+This task is an interdisciplinary bridge, not a change to the core scope of quantum-gravity research. QGR remains responsible for mathematical and physical claims about quantum theory, gravity and vacuum physics. Buddhist studies and contemplative philosophy supply their own textual and philosophical standards. Any future cross-domain synthesis must preserve these independent standards and must not use one domain as proof of another.
+
+**No discovery is claimed by opening this task.** All literature review, modeling and calculations remain pending until documented and independently checked.
