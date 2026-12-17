@@ -37,3 +37,7 @@ Fork, create a focused branch, follow the handoff guide, and submit a pull reque
 
 ## Cross-project integration: Quantum Gravity ↔ Propulsion
 This project is the owner of quantum-gravity theory and evidence. Its engineering counterpart is [Contactless Propulsion Research](https://github.com/KitvisetLabs/Contactless-Propulsion-Research); [UQPU](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research) provides computational support. The shared research contract, bidirectional questions, evidence labels and safety gates are in [the integration bridge](integration/QUANTUM_GRAVITY_PROPULSION_BRIDGE.md). Quantum-gravity-to-propulsion mechanisms remain hypotheses unless quantitatively predicted and experimentally reproduced.
+
+
+### Phase 7 — advanced mathematics and scientific modeling
+See [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATICS_AND_SCIENTIFIC_MODELING_2026-12-17.md). Adds typed vocabularies, relational graphs, state-space models, information theory, Bayesian uncertainty, Lean-based proof engineering, vacuum-energy accounting, and separate human/AI research protocols. The Alpöge/Claude news is separated into distinct claims with different verification status. No consciousness–vacuum identity or energy-from-nothing claim is established.
