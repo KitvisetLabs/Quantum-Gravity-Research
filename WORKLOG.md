@@ -25,3 +25,25 @@
 1. QGR-009: expand linearized Einstein tensor derivation and create a reproducible symbolic/numeric check.
 2. QGR-008: collate source passages for each paccaya and build a small provenance-aware graph; reproduce Casimir ideal result and compare realistic material corrections.
 3. QGR-001/003/006/007: continue bibliography, candidate evidence matrix, observational test selection and black-hole information reproduction in parallel.
+
+ 
+## 2026-12-17 — Parallel continuation (QGR-009 Phase 2 / QGR-008 Phase 9)
+### QGR-009
+- Added Phase 2 report with first-order Christoffel symbols, Ricci tensor, scalar curvature and Einstein tensor.
+- Recovered the Newtonian Poisson equation through the trace-reversed Einstein equation under weak-field, slow-motion, stationary and low-pressure assumptions.
+- Added dimensional, point-mass and sign-convention checks.
+- Source audit includes Cambridge relativity notes, Ward's linearized-gravity derivation and Donoghue's EFT paper.
+### QGR-008
+- Added Phase 9 report documenting translation variance for anantara/samanantara and the need to retain Pāli identifiers plus translator/edition metadata.
+- Distinguished the canonical 24-condition enumeration from the Abhidhammatthasaṅgaha's later fourfold summary.
+- Computed ideal Casimir illustration for 1 cm² plates separated by 1 μm: E≈−4.33×10⁻¹⁴ J and F≈−1.30×10⁻⁷ N.
+- Explicitly excluded claims of net cyclic energy generation; realistic-material calculations require optical response, temperature, geometry and uncertainty.
+### Other parallel tracks
+- QGR-001 source provenance and translation audit advanced.
+- QGR-003 candidate comparison criteria refined.
+- QGR-004 formal-verification benchmark scoped.
+- QGR-005 ideal numerical calculation completed; realistic corrections remain open.
+- QGR-006 observational channels prioritized; no new fit claimed.
+- QGR-007 next bounded task set to black-hole entropy/information derivation.
+### Verification boundary
+These are literature-based and analytical outputs. No experimental apparatus was built, no new observation was made, and no claim of solved quantum gravity or extractable vacuum energy is made.
