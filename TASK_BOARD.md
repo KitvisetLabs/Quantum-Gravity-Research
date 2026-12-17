@@ -16,6 +16,7 @@
 | QGR-005 | Reproduction benchmark | Independently reproduce one well-specified published derivation/calculation. | Versioned notebook/code, pinned sources/environment, tests and discrepancy report. | QGR-001/002 |
 | QGR-006 | Observational/experimental tests | Identify discriminating, falsifiable tests for candidate predictions. | Observable/prediction table, uncertainty, confounders, feasibility and falsifiers. | QGR-003 |
 | QGR-007 | Black holes and quantum information | Audit or reproduce one bounded result in black-hole thermodynamics, entropy, information or semiclassical gravity. | Sourced derivation, assumptions, boundary conditions, limit checks and unresolved steps. | QGR-001/002 |
+| QGR-008 | Abhidhamma, consciousness models, anattā and vacuum concepts | Conduct an interdisciplinary, source-grounded comparison across Buddhist studies, philosophy of mind, cognitive science and quantum-vacuum physics. Preserve domain boundaries; do not equate doctrinal emptiness with physical vacuum or treat computational analogies as identities. | [Research brief and six deliverables](research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md): glossary, comparison matrix, consciousness evidence map, emptiness/vacuum distinction, safety protocol and reviewed synthesis. | Independent literature review; coordinate with QGR-001/002 only for physical terminology and claims |
 
 ## Contributor procedure
 
