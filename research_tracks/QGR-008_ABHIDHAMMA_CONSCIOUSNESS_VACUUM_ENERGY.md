@@ -111,3 +111,8 @@ Phase 2 has added a focused Pāli textual map: [QGR-008 Phase 2 — Pāli Textua
 Initial source review identifies a close textual relationship between the practitioner's practical formulation “อัตตา = ความสำคัญตน / อนัตตา = ไม่มีความสำคัญตน” and the distinct concepts *māna*, *asmimāna*, *ahaṅkāra* and *mamaṅkāra*. Dhammasaṅgaṇī 3.1121 / 3.1239 describes conceit through “I am superior,” “I am equal” and “I am inferior.” SN 22.59 applies “not mine, not I, not my self” to the five aggregates. SN 22.89 distinguishes the relinquishment of identity-view from a residual “I am” conceit.
 
 **Current research position:** retain “ไม่มีความสำคัญตน” as a meaningful practice-oriented gloss aimed at relinquishing self-centeredness, comparison and domination. Do not treat it as the sole literal translation of *anattā*, whose doctrinal scope concerns non-self and non-appropriation of the five aggregates. Further Pāli collation and specialist review remain open.
+
+
+## 12. Phase 3 — preliminary Pāli edition and lexicon check
+
+See [QGR-008 Phase 3 — Pāli Edition Check and Lexical Evidence](QGR-008_PHASE3_PALI_EDITION_COLLATION_AND_LEXICON_2026-12-17.md). The review confirms that SN 22.59 applies *anattā* to the five aggregates; SN 22.89 explicitly names residual *asmīti māna*; Dhammasaṅgaṇī 3.1121/3.1239 define conceit through superior/equal/inferior comparison; and SN 18.21 groups I-making, mine-making and the underlying tendency to conceit. PTS provides digital access to the Critical Pali Dictionary, A Dictionary of Pali and Pali-English Dictionary. This is not yet a complete critical collation: SN 18.21 direct Pāli and independent variant apparatus checks remain open.
