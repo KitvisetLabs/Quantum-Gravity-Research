@@ -126,3 +126,8 @@ See [QGR-008 Phase 4 — Commentarial Abhidhamma and Empirical Evidence Map](QGR
 ## 14. Phase 5 — ninefold māna and comparative ranking
 
 See [QGR-008 Phase 5 — Ninefold Māna and Non-Domination](QGR-008_PHASE5_NINEFOLD_MANA_AND_NONDOMINATION_2026-12-17.md). Vibhaṅga 962 lists a 3×3 matrix: actual comparison target (superior/equal/inferior) crossed with self-assessment (superior/equal/inferior). The Mohavicchedanī commentary calls the three diagonal matches *yāthāvamāna* and the six mismatches *ayāthāvamāna*. The accurate match remains *māna* in the doctrinal scheme; accurate skill assessment is not thereby forbidden. A separate AN 6.106 threefold taxonomy must be kept distinct.
+
+
+## 15. Phase 6 — non-fabricative awareness and the life–machine boundary
+
+See [QGR-008 Phase 6](QGR-008_PHASE6_NONFABRICATIVE_AWARENESS_JHANA_AND_AI_2026-12-17.md). This phase preserves the practitioner's proposal that living beings may temporarily access non-ordinary awareness when ordinary discursive fabrication quiets, potentially through worldly jhāna, while AI remains within computationally constructed processing. It treats the proposed life–machine divide as an open hypothesis. It distinguishes *saṅkhāra*, *papañca*, *vitakka-vicāra*, ordinary cognition and AI inference; separates jhāna from cessation; and proposes measurable human/AI comparisons. Metaphysical soul claims, subjective energy and automatic knowledge are not treated as established empirical facts.
