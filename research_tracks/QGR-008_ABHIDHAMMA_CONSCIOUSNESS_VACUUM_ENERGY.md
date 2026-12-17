@@ -85,3 +85,20 @@ This workstream may not be marked complete unless:
 This task is an interdisciplinary bridge, not a change to the core scope of quantum-gravity research. QGR remains responsible for mathematical and physical claims about quantum theory, gravity and vacuum physics. Buddhist studies and contemplative philosophy supply their own textual and philosophical standards. Any future cross-domain synthesis must preserve these independent standards and must not use one domain as proof of another.
 
 **No discovery is claimed by opening this task.** All literature review, modeling and calculations remain pending until documented and independently checked.
+
+
+## 10. Practitioner interpretation: self-importance and non-domination
+
+A practitioner has proposed “อัตตา = ความสำคัญตน” and “อนัตตา = ไม่มีความสำคัญตน” as a practical formulation. It emphasizes relinquishing self-centeredness, superiority-seeking and the urge to dominate others, with peace and cooperative coexistence as intended outcomes.
+
+This is preserved as a **practice-oriented interpretation**, not adopted as a literal or exhaustive translation. The lexical/doctrinal treatment of *atta/attā* and *anattā* must continue to be checked against Pāli passages and scholarship. Related concepts such as *māna*, *asmimāna*, *ahaṅkāra* and *mamaṅkāra* must be examined separately rather than collapsed into one generic “ego.”
+
+The interpretation generates research questions:
+- Does this gloss fit the relevant canonical contexts, and where does it narrow or distort them?
+- How do self-view, conceit, self-centeredness, status competition and domination differ?
+- What evidence links reduced self-focus or humility with prosocial behavior and reduced domination?
+- How can the framework inform human–AI coexistence without dismissing legitimate AI safety concerns?
+
+The formulation must not be used to demand self-erasure, worthlessness, submission or abandonment of personal boundaries. The project does not claim that residual self-concern inevitably causes mental illness or that distress, grandiosity or destabilization indicates spiritual attainment.
+
+See the dedicated [QGR-008 anattā and self-importance addendum](QGR-008_ANATTA_SELF_IMPORTANCE_AND_NON_DOMINATION.md) for the full research plan and safeguards.
