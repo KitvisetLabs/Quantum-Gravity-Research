@@ -41,3 +41,7 @@ This project is the owner of quantum-gravity theory and evidence. Its engineerin
 
 ### Phase 7 — advanced mathematics and scientific modeling
 See [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATICS_AND_SCIENTIFIC_MODELING_2026-12-17.md). Adds typed vocabularies, relational graphs, state-space models, information theory, Bayesian uncertainty, Lean-based proof engineering, vacuum-energy accounting, and separate human/AI research protocols. The Alpöge/Claude news is separated into distinct claims with different verification status. No consciousness–vacuum identity or energy-from-nothing claim is established.
+
+
+## Parallel core research lane — QGR-009
+The repository's name is an ongoing research commitment: **quantum gravity itself is researched continuously in parallel with every interdisciplinary track**, not only when explicitly mentioned in a conversation. See [QGR-009 Core Quantum Gravity Research](research_tracks/QGR-009_QUANTUM_GRAVITY_CORE_RESEARCH_2026-12-17.md). It covers GR/QFT foundations, mathematical consistency, candidate approaches, black-hole information, cosmology, observational tests and AI-assisted proof/reproduction. Cross-track synthesis requires an explicit derivation and evidence; no assumed equivalence between consciousness, Buddhist emptiness and physical vacuum.
