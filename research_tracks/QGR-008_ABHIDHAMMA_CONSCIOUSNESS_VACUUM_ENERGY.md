@@ -121,3 +121,8 @@ See [QGR-008 Phase 3 — Pāli Edition Check and Lexical Evidence](QGR-008_PHASE
 ## 13. Phase 4 — commentary, later manual and psychology
 
 See [QGR-008 Phase 4 — Commentarial Abhidhamma and Empirical Evidence Map](QGR-008_PHASE4_COMMENTARY_ABHIDHAMMA_AND_PSYCHOLOGY_2026-12-17.md). The *Atthasālinī* describes *māna* through haughtiness, self-praise and self-display; the *Abhidhammattha Saṅgaha* classifies it as an occasional unwholesome cetasika in four greed-rooted consciousnesses dissociated from wrong view. Initial psychological reviews distinguish intellectual humility, social dominance orientation and self-/other-focused motivations; none is identical to Buddhist doctrine.
+
+
+## 14. Phase 5 — ninefold māna and comparative ranking
+
+See [QGR-008 Phase 5 — Ninefold Māna and Non-Domination](QGR-008_PHASE5_NINEFOLD_MANA_AND_NONDOMINATION_2026-12-17.md). Vibhaṅga 962 lists a 3×3 matrix: actual comparison target (superior/equal/inferior) crossed with self-assessment (superior/equal/inferior). The Mohavicchedanī commentary calls the three diagonal matches *yāthāvamāna* and the six mismatches *ayāthāvamāna*. The accurate match remains *māna* in the doctrinal scheme; accurate skill assessment is not thereby forbidden. A separate AN 6.106 threefold taxonomy must be kept distinct.
