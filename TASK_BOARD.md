@@ -44,3 +44,12 @@ Report task ID, branch/commit/PR, source versions, completed work, exact command
 
 ### Phase 7 — advanced mathematics and scientific modeling [IN_PROGRESS]
 Deliverable: [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATICS_AND_SCIENTIFIC_MODELING_2026-12-17.md). Work packages QGR-008-MATH-01 through -07 cover typed Abhidhamma relations, graph models, Lean proof literacy, jhāna evidence audit, human/AI ablation, vacuum-energy accounting and an independent arithmetic-geometry literacy lane. First priorities: MATH-01 and MATH-06. Phase 7 explicitly distinguishes verified formal checking from expert acceptance and marks the later December theorem claims unverified where public artifacts contain proof placeholders.
+
+
+## Parallel track added — QGR-009
+
+| ID | Workstream | Assignment | Deliverable | Dependencies |
+|---|---|---|---|---|
+| QGR-009 | **Core quantum gravity research [IN_PROGRESS]** | Continuously investigate quantum gravity itself: GR/QFT foundations, mathematical consistency, candidate approaches, black-hole information, cosmology, observations and AI-assisted formal/reproducible mathematics. Run alongside QGR-008 and all other tracks. | [QGR-009 research plan](research_tracks/QGR-009_QUANTUM_GRAVITY_CORE_RESEARCH_2026-12-17.md); sourced derivations, candidate comparison matrix and reproducible calculations. | Coordinate with QGR-001 through QGR-007; independent work can proceed immediately. |
+
+**Operating rule:** Every repository must continuously research the subject named by its own repository identity while also advancing explicitly requested subprojects. Update README, TASK_BOARD and WORKLOG for substantive commits. Integrate tracks only where a mathematical or empirical bridge is demonstrated.
