@@ -77,3 +77,8 @@ The practical gloss “ไม่มีความสำคัญตน” is re
 ## 9. Phase 3 lexical and edition check
 
 The [Phase 3 report](QGR-008_PHASE3_PALI_EDITION_COLLATION_AND_LEXICON_2026-12-17.md) strengthens the distinction: *anattā* is applied to all five aggregates in SN 22.59; SN 22.89 separately names *asmīti māna*, *asmīti chando* and *asmīti anusayo*; Dhammasaṅgaṇī repeats superior/equal/inferior comparison; and the PTS lexicon glosses *mamaṅkāra* in the range of selfish attachment/self-interest. These findings strengthen the connection of the practice gloss to conceit and I-making, not the claim that it is a complete literal translation of *anattā*. Edition collation remains preliminary and specialist review is still needed.
+
+
+## 10. Phase 4 — commentarial and empirical findings
+
+The [Phase 4 report](QGR-008_PHASE4_COMMENTARY_ABHIDHAMMA_AND_PSYCHOLOGY_2026-12-17.md) finds that the *Atthasālinī*'s description of *māna* (self-praise and self-display like a banner) closely matches the practical concern with “ความสำคัญตน.” The later *Abhidhammattha Saṅgaha* classifies *māna* as occasional, not universal, and distinct from wrong view. Psychological research on intellectual humility, social dominance orientation and motivational focus offers testable adjacent constructs but does not establish equivalence with *anattā* or spiritual attainment. Self-focused motivation can support both prosocial and antisocial outcomes, so the project must not condemn ordinary self-care, agency or boundaries.
