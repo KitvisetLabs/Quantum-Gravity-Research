@@ -40,3 +40,7 @@ No paid compute, external spending, credential changes, destructive actions or h
 ## Session handoff
 
 Report task ID, branch/commit/PR, source versions, completed work, exact commands and test outcomes, evidence class, what was not done, blockers, and the next reproducible action.
+
+
+### Phase 7 — advanced mathematics and scientific modeling [IN_PROGRESS]
+Deliverable: [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATICS_AND_SCIENTIFIC_MODELING_2026-12-17.md). Work packages QGR-008-MATH-01 through -07 cover typed Abhidhamma relations, graph models, Lean proof literacy, jhāna evidence audit, human/AI ablation, vacuum-energy accounting and an independent arithmetic-geometry literacy lane. First priorities: MATH-01 and MATH-06. Phase 7 explicitly distinguishes verified formal checking from expert acceptance and marks the later December theorem claims unverified where public artifacts contain proof placeholders.
