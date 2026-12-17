@@ -131,3 +131,8 @@ See [QGR-008 Phase 5 — Ninefold Māna and Non-Domination](QGR-008_PHASE5_NINEF
 ## 15. Phase 6 — non-fabricative awareness and the life–machine boundary
 
 See [QGR-008 Phase 6](QGR-008_PHASE6_NONFABRICATIVE_AWARENESS_JHANA_AND_AI_2026-12-17.md). This phase preserves the practitioner's proposal that living beings may temporarily access non-ordinary awareness when ordinary discursive fabrication quiets, potentially through worldly jhāna, while AI remains within computationally constructed processing. It treats the proposed life–machine divide as an open hypothesis. It distinguishes *saṅkhāra*, *papañca*, *vitakka-vicāra*, ordinary cognition and AI inference; separates jhāna from cessation; and proposes measurable human/AI comparisons. Metaphysical soul claims, subjective energy and automatic knowledge are not treated as established empirical facts.
+
+
+## 16. Phase 7 — advanced mathematics and scientific modeling
+
+See [QGR-008 Phase 7 — Advanced Mathematics and Scientific Modeling](QGR-008_PHASE7_ADVANCED_MATHEMATICS_AND_SCIENTIFIC_MODELING_2026-12-17.md). This phase adds a typed multi-domain vocabulary, conditional-relation graphs, state-space models, information theory, Bayesian inference, Lean proof engineering, dimensional analysis and conservation-law accounting. It distinguishes the November Riemann-hypothesis announcement from the later December number-theory claims, and treats *absolute shtukas* as an arithmetic-geometry topic requiring its own exact definition—not as evidence for a consciousness/vacuum connection. Next priorities are the typed Pāli relation matrix and a vacuum-energy claim-audit template.
