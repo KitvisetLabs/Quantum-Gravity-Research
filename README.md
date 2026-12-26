@@ -57,3 +57,13 @@ The repository's name is an ongoing research commitment: **quantum gravity itsel
 - **QGR-009:** [Phase 2 — Linearized Einstein Equations and Newtonian Limit](research_tracks/QGR-009_PHASE2_LINEARIZED_EINSTEIN_AND_NEWTONIAN_LIMIT_2026-12-17.md) expands the first-order connection/Ricci/Einstein tensor and trace-reversed Newtonian limit, with sign and dimensional checks.
 - **QGR-008:** [Phase 9 — Paṭṭhāna Source Audit and Casimir Scale](research_tracks/QGR-008_PHASE9_PATTHANA_SOURCE_AUDIT_AND_CASIMIR_SCALE_2026-12-17.md) versions translation differences for anantara/samanantara, separates the later fourfold manual summary from the canonical 24, and computes an illustrative ideal Casimir scale.
 - The two tracks remain independent; no equivalence between paccaya and physical interactions is inferred.
+
+## Open-source governance and protection
+
+- [Open Source Principles & Community Statement](OPEN_SOURCE_PRINCIPLES.md)
+- [Open Source Protection System — Technical Blueprint](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md)
+- [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
+- [Provenance register](PROVENANCE.yml)
+- Automated records check: `.github/workflows/open-source-records.yml`
+
+The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
