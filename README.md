@@ -67,3 +67,7 @@ The repository's name is an ongoing research commitment: **quantum gravity itsel
 - Automated records check: `.github/workflows/open-source-records.yml`
 
 The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
+
+## Open-source reciprocity and enforcement
+
+See [LICENSE-ENFORCEMENT-AND-RECIPROCITY.md](LICENSE-ENFORCEMENT-AND-RECIPROCITY.md) for the project's reuse principles, evidence-based enforcement policy, and legal-review note concerning the requested USD 1 trillion damages position.
