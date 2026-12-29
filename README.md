@@ -87,3 +87,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [17:05 ICT second research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1705_2026-12-29.md) — new source and independent bounded checks; review pending.
 
 - [17:10 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1710_2026-12-29.md) — new source and independent bounded checks; review pending.
+
+- [17:15 ICT second research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1715_2026-12-29.md) — new source and independent bounded checks; review pending.
