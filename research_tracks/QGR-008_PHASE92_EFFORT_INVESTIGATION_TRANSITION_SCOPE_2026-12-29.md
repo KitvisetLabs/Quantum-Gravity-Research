@@ -1,0 +1,7 @@
+# QGR008 Phase92 — effort/investigation matched label transition
+
+Six direct counterparts 1204–1209/1210–1215 remove exactly negative root; all shared labels preserve order. Tabulate distinct printed count transitions, rather than infer equal scope. The resultant rows retain one-count terms while others reduce. LKL R80 same witness, direct derivation complements mixed root comparisons. No physical effects, causal strength or spiritual ranking. Next immediate/coarising tail distinctions.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1204–1215](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R80](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d56036fbea71e4e0f2a746be53cd2759b71a4993/RESEARCH_METHOD/LKL_WP05_R80_MIXED_EFFORT_INVESTIGATION.md), [Love Money R16](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/e846702e863b5313581f3ff59e622e903d918323/research/integration/CROSS_PROJECT_INTEGRATION_R16.md), original same witness analysis, accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE92_EFFORT_INVESTIGATION_TRANSITION_SCOPE_2026-12-29.json), reproduce `node scripts/qgr008_phase92_effort_investigation.mjs`; V8 verified, independent review pending.

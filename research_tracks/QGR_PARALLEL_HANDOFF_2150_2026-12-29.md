@@ -1,0 +1,1 @@
+008 Phase92 direct R80/R16 effort/investigation transition scope; 009 Phase85 noncontiguous Gram rank. Supporting 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 theory only. Separate domains, review pending.
