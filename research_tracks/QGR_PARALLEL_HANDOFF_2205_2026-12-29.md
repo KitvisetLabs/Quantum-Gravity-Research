@@ -1,0 +1,1 @@
+008 Phase95 R83/R17 support miscellany; 009 Phase88 within/across projection rotation. 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 theory only. Also regenerate exact missing Phase94/87 JSON from scripts, first packet links now resolved. Review pending.

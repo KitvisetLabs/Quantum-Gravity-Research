@@ -1,0 +1,22 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only; no redistribution rights established. Original algebra.",
+  "result": {
+    "rows": [
+      {
+        "label": "base",
+        "projectionDistance": 0,
+        "leakNormSquared": 4
+      },
+      {
+        "label": "within",
+        "projectionDistance": 0,
+        "leakNormSquared": 4
+      },
+      {
+        "label": "across",
+        "projectionDistance": 1.2800000000000002,
+        "leakNormSquared": 6.918400000000001
+      }
+    ]
+  }
+}

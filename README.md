@@ -203,3 +203,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [21:55 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2155_2026-12-29.md) — independent abbreviation and rank controls; review pending.
 
 - [22:00 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2200_2026-12-29.md) — source and bounded controls; review pending.
+
+- [22:05 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2205_2026-12-29.md) — independent scope and rounding witnesses; review pending.
