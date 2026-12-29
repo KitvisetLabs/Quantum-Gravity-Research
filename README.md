@@ -125,3 +125,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [18:40 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1840_2026-12-29.md) — source replication and distinction controls; review pending.
 
 - [18:45 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1845_2026-12-29.md) — partial source and numerical controls; review pending.
+
+- [18:50 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1850_2026-12-29.md) — adverse interaction and evidence bounds; review pending.
