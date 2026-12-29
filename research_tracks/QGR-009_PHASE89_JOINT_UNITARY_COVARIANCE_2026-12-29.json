@@ -1,0 +1,28 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only; no redistribution rights established. Original abstract algebra.",
+  "result": {
+    "rows": [
+      {
+        "i": 0,
+        "j": 1,
+        "err": 0,
+        "jointLeakNorm": 4,
+        "projectionOnly": 4
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "err": 8.874685183736382e-33,
+        "jointLeakNorm": 4,
+        "projectionOnly": 6.918400000000001
+      },
+      {
+        "i": 0,
+        "j": 4,
+        "err": 0,
+        "jointLeakNorm": 4,
+        "projectionOnly": 4
+      }
+    ]
+  }
+}
