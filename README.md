@@ -151,3 +151,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [19:45 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1945_2026-12-29.md) — higher-order scope and joint evidence bounds; review pending.
 
 - [19:50 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1950_2026-12-29.md) — source variant, coherence and rounding controls; review pending.
+
+- [19:55 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1955_2026-12-29.md) — context deduplication, coherence and cost roles; review pending.

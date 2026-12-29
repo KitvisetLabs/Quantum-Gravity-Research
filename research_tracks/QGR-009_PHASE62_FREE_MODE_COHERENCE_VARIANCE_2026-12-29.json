@@ -1,0 +1,47 @@
+{
+  "source": "KitvisetLabs R04 matched-conditions-and-marginals group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; David Tong Cambridge QM §2.2 oscillator ladder and position https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html and QFT §2.2 free field https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original density matrix calculations.",
+  "result": {
+    "rows": [
+      {
+        "name": "plus",
+        "off": 0.5,
+        "p": [
+          0.5,
+          0.5
+        ],
+        "meanEnergy": 1,
+        "q": 0.7071067811865476,
+        "q2": 1,
+        "varianceQ": 0.4999999999999999,
+        "purity": 1
+      },
+      {
+        "name": "minus",
+        "off": -0.5,
+        "p": [
+          0.5,
+          0.5
+        ],
+        "meanEnergy": 1,
+        "q": -0.7071067811865476,
+        "q2": 1,
+        "varianceQ": 0.4999999999999999,
+        "purity": 1
+      },
+      {
+        "name": "diagonal mixture",
+        "off": 0,
+        "p": [
+          0.5,
+          0.5
+        ],
+        "meanEnergy": 1,
+        "q": 0,
+        "q2": 1,
+        "varianceQ": 1,
+        "purity": 0.5
+      }
+    ],
+    "scope": "abstract single oscillator density matrices in first two levels embedded in full oscillator"
+  }
+}

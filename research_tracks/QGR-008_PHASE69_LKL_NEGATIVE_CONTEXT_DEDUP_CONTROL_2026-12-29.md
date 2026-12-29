@@ -1,0 +1,7 @@
+# Phase 69 — Context-qualified negatives and coarse deduplication
+
+The six negative root passages contain 16 context-qualified category rows, four unique coarse category directions, and two directions common to all. Distinct contexts do not collapse to one witness; Pañhā summary count15 is a different enumeration and neither pooled sum nor deduplicated union. This is a typed counting distinction, not inconsistency, causality, or physical proof. R04 role/time/duplicates method transferable only as provenance discipline.
+
+Source: KitvisetLabs R04 matched-conditions-and-marginals group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; independently inspected SuttaCentral Bilara Paṭṭhāna1.2 segments87–88,293–294,396–399,563–566,596–597,705–706,1056.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R57 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/8f8c9c3fd1e067b44a65169915c9f31aba58da29/RESEARCH_METHOD/LKL_WP05_R57_NEGATIVE_ROOT_CONTEXTS.md .
+
+[Structured result](QGR-008_PHASE69_LKL_NEGATIVE_CONTEXT_DEDUP_CONTROL_2026-12-29.json). Reproduce: `node scripts/qgr008_phase69_negative_context_dedupe.mjs`; V8 checked, independent review pending.
