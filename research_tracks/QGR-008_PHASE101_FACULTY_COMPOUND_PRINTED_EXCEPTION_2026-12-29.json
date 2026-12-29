@@ -1,0 +1,126 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1372–1398](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R89](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/16a9916eacfa0aefe78885afb603e70fbef3177d/RESEARCH_METHOD/LKL_WP05_R89_MIXED_FACULTY_COMPOUND_ABBREVIATION.md), [Love Money R20](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/66305efccccf8ad1adffb8942f9cafcbaa4c647b/research/integration/CROSS_PROJECT_INTEGRATION_R20.md), same witness. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1372,
+        "j": 1381,
+        "k": 1390,
+        "sizes": [
+          7,
+          7,
+          7
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1373,
+        "j": 1382,
+        "k": 1391,
+        "sizes": [
+          5,
+          6,
+          5
+        ],
+        "newB": [
+          "naupanissaye"
+        ],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1374,
+        "j": 1383,
+        "k": 1392,
+        "sizes": [
+          2,
+          2,
+          2
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1375,
+        "j": 1384,
+        "k": 1393,
+        "sizes": [
+          2,
+          2,
+          2
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1376,
+        "j": 1385,
+        "k": 1394,
+        "sizes": [
+          2,
+          2,
+          2
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1377,
+        "j": 1386,
+        "k": 1395,
+        "sizes": [
+          2,
+          2,
+          2
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1378,
+        "j": 1387,
+        "k": 1396,
+        "sizes": [
+          2,
+          2,
+          2
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1379,
+        "j": 1388,
+        "k": 1397,
+        "sizes": [
+          2,
+          2,
+          2
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      },
+      {
+        "i": 1380,
+        "j": 1389,
+        "k": 1398,
+        "sizes": [
+          2,
+          2,
+          2
+        ],
+        "newB": [],
+        "sameC": true,
+        "sharedB": true
+      }
+    ]
+  }
+}

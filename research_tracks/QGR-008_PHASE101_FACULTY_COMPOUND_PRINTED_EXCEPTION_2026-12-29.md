@@ -1,0 +1,7 @@
+# QGR008 Phase101 — three-column abbreviated compound exception
+
+Direct nine ternary rows 1372–1380,1381–1389,1390–1398: jhāna/nutriment extracted tails match all9, jhāna/path compound adds explicit decisive-support label only at 1382 (six vs five printed labels). All other shared counts unchanged. Explicit ellipsis means unknown omitted terms, not absence or zero. Same-witness R89, textual scope only, no physical or spiritual inference. Next predominance branches.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1372–1398](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R89](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/16a9916eacfa0aefe78885afb603e70fbef3177d/RESEARCH_METHOD/LKL_WP05_R89_MIXED_FACULTY_COMPOUND_ABBREVIATION.md), [Love Money R20](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/66305efccccf8ad1adffb8942f9cafcbaa4c647b/research/integration/CROSS_PROJECT_INTEGRATION_R20.md), same witness. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE101_FACULTY_COMPOUND_PRINTED_EXCEPTION_2026-12-29.json), reproduce `node scripts/qgr008_phase101_faculty_compound.mjs`; V8 verified, independent review pending.
