@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "round": "22:50–22:55 ICT",
+  "base": "181e20349e6f9b1dd4befd4b93257cebb14fea01",
+  "firstHead": "3a2c5a7ecef78b6133e69240ad8bf87f120ca3d9",
+  "firstCompare": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/compare/181e20349e6f9b1dd4befd4b93257cebb14fea01...3a2c5a7ecef78b6133e69240ad8bf87f120ca3d9",
+  "roundHead": "Git commit containing this manifest; pin exact SHA when reviewing",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE104_JHANA_PATH_ROOT_RECIPROCAL_LABEL_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE104_JHANA_PATH_ROOT_RECIPROCAL_LABEL_2026-12-29.md",
+    "research_tracks/QGR-008_PHASE105_PATH_COMPOUND_EXTRA_PRINTED_LABEL_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE105_PATH_COMPOUND_EXTRA_PRINTED_LABEL_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE97_NOISY_POLYNOMIAL_RANK_CERTIFICATE_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE97_NOISY_POLYNOMIAL_RANK_CERTIFICATE_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE98_UNKNOWN_RANK_CERTIFICATE_DIMENSION_BOUND_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE98_UNKNOWN_RANK_CERTIFICATE_DIMENSION_BOUND_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2250_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2255_2026-12-29.md",
+    "research_tracks/REVIEW_ROUND_2250_2255_2026-12-29.json",
+    "scripts/qgr008_phase104_jhana_path_root.mjs",
+    "scripts/qgr008_phase105_path_compound_extra.mjs",
+    "scripts/qgr009_phase97_noisy_poly_rank.mjs",
+    "scripts/qgr009_phase98_unknown_rank_bound.mjs"
+  ],
+  "expectedCount": 16,
+  "review": "Two non-force commits on existing open PR; no merge. Full PR diff may exceed GitHub UI limit; use bounded compare base to manifest commit."
+}
