@@ -1,0 +1,417 @@
+{
+  "source_question": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+  "source_answer": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html",
+  "source_loci": "1.1.3.1 Ekamūlaka Hetupaccayavāra; 1.2.1.1 Vibhaṅgavāra Anuloma-hetu and Ārammaṇa",
+  "version": "sc2016; 1.1 2016-08-13; 1.2 exact timestamp not confirmed",
+  "creator": "traditional Paṭṭhāna, VRI CST via SuttaCentral",
+  "rights": "ancient Pāli public domain https://suttacentral.net/licensing?lang=en",
+  "accessed": "2026-12-29",
+  "labels": {
+    "K": "kusala",
+    "A": "akusala",
+    "N": "abyākata"
+  },
+  "records": [
+    {
+      "from": "K",
+      "to": "K",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": true
+    },
+    {
+      "from": "K",
+      "to": "A",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "K",
+      "to": "N",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "K",
+      "to": "KN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "K",
+      "to": "AN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "K",
+      "to": "KA",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "K",
+      "to": "KAN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "A",
+      "to": "K",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "A",
+      "to": "A",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": true
+    },
+    {
+      "from": "A",
+      "to": "N",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "A",
+      "to": "KN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "A",
+      "to": "AN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "A",
+      "to": "KA",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "A",
+      "to": "KAN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "N",
+      "to": "K",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "N",
+      "to": "A",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "N",
+      "to": "N",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": true
+    },
+    {
+      "from": "N",
+      "to": "KN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "N",
+      "to": "AN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "N",
+      "to": "KA",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "N",
+      "to": "KAN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KN",
+      "to": "K",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KN",
+      "to": "A",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KN",
+      "to": "N",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KN",
+      "to": "KN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KN",
+      "to": "AN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KN",
+      "to": "KA",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KN",
+      "to": "KAN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "AN",
+      "to": "K",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "AN",
+      "to": "A",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "AN",
+      "to": "N",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": true,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "AN",
+      "to": "KN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "AN",
+      "to": "AN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "AN",
+      "to": "KA",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "AN",
+      "to": "KAN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KA",
+      "to": "K",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KA",
+      "to": "A",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KA",
+      "to": "N",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KA",
+      "to": "KN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KA",
+      "to": "AN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KA",
+      "to": "KA",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KA",
+      "to": "KAN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KAN",
+      "to": "K",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KAN",
+      "to": "A",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KAN",
+      "to": "N",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KAN",
+      "to": "KN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KAN",
+      "to": "AN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KAN",
+      "to": "KA",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    },
+    {
+      "from": "KAN",
+      "to": "KAN",
+      "question_form": true,
+      "anuloma_hetu_explicit_answer": false,
+      "not_answered_status": "not enumerated as answer in selected Paṭiccavāra section; no global impossibility inferred",
+      "arammana_explicit_answer": false
+    }
+  ],
+  "checks": {
+    "query_forms": true,
+    "root_answer_count": true,
+    "object_count": true,
+    "root_nonobject_examples": true,
+    "no_identical_truth_table": true,
+    "scoped_question_not_answer": true
+  },
+  "runtime": "JavaScript V8"
+}
