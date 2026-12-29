@@ -1,0 +1,79 @@
+{
+  "source": "KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; actual independent fetch of pinned SuttaCentral Bilara Paṭṭhāna1.1 segments9–17 and18–26 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json ; ancient Pāli public domain. LKL R59 next direction https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/20f60a4f13617b777938513e65314fe64049252d/RESEARCH_METHOD/LKL_WP05_R59_PREDOMINANCE_SUBMODE_GRID.md .",
+  "result": {
+    "rows": [
+      {
+        "a": 9,
+        "b": 18,
+        "equal": true,
+        "lenA": 245,
+        "lenB": 245
+      },
+      {
+        "a": 10,
+        "b": 19,
+        "equal": true,
+        "lenA": 225,
+        "lenB": 225
+      },
+      {
+        "a": 11,
+        "b": 20,
+        "equal": true,
+        "lenA": 226,
+        "lenB": 226
+      },
+      {
+        "a": 12,
+        "b": 21,
+        "equal": true,
+        "lenA": 226,
+        "lenB": 226
+      },
+      {
+        "a": 13,
+        "b": 22,
+        "equal": true,
+        "lenA": 225,
+        "lenB": 225
+      },
+      {
+        "a": 14,
+        "b": 23,
+        "equal": true,
+        "lenA": 199,
+        "lenB": 199
+      },
+      {
+        "a": 15,
+        "b": 24,
+        "equal": true,
+        "lenA": 202,
+        "lenB": 202
+      },
+      {
+        "a": 16,
+        "b": 25,
+        "equal": true,
+        "lenA": 305,
+        "lenB": 305
+      },
+      {
+        "a": 17,
+        "b": 26,
+        "equal": true,
+        "lenA": 138,
+        "lenB": 138
+      }
+    ],
+    "matched": 9,
+    "total": 9,
+    "normalization": [
+      "strip markup",
+      "replace samanantar with anantar",
+      "collapse whitespace",
+      "lowercase"
+    ],
+    "sameEdition": true
+  }
+}

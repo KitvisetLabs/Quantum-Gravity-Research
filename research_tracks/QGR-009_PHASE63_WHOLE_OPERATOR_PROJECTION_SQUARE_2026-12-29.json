@@ -1,0 +1,32 @@
+{
+  "source": "KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; David Tong Cambridge QM §2.2 oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html ; free scalar modes QFT §2.2 https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original matrix code.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "topGap": 0.9999999999999999,
+        "otherMax": 0,
+        "residual": 1.1102230246251565e-16
+      },
+      {
+        "n": 3,
+        "topGap": 1.5,
+        "otherMax": 0,
+        "residual": 0
+      },
+      {
+        "n": 5,
+        "topGap": 2.5000000000000004,
+        "otherMax": 0,
+        "residual": 4.440892098500626e-16
+      },
+      {
+        "n": 8,
+        "topGap": 4,
+        "otherMax": 0,
+        "residual": 0
+      }
+    ],
+    "scope": "abstract oscillator full-space projected square vs square of projection"
+  }
+}
