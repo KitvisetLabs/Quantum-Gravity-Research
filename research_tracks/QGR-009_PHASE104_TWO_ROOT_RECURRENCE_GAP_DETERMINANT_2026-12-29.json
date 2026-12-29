@@ -1,0 +1,49 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original exact determinant identity.",
+  "result": {
+    "rows": [
+      {
+        "m": 1,
+        "n": 1,
+        "e": 0.1,
+        "D": 0.03999999999999915,
+        "expected": 0.04000000000000007
+      },
+      {
+        "m": 1,
+        "n": 1,
+        "e": 0.001,
+        "D": 0.000004000000000559112,
+        "expected": 0.000003999999999999119
+      },
+      {
+        "m": 2,
+        "n": 3,
+        "e": 0.1,
+        "D": 0.23999999999998067,
+        "expected": 0.24000000000000044
+      },
+      {
+        "m": 2,
+        "n": 3,
+        "e": 0.001,
+        "D": 0.00002399999998203839,
+        "expected": 0.000023999999999994715
+      },
+      {
+        "m": 4,
+        "n": 1,
+        "e": 0.1,
+        "D": 0.1600000000000108,
+        "expected": 0.16000000000000028
+      },
+      {
+        "m": 4,
+        "n": 1,
+        "e": 0.001,
+        "D": 0.000016000000002236447,
+        "expected": 0.000015999999999996476
+      }
+    ]
+  }
+}

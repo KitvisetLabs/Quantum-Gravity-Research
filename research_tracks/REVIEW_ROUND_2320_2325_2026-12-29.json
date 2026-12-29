@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "round": "23:20–23:25 ICT",
+  "base": "ecfafe31e46b7dfcb90ce302d69f183f1ff37303",
+  "firstHead": "ce1139f54172b6fe1e01a2f19b365c4fb48d5784",
+  "firstCompare": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/compare/ecfafe31e46b7dfcb90ce302d69f183f1ff37303...ce1139f54172b6fe1e01a2f19b365c4fb48d5784",
+  "roundHead": "Git commit containing manifest; pin exact SHA in review",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE110_INVERSE_SUPPORT_ROOT_TAIL_SCOPE_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE110_INVERSE_SUPPORT_ROOT_TAIL_SCOPE_2026-12-29.md",
+    "research_tracks/QGR-008_PHASE111_PTS_ELECTRONIC_VARIANT_WITNESS_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE111_PTS_ELECTRONIC_VARIANT_WITNESS_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE103_TWO_ROOT_MOMENT_RECURRENCE_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE103_TWO_ROOT_MOMENT_RECURRENCE_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE104_TWO_ROOT_RECURRENCE_GAP_DETERMINANT_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE104_TWO_ROOT_RECURRENCE_GAP_DETERMINANT_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2320_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2325_2026-12-29.md",
+    "research_tracks/REVIEW_ROUND_2320_2325_2026-12-29.json",
+    "scripts/qgr008_phase110_inverse_support_scope.mjs",
+    "scripts/qgr008_phase111_pts_electronic_variant.mjs",
+    "scripts/qgr009_phase103_two_root_recurrence.mjs",
+    "scripts/qgr009_phase104_two_root_gap_det.mjs"
+  ],
+  "expectedCount": 16,
+  "review": "Two non-force commits existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,44 @@
+{
+  "source": "C.A.F. Rhys Davids ed., Tikapaṭṭhāna Part II PTS 1922 (1988 reprint), Dhammakaya Foundation input 1989–96, [GRETIL plain text 2016-03-29 pp210–211](https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/3_abh/patti2pu.htm), directly read 2026-12-29 lines3989,4023. Electronic transcription ©PTS/Dhammakaya Foundation2015 CC BY-SA4.0, scholarly reference notice; only short root-label facts used, print not checked. [Bilara Mahāsaṅgīti Pāli](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json) 1274/1291 direct. [LKL R100](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/c60a9d63f6887067f288e2744671247b6d6b2e14/RESEARCH_METHOD/LKL_WP05_R100_PTS_ROOT_VARIANT.md) reports [CST XML](https://github.com/VipassanaTech/tipitaka-xml/blob/368198042ea8930862b72d6eff36d6df12444563/romn/abh03m7.mul.xml) indexes2173/2196, noncommercial source; CST not re-read in this specific packet.",
+  "result": {
+    "bilara": [
+      {
+        "id": 1274,
+        "polarity": "atthi",
+        "full": true
+      },
+      {
+        "id": 1291,
+        "polarity": "natthi",
+        "full": true
+      }
+    ],
+    "pts": [
+      {
+        "page": 210,
+        "line": 3989,
+        "polarity": "natthi",
+        "abbreviated": true
+      },
+      {
+        "page": 211,
+        "line": 4023,
+        "polarity": "natthi",
+        "abbreviated": true
+      }
+    ],
+    "cstLKLReported": [
+      {
+        "index": 2173,
+        "polarity": "atthi"
+      },
+      {
+        "index": 2196,
+        "polarity": "natthi"
+      }
+    ],
+    "printChecked": false,
+    "firstDisagreement": true,
+    "secondAgreement": true
+  }
+}

@@ -1,0 +1,1 @@
+let rows=[];for(const [m,n] of [[1,1],[2,3],[4,1]])for(const e of [.1,.001]){let a=2-e,b=2+e,p0=m+n,p1=m*a+n*b,p2=m*a*a+n*b*b,D=p0*p2-p1*p1,expected=m*n*(a-b)**2;if(Math.abs(D-expected)>1e-10)throw Error("det");rows.push({m,n,e,D,expected});}const result={rows};if(typeof console!=="undefined")console.log(JSON.stringify(result));
