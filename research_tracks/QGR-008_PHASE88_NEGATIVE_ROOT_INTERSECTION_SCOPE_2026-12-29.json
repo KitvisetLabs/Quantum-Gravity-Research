@@ -1,0 +1,59 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1078–1087](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R76](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/65baa4d8c9be5a1581b1b28240c76b1c971a44c4/RESEARCH_METHOD/LKL_WP05_R76_NEGATIVE_ROOT_SCOPE_COMPARISON.md), [Love Money R14](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f03d320ba1e843b62228d13788de747c1e830ac7/research/integration/CROSS_PROJECT_INTEGRATION_R14.md), original analysis same witness; accessed 2026-12-29.",
+  "result": {
+    "base": {
+      "ids": [
+        1078,
+        1082,
+        1086
+      ],
+      "sizes": [
+        23,
+        23,
+        23
+      ],
+      "common": 21,
+      "differ": [
+        {
+          "k": "napacchājāte",
+          "words": [
+            "nava",
+            "ekādasa",
+            "nava"
+          ]
+        }
+      ]
+    },
+    "expanded": {
+      "ids": [
+        1079,
+        1083,
+        1087
+      ],
+      "sizes": [
+        21,
+        21,
+        21
+      ],
+      "common": 19,
+      "differ": [
+        {
+          "k": "naupanissaye",
+          "words": [
+            "satta",
+            "satta",
+            "pañca"
+          ]
+        },
+        {
+          "k": "napacchājāte",
+          "words": [
+            "nava",
+            "ekādasa",
+            "nava"
+          ]
+        }
+      ]
+    }
+  }
+}
