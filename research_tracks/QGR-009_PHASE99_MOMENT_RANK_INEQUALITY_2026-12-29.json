@@ -1,0 +1,61 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original finite inequality analysis.",
+  "result": {
+    "rows": [
+      {
+        "a": [
+          3,
+          3,
+          0
+        ],
+        "rank": 2,
+        "t": 6,
+        "u": 18,
+        "lo": 2,
+        "hi": 2,
+        "robust": 2
+      },
+      {
+        "a": [
+          4,
+          1,
+          1
+        ],
+        "rank": 3,
+        "t": 6,
+        "u": 18,
+        "lo": 2,
+        "hi": 3,
+        "robust": 2
+      },
+      {
+        "a": [
+          3,
+          2,
+          0.01,
+          0
+        ],
+        "rank": 3,
+        "t": 5.01,
+        "u": 13.0001,
+        "lo": 2,
+        "hi": 4,
+        "robust": 2
+      },
+      {
+        "a": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "rank": 4,
+        "t": 8,
+        "u": 16,
+        "lo": 4,
+        "hi": 4,
+        "robust": 4
+      }
+    ]
+  }
+}

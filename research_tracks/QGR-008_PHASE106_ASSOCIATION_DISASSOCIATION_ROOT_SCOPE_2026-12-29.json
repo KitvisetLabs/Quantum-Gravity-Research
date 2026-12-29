@@ -1,0 +1,27 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1524–1532](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R94](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/745d19a6a073e6153900aa4536885dd2497781e6/RESEARCH_METHOD/LKL_WP05_R94_MIXED_PATH_ASSOCIATION_CLOSURE.md), [Love Money R23](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/dfb6dade4720e2d6a589a74347f2fe06b83cf941/research/integration/CROSS_PROJECT_INTEGRATION_R23.md), same witness. Accessed 2026-12-29.",
+  "result": {
+    "sizes": [
+      18,
+      21,
+      21,
+      20,
+      19,
+      19
+    ],
+    "shared": 17,
+    "same": [
+      "napurejāte"
+    ],
+    "onlyA": [
+      "navippayutte"
+    ],
+    "onlyB": [
+      "nasahajāte",
+      "naaññamaññe",
+      "nanissaye",
+      "nasampayutte"
+    ],
+    "baseCompoundEqual": true
+  }
+}
