@@ -1,0 +1,7 @@
+# QGR009 Phase22 — canonical mode changes compose, particle number is not additive
+
+Sabine Hossenfelder, Dominik J. Schwarz and Walter Greiner, Particle production in time-dependent gravitational fields: the expanding mass shell, arXiv:gr-qc/0210110v1, 31 October 2002, eqs.2–6, https://arxiv.org/abs/gr-qc/0210110v1 ; DOI https://doi.org/10.1088/0264-9381/20/11/325 . Reference only, exact reuse licence unverified. Own composition derivation and code.
+
+Phase21 single mode b=αa+βa†, real α²−β²=1. Compose two basis changes via α_tot=α₂α₁+β₂β₁ and β_tot=α₂β₁+β₂α₁. First transformation (5/3,4/3), repeat gives (41/9,40/9) and initial-vacuum number 1600/81; inverse (5/3,−4/3) yields identity and number0; identity as second leaves 16/9. All transformations canonical. Exact rational algebra demonstrates non-additivity of mode-conditioned number under composition: individual β² values alone cannot determine final number because signs and relative phases matter. These are basis changes in an ideal oscillator, not physical time evolution, particle creation experiment, energy source, detector design or technology. No assertion that arbitrary physical processes can be reversed; source equations motivate algebra only.
+
+Abhidhamma working method: specify sequential dependence and context; preserve cancellation and nonzero controls, distinguish algebraic result from empirical evidence. V8 exact tests passed; node scripts/qgr009_phase22_bogoliubov_composition.mjs. Next consider complex coefficients and physical state choices, with independent review.
