@@ -1,0 +1,195 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; immutable prior same-repository JSON results, read exactly at efb3299b7a5e3300aeb5d7039e5be23a5edf671d: [Vipaka](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/efb3299b7a5e3300aeb5d7039e5be23a5edf671d/research_tracks/QGR-008_PHASE51_VIPAKA_ALL_LABEL_INTERACTION_2026-12-29.json); [Kusala](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/efb3299b7a5e3300aeb5d7039e5be23a5edf671d/research_tracks/QGR-008_PHASE52_KUSALA_INTERACTION_REPLICATION_2026-12-29.json); [Vedana](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/efb3299b7a5e3300aeb5d7039e5be23a5edf671d/research_tracks/QGR-008_PHASE53_VEDANA_ABBREVIATION_INTERACTION_2026-12-29.json); [Upadinna](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/efb3299b7a5e3300aeb5d7039e5be23a5edf671d/research_tracks/QGR-008_PHASE54_UPADINNA_INTERACTION_REPLICATION_2026-12-29.json); [Sankilittha](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/efb3299b7a5e3300aeb5d7039e5be23a5edf671d/research_tracks/QGR-008_PHASE55_SANKILITTHA_PARTIAL_INTERACTION_2026-12-29.json); [Vitakka](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/efb3299b7a5e3300aeb5d7039e5be23a5edf671d/research_tracks/QGR-008_PHASE56_VITAKKA_INTERACTION_REPLICATION_2026-12-29.json); [Piti](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/efb3299b7a5e3300aeb5d7039e5be23a5edf671d/research_tracks/QGR-008_PHASE57_PITI_ZERO_INTERACTION_2026-12-29.json) ; primary editions and locations retained in each input.",
+  "result": {
+    "matrix": [
+      {
+        "condition": 1,
+        "coverage": 7,
+        "positive": 7,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 2,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 3,
+        "coverage": 6,
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      },
+      {
+        "condition": 4,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 5,
+        "coverage": 4,
+        "positive": 4,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 6,
+        "coverage": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 7,
+        "coverage": 4,
+        "positive": 4,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 8,
+        "coverage": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 9,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 10,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 11,
+        "coverage": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 12,
+        "coverage": 6,
+        "positive": 5,
+        "negative": 1,
+        "zero": 0
+      },
+      {
+        "condition": 13,
+        "coverage": 6,
+        "positive": 5,
+        "negative": 0,
+        "zero": 1
+      },
+      {
+        "condition": 14,
+        "coverage": 6,
+        "positive": 6,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 15,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 16,
+        "coverage": 4,
+        "positive": 4,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 17,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 18,
+        "coverage": 6,
+        "positive": 6,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 19,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 20,
+        "coverage": 5,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 21,
+        "coverage": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 22,
+        "coverage": 4,
+        "positive": 4,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 23,
+        "coverage": 4,
+        "positive": 4,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "condition": 24,
+        "coverage": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero": 0
+      }
+    ],
+    "coverage": 97,
+    "possible": 168,
+    "positive": 93,
+    "negative": 2,
+    "zero": 2,
+    "completeAll": [
+      1
+    ],
+    "unobservedAll": [
+      6,
+      8,
+      11,
+      21,
+      24
+    ],
+    "adverse": [
+      3,
+      12,
+      13
+    ]
+  }
+}

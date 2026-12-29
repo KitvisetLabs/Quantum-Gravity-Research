@@ -129,3 +129,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [18:50 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1850_2026-12-29.md) — adverse interaction and evidence bounds; review pending.
 
 - [18:55 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1855_2026-12-29.md) — zero cases and future horizon controls; review pending.
+
+- [19:00 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1900_2026-12-29.md) — source matrix and observable controls; review pending.
