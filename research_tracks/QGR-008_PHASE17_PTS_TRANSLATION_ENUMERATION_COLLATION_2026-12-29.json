@@ -1,0 +1,226 @@
+{
+  "source_pali": {
+    "author": "traditional Paṭṭhāna",
+    "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html",
+    "locus": "1.2.1.1 Paṭiccavāra Paccayānuloma Saṅkhyāvāra Suddha",
+    "version": "sc2016 archive",
+    "rights": "ancient Pāli public domain https://suttacentral.net/licensing?lang=en"
+  },
+  "source_translation": {
+    "author": "Ven. U Nārada, Pali Text Society",
+    "url": "https://ancient-buddhist-texts.net/Reference/PTS/U-Narada-Conditional-Relations-01.pdf",
+    "locus": "Introduction pp.xvi–xix and positive dependent enumeration §73",
+    "edition": "vol I first published 1969, digitized printing unconfirmed",
+    "rights": "CC BY-NC 3.0 https://palitextsociety.org/copyright-information/; reference only, no translation imported",
+    "errata": "https://palitextsociety.org/wp-content/uploads/2024/01/ConRel_corr.pdf"
+  },
+  "accessed": "2026-12-29",
+  "rows": [
+    {
+      "condition": 1,
+      "paccaya": "hetu",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 2,
+      "paccaya": "ārammaṇa",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 3,
+      "paccaya": "adhipati",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 4,
+      "paccaya": "anantara",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 5,
+      "paccaya": "samanantara",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 6,
+      "paccaya": "sahajāta",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 7,
+      "paccaya": "aññamañña",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 8,
+      "paccaya": "nissaya",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 9,
+      "paccaya": "upanissaya",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 10,
+      "paccaya": "purejāta",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 11,
+      "paccaya": "pacchājāta",
+      "pali_answer_count": null,
+      "translation_answer_count": null,
+      "scope_status": "not listed in this positive dependent chapter enumeration",
+      "agree": true
+    },
+    {
+      "condition": 12,
+      "paccaya": "āsevana",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 13,
+      "paccaya": "kamma",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 14,
+      "paccaya": "vipāka",
+      "pali_answer_count": 1,
+      "translation_answer_count": 1,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 15,
+      "paccaya": "āhāra",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 16,
+      "paccaya": "indriya",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 17,
+      "paccaya": "jhāna",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 18,
+      "paccaya": "magga",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 19,
+      "paccaya": "sampayutta",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 20,
+      "paccaya": "vippayutta",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 21,
+      "paccaya": "atthi",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 22,
+      "paccaya": "natthi",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 23,
+      "paccaya": "vigata",
+      "pali_answer_count": 3,
+      "translation_answer_count": 3,
+      "scope_status": "listed",
+      "agree": true
+    },
+    {
+      "condition": 24,
+      "paccaya": "avigata",
+      "pali_answer_count": 9,
+      "translation_answer_count": 9,
+      "scope_status": "listed",
+      "agree": true
+    }
+  ],
+  "count_buckets": {
+    "one": 1,
+    "three": 10,
+    "nine": 12,
+    "not_listed": 1
+  },
+  "checks": {
+    "all24_named": true,
+    "listed23": true,
+    "all_match": true,
+    "excluded_postnascence": true,
+    "root_object_match_prior": true
+  },
+  "runtime": "JavaScript V8"
+}
