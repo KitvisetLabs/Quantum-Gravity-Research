@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "name": "dust",
+      "rho": 3,
+      "p": 0,
+      "NEC": true,
+      "WEC": true,
+      "SEC": true,
+      "DEC": true
+    },
+    {
+      "name": "radiation",
+      "rho": 3,
+      "p": 1,
+      "NEC": true,
+      "WEC": true,
+      "SEC": true,
+      "DEC": true
+    },
+    {
+      "name": "positive vacuum",
+      "rho": 3,
+      "p": -3,
+      "NEC": true,
+      "WEC": true,
+      "SEC": false,
+      "DEC": true
+    },
+    {
+      "name": "negative rho toy",
+      "rho": -1,
+      "p": 2,
+      "NEC": true,
+      "WEC": false,
+      "SEC": true,
+      "DEC": false
+    },
+    {
+      "name": "large positive p toy",
+      "rho": 1,
+      "p": 2,
+      "NEC": true,
+      "WEC": true,
+      "SEC": true,
+      "DEC": false
+    },
+    {
+      "name": "zero",
+      "rho": 0,
+      "p": 0,
+      "NEC": true,
+      "WEC": true,
+      "SEC": true,
+      "DEC": true
+    }
+  ],
+  "status": "classical isotropic stress-tensor predicate comparisons, not physical material models",
+  "source": "David Tong, General Relativity lecture notes, §4.5.4, eq.4.199, and §4.5.7 energy conditions, https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; online edition accessed 2026-12-29, precise revision/licence unverified, reference only. Own arithmetic; no copied prose/code."
+}

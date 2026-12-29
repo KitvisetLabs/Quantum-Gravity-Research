@@ -1,0 +1,7 @@
+# QGR009 Phase16 — classical energy conditions are distinct predicates
+
+David Tong, General Relativity lecture notes, §4.5.4, eq.4.199, and §4.5.7 energy conditions, https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; online edition accessed 2026-12-29, precise revision/licence unverified, reference only. Own arithmetic; no copied prose/code.
+
+In a local rest frame for isotropic classical perfect fluid, T^μν=diag(ρ,p,p,p), signature (-+++). Standard null (NEC) requires ρ+p≥0; weak (WEC) adds ρ≥0; strong (SEC) adds ρ+3p≥0 to NEC; dominant (DEC) requires ρ≥|p|. Exact normalized six-case predicate check: dust and radiation all pass; positive vacuum stress (ρ,p)=(3,−3) WEC/NEC/DEC pass but SEC fails; hypothetical local negative-density (−1,2) SEC/NEC pass while WEC/DEC fail; hypothetical (1,2) WEC/SEC/NEC pass while DEC fails; zero all pass. Thus WEC and SEC are not ordered by implication; NEC is weaker; DEC stricter than WEC. These are formal local stress examples only, not physical material recipes, global solutions, quantum energy bounds, or experimental results. Quantum states can violate local classical conditions; no inference of engineered phenomena.
+
+Abhidhamma method: do not conflate distinct condition types, retain explicit logical counterexamples and untested physical assumptions. V8 check passed; node scripts/qgr009_phase16_energy_predicates.mjs. Next independent reviewer verify signature and conditions' domain before extending to quantum expectations.
