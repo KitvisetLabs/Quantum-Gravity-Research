@@ -1,0 +1,113 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin; [LKL R123](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2c570cace9cc2e8d9f1919d979f685d940084ddb/RESEARCH_METHOD/LKL_WP05_R123_ADJACENT_KAMMA_VARIANT_COLLATION.md), historic print links/rights as documented there.",
+  "result": {
+    "keys": 543,
+    "rows": [
+      {
+        "key": "patthana1.4:1.1",
+        "rebirth": true,
+        "abbreviated": true,
+        "material": false,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:2.1",
+        "rebirth": true,
+        "abbreviated": false,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:3.1",
+        "rebirth": true,
+        "abbreviated": true,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": true
+      },
+      {
+        "key": "patthana1.4:4.1",
+        "rebirth": false,
+        "abbreviated": true,
+        "material": false,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:5.1",
+        "rebirth": false,
+        "abbreviated": false,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:6.1",
+        "rebirth": false,
+        "abbreviated": true,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:7.1",
+        "rebirth": false,
+        "abbreviated": true,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:8.1",
+        "rebirth": true,
+        "abbreviated": false,
+        "material": false,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:9.1",
+        "rebirth": true,
+        "abbreviated": false,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": true
+      },
+      {
+        "key": "patthana1.4:10.1",
+        "rebirth": true,
+        "abbreviated": true,
+        "material": false,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:11.1",
+        "rebirth": true,
+        "abbreviated": false,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": false
+      },
+      {
+        "key": "patthana1.4:12.1",
+        "rebirth": true,
+        "abbreviated": true,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": true
+      },
+      {
+        "key": "patthana1.4:13.1",
+        "rebirth": false,
+        "abbreviated": false,
+        "material": true,
+        "aggregate": true,
+        "mixedResult": false
+      }
+    ],
+    "adjacentCollation": "LKL R123 re-read 1893/2470 print natthi-vigata one and vipāke one, PTS At-Vg one and K reported seven distinct; QGR no print visual claim"
+  }
+}

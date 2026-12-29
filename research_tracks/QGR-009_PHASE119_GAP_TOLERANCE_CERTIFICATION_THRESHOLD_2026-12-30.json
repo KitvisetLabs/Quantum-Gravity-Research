@@ -1,0 +1,91 @@
+{
+  "source": "Original finite algebra Phase118 denominator gate; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "rows": [
+      {
+        "gap": 0.1,
+        "error": 0.1,
+        "lower": -1.81,
+        "upper": 1.95,
+        "certified": false
+      },
+      {
+        "gap": 0.1,
+        "error": 0.01,
+        "lower": -0.1081,
+        "upper": 0.2679,
+        "certified": false
+      },
+      {
+        "gap": 0.1,
+        "error": 0.001,
+        "lower": 0.061199,
+        "upper": 0.098799,
+        "certified": true
+      },
+      {
+        "gap": 0.1,
+        "error": 0.0001,
+        "lower": 0.07811999,
+        "upper": 0.08187999,
+        "certified": true
+      },
+      {
+        "gap": 0.1,
+        "error": 0.00001,
+        "lower": 0.0798119999,
+        "upper": 0.0801879999,
+        "certified": true
+      },
+      {
+        "gap": 0.1,
+        "error": 0.000001,
+        "lower": 0.079981199999,
+        "upper": 0.080018799999,
+        "certified": true
+      },
+      {
+        "gap": 0.01,
+        "error": 0.1,
+        "lower": -1.8172,
+        "upper": 1.7988,
+        "certified": false
+      },
+      {
+        "gap": 0.01,
+        "error": 0.01,
+        "lower": -0.1801,
+        "upper": 0.1815,
+        "certified": false
+      },
+      {
+        "gap": 0.01,
+        "error": 0.001,
+        "lower": -0.017281,
+        "upper": 0.018879,
+        "certified": false
+      },
+      {
+        "gap": 0.01,
+        "error": 0.0001,
+        "lower": -0.00100801,
+        "upper": 0.00260799,
+        "certified": false
+      },
+      {
+        "gap": 0.01,
+        "error": 0.00001,
+        "lower": 0.0006191999,
+        "upper": 0.0009807999,
+        "certified": true
+      },
+      {
+        "gap": 0.01,
+        "error": 0.000001,
+        "lower": 0.000781919999,
+        "upper": 0.000818079999,
+        "certified": true
+      }
+    ]
+  }
+}

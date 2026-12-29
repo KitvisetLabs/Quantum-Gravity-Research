@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "01:40 ICT",
+  "base": "dcddad176719678dd0771505580d7ef9f075dbd6",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE126_VIPAKA_TRIAD_OPENING_ADJACENT_COLLATION_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE126_VIPAKA_TRIAD_OPENING_ADJACENT_COLLATION_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE119_GAP_TOLERANCE_CERTIFICATION_THRESHOLD_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE119_GAP_TOLERANCE_CERTIFICATION_THRESHOLD_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_0140_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_0140_2026-12-30.json",
+    "scripts/qgr008_phase126_vipaka_opening.mjs",
+    "scripts/qgr009_phase119_gap_tolerance.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
