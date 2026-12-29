@@ -1,0 +1,7 @@
+# Same Kretschmann scalar, different Ricci invariant across exact models
+
+Einstein-de Sitter spatially flat a∝t^(2/3), H=2/(3t), a''/a=−2/(9t²). K=12[(a''/a)²+H⁴]=80/(27t⁴). Squared Ricci scalar R²=36(a''/a+H²)², ratio R²/K=3/5 independent of curvature-sign convention. Schwarzschild r=1 with M²=5/(81t⁴) gives identical K at each of three example t, but R²=0 in vacuum. Same scalar does not identify geometry or vacuum. QGR007/009 theoretical only; no empirical claim, device or doctrine-to-physics link.
+
+Source: Ulrich Sperhake, Part II General Relativity Lecture Notes (short), Cambridge, 10 Dec 2016 §F.1 p.70 https://www.damtp.cam.ac.uk/user/us248/Lectures/Notes/short.pdf#page=70 (Schwarzschild and Einstein-de Sitter Kretschmann invariants); David Tong, General Relativity §4.6 FLRW geometry https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html (Christoffels indexed primary lecture). Enrico Pajer, Cosmology Part III, undated PDF, §1.3 formula (1.42) as convention-specific corroboration https://www.damtp.cam.ac.uk/user/ep551/cosmology_my_lecture_notes_2.pdf#page=15 . Reference only, source rights not verified; original numerical control, no copying. Accessed 2026-12-29.
+
+[Structured result](QGR-009_PHASE34_SAME_KRETSCHMANN_DISTINCT_RICCI_2026-12-29.json). Reproduce: `node scripts/qgr009_phase34_ricci_kretschmann.mjs`; V8 checked, independent review pending. No device or new empirical claim.
