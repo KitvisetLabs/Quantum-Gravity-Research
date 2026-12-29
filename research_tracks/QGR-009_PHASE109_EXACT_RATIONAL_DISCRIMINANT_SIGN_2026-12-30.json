@@ -1,0 +1,63 @@
+{
+  "source": "Original abstract finite algebra; Phase108 prior floating interval control, David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only, no redistribution license established.",
+  "result": {
+    "rows": [
+      {
+        "q": 2,
+        "D": [
+          0.9998999999,
+          1.0000999999
+        ],
+        "disc": [
+          0.9925404237895423,
+          1.0074604240604783
+        ],
+        "exactSigns": [
+          1,
+          1
+        ],
+        "status": "positive discriminant certified"
+      },
+      {
+        "q": 10,
+        "D": [
+          0.039899999900000004,
+          0.0400999999
+        ],
+        "disc": [
+          -0.14383970443441566,
+          0.22436442252820724
+        ],
+        "exactSigns": [
+          -1,
+          1
+        ],
+        "status": "discriminant unresolved"
+      },
+      {
+        "q": 100,
+        "D": [
+          0.0002999999,
+          0.0004999999
+        ],
+        "disc": [
+          -17.60664316177183,
+          23.72054190952284
+        ],
+        "exactSigns": [
+          -1,
+          1
+        ],
+        "status": "discriminant unresolved"
+      },
+      {
+        "q": 1000,
+        "D": [
+          -0.00009600010000000001,
+          0.00010399990000000001
+        ],
+        "status": "division blocked"
+      }
+    ]
+  }
+}
