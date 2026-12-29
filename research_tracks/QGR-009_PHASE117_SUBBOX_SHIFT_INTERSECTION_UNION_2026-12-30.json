@@ -1,0 +1,145 @@
+{
+  "source": "Original finite theoretical algebra, Phase116 raw box subdivision, Phase115 translation enclosure; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "rows": [
+      {
+        "m": 1,
+        "stages": [
+          {
+            "parts": 1,
+            "boxes": 1,
+            "blocked": 0,
+            "candidates": [
+              1,
+              2
+            ]
+          },
+          {
+            "parts": 2,
+            "boxes": 8,
+            "blocked": 0,
+            "candidates": [
+              1,
+              2
+            ]
+          },
+          {
+            "parts": 4,
+            "boxes": 64,
+            "blocked": 0,
+            "candidates": [
+              1,
+              2
+            ]
+          },
+          {
+            "parts": 8,
+            "boxes": 512,
+            "blocked": 0,
+            "candidates": [
+              1
+            ]
+          },
+          {
+            "parts": 16,
+            "boxes": 4096,
+            "blocked": 0,
+            "candidates": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "m": 2,
+        "stages": [
+          {
+            "parts": 1,
+            "boxes": 1,
+            "blocked": 0,
+            "candidates": [
+              2
+            ]
+          },
+          {
+            "parts": 2,
+            "boxes": 8,
+            "blocked": 0,
+            "candidates": [
+              2
+            ]
+          },
+          {
+            "parts": 4,
+            "boxes": 64,
+            "blocked": 0,
+            "candidates": [
+              2
+            ]
+          },
+          {
+            "parts": 8,
+            "boxes": 512,
+            "blocked": 0,
+            "candidates": [
+              2
+            ]
+          },
+          {
+            "parts": 16,
+            "boxes": 4096,
+            "blocked": 0,
+            "candidates": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "m": 3,
+        "stages": [
+          {
+            "parts": 1,
+            "boxes": 1,
+            "blocked": 0,
+            "candidates": [
+              3
+            ]
+          },
+          {
+            "parts": 2,
+            "boxes": 8,
+            "blocked": 0,
+            "candidates": [
+              3
+            ]
+          },
+          {
+            "parts": 4,
+            "boxes": 64,
+            "blocked": 0,
+            "candidates": [
+              3
+            ]
+          },
+          {
+            "parts": 8,
+            "boxes": 512,
+            "blocked": 0,
+            "candidates": [
+              3
+            ]
+          },
+          {
+            "parts": 16,
+            "boxes": 4096,
+            "blocked": 0,
+            "candidates": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
