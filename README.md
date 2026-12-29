@@ -137,3 +137,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [19:10 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1910_2026-12-29.md) — source, drift and weighting controls; review pending.
 
 - [19:15 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1915_2026-12-29.md) — coverage sensitivity and scenario units; review pending.
+
+- [19:20 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1920_2026-12-29.md) — R01 source roles and observable order controls; review pending.
