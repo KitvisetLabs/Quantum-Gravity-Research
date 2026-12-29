@@ -1,0 +1,72 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only; no redistribution rights established. Original abstract derivation.",
+  "result": {
+    "rows": [
+      {
+        "idx": [
+          0,
+          1,
+          2
+        ],
+        "predicted": [
+          0,
+          0,
+          9
+        ],
+        "leaking": 1
+      },
+      {
+        "idx": [
+          0,
+          2,
+          4
+        ],
+        "predicted": [
+          1,
+          9,
+          25
+        ],
+        "leaking": 3
+      },
+      {
+        "idx": [
+          1,
+          3,
+          5
+        ],
+        "predicted": [
+          4,
+          16,
+          36
+        ],
+        "leaking": 3
+      },
+      {
+        "idx": [
+          0,
+          1,
+          4
+        ],
+        "predicted": [
+          0,
+          4,
+          25
+        ],
+        "leaking": 2
+      },
+      {
+        "idx": [
+          7,
+          8,
+          9
+        ],
+        "predicted": [
+          0,
+          0,
+          100
+        ],
+        "leaking": 1
+      }
+    ]
+  }
+}

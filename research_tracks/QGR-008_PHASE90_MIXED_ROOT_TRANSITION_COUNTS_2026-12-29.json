@@ -1,0 +1,285 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1153–1170](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R78](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/4df5e32d5bcd50b9dfd4ad5a0b958444d268ea35/RESEARCH_METHOD/LKL_WP05_R78_MIXED_ROOT_CONDITION_ENUMERATION.md), [Love Money R15](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2d58989f14d146b269c92aa0fd2829e4db747ac7/research/integration/CROSS_PROJECT_INTEGRATION_R15.md), original same-witness method. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1153,
+        "j": 1162,
+        "sizes": [
+          19,
+          17
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "tīṇi→dve",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "satta→cattāri",
+          "satta→cattāri"
+        ]
+      },
+      {
+        "i": 1154,
+        "j": 1163,
+        "sizes": [
+          18,
+          16
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "ekaṁ→ekaṁ",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve"
+        ]
+      },
+      {
+        "i": 1155,
+        "j": 1164,
+        "sizes": [
+          17,
+          15
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve"
+        ]
+      },
+      {
+        "i": 1156,
+        "j": 1165,
+        "sizes": [
+          18,
+          16
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve"
+        ]
+      },
+      {
+        "i": 1157,
+        "j": 1166,
+        "sizes": [
+          18,
+          16
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      },
+      {
+        "i": 1158,
+        "j": 1167,
+        "sizes": [
+          17,
+          15
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      },
+      {
+        "i": 1159,
+        "j": 1168,
+        "sizes": [
+          16,
+          14
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      },
+      {
+        "i": 1160,
+        "j": 1169,
+        "sizes": [
+          17,
+          15
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      },
+      {
+        "i": 1161,
+        "j": 1170,
+        "sizes": [
+          16,
+          14
+        ],
+        "omitted": [
+          "naindriye",
+          "namagge"
+        ],
+        "newLabels": [],
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      }
+    ],
+    "transitions": {
+      "satta→cattāri": 14,
+      "tīṇi→dve": 49,
+      "ekaṁ→ekaṁ": 75
+    }
+  }
+}
