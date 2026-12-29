@@ -1,0 +1,71 @@
+{
+  "source": "Anonymous ancient Paṭṭhāna, Kusalattika Pañhāvāra 1.2.7.1, archive SuttaCentral 2016 VRI/CST lineage with Dhamma Society corrections, https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html lines 2186–2208,2385–2405,2521–2524,2750–2753,2786; ancient Pāli public domain, https://suttacentral.net/licensing?lang=en; accessed 2026-12-29.",
+  "result": {
+    "nissaya": {
+      "hetu": 7,
+      "arammana": 3,
+      "adhipati": 8,
+      "sahajata": 9,
+      "annamanna": 3,
+      "upanissaya": 1,
+      "purejata": 3,
+      "kamma": 7,
+      "vipaka": 1,
+      "ahara": 7,
+      "indriya": 7,
+      "jhana": 7,
+      "magga": 7,
+      "sampayutta": 3,
+      "vippayutta": 5,
+      "atthi": 13,
+      "avigata": 13
+    },
+    "atthi": {
+      "hetu": 7,
+      "arammana": 3,
+      "adhipati": 8,
+      "sahajata": 9,
+      "annamanna": 3,
+      "nissaya": 13,
+      "upanissaya": 1,
+      "purejata": 3,
+      "pacchajata": 3,
+      "kamma": 7,
+      "vipaka": 1,
+      "ahara": 7,
+      "indriya": 7,
+      "jhana": 7,
+      "magga": 7,
+      "sampayutta": 3,
+      "vippayutta": 5,
+      "avigata": 13
+    },
+    "shared": [
+      "hetu",
+      "arammana",
+      "adhipati",
+      "sahajata",
+      "annamanna",
+      "upanissaya",
+      "purejata",
+      "kamma",
+      "vipaka",
+      "ahara",
+      "indriya",
+      "jhana",
+      "magga",
+      "sampayutta",
+      "vippayutta",
+      "avigata"
+    ],
+    "diffN": [
+      "atthi"
+    ],
+    "diffP": [
+      "nissaya",
+      "pacchajata"
+    ],
+    "joint_nissaya_atthi_avigata": 13
+  },
+  "evidence": "textual or ideal mathematical controls; survey/model source separate"
+}

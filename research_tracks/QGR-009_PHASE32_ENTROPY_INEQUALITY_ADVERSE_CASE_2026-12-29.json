@@ -1,0 +1,64 @@
+{
+  "source": "Michał Horodecki, Paweł Horodecki, Ryszard Horodecki, Separability of Mixed States: Necessary and Sufficient Conditions, arXiv:quant-ph/9605038v2 26 June 1996, Eq.41, Eq.50 and 2-entropy discussion, https://arxiv.org/abs/quant-ph/9605038 ; DOI 10.1016/S0375-9601(96)00706-2. Rights unverified, original independent rational arithmetic of stated example; no source passage copied. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "p": 0,
+        "principal_minor_over144": 0,
+        "global_purity_over144": 144,
+        "local_purity_over144": 144,
+        "second_entropy_inequality_holds": true,
+        "negative_pt": false
+      },
+      {
+        "p": 0.16666666666666666,
+        "principal_minor_over144": -1,
+        "global_purity_over144": 104,
+        "local_purity_over144": 122,
+        "second_entropy_inequality_holds": true,
+        "negative_pt": true
+      },
+      {
+        "p": 0.3333333333333333,
+        "principal_minor_over144": -4,
+        "global_purity_over144": 80,
+        "local_purity_over144": 104,
+        "second_entropy_inequality_holds": true,
+        "negative_pt": true
+      },
+      {
+        "p": 0.5,
+        "principal_minor_over144": -9,
+        "global_purity_over144": 72,
+        "local_purity_over144": 90,
+        "second_entropy_inequality_holds": true,
+        "negative_pt": true
+      },
+      {
+        "p": 0.6666666666666666,
+        "principal_minor_over144": -16,
+        "global_purity_over144": 80,
+        "local_purity_over144": 80,
+        "second_entropy_inequality_holds": true,
+        "negative_pt": true
+      },
+      {
+        "p": 0.8333333333333334,
+        "principal_minor_over144": -25,
+        "global_purity_over144": 104,
+        "local_purity_over144": 74,
+        "second_entropy_inequality_holds": false,
+        "negative_pt": true
+      },
+      {
+        "p": 1,
+        "principal_minor_over144": -36,
+        "global_purity_over144": 144,
+        "local_purity_over144": 72,
+        "second_entropy_inequality_holds": false,
+        "negative_pt": true
+      }
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; survey/model source separate"
+}
