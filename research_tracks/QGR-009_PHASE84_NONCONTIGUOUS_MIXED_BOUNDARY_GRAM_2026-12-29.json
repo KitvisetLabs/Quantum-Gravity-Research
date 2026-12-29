@@ -1,0 +1,91 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only; no redistribution rights established. Original algebra.",
+  "result": {
+    "rows": [
+      {
+        "idx": [
+          0,
+          1,
+          2
+        ],
+        "sign": 1,
+        "offDiagonal": [
+          6
+        ]
+      },
+      {
+        "idx": [
+          0,
+          1,
+          2
+        ],
+        "sign": -1,
+        "offDiagonal": [
+          -6
+        ]
+      },
+      {
+        "idx": [
+          0,
+          2,
+          4
+        ],
+        "sign": 1,
+        "offDiagonal": []
+      },
+      {
+        "idx": [
+          0,
+          2,
+          4
+        ],
+        "sign": -1,
+        "offDiagonal": []
+      },
+      {
+        "idx": [
+          0,
+          1,
+          4
+        ],
+        "sign": 1,
+        "offDiagonal": [
+          2
+        ]
+      },
+      {
+        "idx": [
+          0,
+          1,
+          4
+        ],
+        "sign": -1,
+        "offDiagonal": [
+          -2
+        ]
+      },
+      {
+        "idx": [
+          1,
+          2,
+          5
+        ],
+        "sign": 1,
+        "offDiagonal": [
+          6
+        ]
+      },
+      {
+        "idx": [
+          1,
+          2,
+          5
+        ],
+        "sign": -1,
+        "offDiagonal": [
+          -6
+        ]
+      }
+    ]
+  }
+}
