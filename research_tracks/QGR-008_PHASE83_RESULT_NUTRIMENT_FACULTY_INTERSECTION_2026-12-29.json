@@ -1,0 +1,63 @@
+{
+  "source": "Ancient Paṭṭhāna, Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:950,953,964](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient text [public domain](https://suttacentral.net/licensing?lang=en). [LKL R71](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/2c3172f0656499bd7407ed7804682f92c0d3870a/RESEARCH_METHOD/LKL_WP05_R71_RESULT_NUTRIMENT_FACULTY_COMBINATIONS.md) and [Love Money R11](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1b876cf6563ef7373cdb8e17abacbac6d6a6944c/research/integration/CROSS_PROJECT_INTEGRATION_R11.md), KitvisetLabs original analysis, same witness. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "k": "adhipatiyā",
+        "resultant": "ekaṁ",
+        "nutriment": "satta",
+        "faculty": "satta"
+      },
+      {
+        "k": "sahajāte",
+        "resultant": "ekaṁ",
+        "nutriment": "satta",
+        "faculty": "satta"
+      },
+      {
+        "k": "aññamaññe",
+        "resultant": "ekaṁ",
+        "nutriment": "tīṇi",
+        "faculty": "tīṇi"
+      },
+      {
+        "k": "nissaye",
+        "resultant": "ekaṁ",
+        "nutriment": "satta",
+        "faculty": "satta"
+      },
+      {
+        "k": "sampayutte",
+        "resultant": "ekaṁ",
+        "nutriment": "tīṇi",
+        "faculty": "tīṇi"
+      },
+      {
+        "k": "vippayutte",
+        "resultant": "ekaṁ",
+        "nutriment": "tīṇi",
+        "faculty": "tīṇi"
+      },
+      {
+        "k": "atthiyā",
+        "resultant": "ekaṁ",
+        "nutriment": "satta",
+        "faculty": "satta"
+      },
+      {
+        "k": "avigate",
+        "resultant": "ekaṁ",
+        "nutriment": "satta",
+        "faculty": "satta"
+      }
+    ],
+    "sizes": [
+      14,
+      11,
+      14
+    ],
+    "common": 8,
+    "allEqual": 0,
+    "nutrimentFacultyEqual": 8
+  }
+}

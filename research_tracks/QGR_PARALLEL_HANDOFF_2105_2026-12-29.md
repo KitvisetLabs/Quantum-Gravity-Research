@@ -1,0 +1,1 @@
+008 Phase83 LKL R71/R11 three-way intersection; 009 Phase76 cancellation negative net whole projection and adverse truncation. Supporting 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 no empirical evidence,007 foundational theory. Separate text and physical proof; review pending.
