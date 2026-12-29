@@ -1,0 +1,3 @@
+# 19:50 ICT handoff
+
+008 [negative token variant](QGR-008_PHASE68_LKL_NEGATIVE_SPACING_COVERAGE_2026-12-29.md), 009 [full energy distribution/coherence](QGR-009_PHASE61_FREE_MODE_ENERGY_DISTRIBUTION_COHERENCE_2026-12-29.md). 001 source,002 math,003 contrast,004 adverse controls,005 replay advance; 006 empirical absent,007 theory. R04 LKL exact source; reviewer verify source flags and matrix elements.

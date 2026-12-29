@@ -1,0 +1,36 @@
+{
+  "source": "KitvisetLabs R04 matched-conditions-and-marginals group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; David Tong Cambridge QM §2.2 oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html and QFT §2.2 free field https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original state-vector math.",
+  "result": {
+    "rows": [
+      {
+        "name": "plus",
+        "probabilities": [
+          0.5000000000000001,
+          0.5000000000000001
+        ],
+        "energyMoments": [
+          1.0000000000000002,
+          1.2500000000000002,
+          1.7500000000000004,
+          2.5625000000000004
+        ],
+        "qExpectation": 0.7071067811865477
+      },
+      {
+        "name": "minus",
+        "probabilities": [
+          0.5000000000000001,
+          0.5000000000000001
+        ],
+        "energyMoments": [
+          1.0000000000000002,
+          1.2500000000000002,
+          1.7500000000000004,
+          2.5625000000000004
+        ],
+        "qExpectation": -0.7071067811865477
+      }
+    ],
+    "scope": "ideal one free field oscillator mode; hbar=m=omega=1; abstract state vectors"
+  }
+}

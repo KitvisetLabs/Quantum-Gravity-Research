@@ -1,0 +1,120 @@
+{
+  "source": "KitvisetLabs R04 matched-conditions-and-marginals group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; independently inspected actual primary SuttaCentral Bilara Paṭṭhāna1.2 segments87–88,293–294,396–399,563–566,596–597,705–706,1056.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R57 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/8f8c9c3fd1e067b44a65169915c9f31aba58da29/RESEARCH_METHOD/LKL_WP05_R57_NEGATIVE_ROOT_CONTEXTS.md .",
+  "result": {
+    "groups": [
+      [
+        {
+          "id": 87,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 88,
+          "exact": true,
+          "optional": true
+        }
+      ],
+      [
+        {
+          "id": 293,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 294,
+          "exact": true,
+          "optional": true
+        }
+      ],
+      [
+        {
+          "id": 396,
+          "exact": false,
+          "optional": true
+        },
+        {
+          "id": 397,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 398,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 399,
+          "exact": true,
+          "optional": true
+        }
+      ],
+      [
+        {
+          "id": 563,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 564,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 565,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 566,
+          "exact": true,
+          "optional": true
+        }
+      ],
+      [
+        {
+          "id": 596,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 597,
+          "exact": true,
+          "optional": true
+        }
+      ],
+      [
+        {
+          "id": 705,
+          "exact": true,
+          "optional": true
+        },
+        {
+          "id": 706,
+          "exact": true,
+          "optional": true
+        }
+      ]
+    ],
+    "strict": [
+      2,
+      2,
+      3,
+      4,
+      2,
+      2
+    ],
+    "spacingAware": [
+      2,
+      2,
+      4,
+      4,
+      2,
+      2
+    ],
+    "variants": [
+      396
+    ],
+    "summaryRootCount": 15,
+    "summaryRole": "different Pañhā enumeration, not detailed rows"
+  }
+}
