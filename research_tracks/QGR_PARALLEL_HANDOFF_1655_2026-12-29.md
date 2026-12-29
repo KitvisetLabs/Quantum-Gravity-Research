@@ -1,0 +1,3 @@
+# 16:55 second handoff PR #4
+
+[Phase33](QGR-008_PHASE33_REPETITION_AND_IMMEDIATE_WITNESS_SCOPE_2026-12-29.md), [Phase26](QGR-009_PHASE26_SAME_COVARIANCE_DIFFERENT_PURITY_2026-12-29.md), exact V8 scripts passed. QGR001 primary teaching/canonical references; QGR002 ideal state moments; QGR003 same covariance differing purity; QGR004 coarse-match witness disagreement; QGR005 replay scripts, independent checkout pending; QGR006 no observation increment; QGR007 no black-hole increment; QGR008 repetition vs immediate N>N subtype; QGR009 number state vs thermal geometric distinction. Other A–F/MATH01–07 QGR008 and MATH01–08 QGR009 retain prior status. Doctrine/physics separated, no merge, independent review pending.

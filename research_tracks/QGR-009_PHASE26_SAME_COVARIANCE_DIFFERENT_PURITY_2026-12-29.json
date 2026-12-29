@@ -1,0 +1,45 @@
+{
+  "states": [
+    {
+      "name": "vacuum",
+      "mean": 0,
+      "variance": 0,
+      "purity": [
+        1,
+        1
+      ],
+      "quadrature_variance_num": 1,
+      "quadrature_variance_den": 2,
+      "covariance_det_num": 1,
+      "covariance_det_den": 4
+    },
+    {
+      "name": "number state n=1",
+      "mean": 1,
+      "variance": 0,
+      "purity": [
+        1,
+        1
+      ],
+      "quadrature_variance_num": 3,
+      "quadrature_variance_den": 2,
+      "covariance_det_num": 9,
+      "covariance_det_den": 4
+    },
+    {
+      "name": "thermal geometric r=1/2",
+      "mean": 1,
+      "variance": 2,
+      "purity": [
+        1,
+        3
+      ],
+      "quadrature_variance_num": 3,
+      "quadrature_variance_den": 2,
+      "covariance_det_num": 9,
+      "covariance_det_den": 4
+    }
+  ],
+  "scope": "ideal number-diagonal one-mode states, covariance and purity not a general correspondence",
+  "source": "David Tong, Statistical Physics, Ch.1 canonical probabilities https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S1.html ; Ch.3 bosonic oscillator occupation https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html ; Quantum Field Theory §2 canonical oscillator operators https://www.damtp.cam.ac.uk/user/tong/qft.htm . Reference only, exact edition/reuse licence unverified; own geometric sums and covariance calculations."
+}
