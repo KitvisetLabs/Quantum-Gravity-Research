@@ -1,0 +1,3 @@
+# 19:15 ICT handoff
+
+008 [nine-triplet coverage sensitivity](QGR-008_PHASE61_COVERAGE_SELECTION_SENSITIVITY_2026-12-29.md) and 009 [drift/acceleration root distinction](QGR-009_PHASE54_REDSHIFT_DRIFT_ZERO_VS_ACCELERATION_2026-12-29.md). 001 textual sources,002 math,003 contrast,004 adverse reasoning,005 replay advanced; 006 empirical absent,007 cosmology theory. LM028 method only. Reviewer verify fixture source and roots; seek alternate witness and observational sources.

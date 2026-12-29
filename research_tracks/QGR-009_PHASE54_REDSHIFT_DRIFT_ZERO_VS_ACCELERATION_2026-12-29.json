@@ -1,0 +1,35 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Abraham Loeb, ApJL 499 L111, 1998 DOI https://doi.org/10.1086/311375 and arXiv https://arxiv.org/abs/astro-ph/9802122 ; reference only. David Tong Cambridge GR acceleration equations §4.6 https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; original computations.",
+  "result": {
+    "rows": [
+      {
+        "r": 0,
+        "m": 0.6,
+        "v": 0.4,
+        "zNontrivialDriftZero": 0.21525043702152857,
+        "zAccelerationZero": 0.1006424162982088,
+        "driftResidual": 2.220446049250313e-16,
+        "accResidual": 0
+      },
+      {
+        "r": 0.15,
+        "m": 0.4,
+        "v": 0.44999999999999996,
+        "zNontrivialDriftZero": 0.15845131709810356,
+        "zAccelerationZero": 0.07584729176882388,
+        "driftResidual": 0,
+        "accResidual": -5.551115123125783e-17
+      },
+      {
+        "r": 0.3,
+        "m": 0.2,
+        "v": 0.5,
+        "zNontrivialDriftZero": 0.12643755447011717,
+        "zAccelerationZero": 0.06121827366499055,
+        "driftResidual": 2.220446049250313e-16,
+        "accResidual": -1.1102230246251565e-16
+      }
+    ],
+    "scope": "ideal flat GR, comoving sources; root z=0 excluded"
+  }
+}
