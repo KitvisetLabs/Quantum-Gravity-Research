@@ -115,3 +115,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [18:15 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1815_2026-12-29.md) — independent negative controls; review pending.
 
 - [18:20 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1820_2026-12-29.md) — common corpus method and independently tested controls; review pending.
+
+- [18:25 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1825_2026-12-29.md) — complete-case and matched-summary controls; review pending.
