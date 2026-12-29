@@ -1,0 +1,43 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1287–1288,1296–1298](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R85 corrected](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b82d00064f01ea2c7f0d6088001cd2eb12835f54/RESEARCH_METHOD/LKL_WP05_R85_MIXED_KAMMA_REPETITION.md), [Love Money R18](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/955d44c1e64061cf6d377698c250e68823a4056e/research/integration/CROSS_PROJECT_INTEGRATION_R18.md), KitvisetLabs same witness. Accessed 2026-12-29.",
+  "result": {
+    "later": {
+      "i": 1287,
+      "j": 1288,
+      "sizes": [
+        20,
+        20
+      ],
+      "shared": 20,
+      "removed": [],
+      "changed": 0
+    },
+    "mutual": {
+      "i": 1296,
+      "j": 1297,
+      "sizes": [
+        18,
+        17
+      ],
+      "shared": 17,
+      "removed": [
+        "naaññamaññe"
+      ],
+      "changed": 16
+    },
+    "association": {
+      "i": 1297,
+      "j": 1298,
+      "sizes": [
+        17,
+        16
+      ],
+      "shared": 16,
+      "removed": [
+        "nasampayutte"
+      ],
+      "changed": 0
+    },
+    "negativeDissociationInBase": false
+  }
+}

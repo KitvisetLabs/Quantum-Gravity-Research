@@ -1,0 +1,7 @@
+# QGR008 Phase97 — positive test may already be absent
+
+1287/1288 each 20 printed count3 labels exactly equal. Negative dissociation absent in both, not removed by new affirmative prefix. Contrast 1296→1297 adds mutuality and changes shared tail counts; 1297→1298 adds association and removes exactly its negative label, leaves all remaining unchanged. Independently checks corrected LKL R85; explicit absence in a tail is not universal negation. Doctrinal enumeration only, no empirical or spiritual outcomes. Next resultant/nutriment.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1287–1288,1296–1298](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R85 corrected](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b82d00064f01ea2c7f0d6088001cd2eb12835f54/RESEARCH_METHOD/LKL_WP05_R85_MIXED_KAMMA_REPETITION.md), [Love Money R18](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/955d44c1e64061cf6d377698c250e68823a4056e/research/integration/CROSS_PROJECT_INTEGRATION_R18.md), KitvisetLabs same witness. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE97_LATER_ARISING_PREEXISTING_OMISSION_2026-12-29.json), reproduce `node scripts/qgr008_phase97_later_arising_omission.mjs`; V8 verified, independent review pending.
