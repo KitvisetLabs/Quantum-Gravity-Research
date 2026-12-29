@@ -1,0 +1,213 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1023–1026,1035–1038,1039–1040](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json); [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R73](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/57fe37d7a641fc6979124223ce95a4af579804b3/RESEARCH_METHOD/LKL_WP05_R73_PRESENCE_DISAPPEARANCE_COMBINATION_CLOSURE.md), [Love Money R12](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d957125d2901aadfa3366dd9440f0bff3b455b70/research/integration/CROSS_PROJECT_INTEGRATION_R12.md), KitvisetLabs original analysis; same edition, accessed 2026-12-29.",
+  "result": {
+    "groups": [
+      {
+        "a": 1023,
+        "b": 1035,
+        "count": 11,
+        "flags": [
+          {
+            "index": 1,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 2,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 3,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 4,
+            "strict": false,
+            "joinedNormalized": true,
+            "inflectionNormalized": false
+          },
+          {
+            "index": 5,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 6,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 7,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 8,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 9,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 10,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 11,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          }
+        ]
+      },
+      {
+        "a": 1024,
+        "b": 1036,
+        "count": 8,
+        "flags": [
+          {
+            "index": 1,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 2,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 3,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 4,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 5,
+            "strict": false,
+            "joinedNormalized": false,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 6,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 7,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 8,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          }
+        ]
+      },
+      {
+        "a": 1025,
+        "b": 1037,
+        "count": 5,
+        "flags": [
+          {
+            "index": 1,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 2,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 3,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 4,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 5,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          }
+        ]
+      },
+      {
+        "a": 1026,
+        "b": 1038,
+        "count": 5,
+        "flags": [
+          {
+            "index": 1,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 2,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 3,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 4,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          },
+          {
+            "index": 5,
+            "strict": true,
+            "joinedNormalized": true,
+            "inflectionNormalized": true
+          }
+        ]
+      }
+    ],
+    "total": 29,
+    "strict": 27,
+    "joinedOnly": 1,
+    "inflectionOnly": 1
+  }
+}

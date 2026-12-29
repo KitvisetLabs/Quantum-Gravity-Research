@@ -183,3 +183,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [21:05 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2105_2026-12-29.md) — independent scope and cancellation controls; review pending.
 
 - [21:10 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2110_2026-12-29.md) — source and bounded controls; review pending.
+
+- [21:15 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2115_2026-12-29.md) — independent variant and closure controls; review pending.
