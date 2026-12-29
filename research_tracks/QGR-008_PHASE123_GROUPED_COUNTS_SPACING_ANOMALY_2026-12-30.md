@@ -1,0 +1,7 @@
+# QGR008 Phase123 — paired count scopes and spacing
+
+Direct 181–208 extract 23 paired explicit group rows; six 3/3, four 2/2, thirteen 3/2. Preserve 193 second compound `sampayuttaatthi` without silently normalizing; seek edition comparator. Same food/faculty pairing 184/190 3/3, with predominance 185/191 3/2; cause 193/194 2/2. Counts local not additive or measured causal effects. LKL R118 visually located 1893 pp165 and174 group sections; desired positive support/repetition locus not located, QGR no independent print reading. Next 209 onward.
+
+Source: Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.3 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin; [LKL R118](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/319d6034d967dd178e10caa1db0ae93432a74a3d/RESEARCH_METHOD/LKL_WP05_R118_VEDANATTIKA_FOOD_FACULTY_COUNTS.md), [1893 p165](https://archive.org/download/tipiakama36banguoft/page/n186.jpg), [p174](https://archive.org/download/tipiakama36banguoft/page/n195.jpg), LKL visual navigation only, no scan reproduced.
+
+[Structured result](QGR-008_PHASE123_GROUPED_COUNTS_SPACING_ANOMALY_2026-12-30.json), reproduce `node scripts/qgr008_phase123_grouped_counts_spacing.mjs`; V8 verified, independent review pending.

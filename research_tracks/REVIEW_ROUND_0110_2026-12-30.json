@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "01:10 ICT",
+  "base": "0f749ff82b41524326d9a6b1287691ba4d1fe319",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE123_GROUPED_COUNTS_SPACING_ANOMALY_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE123_GROUPED_COUNTS_SPACING_ANOMALY_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE116_RAW_MOMENT_BOX_SUBDIVISION_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE116_RAW_MOMENT_BOX_SUBDIVISION_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_0110_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_0110_2026-12-30.json",
+    "scripts/qgr008_phase123_grouped_counts_spacing.mjs",
+    "scripts/qgr009_phase116_raw_moment_subdivision.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

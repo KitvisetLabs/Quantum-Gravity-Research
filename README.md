@@ -259,3 +259,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [00:50 ICT Dec30 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_0050_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_0050_2026-12-30.json) — source and bounded controls; review pending.
 
 - [01:00 ICT Dec30 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_0100_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_0100_2026-12-30.json) — source and bounded controls; review pending.
+
+- [01:10 ICT Dec30 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_0110_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_0110_2026-12-30.json) — source and bounded controls; review pending.
