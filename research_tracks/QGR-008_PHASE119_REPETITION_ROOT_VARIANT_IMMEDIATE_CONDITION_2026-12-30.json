@@ -1,0 +1,94 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.2 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [1.3 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json), historical Pāli public domain, supported translations CC0 per pinned license; [LKL R110](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0414ba9b8ceb6c9539ebdd58c400f6e94d7142a7/RESEARCH_METHOD/LKL_WP05_R110_SIAMESE_REPETITION_ROOT_VARIANT.md), [LKL R111](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5e0eebef73078e4385126a2029bf9a0bc899e1f3/RESEARCH_METHOD/LKL_WP05_R111_VEDANATTIKA_IMMEDIATE_CONDITION.md), [historic print p229](https://archive.org/download/tipiakama36banguoft/page/n250.jpg), no scan reproduced.",
+  "result": {
+    "rows": [
+      {
+        "key": "patthana1.3:109.1",
+        "object": "pleasant",
+        "target": "pleasant",
+        "priorLater": true,
+        "abbreviated": true,
+        "deathRebirth": false,
+        "body": false,
+        "attention": false
+      },
+      {
+        "key": "patthana1.3:110.1",
+        "object": "pleasant",
+        "target": "neutral",
+        "priorLater": false,
+        "abbreviated": true,
+        "deathRebirth": true,
+        "body": true,
+        "attention": true
+      },
+      {
+        "key": "patthana1.3:111.1",
+        "object": "painful",
+        "target": "painful",
+        "priorLater": true,
+        "abbreviated": false,
+        "deathRebirth": false,
+        "body": false,
+        "attention": false
+      },
+      {
+        "key": "patthana1.3:112.1",
+        "object": "painful",
+        "target": "neutral",
+        "priorLater": false,
+        "abbreviated": false,
+        "deathRebirth": false,
+        "body": true,
+        "attention": false
+      },
+      {
+        "key": "patthana1.3:113.1",
+        "object": "neutral",
+        "target": "neutral",
+        "priorLater": true,
+        "abbreviated": true,
+        "deathRebirth": false,
+        "body": false,
+        "attention": false
+      },
+      {
+        "key": "patthana1.3:114.1",
+        "object": "neutral",
+        "target": "pleasant",
+        "priorLater": false,
+        "abbreviated": true,
+        "deathRebirth": true,
+        "body": false,
+        "attention": true
+      },
+      {
+        "key": "patthana1.3:115.1",
+        "object": "neutral",
+        "target": "painful",
+        "priorLater": false,
+        "abbreviated": false,
+        "deathRebirth": false,
+        "body": false,
+        "attention": true
+      }
+    ],
+    "roots": {
+      "Siamese": "atthi-vigata",
+      "Bilara": "natthi-vigata",
+      "PTS_K": "atthi-avigata"
+    },
+    "tails": {
+      "Siamese": [
+        "nonatthiyā tīṇi",
+        "novigate tīṇi"
+      ],
+      "Bilara": [
+        "noatthiyā tīṇi",
+        "noavigate tīṇi"
+      ],
+      "PTS_K": "unresolved abbreviated scope"
+    },
+    "attribution": "LKL R110 visually inspected; QGR digital direct only"
+  }
+}
