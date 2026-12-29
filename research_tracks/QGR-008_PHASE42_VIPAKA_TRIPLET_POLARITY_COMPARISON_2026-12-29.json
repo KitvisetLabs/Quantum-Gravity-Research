@@ -1,0 +1,236 @@
+{
+  "source": "Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005, VRI/CST lineage; Blake Walshe/Bhikkhu Sujato), Vipākattika 1.4.7.1/.2 Suddha lines816 and857 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.4.html ; Kusalattika matching lines2426,2830 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "condition": 1,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 2,
+        "kp": 9,
+        "vp": 9,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 3,
+        "kp": 10,
+        "vp": 10,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 4,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 5,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 6,
+        "kp": 9,
+        "vp": 11,
+        "kn": 11,
+        "vn": 12,
+        "positive_delta": 2,
+        "negative_delta": 1
+      },
+      {
+        "condition": 7,
+        "kp": 3,
+        "vp": 7,
+        "kn": 11,
+        "vn": 12,
+        "positive_delta": 4,
+        "negative_delta": 1
+      },
+      {
+        "condition": 8,
+        "kp": 13,
+        "vp": 13,
+        "kn": 11,
+        "vn": 12,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 9,
+        "kp": 9,
+        "vp": 9,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 10,
+        "kp": 3,
+        "vp": 3,
+        "kn": 13,
+        "vn": 14,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 11,
+        "kp": 3,
+        "vp": 3,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 12,
+        "kp": 3,
+        "vp": 2,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": -1,
+        "negative_delta": 1
+      },
+      {
+        "condition": 13,
+        "kp": 7,
+        "vp": 9,
+        "kn": 15,
+        "vn": 15,
+        "positive_delta": 2,
+        "negative_delta": 0
+      },
+      {
+        "condition": 14,
+        "kp": 1,
+        "vp": 3,
+        "kn": 15,
+        "vn": 14,
+        "positive_delta": 2,
+        "negative_delta": -1
+      },
+      {
+        "condition": 15,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 16,
+        "kp": 7,
+        "vp": 9,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 2,
+        "negative_delta": 1
+      },
+      {
+        "condition": 17,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 18,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 19,
+        "kp": 3,
+        "vp": 3,
+        "kn": 11,
+        "vn": 12,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 20,
+        "kp": 5,
+        "vp": 5,
+        "kn": 9,
+        "vn": 10,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 21,
+        "kp": 13,
+        "vp": 13,
+        "kn": 9,
+        "vn": 10,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 22,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 23,
+        "kp": 7,
+        "vp": 7,
+        "kn": 15,
+        "vn": 16,
+        "positive_delta": 0,
+        "negative_delta": 1
+      },
+      {
+        "condition": 24,
+        "kp": 13,
+        "vp": 13,
+        "kn": 9,
+        "vn": 10,
+        "positive_delta": 0,
+        "negative_delta": 1
+      }
+    ],
+    "changed": [
+      6,
+      7,
+      12,
+      13,
+      14,
+      16
+    ],
+    "nExceptions": [
+      13,
+      14
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected aggregate facts"
+}
