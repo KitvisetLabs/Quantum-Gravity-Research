@@ -1,0 +1,146 @@
+{
+  "source": "KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; independently fetched SuttaCentral Bilara Mahāsaṅgīti Pāli 1.2 segments57.1/58.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL WP05 R55 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dbcc38dde7e58b4891fb6eaa4954319bd1dc6f42/RESEARCH_METHOD/LKL_WP05_R55_PAIR_COUNT_MODE_EXCEPTIONS.md ; original numeric join.",
+  "result": {
+    "rows": [
+      {
+        "id": 2,
+        "pair": 3,
+        "triple": null,
+        "role": "fixed extra condition"
+      },
+      {
+        "id": 3,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 4,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 5,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 6,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 7,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 8,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 9,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 10,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 12,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 13,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 14,
+        "pair": 1,
+        "triple": 1,
+        "role": "explicit common label"
+      },
+      {
+        "id": 15,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 16,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 17,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 18,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 19,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 20,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 21,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 22,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 23,
+        "pair": 3,
+        "triple": 3,
+        "role": "explicit common label"
+      },
+      {
+        "id": 24,
+        "pair": 9,
+        "triple": 3,
+        "role": "explicit common label"
+      }
+    ],
+    "common": 21,
+    "unchanged": 10,
+    "decrease": 11,
+    "increase": 0,
+    "omittedBoth": [
+      11
+    ]
+  }
+}

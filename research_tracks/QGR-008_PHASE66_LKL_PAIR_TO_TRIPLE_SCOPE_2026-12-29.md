@@ -1,0 +1,7 @@
+# Phase 66 — Root pair counts versus explicit triple query
+
+Extend LKL R55 root-pair count to actual next Tika row. Condition 2 becomes fixed in triple; exclude its pair count, not zero. Post-arising ID11 unlisted in both. 21 remaining explicitly named labels allow comparison. Eleven counts decline, ten unchanged; no increase here. Adding a specified condition changes question scope; this does not establish general monotonicity, causal mechanism or physical law.
+
+Source: KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; independently fetched SuttaCentral Bilara Mahāsaṅgīti Pāli 1.2 segments57.1/58.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL WP05 R55 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dbcc38dde7e58b4891fb6eaa4954319bd1dc6f42/RESEARCH_METHOD/LKL_WP05_R55_PAIR_COUNT_MODE_EXCEPTIONS.md ; original numeric join.
+
+[Structured result](QGR-008_PHASE66_LKL_PAIR_TO_TRIPLE_SCOPE_2026-12-29.json). Reproduce: `node scripts/qgr008_phase66_pair_triple_scope.mjs`; V8 checked, independent review pending.
