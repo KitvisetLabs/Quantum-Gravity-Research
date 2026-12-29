@@ -1,0 +1,7 @@
+# QGR009 Phase17 — dimension is a condition of trace reversal
+
+David Tong, General Relativity, chapter 5, linearised Einstein equations, trace-reversal and 4D inverse, https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S5.html ; Harvey Reall, General Relativity Part III, 12 October 2022, §7 linearised equations https://www.damtp.cam.ac.uk/user/hsr1000/part3_gr_lectures.pdf . Reference only; exact source licences unverified, Tong revision unverified. Independent dimension generalisation and code.
+
+For symmetric covariant h in d-dimensional local Lorentzian frame, define B(h)=h−g tr(h)/2. Then tr(B)=(1−d/2)tr(h), B²(h)=h+(d−4)g tr(h)/4. For d≠2 the inverse is h=B−g tr(B)/(d−2); for d=2 pure-trace tensors lie in the kernel. Standard d=4 trace reversal is involutive but extending this fact to arbitrary dimension is false. Independent full matrix calculation with nonzero trace and off-diagonal components in d=2,3,4,5,6 verifies trace factors and recovery for d≠2, double reversal exact only d=4 for these cases. Traceless tensors are fixed in all d (deduced, not distinct test case here). This is linear algebra, not a proof of dimensional physics, quantum gravity, or empirical prediction.
+
+Abhidhamma working method: make hidden conditions explicit, test exceptions, avoid scope drift. V8 arithmetic passed; node scripts/qgr009_phase17_trace_reverse_dimension.mjs. Next verify dimensionally correct Einstein trace equation and 2D degeneracy independently.
