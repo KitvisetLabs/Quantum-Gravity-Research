@@ -47,3 +47,8 @@
 - QGR-007 next bounded task set to black-hole entropy/information derivation.
 ### Verification boundary
 These are literature-based and analytical outputs. No experimental apparatus was built, no new observation was made, and no claim of solved quantum gravity or extractable vacuum energy is made.
+
+## 2026-12-29 — Governance maintenance / research handoff
+- Restored the record-integrity guard to the already-adopted Apache-2.0 baseline and clarified historical license records without changing the grants. No scientific result is claimed.
+- See [maintenance handoff](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md#maintenance-handoff--2026-12-29) for input commit, validation and remaining provenance work.
+- Next action (OPEN): QGR-001: dated primary-source claim register with reproducible source references, evidence classes, version and limits.

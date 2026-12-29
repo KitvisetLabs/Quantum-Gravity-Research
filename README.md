@@ -65,6 +65,7 @@ The repository's name is an ongoing research commitment: **quantum gravity itsel
 - [Third-Party Notices and License Inventory](THIRD_PARTY_NOTICES.md)
 - [Provenance register](PROVENANCE.yml)
 - Automated records check: `.github/workflows/open-source-records.yml`
+- [Latest governance maintenance and next-research handoff](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md#maintenance-handoff--2026-12-29)
 
 The provenance and third-party registers are templates until maintainers complete a repository-wide audit. See the root LICENSE and license migration record for the exact legal terms.
 

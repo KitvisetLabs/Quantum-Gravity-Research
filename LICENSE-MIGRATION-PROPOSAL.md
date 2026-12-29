@@ -1,3 +1,15 @@
+# Repository license history
+
+**Current root license: Apache-2.0**
+
+Adopted on 2026-12-28 in [commit 2f26f14f7cd2](https://github.com/KitvisetLabs/Quantum-Gravity-Research/commit/2f26f14f7cd2c551e9c7c49d1cec5d4923c85bd2). The current root LICENSE and README document this existing change. This clarification does not make a new license grant, alter the Apache text, or change component-specific, third-party, or previously granted rights.
+
+**Historical license: LicenseRef-MITNC-1.1**
+
+The following 2026-12-26 adoption record is preserved verbatim as history. Its present-tense statements describe conditions at that date, not the current root LICENSE. MITNC-1.1 is not the current project's root grant.
+
+---
+
 # MITNC-1.1 adoption record
 
 **Status: Custom MITNC-1.1 terms adopted in the repository root as of 2026-12-26.**
