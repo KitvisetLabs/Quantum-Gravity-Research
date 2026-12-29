@@ -1,0 +1,7 @@
+# QGR008 Phase100 — abbreviated path and jhāna explicit labels
+
+Nine pairs of printed tails. First 1363/1372 path explicitly includes negative object before ellipsis, jhāna not; 8 remaining pairs match extracted label/count sets. Count explicit labels rather than comma chunks. All ellipses remain unresolved, no reconstruction. Same-witness LKL R88; shared tails do not equate doctrinal relations or empirical effects. Next compound faculty variant.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1363–1380](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R88](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5285d2fae71d403a8db123b9729e472f93d4f08a/RESEARCH_METHOD/LKL_WP05_R88_MIXED_FACULTY_PATH_JHANA.md), [Love Money R20](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/66305efccccf8ad1adffb8942f9cafcbaa4c647b/research/integration/CROSS_PROJECT_INTEGRATION_R20.md), original same-witness method. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE100_ABBREVIATED_PATH_JHANA_LABEL_SCOPE_2026-12-29.json), reproduce `node scripts/qgr008_phase100_path_jhana_labels.mjs`; V8 verified, independent review pending.
