@@ -1,0 +1,94 @@
+{
+  "rows": [
+    {
+      "name": "identity",
+      "a": 1,
+      "b": 0,
+      "d": 1,
+      "covariance_numerators": [
+        [
+          81,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "covariance_denominator": 18,
+      "det_numerator": 81,
+      "det_denominator": 324,
+      "diagonal_product_numerator": 81,
+      "trace_numerator": 82,
+      "covariance_offdiagonal": 0
+    },
+    {
+      "name": "swap",
+      "a": 0,
+      "b": 1,
+      "d": 1,
+      "covariance_numerators": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          81
+        ]
+      ],
+      "covariance_denominator": 18,
+      "det_numerator": 81,
+      "det_denominator": 324,
+      "diagonal_product_numerator": 81,
+      "trace_numerator": 82,
+      "covariance_offdiagonal": 0
+    },
+    {
+      "name": "rotate",
+      "a": 3,
+      "b": 4,
+      "d": 5,
+      "covariance_numerators": [
+        [
+          745,
+          960
+        ],
+        [
+          960,
+          1305
+        ]
+      ],
+      "covariance_denominator": 450,
+      "det_numerator": 50625,
+      "det_denominator": 202500,
+      "diagonal_product_numerator": 972225,
+      "trace_numerator": 2050,
+      "covariance_offdiagonal": 960
+    },
+    {
+      "name": "inverse rotation",
+      "a": 3,
+      "b": -4,
+      "d": 5,
+      "covariance_numerators": [
+        [
+          745,
+          -960
+        ],
+        [
+          -960,
+          1305
+        ]
+      ],
+      "covariance_denominator": 450,
+      "det_numerator": 50625,
+      "det_denominator": 202500,
+      "diagonal_product_numerator": 972225,
+      "trace_numerator": 2050,
+      "covariance_offdiagonal": -960
+    }
+  ],
+  "scope": "ideal one-mode rotated covariance, independent algebra; no physical preparation or measurement",
+  "source": "Erwin Schrödinger, 1930, About Heisenberg Uncertainty Relation, English translation and annotation arXiv:quant-ph/9903100v2, 15 June 2000, https://arxiv.org/abs/quant-ph/9903100v2 ; independent covariance transformation from standard linear algebra. Reference only, exact modern translation licence unverified, no copied prose. Yuen historical reference https://doi.org/10.1103/PhysRevA.13.2226 (1976, abstract only)."
+}
