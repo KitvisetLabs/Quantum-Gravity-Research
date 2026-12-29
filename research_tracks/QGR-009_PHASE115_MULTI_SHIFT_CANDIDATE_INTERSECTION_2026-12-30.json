@@ -1,0 +1,238 @@
+{
+  "source": "Original theoretical algebra Phase114 shifted moment intervals, David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "rows": [
+      {
+        "m": 1,
+        "intersection": [
+          1,
+          2
+        ],
+        "valid": 33,
+        "blocked": 0,
+        "selected": [
+          {
+            "shift": -2,
+            "lower": 0,
+            "upper": 960.3161638281204,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 0,
+            "lower": 0,
+            "upper": 43.17095318788382,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 1,
+            "lower": 0,
+            "upper": 26.467758771792685,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 2,
+            "lower": 0.09549679573245136,
+            "upper": 19.202424320522073,
+            "candidates": [
+              1,
+              2
+            ]
+          },
+          {
+            "shift": 3,
+            "lower": 0,
+            "upper": 29.309810326004243,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 4,
+            "lower": 0,
+            "upper": 149.09092030242834,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 6,
+            "lower": 0,
+            "upper": 3827.5549828748717,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "m": 2,
+        "intersection": [
+          2
+        ],
+        "valid": 33,
+        "blocked": 0,
+        "selected": [
+          {
+            "shift": -2,
+            "lower": 0,
+            "upper": 81.53149030980335,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 0,
+            "lower": 0,
+            "upper": 5.009222393299525,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 1,
+            "lower": 0,
+            "upper": 2.974764691731432,
+            "candidates": [
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 2,
+            "lower": 0.019207434107819586,
+            "upper": 2.231933638307968,
+            "candidates": [
+              2
+            ]
+          },
+          {
+            "shift": 3,
+            "lower": 0,
+            "upper": 5.693725061098764,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 4,
+            "lower": 0,
+            "upper": 24.876629535671064,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 6,
+            "lower": 0,
+            "upper": 307.65189098923656,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "m": 3,
+        "intersection": [
+          3
+        ],
+        "valid": 33,
+        "blocked": 0,
+        "selected": [
+          {
+            "shift": -2,
+            "lower": 0,
+            "upper": 29.58796469627076,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 0,
+            "lower": 0,
+            "upper": 0.7687974278777592,
+            "candidates": [
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 1,
+            "lower": 0,
+            "upper": 0.2840148113761594,
+            "candidates": [
+              3
+            ]
+          },
+          {
+            "shift": 2,
+            "lower": 0,
+            "upper": 0.17870626286541774,
+            "candidates": [
+              3
+            ]
+          },
+          {
+            "shift": 3,
+            "lower": 0,
+            "upper": 2.2344266200858436,
+            "candidates": [
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 4,
+            "lower": 0,
+            "upper": 13.764905927875615,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "shift": 6,
+            "lower": 0,
+            "upper": 187.48098028690265,
+            "candidates": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
