@@ -1,0 +1,7 @@
+# Phase 74 — Reciprocal pre/post-arising scope reversal
+
+Direct witness pre headers U→U/K/A with object/base modes, post K/A/U→U. Reversing coarse arrows matches three, same direction only U→U. Root definition direct relation mentions five base and six object cases, 37.1 has two time qualifier tokens (some times pre-arising, some not). No reversal of an identical event demonstrated; context and witness identity remain distinct. R07/LKL method only.
+
+Source: KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; independently fetched SuttaCentral Bilara Paṭṭhāna 1.1:35–38 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json and 1.2:810–820 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R63 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7dc3f0daee679f7857e1cbd980dc2ebe753ff3b6/RESEARCH_METHOD/LKL_WP05_R63_PRE_POST_ARISING_DIRECTION.md .
+
+[Structured result](QGR-008_PHASE74_PRE_POST_ARISING_DIRECTION_2026-12-29.json). Reproduce: `node scripts/qgr008_phase74_pre_post_direction.mjs`; V8 checked, independent review pending.

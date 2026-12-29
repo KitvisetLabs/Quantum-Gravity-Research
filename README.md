@@ -161,3 +161,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [20:10 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2010_2026-12-29.md) — direct contextual pairs, sixth power and historical cost basis; review pending.
 
 - [20:15 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2015_2026-12-29.md) — subtype, path bound and expense proxy; review pending.
+
+- [20:20 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2020_2026-12-29.md) — temporal scope, mixed operator words and interval controls; review pending.
