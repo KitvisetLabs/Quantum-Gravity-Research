@@ -1,0 +1,47 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original interval arithmetic.",
+  "result": {
+    "rows": [
+      {
+        "e": 0.1,
+        "D": [
+          0.0398999999000047,
+          0.040099999899998906
+        ],
+        "S": [
+          3.9865286857523494,
+          4.013538854670024
+        ],
+        "T": [
+          3.971032428855717,
+          4.009062666688973
+        ],
+        "status": "outer enclosure"
+      },
+      {
+        "e": 0.01,
+        "D": [
+          0.0002999999000046216,
+          0.0004999998999988264
+        ],
+        "S": [
+          2.9199963840053726,
+          5.800008266568262
+        ],
+        "T": [
+          2.479888495965631,
+          6.5332555109200445
+        ],
+        "status": "outer enclosure"
+      },
+      {
+        "e": 0.001,
+        "D": [
+          -0.00009600009999388703,
+          0.00010399990000031778
+        ],
+        "status": "division blocked"
+      }
+    ]
+  }
+}

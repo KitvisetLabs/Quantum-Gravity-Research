@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "round": "23:40–23:45 ICT",
+  "base": "b71715f36e45e4a5d684c3a14b9ecb5dc91f6dbb",
+  "firstHead": "2a56516ba1725d159d806f0625b59f04f8daee85",
+  "firstCompare": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/compare/b71715f36e45e4a5d684c3a14b9ecb5dc91f6dbb...2a56516ba1725d159d806f0625b59f04f8daee85",
+  "roundHead": "Git commit containing manifest; pin exact SHA in review",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE113_PTS_PRINT_APPARATUS_SCOPE_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE113_PTS_PRINT_APPARATUS_SCOPE_2026-12-29.md",
+    "research_tracks/QGR-008_PHASE114_INVERSE_ASSOCIATION_TAIL_TRANSITIONS_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE114_INVERSE_ASSOCIATION_TAIL_TRANSITIONS_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE106_NOISY_TWO_ROOT_RECURRENCE_DENOMINATOR_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE106_NOISY_TWO_ROOT_RECURRENCE_DENOMINATOR_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE107_NOISY_RECURRENCE_INTERVAL_RECOVERY_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE107_NOISY_RECURRENCE_INTERVAL_RECOVERY_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2340_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2345_2026-12-29.md",
+    "research_tracks/REVIEW_ROUND_2340_2345_2026-12-29.json",
+    "scripts/qgr008_phase113_pts_print_apparatus.mjs",
+    "scripts/qgr008_phase114_inverse_assoc_tails.mjs",
+    "scripts/qgr009_phase106_noisy_recurrence_denominator.mjs",
+    "scripts/qgr009_phase107_noisy_recurrence_intervals.mjs"
+  ],
+  "expectedCount": 16,
+  "review": "Two non-force commits existing open PR; no merge. Bounded compare base to manifest commit."
+}
