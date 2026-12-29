@@ -1,0 +1,3 @@
+# 18:15 ICT parallel research handoff
+
+008: [negative chapter control](QGR-008_PHASE49_VIPAKA_NEGATIVE_CHAPTER_SCOPE_2026-12-29.md), 009: [matched distance control](QGR-009_PHASE42_MATCHED_REDSHIFT_DISTANCE_NONIDENTIFICATION_2026-12-29.md). Supporting 001 source, 002 analytical and numerical, 003 scope contrasts, 004 adverse reasoning, 005 replay advanced; 006 no new empirical data, 007 cosmology theory support only. Keep TASK_BOARD and all-lane crosswalk open. Method tests alternative conditions, keeps missing explicit and distinguishes textual from mathematical evidence. Reviewer verify chapter lines and exact polynomial identity; continue third chapter and independent model observables.

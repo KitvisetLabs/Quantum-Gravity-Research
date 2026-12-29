@@ -1,0 +1,35 @@
+{
+  "source": "Enrico Pajer, Cambridge Cosmology 2025 notes Eq2.20 https://www.damtp.cam.ac.uk/user/ep551/cosmology_2025_notes.pdf#page=25 (reference only; no redistribution rights established), independent original kinematic construction.",
+  "result": {
+    "domain": "0 <= z <= 1",
+    "rows": [
+      {
+        "e": 0,
+        "H0": 1,
+        "H1": 1,
+        "chi1": 1,
+        "chiHalf": 0.5,
+        "chiHalfExact": 0.5,
+        "positiveBound": 1
+      },
+      {
+        "e": 0.6,
+        "H0": 1,
+        "H1": 0.8333333333333334,
+        "chi1": 0.9999999999999742,
+        "chiHalf": 0.47499999999998704,
+        "chiHalfExact": 0.475,
+        "positiveBound": 0.8
+      },
+      {
+        "e": -0.6,
+        "H0": 1,
+        "H1": 1.25,
+        "chi1": 1.0000000000000286,
+        "chiHalf": 0.5250000000000142,
+        "chiHalfExact": 0.525,
+        "positiveBound": 0.8
+      }
+    ]
+  }
+}
