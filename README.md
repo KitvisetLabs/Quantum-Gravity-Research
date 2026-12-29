@@ -139,3 +139,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [19:15 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1915_2026-12-29.md) — coverage sensitivity and scenario units; review pending.
 
 - [19:20 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1920_2026-12-29.md) — R01 source roles and observable order controls; review pending.
+
+- [19:25 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1925_2026-12-29.md) — dependent evidence and matched-denominator controls; review pending.

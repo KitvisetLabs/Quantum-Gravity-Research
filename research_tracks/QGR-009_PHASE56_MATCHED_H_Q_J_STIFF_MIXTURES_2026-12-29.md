@@ -1,0 +1,7 @@
+# Phase 56 — Matching three present descriptors is still insufficient
+
+Extend phase55 flat GR mixture to a separately conserved stiff component w=1, scaling a⁻⁶. For Ωs=s, choose Ωr=.15−4.5s, Ωm=.4+4s, ΩΛ=.45−.5s, s=0,.02,.03, all nonnegative. Flat normalization H0=1, q0=.5m+r+2s−v=−.1 and j0=1+2r+9s=1.3. Yet H(1) differs. This is a mathematical dynamical counterexample under specified ideal stress-energy, not a claim that stiff fluid dominates actual cosmology or any doctrine has physical identity.
+
+Source: KitvisetLabs cross-project integration R01 coverage group, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md ; underlying LM-CROSS-EVIDENCE-R50 stages/denominator https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0cbc069734da5b135722e2ee7a9e49fccf116a85/research/LM-CROSS-EVIDENCE-R50.md ; project-owned records Apache-2.0 where authorized, source-specific rights retained; method transfer only. ; David Tong Cambridge GR constant-w density scaling/Friedmann Eq4.211–4.213 https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; Enrico Pajer Cambridge Cosmology 2025 Eq1.53 https://www.damtp.cam.ac.uk/user/ep551/cosmology_2025_notes.pdf#page=17 ; reference only, original derivation.
+
+[Structured result](QGR-009_PHASE56_MATCHED_H_Q_J_STIFF_MIXTURES_2026-12-29.json). Reproduce: `node scripts/qgr009_phase56_matched_hqj.mjs`; V8 checked, independent review pending.
