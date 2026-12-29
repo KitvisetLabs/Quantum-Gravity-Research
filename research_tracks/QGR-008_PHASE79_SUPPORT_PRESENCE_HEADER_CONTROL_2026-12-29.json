@@ -1,0 +1,123 @@
+{
+  "source": "Ancient Paṭṭhāna, Mahāsaṅgīti Pāli edition, SuttaCentral Bilara maintainers, pin 995417f177901d74fd036aca3903cb9f1deff02b, [1.2:762–774, 868–881](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient text [public domain](https://suttacentral.net/licensing?lang=en), accessed 2026-12-29. Derived flags only; 875.1 continuation excluded from paired comparison.",
+  "result": {
+    "rows": [
+      {
+        "support": 762,
+        "presence": 868,
+        "sameHeader": true,
+        "sameText": true,
+        "presenceBold": []
+      },
+      {
+        "support": 763,
+        "presence": 869,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Sahajātā",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "support": 764,
+        "presence": 870,
+        "sameHeader": true,
+        "sameText": true,
+        "presenceBold": []
+      },
+      {
+        "support": 765,
+        "presence": 871,
+        "sameHeader": true,
+        "sameText": true,
+        "presenceBold": []
+      },
+      {
+        "support": 766,
+        "presence": 872,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Sahajātā",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "support": 767,
+        "presence": 873,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": []
+      },
+      {
+        "support": 768,
+        "presence": 874,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Sahajāto"
+        ]
+      },
+      {
+        "support": 769,
+        "presence": 876,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Purejātaṁ"
+        ]
+      },
+      {
+        "support": 770,
+        "presence": 877,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Purejātaṁ"
+        ]
+      },
+      {
+        "support": 771,
+        "presence": 878,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Sahajāto"
+        ]
+      },
+      {
+        "support": 772,
+        "presence": 879,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Sahajātā",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "support": 773,
+        "presence": 880,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Sahajāto"
+        ]
+      },
+      {
+        "support": 774,
+        "presence": 881,
+        "sameHeader": true,
+        "sameText": false,
+        "presenceBold": [
+          "Sahajātā",
+          "Pacchājātā",
+          "Pacchājātā"
+        ]
+      }
+    ],
+    "headerMatches": 13,
+    "textMatches": 3
+  }
+}
