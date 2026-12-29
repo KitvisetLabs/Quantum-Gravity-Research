@@ -1,0 +1,36 @@
+{
+  "source": "Original abstract finite algebra, Phase109 generic recurrence interval; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only, redistribution license not established.",
+  "result": {
+    "rows": [
+      {
+        "q": 2,
+        "lower": 0.9998999999,
+        "upper": 1.0000999999,
+        "exactSign": "positive gap",
+        "priorGeneric": "positive"
+      },
+      {
+        "q": 10,
+        "lower": 0.0398999999,
+        "upper": 0.0400999999,
+        "exactSign": "positive gap",
+        "priorGeneric": "unresolved"
+      },
+      {
+        "q": 100,
+        "lower": 0.0002999999,
+        "upper": 0.0004999999,
+        "exactSign": "positive gap",
+        "priorGeneric": "unresolved"
+      },
+      {
+        "q": 1000,
+        "lower": -0.0000960001,
+        "upper": 0.0001039999,
+        "exactSign": "unresolved",
+        "priorGeneric": "division blocked"
+      }
+    ],
+    "assumptions": "exactly two unit-multiplicity real observations, nonnegative p1 interval, tolerance 1e-5"
+  }
+}
