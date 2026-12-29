@@ -1,0 +1,66 @@
+{
+  "source": "Original finite abstract algebra Phase112 exact ratio; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "rows": [
+      {
+        "m": 1,
+        "e": 0.00001,
+        "lower": 3.1987425582627544,
+        "upper": 3.2012577582780466,
+        "candidates": [
+          1
+        ]
+      },
+      {
+        "m": 2,
+        "e": 0.00001,
+        "lower": 0.4998162697207779,
+        "upper": 0.5001837697218978,
+        "candidates": [
+          2
+        ]
+      },
+      {
+        "m": 3,
+        "e": 0.00001,
+        "lower": 0,
+        "upper": 5.877928558151526e-9,
+        "candidates": [
+          3
+        ]
+      },
+      {
+        "m": 1,
+        "e": 0.1,
+        "lower": 0,
+        "upper": 43.17095318788382,
+        "candidates": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "m": 2,
+        "e": 0.1,
+        "lower": 0,
+        "upper": 5.009222393299525,
+        "candidates": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "m": 3,
+        "e": 0.1,
+        "lower": 0,
+        "upper": 0.7687974278777592,
+        "candidates": [
+          2,
+          3
+        ]
+      }
+    ]
+  }
+}

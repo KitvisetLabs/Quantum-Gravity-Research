@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "00:40 ICT",
+  "base": "7e47de32a660cbc043f120a1bdb56e6ed68e50b4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE120_SIAM_RATH_WITNESS_COARISING_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE120_SIAM_RATH_WITNESS_COARISING_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE113_NOISY_THIRD_MOMENT_MULTIPLICITY_CANDIDATES_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE113_NOISY_THIRD_MOMENT_MULTIPLICITY_CANDIDATES_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_0040_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_0040_2026-12-30.json",
+    "scripts/qgr008_phase120_siam_rath_coarising.mjs",
+    "scripts/qgr009_phase113_noisy_multiplicity_candidates.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
