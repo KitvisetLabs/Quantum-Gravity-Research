@@ -1,0 +1,39 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original finite moment determinant interval.",
+  "result": {
+    "rows": [
+      {
+        "e": 0.1,
+        "tol": 0.00001,
+        "det": 0.03999999999999915,
+        "lower": 0.0398999999000047,
+        "upper": 0.040099999899998906,
+        "cert": true
+      },
+      {
+        "e": 0.01,
+        "tol": 0.00001,
+        "det": 0.00039999999999906777,
+        "lower": 0.0002999999000046216,
+        "upper": 0.0004999998999988264,
+        "cert": true
+      },
+      {
+        "e": 0.001,
+        "tol": 0.00001,
+        "det": 0.000004000000000559112,
+        "lower": -0.00009600009999388703,
+        "upper": 0.00010399990000031778,
+        "cert": false
+      },
+      {
+        "e": 0.0001,
+        "tol": 0.00001,
+        "det": 3.999999975690116e-8,
+        "lower": -0.00009996009999468924,
+        "upper": 0.00010003989999951557,
+        "cert": false
+      }
+    ]
+  }
+}

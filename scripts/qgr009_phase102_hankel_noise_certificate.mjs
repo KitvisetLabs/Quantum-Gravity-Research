@@ -1,0 +1,1 @@
+const rows=[];for(const e of [.1,.01,.001,.0001]){const p1=4,p2=8+2*e*e,tol=1e-5,det=2*p2-p1*p1,lower=2*(p2-tol)-(p1+tol)**2,upper=2*(p2+tol)-(p1-tol)**2,cert=lower>0;rows.push({e,tol,det,lower,upper,cert})}if(!rows[0].cert||rows.at(-1).cert)throw Error("noise");const result={rows};if(typeof console!=="undefined")console.log(JSON.stringify(result));
