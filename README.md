@@ -121,3 +121,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [18:30 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1830_2026-12-29.md) — source replication and denominator control; review pending.
 
 - [18:35 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1835_2026-12-29.md) — source abbreviation and independent numerical controls; review pending.
+
+- [18:40 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1840_2026-12-29.md) — source replication and distinction controls; review pending.
