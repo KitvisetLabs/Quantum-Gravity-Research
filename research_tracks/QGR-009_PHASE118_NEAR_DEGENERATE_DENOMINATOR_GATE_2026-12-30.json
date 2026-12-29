@@ -1,0 +1,76 @@
+{
+  "source": "Original finite theoretical algebra from Phase117, David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "rows": [
+      {
+        "gap": 1,
+        "stages": [
+          {
+            "parts": 1,
+            "blocked": 0,
+            "positive": 1,
+            "globalGate": "positive"
+          },
+          {
+            "parts": 4,
+            "blocked": 0,
+            "positive": 64,
+            "globalGate": "positive"
+          },
+          {
+            "parts": 8,
+            "blocked": 0,
+            "positive": 512,
+            "globalGate": "positive"
+          }
+        ]
+      },
+      {
+        "gap": 0.1,
+        "stages": [
+          {
+            "parts": 1,
+            "blocked": 1,
+            "positive": 0,
+            "globalGate": "unresolved"
+          },
+          {
+            "parts": 4,
+            "blocked": 40,
+            "positive": 24,
+            "globalGate": "unresolved"
+          },
+          {
+            "parts": 8,
+            "blocked": 288,
+            "positive": 224,
+            "globalGate": "unresolved"
+          }
+        ]
+      },
+      {
+        "gap": 0.01,
+        "stages": [
+          {
+            "parts": 1,
+            "blocked": 1,
+            "positive": 0,
+            "globalGate": "unresolved"
+          },
+          {
+            "parts": 4,
+            "blocked": 40,
+            "positive": 24,
+            "globalGate": "unresolved"
+          },
+          {
+            "parts": 8,
+            "blocked": 296,
+            "positive": 216,
+            "globalGate": "unresolved"
+          }
+        ]
+      }
+    ]
+  }
+}
