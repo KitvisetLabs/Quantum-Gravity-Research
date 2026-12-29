@@ -1,0 +1,28 @@
+{
+  "source": "[LKL R102 actual visual check](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e83afda77d0414ee9686aa88de1940203b3ab691/RESEARCH_METHOD/LKL_WP05_R102_PTS_PRINT_APPARATUS_AND_INVERSE.md), KitvisetLabs original witness report with hashes and print anchors. C.A.F. Rhys Davids ed., PTS Tikapaṭṭhāna II 1922, [Toronto scan p210 n156](https://archive.org/download/tikapatthanaofab02budduoft/page/n156.jpg), [p211 n157](https://archive.org/download/tikapatthanaofab02budduoft/page/n157.jpg); QGR direct web read attempt inaccessible, no additional visual inspection claimed; scan not reproduced. [GRETIL electronic transcription](https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/3_abh/patti2pu.htm), 2016, ©PTS/Dhammakaya 2015 CC BY-SA4.0 scholarly notice previously directly read in Phase111. [Bilara pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient Pāli, 1274/1291. Accessed 2026-12-29.",
+  "result": {
+    "loci": [
+      {
+        "bilara": 1274,
+        "ptsPage": 210,
+        "main": "natthi-vigata",
+        "footnote": 2,
+        "K": "21,23",
+        "KLabels": "atthi-vigata"
+      },
+      {
+        "bilara": 1291,
+        "ptsPage": 211,
+        "main": "natthi-vigata",
+        "footnote": 4,
+        "K": "atthi-avigata",
+        "KLabels": "atthi-avigata"
+      }
+    ],
+    "visualCheckBy": "LKL R102",
+    "independentQGRScanAccess": "web open n156/n157 inaccessible 2026-12-29",
+    "electronicPreviouslyVerified": true,
+    "independentManuscript": false,
+    "emendation": false
+  }
+}
