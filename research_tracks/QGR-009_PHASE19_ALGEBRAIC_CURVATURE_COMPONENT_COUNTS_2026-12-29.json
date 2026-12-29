@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "d": 2,
+      "pairs": 1,
+      "pairSymmetric": 1,
+      "independentBianchi": 0,
+      "riemann": 1,
+      "ricci_image_dimension": 1,
+      "weyl": 0
+    },
+    {
+      "d": 3,
+      "pairs": 3,
+      "pairSymmetric": 6,
+      "independentBianchi": 0,
+      "riemann": 6,
+      "ricci_image_dimension": 6,
+      "weyl": 0
+    },
+    {
+      "d": 4,
+      "pairs": 6,
+      "pairSymmetric": 21,
+      "independentBianchi": 1,
+      "riemann": 20,
+      "ricci_image_dimension": 10,
+      "weyl": 10
+    },
+    {
+      "d": 5,
+      "pairs": 10,
+      "pairSymmetric": 55,
+      "independentBianchi": 5,
+      "riemann": 50,
+      "ricci_image_dimension": 15,
+      "weyl": 35
+    },
+    {
+      "d": 6,
+      "pairs": 15,
+      "pairSymmetric": 120,
+      "independentBianchi": 15,
+      "riemann": 105,
+      "ricci_image_dimension": 21,
+      "weyl": 84
+    }
+  ],
+  "scope": "algebraic curvature tensors, nondegenerate metric, not propagating degrees",
+  "source": "Sean M. Carroll, Lecture Notes on General Relativity (1997), §3, eq.3.85 and curvature contractions, https://ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll3.html ; David Tong, General Relativity, Weyl tensor section, https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; reference only, exact licences and Tong revision unverified. Independent counting arguments/code."
+}
