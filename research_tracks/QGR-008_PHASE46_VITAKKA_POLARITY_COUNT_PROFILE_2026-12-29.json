@@ -1,0 +1,164 @@
+{
+  "source": "Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005; VRI/CST; Blake Walshe/Bhikkhu Sujato); Vitakkattika Pañhāvāra Suddha 1.7.7.1 line999 and 1.7.7.2 line1065 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.7.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "condition": 1,
+        "positive": 11,
+        "negative": 35,
+        "sum": 46
+      },
+      {
+        "condition": 2,
+        "positive": 21,
+        "negative": 35,
+        "sum": 56
+      },
+      {
+        "condition": 3,
+        "positive": 23,
+        "negative": 35,
+        "sum": 58
+      },
+      {
+        "condition": 4,
+        "positive": 25,
+        "negative": 35,
+        "sum": 60
+      },
+      {
+        "condition": 5,
+        "positive": 25,
+        "negative": 35,
+        "sum": 60
+      },
+      {
+        "condition": 6,
+        "positive": 30,
+        "negative": 29,
+        "sum": 59
+      },
+      {
+        "condition": 7,
+        "positive": 28,
+        "negative": 29,
+        "sum": 57
+      },
+      {
+        "condition": 8,
+        "positive": 30,
+        "negative": 29,
+        "sum": 59
+      },
+      {
+        "condition": 9,
+        "positive": 25,
+        "negative": 34,
+        "sum": 59
+      },
+      {
+        "condition": 10,
+        "positive": 5,
+        "negative": 35,
+        "sum": 40
+      },
+      {
+        "condition": 11,
+        "positive": 5,
+        "negative": 35,
+        "sum": 40
+      },
+      {
+        "condition": 12,
+        "positive": 21,
+        "negative": 35,
+        "sum": 56
+      },
+      {
+        "condition": 13,
+        "positive": 11,
+        "negative": 35,
+        "sum": 46
+      },
+      {
+        "condition": 14,
+        "positive": 21,
+        "negative": 35,
+        "sum": 56
+      },
+      {
+        "condition": 15,
+        "positive": 11,
+        "negative": 35,
+        "sum": 46
+      },
+      {
+        "condition": 16,
+        "positive": 11,
+        "negative": 35,
+        "sum": 46
+      },
+      {
+        "condition": 17,
+        "positive": 21,
+        "negative": 35,
+        "sum": 56
+      },
+      {
+        "condition": 18,
+        "positive": 16,
+        "negative": 35,
+        "sum": 51
+      },
+      {
+        "condition": 19,
+        "positive": 11,
+        "negative": 29,
+        "sum": 40
+      },
+      {
+        "condition": 20,
+        "positive": 9,
+        "negative": 27,
+        "sum": 36
+      },
+      {
+        "condition": 21,
+        "positive": 30,
+        "negative": 27,
+        "sum": 57
+      },
+      {
+        "condition": 22,
+        "positive": 25,
+        "negative": 35,
+        "sum": 60
+      },
+      {
+        "condition": 23,
+        "positive": 25,
+        "negative": 35,
+        "sum": 60
+      },
+      {
+        "condition": 24,
+        "positive": 30,
+        "negative": 27,
+        "sum": 57
+      }
+    ],
+    "sums": [
+      36,
+      40,
+      46,
+      51,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "negative_group_expansion": "indices11–18 grouped under 35 at line1065"
+  },
+  "evidence": "textual or ideal mathematical controls; civilian selected official modeling facts"
+}
