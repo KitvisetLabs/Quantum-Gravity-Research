@@ -1,0 +1,207 @@
+{
+  "source": "Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005; VRI/CST; Blake Walshe/Bhikkhu Sujato), negative Pañhāvāra Suddha Upādinnattika 1.5.7.2 line769 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.5.html ; Saṃkiliṭṭhattika 1.6.7.2 line278 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.6.html ; Kusalattika 1.2.7.2 line2830 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "condition": 1,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 2,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 3,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 4,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 5,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 6,
+        "k": 11,
+        "u": 20,
+        "s": 10,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 7,
+        "k": 11,
+        "u": 20,
+        "s": 10,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 8,
+        "k": 11,
+        "u": 20,
+        "s": 10,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 9,
+        "k": 15,
+        "u": 23,
+        "s": 13,
+        "deltaU": 8,
+        "deltaS": -2
+      },
+      {
+        "condition": 10,
+        "k": 13,
+        "u": 23,
+        "s": 12,
+        "deltaU": 10,
+        "deltaS": -1
+      },
+      {
+        "condition": 11,
+        "k": 15,
+        "u": 17,
+        "s": 14,
+        "deltaU": 2,
+        "deltaS": -1
+      },
+      {
+        "condition": 12,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 13,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 14,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 15,
+        "k": 15,
+        "u": 20,
+        "s": 14,
+        "deltaU": 5,
+        "deltaS": -1
+      },
+      {
+        "condition": 16,
+        "k": 15,
+        "u": 22,
+        "s": 14,
+        "deltaU": 7,
+        "deltaS": -1
+      },
+      {
+        "condition": 17,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 18,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 19,
+        "k": 11,
+        "u": 20,
+        "s": 10,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 20,
+        "k": 9,
+        "u": 14,
+        "s": 8,
+        "deltaU": 5,
+        "deltaS": -1
+      },
+      {
+        "condition": 21,
+        "k": 9,
+        "u": 9,
+        "s": 8,
+        "deltaU": 0,
+        "deltaS": -1
+      },
+      {
+        "condition": 22,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 23,
+        "k": 15,
+        "u": 24,
+        "s": 14,
+        "deltaU": 9,
+        "deltaS": -1
+      },
+      {
+        "condition": 24,
+        "k": 9,
+        "u": 9,
+        "s": 8,
+        "deltaU": 0,
+        "deltaS": -1
+      }
+    ],
+    "unchanged": [
+      21,
+      24
+    ],
+    "exception": [
+      9
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; civilian official modeled aggregate facts"
+}
