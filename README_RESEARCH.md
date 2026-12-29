@@ -1,6 +1,6 @@
 # AI-Assisted Quantum Gravity Research
 
-**Status:** Research program established; source audit and mathematical reproduction are pending. No new physical discovery is claimed.
+**Status:** Research program established; textual/literature and analytical baseline work are documented in part. Independent reproduction remains open. No new physical discovery is claimed.
 
 ## Mission
 Build an open, reproducible research program to examine candidate approaches to quantum gravity, clarify the mathematical relationship between general relativity and quantum theory, and evaluate AI-assisted discovery methods without assuming any candidate is correct.
@@ -20,6 +20,11 @@ Build an open, reproducible research program to examine candidate approaches to 
 - **QGR-E — AI-assisted equation discovery:** benchmarks against known results, counterexample search and reproducibility.
 - **QGR-F — Observational tests:** discriminating predictions, uncertainty and feasibility.
 - **QGR-G — Simulation:** versioned code, tests, environments and data provenance.
+
+- **QGR-008 — Abhidhamma, consciousness models, anattā, and vacuum:** [interdisciplinary research brief](research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md).
+- **QGR-009 — Core quantum gravity:** [canonical research charter](research_tracks/QGR-009_QUANTUM_GRAVITY_CORE_RESEARCH_2026-12-17.md).
+
+Both active tracks work continuously in parallel, with QGR-001–007 supporting them. See [root README](README.md) and [Scope and parallel-track handoff audit — 2026-12-29](RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md); the QGR-001A source audit alone does not advance every active track.
 
 ## Evidence discipline
 Distinguish concept, mathematical theory, model-only result, simulation, experiment and independent reproduction. A preprint is not automatically peer reviewed; a simulation is not an experiment; an AI-generated equation is not a physical law. Every hypothesis must state assumptions, variables and units, domain, known limits, symmetry/conservation checks, observable, uncertainty and a falsifier.

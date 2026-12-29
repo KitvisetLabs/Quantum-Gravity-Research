@@ -87,3 +87,10 @@ Deliverable: [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATI
 
 ## QGR-001A progress — 2026-12-29
 - [QGR-001A GWTC-3 version-sensitive evidence register](research_tracks/QGR-001A_GWTC3_VERSION_AUDIT_2026-12-29.md): source-verified v1/v2 vs corrected v3 graviton-mass bound (1.27 vs 2.42 × 10⁻²³ eV/c²), with versioned machine-readable claims, source licenses and next reproducible action. Evidence class: literature/metadata audit; posterior not reproduced. QGR-001 remains IN_PROGRESS; QGR-005/006 need verified posterior archive and method inputs.
+
+## Scope and parallel-track handoff — 2026-12-29
+- [Scope and parallel-track handoff audit — 2026-12-29](RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md) records both mandatory parallel tracks, the approximate crosswalk of the two Phase 7 identifier sets, and exact source anchors.
+- QGR-008: retain Phase 9's textual/ideal-model evidence and open source collation; next three fully sourced Paṭṭhāna examples with separate canonical/manual vocabularies.
+- QGR-009: retain Phase 2 analytical work; next independent sign/limiting-case check and symbolic/numeric reproduction, not a claim of validated quantum gravity.
+- QGR-001–007: progress according to bounded dependencies; latest QGR-001A is literature/metadata audit only. Track every work package independently; avoid claiming a full parallel cycle from one supporting audit.
+- Scope clarification only, review pending; no new scientific result or status promotion.

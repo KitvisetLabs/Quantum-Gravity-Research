@@ -12,10 +12,10 @@
 
 ## 2. Cold-start sequence
 
-1. Read root README and PROJECT_CHARTER.
-2. Read VERSION_INVARIANTS and RESEARCH_OPERATING_SYSTEM.
-3. Read the relevant foundational, lane and technical documents.
-4. Read RESEARCH_GAPS, DECISIONS and the latest WORKLOG entries.
+1. Read [root README](../README.md), [scope and parallel-track handoff](../RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md), and [TASK_BOARD](../TASK_BOARD.md).
+2. Read [QGR-008](../research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md) and [QGR-009](../research_tracks/QGR-009_QUANTUM_GRAVITY_CORE_RESEARCH_2026-12-17.md) canonical tracks; use the original UQPU charter/invariants/operating-system only as pinned migration and shared methodological background where relevant, not as nonexistent root files of this standalone repository.
+3. Read the relevant foundational, lane and technical documents and source-specific evidence.
+4. Read [WORKLOG](../WORKLOG.md), the current task board and outstanding research gaps recorded there.
 5. Inspect the latest commits, open pull requests, CI results and unresolved review comments.
 6. Identify the next explicitly unblocked task. Do not repeat completed work without a reason.
 7. Before implementation, state the task, expected artifact, acceptance criteria, dependencies and risk.

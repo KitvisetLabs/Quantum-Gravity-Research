@@ -55,3 +55,7 @@ These are literature-based and analytical outputs. No experimental apparatus was
 
 ## QGR-001A progress — 2026-12-29
 - [QGR-001A GWTC-3 version-sensitive evidence register](research_tracks/QGR-001A_GWTC3_VERSION_AUDIT_2026-12-29.md): source-verified v1/v2 vs corrected v3 graviton-mass bound (1.27 vs 2.42 × 10⁻²³ eV/c²), with versioned machine-readable claims, source licenses and next reproducible action. Evidence class: literature/metadata audit; posterior not reproduced. QGR-001 remains IN_PROGRESS; QGR-005/006 need verified posterior archive and method inputs.
+
+## 2026-12-29 — Canonical scope re-audit (QGR-SCOPE-20261229)
+- [Scope and parallel-track handoff audit — 2026-12-29](RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md): verified the committed scope at base `8b48bc91642d8029715ce7a93edfce38394ec336`, foregrounded QGR-008 and QGR-009 in parallel, aligned the stale secondary index, and crosswalked both Phase 7 identifier sets without erasing them.
+- No research result, empirical test or calculation added. Repository records review/CI and substantive scientific review remain distinct. Focused PR review pending; continue from the documented next actions after integration.
