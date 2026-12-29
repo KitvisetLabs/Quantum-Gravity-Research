@@ -1,0 +1,7 @@
+# Phase 71 — Predominance submode overlap vs ordinary object scope
+
+Directly inspect bold subhead tags in ten Bilara headers and preserve mixed-target categories. Object and co-arising predominance each cover seven headers, intersection4 and union10 (Jaccard0.4); ordinary object nine coarse pairs overlap8, missing A→K and two new mixed targets. Distinguish tag scope from power or authority over people. This reciprocal LKL R59 computation does not imply universal absence or physical efficacy.
+
+Source: KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; actual pinned SuttaCentral Bilara Paṭṭhāna1.2:726–735 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; independently verified bold subhead flags, ancient Pāli public domain. Ordinary object labels and LKL R59 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/20f60a4f13617b777938513e65314fe64049252d/RESEARCH_METHOD/LKL_WP05_R59_PREDOMINANCE_SUBMODE_GRID.md .
+
+[Structured result](QGR-008_PHASE71_PREDOMINANCE_SUBMODE_OVERLAP_2026-12-29.json). Reproduce: `node scripts/qgr008_phase71_predominance_submode_overlap.mjs`; V8 checked, independent review pending.
