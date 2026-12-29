@@ -1,0 +1,29 @@
+{
+  "source": "Enrico Pajer, Field Theory in Cosmology, undated §1.21 p.13 https://www.damtp.cam.ac.uk/user/ep551/field_theory_in_Cosmology.pdf#page=13 ; Pajer Cosmology Part III Eq1.42 https://www.damtp.cam.ac.uk/user/ep551/cosmology_my_lecture_notes_2.pdf#page=15 ; Ulrich Sperhake, Part II GR Lecture Notes 10 Dec 2016 §F.1 https://www.damtp.cam.ac.uk/user/us248/Lectures/Notes/short.pdf#page=70 ; source references only, rights unverified, original exact rational invariant calculations. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "n": 0.3333333333333333,
+        "t2": 1,
+        "w": 1,
+        "R": -0.6666666666666667,
+        "K": 0.7407407407407408,
+        "Q": 0.4444444444444445,
+        "R2": 0.44444444444444453,
+        "rho8pi": 0.3333333333333333
+      },
+      {
+        "n": 0.6666666666666666,
+        "t2": 2,
+        "w": 0,
+        "R": 0.6666666666666665,
+        "K": 0.7407407407407407,
+        "Q": 0.4444444444444444,
+        "R2": 0.44444444444444425,
+        "rho8pi": 0.6666666666666666
+      }
+    ],
+    "sign_convention": "R sign may globally reverse; relative opposition invariant"
+  },
+  "evidence": "source textual or ideal mathematical controls; civilian official aggregate facts"
+}

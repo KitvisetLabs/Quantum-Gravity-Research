@@ -1,0 +1,106 @@
+{
+  "source": "Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005, VRI/CST lineage; Blake Walshe/Bhikkhu Sujato), Vipākattika 1.4.7.1 Hetusabhāga line819 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.4.html ; Kusalattika matching line2429 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "condition": "adhipati",
+        "k": 4,
+        "v": 7,
+        "delta": 3
+      },
+      {
+        "condition": "sahajata",
+        "k": 7,
+        "v": 7,
+        "delta": 0
+      },
+      {
+        "condition": "annamanna",
+        "k": 3,
+        "v": 5,
+        "delta": 2
+      },
+      {
+        "condition": "nissaya",
+        "k": 7,
+        "v": 7,
+        "delta": 0
+      },
+      {
+        "condition": "vipaka",
+        "k": 1,
+        "v": 3,
+        "delta": 2
+      },
+      {
+        "condition": "indriya",
+        "k": 4,
+        "v": 7,
+        "delta": 3
+      },
+      {
+        "condition": "magga",
+        "k": 4,
+        "v": 7,
+        "delta": 3
+      },
+      {
+        "condition": "sampayutta",
+        "k": 3,
+        "v": 3,
+        "delta": 0
+      },
+      {
+        "condition": "vippayutta",
+        "k": 3,
+        "v": 3,
+        "delta": 0
+      },
+      {
+        "condition": "atthi",
+        "k": 7,
+        "v": 7,
+        "delta": 0
+      },
+      {
+        "condition": "avigata",
+        "k": 7,
+        "v": 7,
+        "delta": 0
+      }
+    ],
+    "changed": [
+      {
+        "condition": "adhipati",
+        "k": 4,
+        "v": 7,
+        "delta": 3
+      },
+      {
+        "condition": "annamanna",
+        "k": 3,
+        "v": 5,
+        "delta": 2
+      },
+      {
+        "condition": "vipaka",
+        "k": 1,
+        "v": 3,
+        "delta": 2
+      },
+      {
+        "condition": "indriya",
+        "k": 4,
+        "v": 7,
+        "delta": 3
+      },
+      {
+        "condition": "magga",
+        "k": 4,
+        "v": 7,
+        "delta": 3
+      }
+    ]
+  },
+  "evidence": "source textual or ideal mathematical controls; civilian official aggregate facts"
+}
