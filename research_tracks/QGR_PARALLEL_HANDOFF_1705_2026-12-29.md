@@ -1,0 +1,3 @@
+# 17:05 second parallel packet PR #4
+
+[008 Phase35](QGR-008_PHASE35_PRESENCE_EXPLICIT_SUBTYPE_SCOPE_2026-12-29.md), [009 Phase28](QGR-009_PHASE28_SAME_PURITY_OPPOSITE_COHERENCE_2026-12-29.md); V8 scripts passed. 001 canonical/primary formal citations; 002 matrix product; 003 equal purity sign counterexample; 004 unknown subtype labels explicit; 005 replay pending independent checkout; 006 no empirical advance; 007 no black-hole advance; 008 presence/non-disappearance subtype scope; 009 two orthogonal equal-purity states. Other A–F/MATH01–07 and MATH01–08 retain prior status. Doctrine and math separate, independent review pending, no merge.

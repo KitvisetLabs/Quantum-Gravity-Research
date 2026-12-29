@@ -1,0 +1,7 @@
+# Presence: explicit subtype labels, not counts of universal physical mechanisms
+
+Pañhāvāra Atthi (21), lines 2385–2405, Avigata (24) explicit cross-reference lines 2417–2421 and counts 2426, joint counts 2786–2792. Thirteen coarse categories in Atthi; nine explicitly subtype-marked categories, four aggregate descriptions not independently coded. Five types listed for N>N: co-/pre-/post-arising, nutriment, faculty; KN>N and AN>N have four each, N>K and N>A only prenascence. Explicit membership counts are not total relation occurrence counts: unmarked rows remain unclassified rather than forcing label assignments. Joint presence/non-disappearance count13 and co-arising/support combined count9; equal coarse counts with text cross-reference not proof of unrestricted equivalence. Conditional decomposition and omission handling are method; no physical force or ontology implied.
+
+Source at point of use: Ancient anonymous Paṭṭhāna, Kusalattika 1.2.7.1 Pañhāvāra, SuttaCentral 2016 archive, VRI/CST lineage with Dhamma Society corrections, https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html; ancient Pāli public domain, https://suttacentral.net/licensing?lang=en; accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE35_PRESENCE_EXPLICIT_SUBTYPE_SCOPE_2026-12-29.json). Reproduce: `node scripts/qgr008_phase35_presence_subtypes.mjs`; V8 checked, independent review pending. No local measurement or technical design.

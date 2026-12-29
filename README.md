@@ -83,3 +83,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [QGR-001A GWTC-3 version-sensitive evidence register](research_tracks/QGR-001A_GWTC3_VERSION_AUDIT_2026-12-29.md): source-verified v1/v2 vs corrected v3 graviton-mass bound (1.27 vs 2.42 × 10⁻²³ eV/c²), with versioned machine-readable claims, source licenses and next reproducible action. Evidence class: literature/metadata audit; posterior not reproduced. QGR-001 remains IN_PROGRESS; QGR-005/006 need verified posterior archive and method inputs.
 
 - [17:00 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1700_2026-12-29.md) — new source and independent bounded checks; review pending.
+
+- [17:05 ICT second research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1705_2026-12-29.md) — new source and independent bounded checks; review pending.
