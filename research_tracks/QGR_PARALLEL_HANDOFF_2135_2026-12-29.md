@@ -1,0 +1,1 @@
+008 Phase89 R77/R14 direct abbreviated tail scope; 009 Phase82 determinant/rank. 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 foundational theory only. Review pending, text/math/empirical separate.
