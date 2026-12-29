@@ -1,0 +1,71 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original exact moment recurrence derivation.",
+  "result": {
+    "rows": [
+      {
+        "a": [
+          0,
+          0,
+          3
+        ],
+        "det": "18",
+        "sum": "3",
+        "prod": "0",
+        "moments": [
+          "3",
+          "3",
+          "9",
+          "27",
+          "81",
+          "243"
+        ]
+      },
+      {
+        "a": [
+          1,
+          1,
+          4
+        ],
+        "det": "18",
+        "sum": "5",
+        "prod": "4",
+        "moments": [
+          "3",
+          "6",
+          "18",
+          "66",
+          "258",
+          "1026"
+        ]
+      },
+      {
+        "a": [
+          2,
+          2,
+          5,
+          5
+        ],
+        "det": "36",
+        "sum": "7",
+        "prod": "10",
+        "moments": [
+          "4",
+          "14",
+          "58",
+          "266",
+          "1282",
+          "6314"
+        ]
+      },
+      {
+        "a": [
+          2,
+          2,
+          2
+        ],
+        "det": "0",
+        "status": "one distinct root"
+      }
+    ]
+  }
+}
