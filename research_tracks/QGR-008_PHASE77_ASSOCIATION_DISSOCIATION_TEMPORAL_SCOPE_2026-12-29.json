@@ -1,0 +1,56 @@
+{
+  "source": "KitvisetLabs R08 shared witness/dependence groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1832b45a82234d096e6161c99c8a0fd9a4b3bcc6/research/integration/CROSS_PROJECT_INTEGRATION_R08.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; independently fetched SuttaCentral Bilara Paṭṭhāna1.2:860–867 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R65 next task https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/284cfd5fb17c166a2cffa6d5d55e2f4548f67ce1/RESEARCH_METHOD/LKL_WP05_R65_NUTRIMENT_FACULTY_FACTOR_SCOPE.md .",
+  "result": {
+    "rows": [
+      {
+        "segment": 863,
+        "label": "K>U",
+        "co": true,
+        "pre": false,
+        "post": true
+      },
+      {
+        "segment": 864,
+        "label": "A>U",
+        "co": true,
+        "pre": false,
+        "post": true
+      },
+      {
+        "segment": 865,
+        "label": "U>U",
+        "co": true,
+        "pre": true,
+        "post": true
+      },
+      {
+        "segment": 866,
+        "label": "U>K",
+        "co": false,
+        "pre": true,
+        "post": false
+      },
+      {
+        "segment": 867,
+        "label": "U>A",
+        "co": false,
+        "pre": true,
+        "post": false
+      }
+    ],
+    "association": [
+      "K>K",
+      "A>A",
+      "U>U"
+    ],
+    "common": [
+      "U>U"
+    ],
+    "co": 3,
+    "pre": 3,
+    "post": 3,
+    "allThree": [
+      "U>U"
+    ]
+  }
+}
