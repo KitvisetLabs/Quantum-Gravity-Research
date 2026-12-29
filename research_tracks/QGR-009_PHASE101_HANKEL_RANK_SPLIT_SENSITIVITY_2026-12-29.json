@@ -1,0 +1,79 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original finite Hankel determinant calculation.",
+  "result": {
+    "rows": [
+      {
+        "e": 0.1,
+        "base": [
+          2,
+          2
+        ],
+        "split": [
+          1.9,
+          2.1
+        ],
+        "traceChange": 0,
+        "p2Change": 0.020000000000000004,
+        "det": 0.03999999999999915,
+        "expected": 0.04000000000000001,
+        "baseHankelRank": 1,
+        "splitHankelRank": 2,
+        "gramRank": 2
+      },
+      {
+        "e": 0.01,
+        "base": [
+          2,
+          2
+        ],
+        "split": [
+          1.99,
+          2.01
+        ],
+        "traceChange": 0,
+        "p2Change": 0.0002,
+        "det": 0.00039999999999906777,
+        "expected": 0.0004,
+        "baseHankelRank": 1,
+        "splitHankelRank": 2,
+        "gramRank": 2
+      },
+      {
+        "e": 0.001,
+        "base": [
+          2,
+          2
+        ],
+        "split": [
+          1.999,
+          2.001
+        ],
+        "traceChange": 0,
+        "p2Change": 0.000002,
+        "det": 0.000004000000000559112,
+        "expected": 0.000004,
+        "baseHankelRank": 1,
+        "splitHankelRank": 2,
+        "gramRank": 2
+      },
+      {
+        "e": 0.0001,
+        "base": [
+          2,
+          2
+        ],
+        "split": [
+          1.9999,
+          2.0001
+        ],
+        "traceChange": 0,
+        "p2Change": 2e-8,
+        "det": 3.999999975690116e-8,
+        "expected": 4e-8,
+        "baseHankelRank": 1,
+        "splitHankelRank": 2,
+        "gramRank": 2
+      }
+    ]
+  }
+}
