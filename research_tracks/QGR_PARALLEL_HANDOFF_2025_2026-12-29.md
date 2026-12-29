@@ -1,0 +1,3 @@
+# 20:25 ICT handoff
+
+008 [repetition/kamma temporal tags](QGR-008_PHASE75_REPETITION_KAMMA_TEMPORAL_SUBMODE_2026-12-29.md), 009 [nested commutator boundary](QGR-009_PHASE68_NESTED_COMMUTATOR_PROJECTION_2026-12-29.md). 001 source,002 algebra,003 contrast,004 adverse controls,005 replay advance; 006 empirical absent,007 theory. R07/LKL exact source; reviewer verify subtype tags and full-space projection.

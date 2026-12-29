@@ -1,0 +1,7 @@
+# Phase 75 — Repetition, kamma and temporal subheadings
+
+Direct local 821–831: repetition three same-class earlier/later rows, functional U; kamma seven headers, only K→U and A→U have explicit same/different-moment bold tags; other five no temporal subheading, not proof of absence. Result one U→U resultant context. All three coarse repetition labels overlap kamma but temporal roles differ. No deterministic consequence, moral blame, scientific or physical timing claim. R07/LKL reciprocal source question.
+
+Source: KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; independently fetched SuttaCentral Bilara Paṭṭhāna1.2:821–831 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain. LKL R63 next question https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7dc3f0daee679f7857e1cbd980dc2ebe753ff3b6/RESEARCH_METHOD/LKL_WP05_R63_PRE_POST_ARISING_DIRECTION.md .
+
+[Structured result](QGR-008_PHASE75_REPETITION_KAMMA_TEMPORAL_SUBMODE_2026-12-29.json). Reproduce: `node scripts/qgr008_phase75_kamma_temporal_submode.mjs`; V8 checked, independent review pending.

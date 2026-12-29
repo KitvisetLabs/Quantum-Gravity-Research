@@ -1,0 +1,63 @@
+{
+  "source": "KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; independently fetched SuttaCentral Bilara Paṭṭhāna1.2:821–831 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain. LKL R63 next question https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7dc3f0daee679f7857e1cbd980dc2ebe753ff3b6/RESEARCH_METHOD/LKL_WP05_R63_PRE_POST_ARISING_DIRECTION.md .",
+  "result": {
+    "karma": [
+      {
+        "segment": 824,
+        "label": "K>K",
+        "sameMomentTag": false,
+        "differentMomentTag": false
+      },
+      {
+        "segment": 825,
+        "label": "K>U",
+        "sameMomentTag": true,
+        "differentMomentTag": true
+      },
+      {
+        "segment": 826,
+        "label": "K>KU",
+        "sameMomentTag": false,
+        "differentMomentTag": false
+      },
+      {
+        "segment": 827,
+        "label": "A>A",
+        "sameMomentTag": false,
+        "differentMomentTag": false
+      },
+      {
+        "segment": 828,
+        "label": "A>U",
+        "sameMomentTag": true,
+        "differentMomentTag": true
+      },
+      {
+        "segment": 829,
+        "label": "A>AU",
+        "sameMomentTag": false,
+        "differentMomentTag": false
+      },
+      {
+        "segment": 830,
+        "label": "U>U",
+        "sameMomentTag": false,
+        "differentMomentTag": false
+      }
+    ],
+    "repeat": [
+      "K>K",
+      "A>A",
+      "U-functional>U-functional"
+    ],
+    "result": [
+      "U>U"
+    ],
+    "karmaBothExplicit": [
+      "K>U",
+      "A>U"
+    ],
+    "karmaNoTemporalSubheading": 5,
+    "coarseRepeatOverlap": 3
+  }
+}
