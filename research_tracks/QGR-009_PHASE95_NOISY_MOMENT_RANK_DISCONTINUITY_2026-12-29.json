@@ -1,0 +1,55 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original finite-dimensional argument.",
+  "result": {
+    "rows": [
+      {
+        "e": 0.01,
+        "differences": [
+          0.01,
+          0.0001,
+          0.0000010000000000000002,
+          1e-8
+        ],
+        "max": 0.01,
+        "rankA": 3,
+        "rankB": 4
+      },
+      {
+        "e": 0.0001,
+        "differences": [
+          0.0001,
+          1e-8,
+          1.0000000000000002e-12,
+          1.0000000000000002e-16
+        ],
+        "max": 0.0001,
+        "rankA": 3,
+        "rankB": 4
+      },
+      {
+        "e": 0.000001,
+        "differences": [
+          0.000001,
+          1e-12,
+          9.999999999999999e-19,
+          9.999999999999997e-25
+        ],
+        "max": 0.000001,
+        "rankA": 3,
+        "rankB": 4
+      },
+      {
+        "e": 1e-8,
+        "differences": [
+          1e-8,
+          1.0000000000000001e-16,
+          1.0000000000000001e-24,
+          1e-32
+        ],
+        "max": 1e-8,
+        "rankA": 3,
+        "rankB": 4
+      }
+    ]
+  }
+}

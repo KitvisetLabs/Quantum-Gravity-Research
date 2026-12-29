@@ -1,0 +1,7 @@
+# QGR008 Phase102 — equality with two evidence classes
+
+Six direct abbreviated tail comparisons 1399–1404/1405–1410 equal, six fully explicit tail comparisons 1210–1215/1420–1425 equal. Literal equality of printed tails does not equate full evidence with abbreviated evidence; shared counts and headings do not identify missing clauses. LKL R90 same witness, no independent edition. Doctrinal text only, not empirical measure or causal proof. Next jhāna root beyond1426.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1210–1215,1399–1410,1420–1425](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R90](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/6e5e7c2aa02b03038d2eb36a984891f5f94d24cd/RESEARCH_METHOD/LKL_WP05_R90_MIXED_FACULTY_ROOT_CLOSURE.md), [Love Money R21](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/db3b722fb30b071eb4809e75dd85fc770bc1c1c6/research/integration/CROSS_PROJECT_INTEGRATION_R21.md), same witness. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE102_FULL_VS_ABBREVIATED_TAIL_EVIDENCE_2026-12-29.json), reproduce `node scripts/qgr008_phase102_full_abbreviated_tails.mjs`; V8 verified, independent review pending.

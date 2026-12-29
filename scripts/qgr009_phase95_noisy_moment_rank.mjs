@@ -1,0 +1,1 @@
+let rows=[];for(let e of [1e-2,1e-4,1e-6,1e-8]){const a=[3,2,1,0],b=[3,2,1,e],differences=[1,2,3,4].map(k=>e**k),max=Math.max(...differences);if(max!==e||a.filter(x=>x>0).length===b.filter(x=>x>0).length)throw Error("rank");rows.push({e,differences,max,rankA:3,rankB:4});}const result={rows};if(typeof console!=="undefined")console.log(JSON.stringify(result));
