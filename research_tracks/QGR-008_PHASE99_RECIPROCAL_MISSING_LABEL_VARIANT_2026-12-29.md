@@ -1,0 +1,7 @@
+# QGR008 Phase99 — reciprocal missing-label variant versus punctuation
+
+Direct 1303/1331: 16 versus15 explicit negative terms, omitted mutuality despite no affirmative mutuality in counterpart; preserve unresolved variation. Separate 1320/1338: 1320 missing comma makes16 chunks but17 term pairs; 1338 correctly removes negative faculty (16) and remaining ordered labels match. Genuine missing label and punctuation-only variation are not same kind of evidence. Same-witness LKL R87; no completion of missing text, no physical or spiritual proof.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1303,1331,1320,1338](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R87](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/15b7ed685ec966539006b7ed422547815f2e90f1/RESEARCH_METHOD/LKL_WP05_R87_MIXED_NUTRIMENT_KAMMA_FACULTY.md), [Love Money R19](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/350f3ac5a9686d5b321c2ec0b4785c7bbf4a9623/research/integration/CROSS_PROJECT_INTEGRATION_R19.md), same-witness original method. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE99_RECIPROCAL_MISSING_LABEL_VARIANT_2026-12-29.json), reproduce `node scripts/qgr008_phase99_reciprocal_missing_label.mjs`; V8 verified, independent review pending.

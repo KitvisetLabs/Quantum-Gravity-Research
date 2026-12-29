@@ -1,0 +1,21 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1303,1331,1320,1338](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R87](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/15b7ed685ec966539006b7ed422547815f2e90f1/RESEARCH_METHOD/LKL_WP05_R87_MIXED_NUTRIMENT_KAMMA_FACULTY.md), [Love Money R19](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/350f3ac5a9686d5b321c2ec0b4785c7bbf4a9623/research/integration/CROSS_PROJECT_INTEGRATION_R19.md), same-witness original method. Accessed 2026-12-29.",
+  "result": {
+    "first": [
+      16,
+      15
+    ],
+    "omitted": [
+      "naaññamaññe"
+    ],
+    "second": [
+      17,
+      16
+    ],
+    "removed": [
+      "naindriye"
+    ],
+    "secondFilteredExact": true,
+    "commaItems1320": 16
+  }
+}
