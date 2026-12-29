@@ -1,0 +1,3 @@
+# 18:10 ICT parallel research handoff
+
+008: [scope count control](QGR-008_PHASE48_VIPAKA_CHAPTER_COUNT_SCOPE_2026-12-29.md), 009: [distance control](QGR-009_PHASE41_REDSHIFT_DISTANCE_H0_CONTROL_2026-12-29.md), both independently active. Supporting 001 textual provenance, 002 numerical algebra, 003 scope comparison, 004 conditional negative controls, 005 replay advanced. 006 empirical evidence still absent; 007 theory support through cosmology only. Continue TASK_BOARD and all-lane crosswalk; no lane closure. Abhidhamma method: condition decomposition and adverse alternatives, not conversion of doctrine to physics. Reproduce scripts, verify source row and signs; reviewer to challenge assumptions before merge.
