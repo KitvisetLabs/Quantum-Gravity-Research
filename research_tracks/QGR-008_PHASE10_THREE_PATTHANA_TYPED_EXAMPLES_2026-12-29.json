@@ -1,0 +1,86 @@
+{
+  "records": [
+    {
+      "id": "P2",
+      "paccaya_type": "ārammaṇa",
+      "source": [
+        "visible object base (rūpāyatanaṃ)"
+      ],
+      "target": [
+        "eye-consciousness element (cakkhuviññāṇadhātu)",
+        "associated phenomena"
+      ],
+      "source_node_class": "MaterialPhenomenon",
+      "target_node_class": "MentalEvent",
+      "temporal_scope": "object relation; no independent temporal order inferred",
+      "source_reference": {
+        "creator": "Traditional anonymous Pāli Abhidhamma; SuttaCentral historical digital edition",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "version": "sc2016 archive; Paṭṭhāna 1.1.2 Paccayaniddesa",
+        "rights": "Ancient Pāli root text public domain; https://suttacentral.net/licensing?lang=en; no modern translation copied",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa 2"
+      },
+      "interpretation_status": "TEXTUAL_DOCTRINAL source; MATHEMATICAL_REPRESENTATION encoding; specialist review pending"
+    },
+    {
+      "id": "P4",
+      "paccaya_type": "anantara",
+      "source": [
+        "eye-consciousness element",
+        "associated phenomena"
+      ],
+      "target": [
+        "mind element (manodhātu)",
+        "associated phenomena"
+      ],
+      "source_node_class": "MentalEvent",
+      "target_node_class": "MentalEvent",
+      "temporal_scope": "immediate sequence in doctrinal account",
+      "source_reference": {
+        "creator": "Traditional anonymous Pāli Abhidhamma; SuttaCentral historical digital edition",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "version": "sc2016 archive; Paṭṭhāna 1.1.2 Paccayaniddesa",
+        "rights": "Ancient Pāli root text public domain; https://suttacentral.net/licensing?lang=en; no modern translation copied",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa 4"
+      },
+      "interpretation_status": "TEXTUAL_DOCTRINAL source; MATHEMATICAL_REPRESENTATION encoding; specialist review pending"
+    },
+    {
+      "id": "P5",
+      "paccaya_type": "samanantara",
+      "source": [
+        "eye-consciousness element",
+        "associated phenomena"
+      ],
+      "target": [
+        "mind element (manodhātu)",
+        "associated phenomena"
+      ],
+      "source_node_class": "MentalEvent",
+      "target_node_class": "MentalEvent",
+      "temporal_scope": "immediate sequence in doctrinal account",
+      "source_reference": {
+        "creator": "Traditional anonymous Pāli Abhidhamma; SuttaCentral historical digital edition",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "version": "sc2016 archive; Paṭṭhāna 1.1.2 Paccayaniddesa",
+        "rights": "Ancient Pāli root text public domain; https://suttacentral.net/licensing?lang=en; no modern translation copied",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa 5"
+      },
+      "interpretation_status": "TEXTUAL_DOCTRINAL source; MATHEMATICAL_REPRESENTATION encoding; specialist review pending"
+    }
+  ],
+  "validation": {
+    "runtime": "JavaScript V8",
+    "date": "2026-12-29",
+    "tests": [
+      "three records",
+      "three distinct labels",
+      "same grouped endpoints retained under distinct labels",
+      "all sources and evidence layers recorded"
+    ],
+    "all_passed": true
+  }
+}
