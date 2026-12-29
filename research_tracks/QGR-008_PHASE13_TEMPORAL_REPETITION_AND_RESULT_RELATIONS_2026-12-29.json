@@ -1,0 +1,139 @@
+{
+  "records": [
+    {
+      "id": "P10-1",
+      "condition": 10,
+      "paccaya_type": "purejāta",
+      "from": "eye-base",
+      "to": "eye-consciousness element and associated phenomena",
+      "timing": "source arose earlier",
+      "scope": "unspecified",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (10)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P11-2",
+      "condition": 11,
+      "paccaya_type": "pacchājāta",
+      "from": "later consciousness and mental factors",
+      "to": "earlier body",
+      "timing": "source arose later",
+      "scope": "unspecified",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (11)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P12-3",
+      "condition": 12,
+      "paccaya_type": "āsevana",
+      "from": "earlier wholesome phenomena",
+      "to": "later wholesome phenomena",
+      "timing": "earlier→later",
+      "scope": "wholesome",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (12)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P12-4",
+      "condition": 12,
+      "paccaya_type": "āsevana",
+      "from": "earlier unwholesome phenomena",
+      "to": "later unwholesome phenomena",
+      "timing": "earlier→later",
+      "scope": "unwholesome",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (12)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P12-5",
+      "condition": 12,
+      "paccaya_type": "āsevana",
+      "from": "earlier functional indeterminate phenomena",
+      "to": "later functional indeterminate phenomena",
+      "timing": "earlier→later",
+      "scope": "functional indeterminate",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (12)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P13-6",
+      "condition": 13,
+      "paccaya_type": "kamma",
+      "from": "volition",
+      "to": "associated phenomena and material phenomena arising from them",
+      "timing": "not inferred",
+      "scope": "volition",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (13)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P14-7",
+      "condition": 14,
+      "paccaya_type": "vipāka",
+      "from": "four resultant immaterial aggregates",
+      "to": "four resultant immaterial aggregates",
+      "timing": "not inferred",
+      "scope": "mutual resultant grouping",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (14)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    }
+  ],
+  "validation": {
+    "seven": true,
+    "five_labels": true,
+    "opposite_order": true,
+    "three_repetition_contexts": true,
+    "no_timing_inferred_for_13_14": true,
+    "sourced": true
+  },
+  "runtime": "JavaScript V8"
+}
