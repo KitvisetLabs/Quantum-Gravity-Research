@@ -133,3 +133,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [19:00 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1900_2026-12-29.md) — source matrix and observable controls; review pending.
 
 - [19:05 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1905_2026-12-29.md) — expanded source and matched-current observable controls; review pending.
+
+- [19:10 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1910_2026-12-29.md) — source, drift and weighting controls; review pending.
