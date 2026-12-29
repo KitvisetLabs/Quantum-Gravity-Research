@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-29",
+  "round": "23:30 ICT",
+  "base": "7075f5cae844ae682ec26f110a5e2b643e811fc7",
+  "roundHead": "Git commit containing this manifest, pin exact SHA in review",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE112_INVERSE_ARISING_TAIL_CONTRAST_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE112_INVERSE_ARISING_TAIL_CONTRAST_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE105_TWO_ROOT_MULTIPLICITY_RECOVERY_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE105_TWO_ROOT_MULTIPLICITY_RECOVERY_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2330_2026-12-29.md",
+    "research_tracks/REVIEW_ROUND_2330_2026-12-29.json",
+    "scripts/qgr008_phase112_inverse_arising.mjs",
+    "scripts/qgr009_phase105_two_root_multiplicities.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
