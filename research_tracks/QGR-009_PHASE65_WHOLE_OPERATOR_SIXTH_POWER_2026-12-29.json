@@ -1,0 +1,32 @@
+{
+  "source": "KitvisetLabs R06 context_and_operator_path / paired_denominator groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; David Tong Cambridge QM §2.2 oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html and QFT §2.2 https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original matrix/path calculation.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "topGap": 3,
+        "expected": 3,
+        "fullProjectedRefinement": 0
+      },
+      {
+        "n": 3,
+        "topGap": 7.5,
+        "expected": 7.5,
+        "fullProjectedRefinement": 0
+      },
+      {
+        "n": 5,
+        "topGap": 26.25,
+        "expected": 26.25,
+        "fullProjectedRefinement": 0
+      },
+      {
+        "n": 8,
+        "topGap": 90,
+        "expected": 90,
+        "fullProjectedRefinement": 0
+      }
+    ],
+    "scope": "abstract oscillator q^6 projected operator, no device"
+  }
+}
