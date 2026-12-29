@@ -1,0 +1,103 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only; no redistribution rights established. Original matrix derivation.",
+  "result": {
+    "rows": [
+      {
+        "N": 2,
+        "u": 1,
+        "v": 1,
+        "error": 0,
+        "cross": 2,
+        "expectedCross": 2
+      },
+      {
+        "N": 2,
+        "u": 2,
+        "v": -1,
+        "error": 0,
+        "cross": -4,
+        "expectedCross": -4
+      },
+      {
+        "N": 2,
+        "u": 0,
+        "v": 1,
+        "error": 0,
+        "cross": 0,
+        "expectedCross": 0
+      },
+      {
+        "N": 3,
+        "u": 1,
+        "v": 1,
+        "error": 0,
+        "cross": 6,
+        "expectedCross": 6
+      },
+      {
+        "N": 3,
+        "u": 2,
+        "v": -1,
+        "error": 0,
+        "cross": -12,
+        "expectedCross": -12
+      },
+      {
+        "N": 3,
+        "u": 0,
+        "v": 1,
+        "error": 0,
+        "cross": 0,
+        "expectedCross": 0
+      },
+      {
+        "N": 5,
+        "u": 1,
+        "v": 1,
+        "error": 0,
+        "cross": 20,
+        "expectedCross": 20
+      },
+      {
+        "N": 5,
+        "u": 2,
+        "v": -1,
+        "error": 0,
+        "cross": -40,
+        "expectedCross": -40
+      },
+      {
+        "N": 5,
+        "u": 0,
+        "v": 1,
+        "error": 0,
+        "cross": 0,
+        "expectedCross": 0
+      },
+      {
+        "N": 8,
+        "u": 1,
+        "v": 1,
+        "error": 0,
+        "cross": 56,
+        "expectedCross": 56
+      },
+      {
+        "N": 8,
+        "u": 2,
+        "v": -1,
+        "error": 0,
+        "cross": -112,
+        "expectedCross": -112
+      },
+      {
+        "N": 8,
+        "u": 0,
+        "v": 1,
+        "error": 0,
+        "cross": 0,
+        "expectedCross": 0
+      }
+    ]
+  }
+}

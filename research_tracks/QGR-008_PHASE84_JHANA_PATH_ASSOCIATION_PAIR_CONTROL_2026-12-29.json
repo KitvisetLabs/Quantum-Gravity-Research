@@ -1,0 +1,168 @@
+{
+  "source": "Ancient Paṭṭhāna, Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:986,996,1012,1016](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en); [LKL R72](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/6fe3e1a1adfebd9ca49d168b9efb6fd0d68c7391/RESEARCH_METHOD/LKL_WP05_R72_JHANA_PATH_ASSOCIATION_COMBINATIONS.md), [Love Money R12](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d957125d2901aadfa3366dd9440f0bff3b455b70/research/integration/CROSS_PROJECT_INTEGRATION_R12.md), KitvisetLabs project-original analysis; same witness. Accessed 2026-12-29.",
+  "result": {
+    "sizes": [
+      10,
+      12,
+      13,
+      17
+    ],
+    "jhanaPath": {
+      "rows": [
+        {
+          "k": "sahajāte",
+          "a": "satta",
+          "b": "satta",
+          "equal": true
+        },
+        {
+          "k": "aññamaññe",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "nissaye",
+          "a": "satta",
+          "b": "satta",
+          "equal": true
+        },
+        {
+          "k": "vipāke",
+          "a": "ekaṁ",
+          "b": "ekaṁ",
+          "equal": true
+        },
+        {
+          "k": "indriye",
+          "a": "satta",
+          "b": "satta",
+          "equal": true
+        },
+        {
+          "k": "sampayutte",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "vippayutte",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "atthiyā",
+          "a": "satta",
+          "b": "satta",
+          "equal": true
+        },
+        {
+          "k": "avigate",
+          "a": "satta",
+          "b": "satta",
+          "equal": true
+        }
+      ],
+      "equal": 9,
+      "onlyA": [
+        "magge"
+      ],
+      "onlyB": [
+        "hetuyā",
+        "adhipatiyā",
+        "jhāne"
+      ]
+    },
+    "associationDissociation": {
+      "rows": [
+        {
+          "k": "hetuyā",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "adhipatiyā",
+          "a": "tīṇi",
+          "b": "cattāri",
+          "equal": false
+        },
+        {
+          "k": "sahajāte",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "aññamaññe",
+          "a": "tīṇi",
+          "b": "ekaṁ",
+          "equal": false
+        },
+        {
+          "k": "nissaye",
+          "a": "tīṇi",
+          "b": "pañca",
+          "equal": false
+        },
+        {
+          "k": "kamme",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "vipāke",
+          "a": "ekaṁ",
+          "b": "ekaṁ",
+          "equal": true
+        },
+        {
+          "k": "āhāre",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "indriye",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "jhāne",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "magge",
+          "a": "tīṇi",
+          "b": "tīṇi",
+          "equal": true
+        },
+        {
+          "k": "atthiyā",
+          "a": "tīṇi",
+          "b": "pañca",
+          "equal": false
+        },
+        {
+          "k": "avigate",
+          "a": "tīṇi",
+          "b": "pañca",
+          "equal": false
+        }
+      ],
+      "equal": 8,
+      "onlyA": [],
+      "onlyB": [
+        "ārammaṇe",
+        "upanissaye",
+        "purejāte",
+        "pacchājāte"
+      ]
+    }
+  }
+}
