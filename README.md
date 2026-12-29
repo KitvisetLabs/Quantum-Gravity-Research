@@ -143,3 +143,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [19:25 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1925_2026-12-29.md) — dependent evidence and matched-denominator controls; review pending.
 
 - [19:30 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1930_2026-12-29.md) — direct Bilara source, matched curvature and missing-row bounds; review pending.
+
+- [19:35 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_1935_2026-12-29.md) — subtype, quantum moment and purpose weights; review pending.

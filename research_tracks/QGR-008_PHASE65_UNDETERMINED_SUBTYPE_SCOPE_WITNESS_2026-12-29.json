@@ -1,0 +1,39 @@
+{
+  "source": "KitvisetLabs cross-project integration R02 independent-evidence group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md ; project-owned records Apache-2.0 where authorized; source-specific rights retained; method only. ; independently fetched SuttaCentral Bilara Mahāsaṅgīti Pāli 1.2 segments24.1,30.1,33.1,36.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain, original subtype table. Lokathibodi R53 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/f3bd3f6b7b9083fdd2a3a40887447d49aab14378/RESEARCH_METHOD/LKL_WP05_R53_SUPPORT_REPETITION_SCOPE.md .",
+  "result": {
+    "rows": [
+      {
+        "relation": "repetition",
+        "segment": "1.2:30.1",
+        "functional": true,
+        "resultant": false
+      },
+      {
+        "relation": "kamma",
+        "segment": "1.2:33.1",
+        "functional": true,
+        "resultant": true
+      },
+      {
+        "relation": "result",
+        "segment": "1.2:36.1",
+        "functional": false,
+        "resultant": true
+      }
+    ],
+    "coarseLabel": "U>U in all three",
+    "functionalRelations": [
+      "repetition",
+      "kamma"
+    ],
+    "resultantRelations": [
+      "kamma",
+      "result"
+    ],
+    "identicalSubtypeSupport": false,
+    "decisiveSupportContext": {
+      "segment": "1.2:24.1",
+      "role": "abbreviated cross-reference not expanded witness"
+    }
+  }
+}
