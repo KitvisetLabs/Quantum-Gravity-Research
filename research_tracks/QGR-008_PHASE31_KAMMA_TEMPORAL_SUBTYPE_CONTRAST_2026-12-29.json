@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "pair": "K>K",
+      "types": [
+        "S"
+      ]
+    },
+    {
+      "pair": "K>N",
+      "types": [
+        "S",
+        "D"
+      ]
+    },
+    {
+      "pair": "K>KN",
+      "types": [
+        "S"
+      ]
+    },
+    {
+      "pair": "A>A",
+      "types": [
+        "S"
+      ]
+    },
+    {
+      "pair": "A>N",
+      "types": [
+        "S",
+        "D"
+      ]
+    },
+    {
+      "pair": "A>AN",
+      "types": [
+        "S"
+      ]
+    },
+    {
+      "pair": "N>N",
+      "types": [
+        "S"
+      ]
+    }
+  ],
+  "coarising_pairs": [
+    "K>K",
+    "K>N",
+    "K>KN",
+    "A>A",
+    "A>N",
+    "A>AN",
+    "N>N"
+  ],
+  "different_moment_pairs": [
+    "K>N",
+    "A>N"
+  ],
+  "scope": "Pañhāvāra 1.2.7.1 Kamma, seven positive categories; explicit dual labels plus co-arising reading of associated aggregates",
+  "source": "Ancient canonical Pāli Paṭṭhāna Kusalattika Pañhāvāra 1.2.7.1 Vibhaṅgavāra Kamma (seven enumerated answers) and Suddha count; archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision unverified."
+}

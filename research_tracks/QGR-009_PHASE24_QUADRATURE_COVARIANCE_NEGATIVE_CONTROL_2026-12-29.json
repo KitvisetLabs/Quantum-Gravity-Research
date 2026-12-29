@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "name": "vacuum",
+      "Q": [
+        1,
+        2
+      ],
+      "P": [
+        1,
+        2
+      ],
+      "detN": 1,
+      "detD": 4,
+      "uncertainty_valid": true,
+      "number_formula_num": 0,
+      "number_formula_den": 8
+    },
+    {
+      "name": "scaled q",
+      "Q": [
+        9,
+        2
+      ],
+      "P": [
+        1,
+        18
+      ],
+      "detN": 9,
+      "detD": 36,
+      "uncertainty_valid": true,
+      "number_formula_num": 128,
+      "number_formula_den": 72
+    },
+    {
+      "name": "scaled p",
+      "Q": [
+        1,
+        18
+      ],
+      "P": [
+        9,
+        2
+      ],
+      "detN": 9,
+      "detD": 36,
+      "uncertainty_valid": true,
+      "number_formula_num": 128,
+      "number_formula_den": 72
+    },
+    {
+      "name": "invalid both reduced",
+      "Q": [
+        1,
+        18
+      ],
+      "P": [
+        1,
+        18
+      ],
+      "detN": 1,
+      "detD": 324,
+      "uncertainty_valid": false,
+      "number_formula_num": -288,
+      "number_formula_den": 648
+    }
+  ],
+  "scope": "ideal one-mode zero-mean diagonal covariance, [q,p]=i, no implementation or measurement",
+  "source": "Horace P. Yuen, Two-photon coherent states of the radiation field, Phys. Rev. A 13, 2226–2243, 1 June 1976, DOI https://doi.org/10.1103/PhysRevA.13.2226 ; publisher abstract accessed 2026-12-29, not full paper. Hossenfelder, Schwarz, Greiner, arXiv:gr-qc/0210110v1, eqs.2–6 https://arxiv.org/abs/gr-qc/0210110v1 . Reference only, reuse licences unverified; independent canonical covariance algebra, no apparatus."
+}
