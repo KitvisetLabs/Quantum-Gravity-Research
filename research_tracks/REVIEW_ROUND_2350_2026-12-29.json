@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-29",
+  "round": "23:50 ICT",
+  "base": "cf518a80408a13e16403d5f7062e03f773d3c9c4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE115_FEELING_TRIAD_CONTEXT_AND_PTS_SIGLUM_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE115_FEELING_TRIAD_CONTEXT_AND_PTS_SIGLUM_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE108_DISCRIMINANT_ENCLOSURE_ADVERSE_CONTROL_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE108_DISCRIMINANT_ENCLOSURE_ADVERSE_CONTROL_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2350_2026-12-29.md",
+    "research_tracks/REVIEW_ROUND_2350_2026-12-29.json",
+    "scripts/qgr008_phase115_feeling_triad_context.mjs",
+    "scripts/qgr009_phase108_discriminant_enclosures.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
