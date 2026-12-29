@@ -1,0 +1,121 @@
+{
+  "source": "Original finite theoretical algebra, Phase113 unshifted noisy ratios; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "rows": [
+      {
+        "m": 1,
+        "error": 0.01,
+        "raw": {
+          "lower": 2.0932907937091842,
+          "upper": 4.623799968664105,
+          "candidates": [
+            1
+          ]
+        },
+        "shift": {
+          "lower": 2.5711920057894937,
+          "upper": 3.939311870609102,
+          "candidates": [
+            1
+          ]
+        }
+      },
+      {
+        "m": 2,
+        "error": 0.01,
+        "raw": {
+          "lower": 0.3354227085917375,
+          "upper": 0.7040430601232305,
+          "candidates": [
+            2
+          ]
+        },
+        "shift": {
+          "lower": 0.4120024160273436,
+          "upper": 0.5998281931758123,
+          "candidates": [
+            2
+          ]
+        }
+      },
+      {
+        "m": 3,
+        "error": 0.01,
+        "raw": {
+          "lower": 0,
+          "upper": 0.006031189307101598,
+          "candidates": [
+            3
+          ]
+        },
+        "shift": {
+          "lower": 0,
+          "upper": 0.001381770943792449,
+          "candidates": [
+            3
+          ]
+        }
+      },
+      {
+        "m": 1,
+        "error": 0.1,
+        "raw": {
+          "lower": 0,
+          "upper": 43.17095318788382,
+          "candidates": [
+            1,
+            2,
+            3
+          ]
+        },
+        "shift": {
+          "lower": 0.09549679573245136,
+          "upper": 19.202424320522073,
+          "candidates": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "m": 2,
+        "error": 0.1,
+        "raw": {
+          "lower": 0,
+          "upper": 5.009222393299525,
+          "candidates": [
+            1,
+            2,
+            3
+          ]
+        },
+        "shift": {
+          "lower": 0.019207434107819586,
+          "upper": 2.231933638307968,
+          "candidates": [
+            2
+          ]
+        }
+      },
+      {
+        "m": 3,
+        "error": 0.1,
+        "raw": {
+          "lower": 0,
+          "upper": 0.7687974278777592,
+          "candidates": [
+            2,
+            3
+          ]
+        },
+        "shift": {
+          "lower": 0,
+          "upper": 0.17870626286541774,
+          "candidates": [
+            3
+          ]
+        }
+      }
+    ]
+  }
+}

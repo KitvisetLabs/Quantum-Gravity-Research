@@ -1,0 +1,106 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.2 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [1.3 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin; [LKL R114](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a1fb4dcac5f141c3901654e5c0fbb56d06cab214/RESEARCH_METHOD/LKL_WP05_R114_SIAM_RATH_2470_UPANISSAYA_WITNESS.md), [R115](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/90feaa95baedf6dc041af0830405e73da49f91ed/RESEARCH_METHOD/LKL_WP05_R115_VEDANATTIKA_KAMMA_COUNTS.md), [Siam Rath p286](https://www.car.chula.ac.th/rarebook/book2/clra58_0040.pdf#page=299), [mirror §867](https://dhammapanya.org/tipitaka/40/patthana-1-163?edition=pali), historic edition/scan rights separate; no reproduced print.",
+  "result": {
+    "rows": [
+      {
+        "i": 142,
+        "from": "pleasant",
+        "to": "pleasant",
+        "coarising": true,
+        "differentTime": true
+      },
+      {
+        "i": 143,
+        "from": "pleasant",
+        "to": "painful",
+        "coarising": false,
+        "differentTime": true
+      },
+      {
+        "i": 144,
+        "from": "pleasant",
+        "to": "neutral",
+        "coarising": false,
+        "differentTime": true
+      },
+      {
+        "i": 145,
+        "from": "painful",
+        "to": "painful",
+        "coarising": true,
+        "differentTime": true
+      },
+      {
+        "i": 146,
+        "from": "painful",
+        "to": "neutral",
+        "coarising": false,
+        "differentTime": true
+      },
+      {
+        "i": 147,
+        "from": "neutral",
+        "to": "neutral",
+        "coarising": true,
+        "differentTime": true
+      },
+      {
+        "i": 148,
+        "from": "neutral",
+        "to": "pleasant",
+        "coarising": false,
+        "differentTime": true
+      },
+      {
+        "i": 149,
+        "from": "neutral",
+        "to": "painful",
+        "coarising": false,
+        "differentTime": true
+      }
+    ],
+    "rep": [
+      {
+        "i": 139,
+        "abbr": true
+      },
+      {
+        "i": 140,
+        "abbr": false
+      },
+      {
+        "i": 141,
+        "abbr": true
+      }
+    ],
+    "counts": {
+      "hetuyā": 3,
+      "ārammaṇe": 9,
+      "adhipatiyā": 5,
+      "anantare": 7,
+      "samanantare": 7,
+      "sahajāte": 3,
+      "aññamaññe": 3,
+      "nissaye": 3,
+      "upanissaye": 9,
+      "āsevane": 3,
+      "kamme": 8,
+      "vipāke": 3,
+      "āhāre": 3,
+      "indriye": 3,
+      "jhāne": 3,
+      "magge": 3,
+      "sampayutte": 3,
+      "atthiyā": 3,
+      "natthiyā": 7,
+      "vigate": 7,
+      "avigate": 3
+    },
+    "laterPrint": {
+      "section": "Siam Rath 2470 §867 p286",
+      "root": "upanissaya anantara samanantara āsevana natthi-vigata",
+      "mirror": "samanantara omitted",
+      "attribution": "LKL R114 visually inspected print; QGR digital only"
+    }
+  }
+}
