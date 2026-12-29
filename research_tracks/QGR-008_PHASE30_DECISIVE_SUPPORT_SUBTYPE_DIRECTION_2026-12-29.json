@@ -1,0 +1,82 @@
+{
+  "rows": [
+    {
+      "pair": "K>K",
+      "subtypes": [
+        "O",
+        "I",
+        "P"
+      ]
+    },
+    {
+      "pair": "K>A",
+      "subtypes": [
+        "O",
+        "P"
+      ]
+    },
+    {
+      "pair": "K>N",
+      "subtypes": [
+        "O",
+        "I",
+        "P"
+      ]
+    },
+    {
+      "pair": "A>A",
+      "subtypes": [
+        "O",
+        "I",
+        "P"
+      ]
+    },
+    {
+      "pair": "A>K",
+      "subtypes": [
+        "P"
+      ]
+    },
+    {
+      "pair": "A>N",
+      "subtypes": [
+        "I",
+        "P"
+      ]
+    },
+    {
+      "pair": "N>N",
+      "subtypes": [
+        "O",
+        "I",
+        "P"
+      ]
+    },
+    {
+      "pair": "N>K",
+      "subtypes": [
+        "O",
+        "I",
+        "P"
+      ]
+    },
+    {
+      "pair": "N>A",
+      "subtypes": [
+        "O",
+        "I",
+        "P"
+      ]
+    }
+  ],
+  "counts": {
+    "O": 7,
+    "I": 7,
+    "P": 9
+  },
+  "distinct_pairs": 9,
+  "subtype_memberships": 23,
+  "reverse_K_A_same_subtypes": false,
+  "scope": "Pañhāvāra 1.2.7.1 Upanissaya, O object, I immediate, P natural",
+  "source": "Ancient canonical Pāli Paṭṭhāna Kusalattika 1.2.7.1 Upanissaya under Vibhaṅgavāra, nine answer headings and subtype labels; Ārammaṇasabhāga and Anantarasabhāga numerical counts. Archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision unverified."
+}
