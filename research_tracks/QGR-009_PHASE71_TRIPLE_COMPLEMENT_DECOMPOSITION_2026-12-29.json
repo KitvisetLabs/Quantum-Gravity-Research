@@ -1,0 +1,91 @@
+{
+  "source": "David Tong, University of Cambridge, Quantum Mechanics, §2.2 oscillator representation, [lecture notes](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html); Quantum Field Theory §2.2 [free scalar mode](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html); accessed 2026-12-29, reference-only, redistribution license not established. Original derivation and script.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "label": "qHq",
+        "error": 0,
+        "QQ_top": 2.5,
+        "omittingQQ_error": 2.5
+      },
+      {
+        "n": 2,
+        "label": "qDq",
+        "error": 0,
+        "QQ_top": 0,
+        "omittingQQ_error": 0
+      },
+      {
+        "n": 2,
+        "label": "DHD",
+        "error": 0,
+        "QQ_top": -2.5,
+        "omittingQQ_error": 2.5
+      },
+      {
+        "n": 3,
+        "label": "qHq",
+        "error": 0,
+        "QQ_top": 5.249999999999999,
+        "omittingQQ_error": 5.249999999999999
+      },
+      {
+        "n": 3,
+        "label": "qDq",
+        "error": 0,
+        "QQ_top": 0,
+        "omittingQQ_error": 0
+      },
+      {
+        "n": 3,
+        "label": "DHD",
+        "error": 0,
+        "QQ_top": -5.249999999999999,
+        "omittingQQ_error": 5.249999999999999
+      },
+      {
+        "n": 5,
+        "label": "qHq",
+        "error": 0,
+        "QQ_top": 13.750000000000002,
+        "omittingQQ_error": 13.750000000000004
+      },
+      {
+        "n": 5,
+        "label": "qDq",
+        "error": 4.440892098500626e-16,
+        "QQ_top": 0,
+        "omittingQQ_error": 4.440892098500626e-16
+      },
+      {
+        "n": 5,
+        "label": "DHD",
+        "error": 0,
+        "QQ_top": -13.750000000000002,
+        "omittingQQ_error": 13.750000000000004
+      },
+      {
+        "n": 8,
+        "label": "qHq",
+        "error": 0,
+        "QQ_top": 34,
+        "omittingQQ_error": 34
+      },
+      {
+        "n": 8,
+        "label": "qDq",
+        "error": 0,
+        "QQ_top": 0,
+        "omittingQQ_error": 0
+      },
+      {
+        "n": 8,
+        "label": "DHD",
+        "error": 0,
+        "QQ_top": -34,
+        "omittingQQ_error": 34
+      }
+    ]
+  }
+}

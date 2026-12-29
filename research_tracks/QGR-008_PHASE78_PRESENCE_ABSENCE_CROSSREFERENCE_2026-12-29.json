@@ -1,0 +1,36 @@
+{
+  "source": "Ancient Pāli Paṭṭhāna, Mahāsaṅgīti edition, SuttaCentral Bilara maintainers, pinned 995417f177901d74fd036aca3903cb9f1deff02b (accessed 2026-12-29), [1.1:49–55](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json), [1.2:868–887](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json); [ancient text public domain](https://suttacentral.net/licensing?lang=en). Original derived segment flags only; same edition, not independent witness.",
+  "result": {
+    "presence_headers": [
+      "patthana1.2:868.1",
+      "patthana1.2:869.1",
+      "patthana1.2:870.1",
+      "patthana1.2:871.1",
+      "patthana1.2:872.1",
+      "patthana1.2:873.1",
+      "patthana1.2:874.1",
+      "patthana1.2:876.1",
+      "patthana1.2:877.1",
+      "patthana1.2:878.1",
+      "patthana1.2:879.1",
+      "patthana1.2:880.1",
+      "patthana1.2:881.1"
+    ],
+    "absence_disappear_starter_equal": true,
+    "absence_disappear_crossref_equal": true,
+    "presence_non_disappear_starter_equal_ignoring_abbreviation": true,
+    "crossrefs": {
+      "883.1": "anantara",
+      "885.1": "anantara",
+      "887.1": "atthi"
+    },
+    "direct_starters": [
+      13,
+      1,
+      1,
+      1
+    ],
+    "definition_absence_disappearance_exact_after_relation_substitution": false,
+    "definition_presence_non_disappear_first_segment_equal": true
+  }
+}
