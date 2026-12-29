@@ -1,0 +1,7 @@
+# QGR008 Phase107 — presence punctuation counterpart
+
+Direct 1560 tail has17 comma chunks but18 explicit count pairs, contiguous/co-arising gap between two count words. Narrow diagnostic insertion of comma yields exact prior 1271/1283 tails. Raw not exact; source not edited, independent edition still needed. Same-witness LKL R95; punctuation diagnostic not generalized root equality, spiritual efficacy or physical effect. Next presence/co-arising compounds.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1560,1271,1283](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R95](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/0d467560334defe20d02d6fc5464bb673996812b/RESEARCH_METHOD/LKL_WP05_R95_MIXED_DISASSOCIATION_PRESENCE.md), [Love Money R23](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/dfb6dade4720e2d6a589a74347f2fe06b83cf941/research/integration/CROSS_PROJECT_INTEGRATION_R23.md), same witness, accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE107_PRESENCE_PUNCTUATION_COUNTERPART_2026-12-29.json), reproduce `node scripts/qgr008_phase107_presence_punctuation.mjs`; V8 verified, independent review pending.
