@@ -1,10 +1,12 @@
 # AI-Assisted Quantum Gravity Research
 
 **Canonical repository:** https://github.com/KitvisetLabs/Quantum-Gravity-Research  
-**Status:** Research program established; source audit and mathematical reproduction are pending. No new physical discovery is claimed.
+**Status:** Research program established; partial textual/literature and analytical baseline work documented. Independent mathematical reproduction and scientific validation remain open. No new physical discovery is claimed.
 
 ## Mission
 Build an open, reproducible research program to examine candidate approaches to quantum gravity, clarify the mathematical relationship between general relativity and quantum theory, and evaluate AI-assisted discovery methods without assuming any candidate is correct.
+
+**Parallel research commitment:** QGR-008 (Abhidhamma, consciousness and vacuum research) and QGR-009 (core quantum gravity) both remain active alongside supporting QGR-001–007. The latest QGR-001A literature audit is not a substitute for either track. [Scope and parallel-track handoff audit — 2026-12-29](RESEARCH_SCOPE_AND_HANDOFF_2026-12-29.md) clarifies scope, source provenance and existing next actions.
 
 ## Start here
 1. Read [the research handoff guide](CONTRIBUTING/RESEARCH_HANDOFF_GUIDE.md).
