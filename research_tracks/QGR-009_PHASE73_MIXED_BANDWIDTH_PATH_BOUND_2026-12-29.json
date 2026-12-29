@@ -1,0 +1,176 @@
+{
+  "source": "David Tong, University of Cambridge, [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only; redistribution rights not established. Original abstract derivation.",
+  "result": {
+    "rows": [
+      {
+        "N": 2,
+        "w": [
+          1,
+          2
+        ],
+        "pad": 1,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 2,
+        "w": [
+          1,
+          2,
+          1
+        ],
+        "pad": 1,
+        "error": 0,
+        "oneLess": 2
+      },
+      {
+        "N": 2,
+        "w": [
+          2,
+          1,
+          2
+        ],
+        "pad": 2,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 2,
+        "w": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "pad": 3,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 2,
+        "w": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "pad": 2,
+        "error": 0,
+        "oneLess": 2
+      },
+      {
+        "N": 3,
+        "w": [
+          1,
+          2
+        ],
+        "pad": 1,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 3,
+        "w": [
+          1,
+          2,
+          1
+        ],
+        "pad": 1,
+        "error": 0,
+        "oneLess": 2
+      },
+      {
+        "N": 3,
+        "w": [
+          2,
+          1,
+          2
+        ],
+        "pad": 2,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 3,
+        "w": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "pad": 3,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 3,
+        "w": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "pad": 2,
+        "error": 0,
+        "oneLess": 2
+      },
+      {
+        "N": 5,
+        "w": [
+          1,
+          2
+        ],
+        "pad": 1,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 5,
+        "w": [
+          1,
+          2,
+          1
+        ],
+        "pad": 1,
+        "error": 0,
+        "oneLess": 2
+      },
+      {
+        "N": 5,
+        "w": [
+          2,
+          1,
+          2
+        ],
+        "pad": 2,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 5,
+        "w": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "pad": 3,
+        "error": 0,
+        "oneLess": 1
+      },
+      {
+        "N": 5,
+        "w": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "pad": 2,
+        "error": 0,
+        "oneLess": 2
+      }
+    ],
+    "nonzeroShort": 15
+  }
+}
