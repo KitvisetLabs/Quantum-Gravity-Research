@@ -1,0 +1,7 @@
+# Three triplets, same counting section but differing category contexts
+
+Collate positive Pañhāvāra Suddha for Kusalattika (ethical classifications), Vedanāttika (feeling-associated classifications), Pītittika (joy-associated classifications), in the same canonical 24-condition order. First lists all24; other two each list21, omitted 10,11,20 retained null. Nine count matches between Kusalattika and Vedanāttika, none between Kusalattika and Pītittika. This is a comparison of textual count profiles, not equality of category sets or universal causal taxonomy. Initial hand-count expected eight matches, revised to nine after exact comparison. Conditional method extends beyond one triplet; review abbreviated scope before adding others.
+
+Source: Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016, World Tipiṭaka Roman edition Dhamma Society Fund 2005, based VRI/CST, prepared Blake Walshe/Bhikkhu Sujato. Kusalattika 1.2.7.1 Suddha line2426 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; Vedanāttika 1.3.7.1 line416 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.3.html ; Pītittika 1.8.7.1 line290 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.8.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE40_THREE_TRIPLETS_POSITIVE_COUNT_COMPARISON_2026-12-29.json). Reproduce: `node scripts/qgr008_phase40_three_triplets.mjs`; V8 checked, independent review pending. No local device, experimental or operational claim.
