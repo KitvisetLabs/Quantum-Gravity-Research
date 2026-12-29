@@ -1,0 +1,104 @@
+{
+  "source": "KitvisetLabs R08 shared witness/dependence groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1832b45a82234d096e6161c99c8a0fd9a4b3bcc6/research/integration/CROSS_PROJECT_INTEGRATION_R08.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; David Tong Cambridge QM §2.2 oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html and QFT §2.2 https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, independent matrix identity proof via I=P+Q.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "w": "qq",
+        "error": 1.1102230246251565e-16,
+        "topGap": 0.9999999999999999
+      },
+      {
+        "n": 2,
+        "w": "qD",
+        "error": 0,
+        "topGap": 1
+      },
+      {
+        "n": 2,
+        "w": "Dq",
+        "error": 0,
+        "topGap": -1
+      },
+      {
+        "n": 2,
+        "w": "DD",
+        "error": 1.1102230246251565e-16,
+        "topGap": -0.9999999999999999
+      },
+      {
+        "n": 3,
+        "w": "qq",
+        "error": 2.220446049250313e-16,
+        "topGap": 1.5
+      },
+      {
+        "n": 3,
+        "w": "qD",
+        "error": 0,
+        "topGap": 1.4999999999999998
+      },
+      {
+        "n": 3,
+        "w": "Dq",
+        "error": 0,
+        "topGap": -1.4999999999999998
+      },
+      {
+        "n": 3,
+        "w": "DD",
+        "error": 2.220446049250313e-16,
+        "topGap": -1.5
+      },
+      {
+        "n": 5,
+        "w": "qq",
+        "error": 0,
+        "topGap": 2.5000000000000004
+      },
+      {
+        "n": 5,
+        "w": "qD",
+        "error": 0,
+        "topGap": 2.5000000000000004
+      },
+      {
+        "n": 5,
+        "w": "Dq",
+        "error": 0,
+        "topGap": -2.5000000000000004
+      },
+      {
+        "n": 5,
+        "w": "DD",
+        "error": 0,
+        "topGap": -2.5000000000000004
+      },
+      {
+        "n": 8,
+        "w": "qq",
+        "error": 0,
+        "topGap": 4
+      },
+      {
+        "n": 8,
+        "w": "qD",
+        "error": 0,
+        "topGap": 4
+      },
+      {
+        "n": 8,
+        "w": "Dq",
+        "error": 0,
+        "topGap": -4
+      },
+      {
+        "n": 8,
+        "w": "DD",
+        "error": 0,
+        "topGap": -4
+      }
+    ],
+    "scope": "abstract PABP−PAP PBP=PA(I−P)BP in nearest-neighbor oscillator basis"
+  }
+}

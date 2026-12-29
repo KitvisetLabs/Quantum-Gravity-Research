@@ -1,0 +1,141 @@
+{
+  "source": "KitvisetLabs R08 shared witness/dependence groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1832b45a82234d096e6161c99c8a0fd9a4b3bcc6/research/integration/CROSS_PROJECT_INTEGRATION_R08.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; independently read SuttaCentral Bilara Paṭṭhāna1.2:832–859 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R65 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/284cfd5fb17c166a2cffa6d5d55e2f4548f67ce1/RESEARCH_METHOD/LKL_WP05_R65_NUTRIMENT_FACULTY_FACTOR_SCOPE.md .",
+  "result": {
+    "rows": [
+      {
+        "a": 832,
+        "b": 839,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 833,
+        "b": 840,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 834,
+        "b": 841,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 835,
+        "b": 842,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 836,
+        "b": 843,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 837,
+        "b": 844,
+        "exact": false,
+        "spacing": true
+      },
+      {
+        "a": 838,
+        "b": 845,
+        "exact": false,
+        "spacing": false
+      },
+      {
+        "a": 832,
+        "b": 846,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 833,
+        "b": 847,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 834,
+        "b": 848,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 835,
+        "b": 849,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 836,
+        "b": 850,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 837,
+        "b": 851,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 838,
+        "b": 852,
+        "exact": false,
+        "spacing": false
+      },
+      {
+        "a": 832,
+        "b": 853,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 833,
+        "b": 854,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 834,
+        "b": 855,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 835,
+        "b": 856,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 836,
+        "b": 857,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 837,
+        "b": 858,
+        "exact": true,
+        "spacing": true
+      },
+      {
+        "a": 838,
+        "b": 859,
+        "exact": false,
+        "spacing": false
+      }
+    ],
+    "firstSixExact": 17,
+    "firstSixSpacingAware": 18,
+    "spacingOnly": [
+      844
+    ],
+    "nutrimentUUDiff": 3,
+    "jhanaPathUUEqual": true,
+    "scope": "local textual factor substitutions only"
+  }
+}
