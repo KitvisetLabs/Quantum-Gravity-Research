@@ -1,0 +1,1 @@
+008 Phase86 negative extraction/tally separate source denominators; 009 Phase79 polynomial cutoff zero sets. 001 source,002 algebra,003 contrast,004 adverse,005 replay support both; 006 empirical absent,007 foundational theory. Separate text/math/empirical, review pending.

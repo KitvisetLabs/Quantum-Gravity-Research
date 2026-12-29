@@ -1,0 +1,160 @@
+{
+  "source": "Ancient Paṭṭhāna, Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1040–1056](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en); [LKL R74](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/10528dbb100e894efc4134c2b3c8d40e8641d1e3/RESEARCH_METHOD/LKL_WP05_R74_NEGATIVE_EXTRACTION_AND_COUNT_SCOPE.md), [Love Money R13](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/996b42e16351f8894c1975df631aea8ad3210d43/research/integration/CROSS_PROJECT_INTEGRATION_R13.md), KitvisetLabs original analysis; same witness, accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "id": 1040,
+        "terms": [
+          "ārammaṇa",
+          "sahajāta",
+          "upanissaya"
+        ],
+        "count": 3
+      },
+      {
+        "id": 1041,
+        "terms": [
+          "ārammaṇa",
+          "upanissaya"
+        ],
+        "count": 2
+      },
+      {
+        "id": 1042,
+        "terms": [
+          "ārammaṇa",
+          "sahajāta",
+          "upanissaya",
+          "pacchājāta",
+          "kamma"
+        ],
+        "count": 5
+      },
+      {
+        "id": 1043,
+        "terms": [
+          "sahajāta"
+        ],
+        "count": 1
+      },
+      {
+        "id": 1044,
+        "terms": [
+          "ārammaṇa",
+          "sahajāta",
+          "upanissaya"
+        ],
+        "count": 3
+      },
+      {
+        "id": 1045,
+        "terms": [
+          "ārammaṇa",
+          "upanissaya"
+        ],
+        "count": 2
+      },
+      {
+        "id": 1046,
+        "terms": [
+          "ārammaṇa",
+          "sahajāta",
+          "upanissaya",
+          "pacchājāta",
+          "kamma"
+        ],
+        "count": 5
+      },
+      {
+        "id": 1047,
+        "terms": [
+          "sahajāta"
+        ],
+        "count": 1
+      },
+      {
+        "id": 1048,
+        "terms": [
+          "ārammaṇa",
+          "sahajāta",
+          "upanissaya",
+          "purejāta",
+          "pacchājāta",
+          "āhāra",
+          "indriya"
+        ],
+        "count": 7
+      },
+      {
+        "id": 1049,
+        "terms": [
+          "ārammaṇa",
+          "upanissaya",
+          "purejāta"
+        ],
+        "count": 3
+      },
+      {
+        "id": 1050,
+        "terms": [
+          "ārammaṇa",
+          "upanissaya",
+          "purejāta"
+        ],
+        "count": 3
+      },
+      {
+        "id": 1051,
+        "terms": [
+          "sahajāta",
+          "purejāta"
+        ],
+        "count": 2
+      },
+      {
+        "id": 1052,
+        "terms": [
+          "sahajāta",
+          "pacchājāta",
+          "āhāra",
+          "indriya"
+        ],
+        "count": 4
+      },
+      {
+        "id": 1053,
+        "terms": [
+          "sahajāta",
+          "purejāta"
+        ],
+        "count": 2
+      },
+      {
+        "id": 1054,
+        "terms": [
+          "sahajāta",
+          "pacchājāta",
+          "āhāra",
+          "indriya"
+        ],
+        "count": 4
+      }
+    ],
+    "explicitLabelOccurrences": 47,
+    "headerFrequency": {
+      "1": 2,
+      "2": 4,
+      "3": 4,
+      "4": 2,
+      "5": 2,
+      "7": 1
+    },
+    "tallyFrequency": {
+      "pannarasa": 16,
+      "ekādasa": 4,
+      "terasa": 1,
+      "nava": 3
+    },
+    "tallyEntries": 24
+  }
+}
