@@ -1,0 +1,137 @@
+{
+  "records": [
+    {
+      "id": "P21-1",
+      "condition": 21,
+      "paccaya_type": "atthi",
+      "from": "visible-object base",
+      "to": "eye-consciousness element plus associated phenomena",
+      "source_status": "present",
+      "coarse_status": "present",
+      "gloss": "presence",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "1.1.2 Paccayaniddesa (21)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "interpretation_status": "source-grounded working gloss; specialist review pending"
+    },
+    {
+      "id": "P24-2",
+      "condition": 24,
+      "paccaya_type": "avigata",
+      "from": "visible-object base",
+      "to": "eye-consciousness element plus associated phenomena",
+      "source_status": "present",
+      "coarse_status": "present",
+      "gloss": "non-disappearance",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "1.1.2 Paccayaniddesa (24)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "interpretation_status": "source-grounded working gloss; specialist review pending"
+    },
+    {
+      "id": "P21-3",
+      "condition": 21,
+      "paccaya_type": "atthi",
+      "from": "four immaterial aggregates",
+      "to": "four immaterial aggregates",
+      "source_status": "present",
+      "coarse_status": "present",
+      "gloss": "presence",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "1.1.2 Paccayaniddesa (21)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "interpretation_status": "source-grounded working gloss; specialist review pending"
+    },
+    {
+      "id": "P24-4",
+      "condition": 24,
+      "paccaya_type": "avigata",
+      "from": "four immaterial aggregates",
+      "to": "four immaterial aggregates",
+      "source_status": "present",
+      "coarse_status": "present",
+      "gloss": "non-disappearance",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "1.1.2 Paccayaniddesa (24)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "interpretation_status": "source-grounded working gloss; specialist review pending"
+    },
+    {
+      "id": "P22-5",
+      "condition": 22,
+      "paccaya_type": "natthi",
+      "from": "preceding consciousness plus mental factors",
+      "to": "current consciousness plus mental factors",
+      "source_status": "just ceased",
+      "coarse_status": "not-present (specified predecessor)",
+      "gloss": "absence",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "1.1.2 Paccayaniddesa (22)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "interpretation_status": "source-grounded working gloss; specialist review pending"
+    },
+    {
+      "id": "P23-6",
+      "condition": 23,
+      "paccaya_type": "vigata",
+      "from": "preceding consciousness plus mental factors",
+      "to": "current consciousness plus mental factors",
+      "source_status": "just disappeared",
+      "coarse_status": "not-present (specified predecessor)",
+      "gloss": "disappearance",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Mahāsaṅgīti Tipiṭaka, Chaṭṭha Saṅgāyana/VRI edition, Dhamma Society corrections, prepared by Blake Walshe and Bhikkhu Sujato",
+        "version": "SuttaCentral sc2016; 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli source public domain per https://suttacentral.net/licensing?lang=en; original English annotation only",
+        "accessed": "2026-12-29",
+        "locus": "1.1.2 Paccayaniddesa (23)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "interpretation_status": "source-grounded working gloss; specialist review pending"
+    }
+  ],
+  "projection": {
+    "typed_count": 6,
+    "endpoint_only_count": 3,
+    "endpoint_and_coarse_status_count": 3
+  },
+  "checks": {
+    "source_all": true,
+    "four_labels": true,
+    "typed_distinct": true,
+    "coarse_cannot_recover_labels": true,
+    "prior_specific": true
+  },
+  "runtime": "JavaScript V8"
+}
