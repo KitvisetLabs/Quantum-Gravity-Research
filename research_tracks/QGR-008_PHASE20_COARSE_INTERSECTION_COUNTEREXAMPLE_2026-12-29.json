@@ -1,0 +1,25 @@
+{
+  "singles": {
+    "asevana": [
+      "K>K",
+      "A>A",
+      "N>N"
+    ],
+    "vipaka": [
+      "N>N"
+    ]
+  },
+  "coarse_intersection": [
+    "N>N"
+  ],
+  "canonical": {
+    "asevana_vipaka": 0,
+    "vipaka_asevana": 0
+  },
+  "coarse_prediction_count": 1,
+  "coarse_universal_rule_rejected": true,
+  "refined_conditioning_subtype_overlap": [],
+  "scope": "Paṭṭhāna Kusalattika 1.2.1.1 only",
+  "status": "source-scoped counterexample; refinement illustrative",
+  "source": "Canonical Paṭṭhāna Kusalattika 1.2.1.1, Vibhaṅgavāra headings Āsevana and Vipāka; Gaṇanavāra headings Āsevanaduka and Vipākaduka. Ancient Pāli text (public domain), VRI/CST with Dhamma Society corrections, SuttaCentral 2016 archived edition; exact 1.2 revision timestamp unverified. https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; rights https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29. Own English gloss and codes; no modern translation reproduced."
+}
