@@ -1,0 +1,146 @@
+{
+  "source": "Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005; VRI/CST; Blake Walshe/Bhikkhu Sujato), Parittattika 1.13.7.1/.2 Suddha lines583,619 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.13.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "condition": 1,
+        "positive": 7,
+        "negative": 15
+      },
+      {
+        "condition": 2,
+        "positive": 7,
+        "negative": 15
+      },
+      {
+        "condition": 3,
+        "positive": 7,
+        "negative": 15
+      },
+      {
+        "condition": 4,
+        "positive": 9,
+        "negative": 15
+      },
+      {
+        "condition": 5,
+        "positive": 9,
+        "negative": 15
+      },
+      {
+        "condition": 6,
+        "positive": 11,
+        "negative": 12
+      },
+      {
+        "condition": 7,
+        "positive": 7,
+        "negative": 12
+      },
+      {
+        "condition": 8,
+        "positive": 13,
+        "negative": 12
+      },
+      {
+        "condition": 9,
+        "positive": 9,
+        "negative": 14
+      },
+      {
+        "condition": 10,
+        "positive": 3,
+        "negative": 14
+      },
+      {
+        "condition": 11,
+        "positive": 3,
+        "negative": 15
+      },
+      {
+        "condition": 12,
+        "positive": 4,
+        "negative": 15
+      },
+      {
+        "condition": 13,
+        "positive": 7,
+        "negative": null
+      },
+      {
+        "condition": 14,
+        "positive": 7,
+        "negative": null
+      },
+      {
+        "condition": 15,
+        "positive": 7,
+        "negative": null
+      },
+      {
+        "condition": 16,
+        "positive": 7,
+        "negative": null
+      },
+      {
+        "condition": 17,
+        "positive": 7,
+        "negative": null
+      },
+      {
+        "condition": 18,
+        "positive": 7,
+        "negative": 15
+      },
+      {
+        "condition": 19,
+        "positive": 3,
+        "negative": 12
+      },
+      {
+        "condition": 20,
+        "positive": 5,
+        "negative": 10
+      },
+      {
+        "condition": 21,
+        "positive": 13,
+        "negative": 10
+      },
+      {
+        "condition": 22,
+        "positive": 9,
+        "negative": 15
+      },
+      {
+        "condition": 23,
+        "positive": 9,
+        "negative": 15
+      },
+      {
+        "condition": 24,
+        "positive": 13,
+        "negative": 10
+      }
+    ],
+    "gaps": [
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "sumSet": [
+      15,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "missing_policy": "negative ellipsis in text, unresolved numeric values, not positive zero; no filling by analogy"
+  },
+  "evidence": "textual or ideal mathematical controls; civilian official model facts and synthetic weights"
+}
