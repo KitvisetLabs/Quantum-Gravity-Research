@@ -84,3 +84,6 @@ Deliverable: [QGR-008 Phase 7](research_tracks/QGR-008_PHASE7_ADVANCED_MATHEMATI
 | QGR-007 | Black-hole information remains independent; no entropy result claimed this session. | OPEN. | Reproduce Bekenstein-Hawking entropy formula and one carefully bounded information argument. |
 | QGR-008 | [Phase 9](research_tracks/QGR-008_PHASE9_PATTHANA_SOURCE_AUDIT_AND_CASIMIR_SCALE_2026-12-17.md): translation audit, canonical/manual separation, ideal Casimir scale check. | IN_PROGRESS; Pāli specialist and real-material physics review open. | Encode three sourced Paṭṭhāna examples; study realistic Lifshitz corrections. |
 | QGR-009 | [Phase 2](research_tracks/QGR-009_PHASE2_LINEARIZED_EINSTEIN_AND_NEWTONIAN_LIMIT_2026-12-17.md): first-order tensor expansion and Newtonian limit. | IN_PROGRESS; sign-convention audit open. | Independent R_00 derivation and reproducible symbolic check. |
+
+## QGR-001A progress — 2026-12-29
+- [QGR-001A GWTC-3 version-sensitive evidence register](research_tracks/QGR-001A_GWTC3_VERSION_AUDIT_2026-12-29.md): source-verified v1/v2 vs corrected v3 graviton-mass bound (1.27 vs 2.42 × 10⁻²³ eV/c²), with versioned machine-readable claims, source licenses and next reproducible action. Evidence class: literature/metadata audit; posterior not reproduced. QGR-001 remains IN_PROGRESS; QGR-005/006 need verified posterior archive and method inputs.

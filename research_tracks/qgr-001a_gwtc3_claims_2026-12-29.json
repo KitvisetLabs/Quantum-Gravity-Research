@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "IN_PROGRESS",
+  "records": [
+    {
+      "creator": "LIGO Scientific Collaboration; Virgo Collaboration; KAGRA Collaboration",
+      "title": "Tests of General Relativity with GWTC-3",
+      "doi": "10.48550/arXiv.2112.06861",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "accessed": "2026-12-29",
+      "metric": "graviton mass upper bound",
+      "unit": "eV/c^2",
+      "credibility": 0.9,
+      "evidence_type": "published_source_reported_statistical_constraint_not_reproduced",
+      "source_locus": "abstract",
+      "id": "QGR-001A-GWTC3-v1",
+      "version": "v1",
+      "version_date": "2021-12-13",
+      "url": "https://arxiv.org/abs/2112.06861v1",
+      "value": 1.27e-23,
+      "status": "superseded_for_current_bound"
+    },
+    {
+      "creator": "LIGO Scientific Collaboration; Virgo Collaboration; KAGRA Collaboration",
+      "title": "Tests of General Relativity with GWTC-3",
+      "doi": "10.48550/arXiv.2112.06861",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "accessed": "2026-12-29",
+      "metric": "graviton mass upper bound",
+      "unit": "eV/c^2",
+      "credibility": 0.9,
+      "evidence_type": "published_source_reported_statistical_constraint_not_reproduced",
+      "source_locus": "abstract",
+      "id": "QGR-001A-GWTC3-v2",
+      "version": "v2",
+      "version_date": "2025-11-12",
+      "url": "https://arxiv.org/abs/2112.06861v2",
+      "value": 1.27e-23,
+      "status": "superseded_for_current_bound"
+    },
+    {
+      "creator": "LIGO Scientific Collaboration; Virgo Collaboration; KAGRA Collaboration",
+      "title": "Tests of General Relativity with GWTC-3",
+      "doi": "10.48550/arXiv.2112.06861",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "accessed": "2026-12-29",
+      "metric": "graviton mass upper bound",
+      "unit": "eV/c^2",
+      "credibility": 0.9,
+      "evidence_type": "published_source_reported_statistical_constraint_not_reproduced",
+      "source_locus": "abstract",
+      "id": "QGR-001A-GWTC3-v3",
+      "version": "v3",
+      "version_date": "2025-11-17",
+      "url": "https://arxiv.org/abs/2112.06861v3",
+      "journal_doi": "10.1103/PhysRevD.112.084080",
+      "value": 2.42e-23,
+      "status": "corrected_abstract"
+    },
+    {
+      "id": "QGR-001A-GWOSC",
+      "creator": "Gravitational Wave Open Science Center",
+      "title": "GWTC-3 Data Release Documentation",
+      "url": "https://gwosc.org/GWTC-3/",
+      "doi": "10.7935/b024-1886",
+      "version": "release 2021-11-07; parameter-estimation note 2023-11-01",
+      "license": "CC-BY-4.0 (data)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "accessed": "2026-12-29",
+      "metric": "catalog candidates",
+      "value": {
+        "probable": 35,
+        "marginal": 7
+      },
+      "evidence_type": "data_release_metadata",
+      "source_locus": "Description, Data Products, Release Notes",
+      "status": "metadata_verified_only"
+    }
+  ],
+  "derived_check": {
+    "formula": "corrected_bound/old_bound",
+    "numerator_record": "QGR-001A-GWTC3-v3",
+    "denominator_record": "QGR-001A-GWTC3-v1",
+    "ratio": 1.905511811023622,
+    "percent_change": 90.5511811023622,
+    "classification": "derived_arithmetic_not_posterior_reproduction"
+  }
+}

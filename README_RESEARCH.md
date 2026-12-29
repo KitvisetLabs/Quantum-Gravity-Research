@@ -32,3 +32,6 @@ Initial task definitions were migrated from [the former QGR lane in UQPU](https:
 
 ## Contribution
 Fork, create a focused branch, follow the handoff guide, and submit a pull request. Never commit secrets, private data or unlicensed material. Do not undertake paid compute, external spending or hazardous physical experiments without explicit authorization and appropriate safety review.
+
+## QGR-001A progress — 2026-12-29
+- [QGR-001A GWTC-3 version-sensitive evidence register](research_tracks/QGR-001A_GWTC3_VERSION_AUDIT_2026-12-29.md): source-verified v1/v2 vs corrected v3 graviton-mass bound (1.27 vs 2.42 × 10⁻²³ eV/c²), with versioned machine-readable claims, source licenses and next reproducible action. Evidence class: literature/metadata audit; posterior not reproduced. QGR-001 remains IN_PROGRESS; QGR-005/006 need verified posterior archive and method inputs.

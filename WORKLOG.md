@@ -52,3 +52,6 @@ These are literature-based and analytical outputs. No experimental apparatus was
 - Restored the record-integrity guard to the already-adopted Apache-2.0 baseline and clarified historical license records without changing the grants. No scientific result is claimed.
 - See [maintenance handoff](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md#maintenance-handoff--2026-12-29) for input commit, validation and remaining provenance work.
 - Next action (OPEN): QGR-001: dated primary-source claim register with reproducible source references, evidence classes, version and limits.
+
+## QGR-001A progress — 2026-12-29
+- [QGR-001A GWTC-3 version-sensitive evidence register](research_tracks/QGR-001A_GWTC3_VERSION_AUDIT_2026-12-29.md): source-verified v1/v2 vs corrected v3 graviton-mass bound (1.27 vs 2.42 × 10⁻²³ eV/c²), with versioned machine-readable claims, source licenses and next reproducible action. Evidence class: literature/metadata audit; posterior not reproduced. QGR-001 remains IN_PROGRESS; QGR-005/006 need verified posterior archive and method inputs.
