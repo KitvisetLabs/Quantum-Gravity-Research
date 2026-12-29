@@ -1,0 +1,7 @@
+# Phase 67 — Higher-order explicit continuation scope
+
+Following phase66 compare Tika 58.1 to Dvādasaka 59.1. Eleven explicitly continuing labels retain count3. Nine prior variable labels become fixed conditions; result ID14 no explicit continuation and remains null, not an exclusion. The actual row shows match only for common explicit labels, not full equality or universal conditional monotonicity. R03/LKL matched-conditions methodology; no metaphysical or physical inference.
+
+Source: KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; independently fetched SuttaCentral Bilara Mahāsaṅgīti Pāli 1.2 segments58.1/59.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain, original join ; LKL R55 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dbcc38dde7e58b4891fb6eaa4954319bd1dc6f42/RESEARCH_METHOD/LKL_WP05_R55_PAIR_COUNT_MODE_EXCEPTIONS.md .
+
+[Structured result](QGR-008_PHASE67_LKL_HIGHER_ORDER_EXPLICIT_SCOPE_2026-12-29.json). Reproduce: `node scripts/qgr008_phase67_higher_order_scope.mjs`; V8 checked, independent review pending.
