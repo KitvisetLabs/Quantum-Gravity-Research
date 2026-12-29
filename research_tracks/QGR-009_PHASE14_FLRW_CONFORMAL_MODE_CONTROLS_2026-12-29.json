@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "name": "linear a, massless minimal",
+      "a": 2,
+      "app": 0,
+      "m2": 0,
+      "xi6": 0,
+      "k2": 4,
+      "a_times_potential": 0,
+      "a_times_omega2": 8
+    },
+    {
+      "name": "curved a, massless minimal",
+      "a": 2,
+      "app": 6,
+      "m2": 0,
+      "xi6": 0,
+      "k2": 4,
+      "a_times_potential": -6,
+      "a_times_omega2": 2
+    },
+    {
+      "name": "curved a, massless conformal",
+      "a": 2,
+      "app": 6,
+      "m2": 0,
+      "xi6": 1,
+      "k2": 4,
+      "a_times_potential": 0,
+      "a_times_omega2": 8
+    },
+    {
+      "name": "curved a, massive conformal",
+      "a": 2,
+      "app": 6,
+      "m2": 3,
+      "xi6": 1,
+      "k2": 4,
+      "a_times_potential": 24,
+      "a_times_omega2": 32
+    },
+    {
+      "name": "negative app, massless minimal",
+      "a": 2,
+      "app": -6,
+      "m2": 0,
+      "xi6": 0,
+      "k2": 4,
+      "a_times_potential": 6,
+      "a_times_omega2": 14
+    }
+  ],
+  "status": "normalized local coefficients, not global evolution or quantum state",
+  "expected_omega2_scaled": [
+    8,
+    2,
+    8,
+    32,
+    14
+  ],
+  "source": "Hanno Gottschalk and Daniel Siemssen, The Cosmological Semiclassical Einstein Equation as an Infinite-Dimensional Dynamical System, Annales Henri Poincaré 22, 3915–3964, version of record 29 May 2021, §2.1, eq.2.1 and rescaled potential, DOI https://doi.org/10.1007/s00023-021-01060-1. Open-access publication; exact reuse licence not verified here, reference only. Independent derivation and code, no imported text."
+}
