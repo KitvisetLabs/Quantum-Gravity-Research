@@ -1,0 +1,81 @@
+{
+  "base": "dd846cc63391a738916f666ecb6b5c01ffbc36f0",
+  "source": {
+    "creator": "traditional Paṭṭhāna",
+    "version": "SuttaCentral sc2016",
+    "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html",
+    "rights": "ancient Pāli public domain https://suttacentral.net/licensing?lang=en",
+    "accessed": "2026-12-29"
+  },
+  "translation_reference": {
+    "creator": "Ven. U Nārada, PTS",
+    "url": "https://ancient-buddhist-texts.net/Reference/PTS/U-Narada-Conditional-Relations-01.pdf",
+    "loci": "§§74,131,139 positive/mixed counts only",
+    "rights": "CC BY-NC 3.0 https://palitextsociety.org/copyright-information/; reference only",
+    "accessed": "2026-12-29"
+  },
+  "results": [
+    {
+      "left": "root",
+      "right": "object",
+      "predicted_count": 3,
+      "reported_count": 3,
+      "candidatePairs": [
+        "K>K",
+        "A>A",
+        "N>N"
+      ],
+      "locus": "1.2.1.1 Gaṇanā hetumūlakā, Duka",
+      "match": true,
+      "status": "category-level candidate reconstruction, only count verified; not classified mixed answer assertion"
+    },
+    {
+      "left": "root",
+      "right": "not_object",
+      "predicted_count": 5,
+      "reported_count": 5,
+      "candidatePairs": [
+        "K>N",
+        "A>N",
+        "N>N",
+        "KN>N",
+        "AN>N"
+      ],
+      "locus": "1.2.1.3 Hetuduka",
+      "match": true,
+      "status": "category-level candidate reconstruction, only count verified; not classified mixed answer assertion"
+    },
+    {
+      "left": "object",
+      "right": "not_root",
+      "predicted_count": 2,
+      "reported_count": 2,
+      "candidatePairs": [
+        "A>A",
+        "N>N"
+      ],
+      "locus": "1.2.1.3 Ārammaṇaduka",
+      "match": true,
+      "status": "category-level candidate reconstruction, only count verified; not classified mixed answer assertion"
+    },
+    {
+      "left": "not_root",
+      "right": "not_object",
+      "predicted_count": 1,
+      "reported_count": 1,
+      "candidatePairs": [
+        "N>N"
+      ],
+      "locus": "1.2.1.2 negative enumeration Nahetuduka",
+      "match": true,
+      "status": "category-level candidate reconstruction, only count verified; not classified mixed answer assertion"
+    }
+  ],
+  "checks": {
+    "allFour": true,
+    "everyCount": true,
+    "nontrivialCounts": true,
+    "constraintsRetained": true
+  },
+  "runtime": "JavaScript V8"
+}
