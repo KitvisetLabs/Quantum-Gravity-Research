@@ -159,3 +159,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [20:05 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2005_2026-12-29.md) — submode scope, fourth power and cost rounding; review pending.
 
 - [20:10 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2010_2026-12-29.md) — direct contextual pairs, sixth power and historical cost basis; review pending.
+
+- [20:15 ICT research handoff](research_tracks/QGR_PARALLEL_HANDOFF_2015_2026-12-29.md) — subtype, path bound and expense proxy; review pending.
