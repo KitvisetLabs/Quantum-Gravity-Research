@@ -1,0 +1,201 @@
+{
+  "records": [
+    {
+      "id": "P1-R14-1",
+      "condition": 1,
+      "paccaya_type": "hetu",
+      "from": "roots",
+      "to": "associated phenomena and material arising from them",
+      "scope": "root relation",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (1)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P3-R14-2",
+      "condition": 3,
+      "paccaya_type": "adhipati",
+      "from": "predominant effort",
+      "to": "associated phenomena and material arising from them",
+      "scope": "predominance, not quantity",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (3)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P9-R14-3",
+      "condition": 9,
+      "paccaya_type": "upanissaya",
+      "from": "preceding wholesome phenomena",
+      "to": "some later unwholesome phenomena",
+      "scope": "scoped example, not ethical endorsement",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (9)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P15-R14-4",
+      "condition": 15,
+      "paccaya_type": "āhāra",
+      "from": "edible food",
+      "to": "body",
+      "scope": "material nutriment example",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (15)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P15-R14-5",
+      "condition": 15,
+      "paccaya_type": "āhāra",
+      "from": "immaterial nutriments",
+      "to": "associated phenomena and material arising from them",
+      "scope": "doctrinal nutriment, not calories",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (15)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P16-R14-6",
+      "condition": 16,
+      "paccaya_type": "indriya",
+      "from": "eye faculty",
+      "to": "eye-consciousness element and associated phenomena",
+      "scope": "faculty, not synonymous with object-base",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (16)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P17-R14-7",
+      "condition": 17,
+      "paccaya_type": "jhāna",
+      "from": "jhāna factors",
+      "to": "associated phenomena and material arising from them",
+      "scope": "doctrinal absorption factors",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (17)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P18-R14-8",
+      "condition": 18,
+      "paccaya_type": "magga",
+      "from": "path factors",
+      "to": "associated phenomena and material arising from them",
+      "scope": "doctrinal path factors",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (18)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P19-R14-9",
+      "condition": 19,
+      "paccaya_type": "sampayutta",
+      "from": "four immaterial aggregates",
+      "to": "four immaterial aggregates",
+      "scope": "mutual association within group",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (19)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P20-R14-10",
+      "condition": 20,
+      "paccaya_type": "vippayutta",
+      "from": "material phenomena",
+      "to": "immaterial phenomena",
+      "scope": "dissociation direction A",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (20)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    },
+    {
+      "id": "P20-R14-11",
+      "condition": 20,
+      "paccaya_type": "vippayutta",
+      "from": "immaterial phenomena",
+      "to": "material phenomena",
+      "scope": "dissociation direction B",
+      "source_reference": {
+        "creator": "Traditional anonymous Paṭṭhāna, Chaṭṭha Saṅgāyana/VRI digital edition corrected by Dhamma Society; Blake Walshe and Bhikkhu Sujato preparation",
+        "version": "SuttaCentral sc2016 2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli public domain https://suttacentral.net/licensing?lang=en; original English annotations",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (20)"
+      },
+      "evidence_class": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION"
+    }
+  ],
+  "validation": {
+    "new_types": true,
+    "new_examples": true,
+    "all24": true,
+    "corpus_examples": true,
+    "nutriments_distinct": true,
+    "both_directions": true,
+    "source_points": true
+  },
+  "runtime": "JavaScript V8"
+}
