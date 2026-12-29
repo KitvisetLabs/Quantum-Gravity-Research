@@ -1,0 +1,60 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original finite polynomial bound.",
+  "result": {
+    "rows": [
+      {
+        "k": 2,
+        "bias": 1.3333333333333335,
+        "noise": 0.000007777777777777777,
+        "total": 1.3333411111111113,
+        "rankRoundingGuaranteed": false
+      },
+      {
+        "k": 4,
+        "bias": 0.5925925925925929,
+        "noise": 0.000021604938271604937,
+        "total": 0.5926141975308645,
+        "rankRoundingGuaranteed": false
+      },
+      {
+        "k": 8,
+        "bias": 0.11705532693187025,
+        "noise": 0.00008988721231519585,
+        "total": 0.11714521414418544,
+        "rankRoundingGuaranteed": true
+      },
+      {
+        "k": 12,
+        "bias": 0.02312203988777685,
+        "noise": 0.0003056929179344462,
+        "total": 0.023427732805711296,
+        "rankRoundingGuaranteed": true
+      },
+      {
+        "k": 16,
+        "bias": 0.004567316521042343,
+        "noise": 0.0009877455184101012,
+        "total": 0.005555062039452444,
+        "rankRoundingGuaranteed": true
+      },
+      {
+        "k": 24,
+        "bias": 0.0001782095761906479,
+        "noise": 0.009956201843396495,
+        "total": 0.010134411419587142,
+        "rankRoundingGuaranteed": true
+      },
+      {
+        "k": 32,
+        "bias": 0.000006953460067795442,
+        "noise": 0.09953961195074423,
+        "total": 0.09954656541081203,
+        "rankRoundingGuaranteed": true
+      }
+    ],
+    "eps": 0.00001,
+    "delta": 1,
+    "M": 3,
+    "r": 3
+  }
+}
