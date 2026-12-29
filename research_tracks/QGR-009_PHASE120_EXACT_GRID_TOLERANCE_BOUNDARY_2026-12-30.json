@@ -1,0 +1,29 @@
+{
+  "source": "Original finite abstract algebra, Phase119 tolerance sensitivity; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "rows": [
+      {
+        "gap": 1,
+        "largestCertifiedGridError": 0.304134,
+        "firstUncertifiedGridError": 0.304135,
+        "lowerAtCertified": "18510044",
+        "lowerAtUncertified": "-8098225"
+      },
+      {
+        "gap": 0.1,
+        "largestCertifiedGridError": 0.004254,
+        "firstUncertifiedGridError": 0.004255,
+        "lowerAtCertified": "6703484",
+        "lowerAtUncertified": "-12105025"
+      },
+      {
+        "gap": 0.01,
+        "largestCertifiedGridError": 0.000044,
+        "firstUncertifiedGridError": 0.000045,
+        "lowerAtCertified": "4478064",
+        "lowerAtUncertified": "-13602025"
+      }
+    ],
+    "scale": 1000000
+  }
+}
