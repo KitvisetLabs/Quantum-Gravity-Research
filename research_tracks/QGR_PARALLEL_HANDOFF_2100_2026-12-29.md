@@ -1,0 +1,1 @@
+008 Phase82 direct pair grids: earlier/later overlap 3 equal, decisive differs. 009 Phase75 weighted nonzero net shifts. Supporting 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 no empirical evidence,007 foundational theory. Separate doctrine/math/measurement; independent review pending.
