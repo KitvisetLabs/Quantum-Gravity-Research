@@ -1,0 +1,208 @@
+{
+  "source": "SuttaCentral ancient Pāli public domain, [Bilara pinned 1.6](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), [rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE).",
+  "result": {
+    "full": [
+      [
+        "Hetuyā",
+        7
+      ],
+      [
+        "ārammaṇe",
+        6
+      ],
+      [
+        "adhipatiyā",
+        8
+      ],
+      [
+        "anantare",
+        7
+      ],
+      [
+        "samanantare",
+        7
+      ],
+      [
+        "sahajāte",
+        9
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        13
+      ],
+      [
+        "upanissaye",
+        8
+      ],
+      [
+        "purejāte",
+        3
+      ],
+      [
+        "pacchājāte",
+        3
+      ],
+      [
+        "āsevane",
+        3
+      ],
+      [
+        "kamme",
+        7
+      ],
+      [
+        "vipāke",
+        4
+      ],
+      [
+        "āhāre",
+        7
+      ],
+      [
+        "indriye",
+        7
+      ],
+      [
+        "jhāne",
+        7
+      ],
+      [
+        "magge",
+        7
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "vippayutte",
+        5
+      ],
+      [
+        "atthiyā",
+        13
+      ],
+      [
+        "natthiyā",
+        7
+      ],
+      [
+        "vigate",
+        7
+      ],
+      [
+        "avigate",
+        13
+      ]
+    ],
+    "subset": [
+      [
+        "adhipatiyā",
+        4
+      ],
+      [
+        "sahajāte",
+        7
+      ],
+      [
+        "aññamaññe",
+        3
+      ],
+      [
+        "nissaye",
+        7
+      ],
+      [
+        "vipāke",
+        4
+      ],
+      [
+        "indriye",
+        4
+      ],
+      [
+        "magge",
+        4
+      ],
+      [
+        "sampayutte",
+        3
+      ],
+      [
+        "vippayutte",
+        3
+      ],
+      [
+        "atthiyā",
+        7
+      ],
+      [
+        "avigate",
+        7
+      ]
+    ],
+    "shared": [
+      {
+        "label": "adhipatiyā",
+        "subset": 4,
+        "full": 8
+      },
+      {
+        "label": "sahajāte",
+        "subset": 7,
+        "full": 9
+      },
+      {
+        "label": "aññamaññe",
+        "subset": 3,
+        "full": 3
+      },
+      {
+        "label": "nissaye",
+        "subset": 7,
+        "full": 13
+      },
+      {
+        "label": "vipāke",
+        "subset": 4,
+        "full": 4
+      },
+      {
+        "label": "indriye",
+        "subset": 4,
+        "full": 7
+      },
+      {
+        "label": "magge",
+        "subset": 4,
+        "full": 7
+      },
+      {
+        "label": "sampayutte",
+        "subset": 3,
+        "full": 3
+      },
+      {
+        "label": "vippayutte",
+        "subset": 3,
+        "full": 5
+      },
+      {
+        "label": "atthiyā",
+        "subset": 7,
+        "full": 13
+      },
+      {
+        "label": "avigate",
+        "subset": 7,
+        "full": 13
+      }
+    ],
+    "fullTotal": 164,
+    "subsetTotal": 53
+  }
+}
