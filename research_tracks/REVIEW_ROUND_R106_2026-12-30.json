@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R106",
+  "base": "7649a4c51555290bf12f3c29e01acaaf37d90633",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE16_SCM2_EXTRA_ANCHOR_FEASIBLE_INTERVAL_OVERLAP_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE16_SCM2_EXTRA_ANCHOR_FEASIBLE_INTERVAL_OVERLAP_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE192_SANKILITTHATTIKA_OBJECT_CONTEXT_FLAGS_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE192_SANKILITTHATTIKA_OBJECT_CONTEXT_FLAGS_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE185_COMMON_SHIFT_SYMBOLIC_LIMIT_RATIONAL_ENCLOSURE_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE185_COMMON_SHIFT_SYMBOLIC_LIMIT_RATIONAL_ENCLOSURE_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R106_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R106_2026-12-30.json",
+    "scripts/qgr008_phase192.mjs",
+    "scripts/qgr008g_phase16_anchor_interval_overlap.mjs",
+    "scripts/qgr009_phase185.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,7 @@
+# SCM2 crosswalk — additional anchor feasible intervals overlap
+
+Project each R104 compatible pair's affine drift/intercept feasible polygon to fifth anchor residual at t4, including independent ±10µs anchor uncertainty. Linear extrema occur at slope endpoints or intercept-envelope kink, and convexity gives whole projected interval. AB supports E∈[-60,85]µs, CD E∈[70,145]µs; overlap [70,85]. At E=75 both hypotheses remain compatible despite added independent anchor. Exclusion/selection depends on observed interval and assumptions, not unique fault/source identity. Toy mathematical only, no actual sensing, source, people/entity/communication or surveillance. UQ SCM historical home. Next hold-out interval narrowing or additional independent anchor.
+
+Source: QGR [R105 extra anchor alternatives](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/7649a4c51555290bf12f3c29e01acaaf37d90633/research_tracks/QGR-008_G_PHASE15_SCM2_ADDITIONAL_INDEPENDENT_ANCHOR_ALTERNATIVES_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only; synthetic numbers original.
+
+[Structured result](QGR-008_G_PHASE16_SCM2_EXTRA_ANCHOR_FEASIBLE_INTERVAL_OVERLAP_2026-12-30.json), reproduce `node scripts/qgr008g_phase16_anchor_interval_overlap.mjs`; V8 independently evaluated, independent review pending.

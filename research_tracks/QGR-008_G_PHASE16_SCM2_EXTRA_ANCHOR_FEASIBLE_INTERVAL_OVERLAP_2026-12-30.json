@@ -1,0 +1,76 @@
+{
+  "source": "QGR [R105 extra anchor alternatives](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/7649a4c51555290bf12f3c29e01acaaf37d90633/research_tracks/QGR-008_G_PHASE15_SCM2_ADDITIONAL_INDEPENDENT_ANCHOR_ALTERNATIVES_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only; synthetic numbers original.",
+  "result": {
+    "AB": {
+      "dlo": -15,
+      "dhi": 20,
+      "lo": -60,
+      "hi": 85,
+      "grid": [
+        -15,
+        20,
+        5
+      ]
+    },
+    "CD": {
+      "dlo": -15,
+      "dhi": 20,
+      "lo": 70,
+      "hi": 145,
+      "grid": [
+        -15,
+        20,
+        5
+      ]
+    },
+    "overlap": [
+      70,
+      85
+    ],
+    "check": [
+      {
+        "e": 0,
+        "AB": true,
+        "CD": false
+      },
+      {
+        "e": 50,
+        "AB": true,
+        "CD": false
+      },
+      {
+        "e": 69,
+        "AB": true,
+        "CD": false
+      },
+      {
+        "e": 70,
+        "AB": true,
+        "CD": true
+      },
+      {
+        "e": 75,
+        "AB": true,
+        "CD": true
+      },
+      {
+        "e": 85,
+        "AB": true,
+        "CD": true
+      },
+      {
+        "e": 86,
+        "AB": false,
+        "CD": true
+      },
+      {
+        "e": 100,
+        "AB": false,
+        "CD": true
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
