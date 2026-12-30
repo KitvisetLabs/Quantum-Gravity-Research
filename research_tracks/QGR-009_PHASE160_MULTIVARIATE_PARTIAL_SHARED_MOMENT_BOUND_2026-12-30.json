@@ -1,0 +1,60 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase159 partial q1 dependence and Phase158 general shared cancellation; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "rho": 0,
+        "exactGapBounds": [
+          "20000",
+          "28000"
+        ],
+        "denominator": "6000",
+        "gap": [
+          3.3333333333333335,
+          4.666666666666667
+        ],
+        "positive": true
+      },
+      {
+        "rho": 0.05,
+        "exactGapBounds": [
+          "9485",
+          "38515"
+        ],
+        "denominator": "6000",
+        "gap": [
+          1.5808333333333333,
+          6.4191666666666665
+        ],
+        "positive": true
+      },
+      {
+        "rho": 0.09,
+        "exactGapBounds": [
+          "1073",
+          "46927"
+        ],
+        "denominator": "6000",
+        "gap": [
+          0.17883333333333334,
+          7.821166666666667
+        ],
+        "positive": true
+      },
+      {
+        "rho": 0.1,
+        "exactGapBounds": [
+          "-1030",
+          "49030"
+        ],
+        "denominator": "6000",
+        "gap": [
+          -0.17166666666666666,
+          8.171666666666667
+        ],
+        "positive": false
+      }
+    ],
+    "scope": "shared q1 [69.9,70.1], q2 difference bounded, q3 difference [10,14]"
+  }
+}
