@@ -1,0 +1,27 @@
+{
+  "source": "Original exact Newton identities, Phase163 realizability witness, Phase143–154 constant-shift family; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only, rights not established.",
+  "result": {
+    "coefficients": [
+      "x4",
+      "x2",
+      "constant"
+    ],
+    "scaledDelta": [
+      "28800000000",
+      "-1489431360000",
+      "-55659754830272"
+    ],
+    "denominator": "48000000000000",
+    "delta": [
+      0.0006,
+      -0.03102982,
+      -1.1595782256306666
+    ],
+    "constantShift": false,
+    "positiveControl": [
+      "0",
+      "0",
+      "-80000000000"
+    ]
+  }
+}
