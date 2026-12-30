@@ -1,0 +1,47 @@
+{
+  "source": "Original finite algebra Phase127/128 local existence and numerical witnesses; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "rows": [
+      {
+        "x": 0.99,
+        "y": [
+          3.010016,
+          3.010018
+        ],
+        "z": [
+          3.994958,
+          3.994961
+        ],
+        "p": [
+          14.994974,
+          14.994979
+        ],
+        "exactSquaredEndpointSigns": [
+          "1180826574514834952593216601325568",
+          "-1087459688102543834592912064184448"
+        ],
+        "WIncrease": true
+      },
+      {
+        "x": 1.01,
+        "y": [
+          2.990015,
+          2.990018
+        ],
+        "z": [
+          4.004958,
+          4.004961
+        ],
+        "p": [
+          15.004973,
+          15.004979
+        ],
+        "exactSquaredEndpointSigns": [
+          "1526200359345704059768191102218750",
+          "-1982789895982101606075978567864448"
+        ],
+        "WIncrease": true
+      }
+    ]
+  }
+}
