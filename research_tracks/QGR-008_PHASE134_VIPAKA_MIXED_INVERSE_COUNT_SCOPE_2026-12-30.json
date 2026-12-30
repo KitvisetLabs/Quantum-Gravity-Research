@@ -1,0 +1,145 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin.",
+  "result": {
+    "rows": [
+      {
+        "i": 104,
+        "labels": {
+          "naadhipatiyā": 3,
+          "naanantare": 3,
+          "nasamanantare": 3,
+          "nakamme": 1,
+          "navipāke": 1,
+          "naāhāre": 1,
+          "naindriye": 1,
+          "najhāne": 1,
+          "namagge": 3,
+          "nasampayutte": 3,
+          "navippayutte": 1,
+          "nonatthiyā": 3,
+          "novigate": 3
+        },
+        "abbreviated": true
+      },
+      {
+        "i": 108,
+        "labels": {
+          "naārammaṇe": 5,
+          "naadhipatiyā": 13,
+          "naanantare": 5,
+          "nasamanantare": 5,
+          "naaññamaññe": 5,
+          "naupanissaye": 5,
+          "napurejāte": 12,
+          "napacchājāte": 13,
+          "naāsevane": 13,
+          "nakamme": 2,
+          "navipāke": 5,
+          "nasampayutte": 5,
+          "navippayutte": 3,
+          "nonatthiyā": 5,
+          "novigate": 5
+        },
+        "abbreviated": false
+      },
+      {
+        "i": 109,
+        "labels": {
+          "naadhipatiyā": 5,
+          "napurejāte": 5,
+          "napacchājāte": 5,
+          "naāsevane": 5,
+          "nakamme": 2,
+          "navipāke": 2,
+          "navippayutte": 3
+        },
+        "abbreviated": false
+      },
+      {
+        "i": 110,
+        "labels": {
+          "napurejāte": 3,
+          "napacchājāte": 3,
+          "naāsevane": 3,
+          "nakamme": 2,
+          "navipāke": 2,
+          "navippayutte": 3
+        },
+        "abbreviated": true
+      },
+      {
+        "i": 111,
+        "labels": {
+          "napacchājāte": 3,
+          "naāsevane": 3,
+          "nakamme": 2,
+          "navipāke": 2
+        },
+        "abbreviated": true
+      },
+      {
+        "i": 114,
+        "labels": {
+          "ārammaṇe": 5,
+          "anantare": 5,
+          "samanantare": 5,
+          "sahajāte": 10,
+          "aññamaññe": 7,
+          "nissaye": 10,
+          "upanissaye": 5,
+          "purejāte": 3,
+          "āsevane": 2,
+          "kamme": 10,
+          "vipāke": 9,
+          "āhāre": 10,
+          "indriye": 10,
+          "jhāne": 10,
+          "magge": 1,
+          "sampayutte": 5,
+          "vippayutte": 10,
+          "atthiyā": 10,
+          "natthiyā": 5,
+          "vigate": 5,
+          "avigate": 10
+        },
+        "abbreviated": false
+      },
+      {
+        "i": 115,
+        "labels": {
+          "sahajāte": 3,
+          "aññamaññe": 2,
+          "nissaye": 3,
+          "kamme": 3,
+          "vipāke": 3,
+          "āhāre": 3,
+          "indriye": 3,
+          "jhāne": 3,
+          "vippayutte": 3,
+          "atthiyā": 3,
+          "avigate": 3
+        },
+        "abbreviated": true
+      },
+      {
+        "i": 116,
+        "labels": {
+          "sahajāte": 3,
+          "nissaye": 3,
+          "kamme": 3,
+          "vipāke": 3,
+          "āhāre": 3,
+          "indriye": 3,
+          "jhāne": 3,
+          "vippayutte": 3,
+          "atthiyā": 3,
+          "avigate": 3
+        },
+        "abbreviated": true
+      }
+    ],
+    "removed": [
+      "aññamaññe"
+    ]
+  }
+}
