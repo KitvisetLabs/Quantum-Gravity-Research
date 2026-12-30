@@ -1,0 +1,1 @@
+const result={identity:"(v-u)/epsilon = ((v²-vu+u²)/epsilon)/K",limit:"1/(6*K²)",Ksquare:{n:356399,d:800},limitExact:{n:800,d:2138394},limitApprox:800/2138394};if(!(800*356399*6===2138394*800))throw Error("ratio");if(typeof console!=="undefined")console.log(JSON.stringify(result));
