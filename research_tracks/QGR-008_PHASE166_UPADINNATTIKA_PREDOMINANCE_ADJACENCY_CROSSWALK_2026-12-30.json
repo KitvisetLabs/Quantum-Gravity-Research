@@ -1,0 +1,52 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json) anchors183–195, [1.4 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json) anchors249–258. Original analysis.",
+  "result": {
+    "upadinnattika": {
+      "both": [
+        184,
+        185,
+        186
+      ],
+      "object": [
+        183
+      ],
+      "coarising": [
+        187
+      ]
+    },
+    "vipakattika": {
+      "both": [
+        251,
+        253,
+        254,
+        256
+      ],
+      "object": [
+        250,
+        257,
+        258
+      ],
+      "coarising": [
+        249,
+        252,
+        255
+      ]
+    },
+    "adjacency": [
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194
+    ],
+    "earlierLater": [
+      188,
+      190,
+      193
+    ],
+    "analogy195": true,
+    "scope": "visible textual markup only"
+  }
+}
