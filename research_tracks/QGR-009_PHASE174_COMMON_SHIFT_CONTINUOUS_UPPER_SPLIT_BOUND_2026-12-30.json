@@ -1,0 +1,20 @@
+{
+  "source": "Original exact coefficient inequalities, Phase173 cubic local model; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "innerUpper": {
+      "n": 177,
+      "d": 3200
+    },
+    "outerLower": {
+      "n": 167,
+      "d": 512
+    },
+    "target": {
+      "n": 1,
+      "d": 6
+    },
+    "proof": "inner max K+1/8=177/8 divided 400; outer min K-1/8=167/8 divided64",
+    "admissibleEpsilon": "0<epsilon<=1",
+    "offsetBrackets": "(-sqrt(epsilon)/8,-sqrt(epsilon)/20) and (sqrt(epsilon)/20,sqrt(epsilon)/8)"
+  }
+}

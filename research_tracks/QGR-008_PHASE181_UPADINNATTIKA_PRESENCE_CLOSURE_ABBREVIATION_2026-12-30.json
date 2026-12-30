@@ -1,0 +1,56 @@
+{
+  "source": "Mahāsaṅgīti Pāli Tipiṭaka, SuttaCentral Bilara root, ancient Pāli public-domain text; [pinned 1.5](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), §§326–330, [license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE). Lexical flags only.",
+  "result": {
+    "columns": [
+      "locator",
+      "presenceSubstring",
+      "absenceSubstring",
+      "disappearanceSubstring",
+      "nonDisappearanceSubstring",
+      "abbreviation"
+    ],
+    "rows": [
+      [
+        "patthana1.5:326.1",
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:327.1",
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:328.1",
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:329.1",
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "patthana1.5:330.1",
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "scope": "substring flags overlap; 329 is compressed tail, 330 count summary"
+  }
+}

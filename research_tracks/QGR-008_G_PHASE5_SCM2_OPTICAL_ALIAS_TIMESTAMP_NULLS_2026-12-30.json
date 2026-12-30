@@ -1,0 +1,45 @@
+{
+  "source": "KitvisetLabs Love Money [R94 optical precheck](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2eb3dea3db8b85cc98d1a684973e997c71f388d7/research/integration/SCM_R94_OPTICS_PRECHECK.md), [JSON](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2eb3dea3db8b85cc98d1a684973e997c71f388d7/research/integration/SCM_R94_OPTICS_PRECHECK.json). Basler [Electronic Shutter Types, rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter), observed Dec30 2026, reference-only. EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20), June16 2021, CC BY-ND4.0 (reference, no copied diagrams/standard adaptation), §§2.1,6.3,6.5. UQ SCM canonical home; original independent synthetic arithmetic.",
+  "result": {
+    "a": [
+      {
+        "F": 24,
+        "alias100": 4,
+        "alias4": 4
+      },
+      {
+        "F": 25,
+        "alias100": 0,
+        "alias4": 4
+      },
+      {
+        "F": 30,
+        "alias100": 10,
+        "alias4": 4
+      }
+    ],
+    "rowStaticRanges": [
+      6.228351168147128e-14,
+      3.774758283725532e-14
+    ],
+    "rowContrast": 0.6315303898708953,
+    "droppedIndices": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      8,
+      9,
+      12,
+      14,
+      19
+    ],
+    "trueTimestampEquivalentResidual": 9.325873406851315e-15,
+    "renumberedTimestampResidual": 1.3163560755404002,
+    "darkVsFullCycleMaxResidual": 3.375915835278792e-17,
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
