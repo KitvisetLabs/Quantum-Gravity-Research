@@ -1,0 +1,133 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin.",
+  "result": {
+    "rows": [
+      {
+        "i": 92,
+        "path": true,
+        "association": false,
+        "dissociation": false,
+        "formless": false,
+        "abbreviated": true
+      },
+      {
+        "i": 93,
+        "path": true,
+        "association": false,
+        "dissociation": false,
+        "formless": false,
+        "abbreviated": true
+      },
+      {
+        "i": 94,
+        "path": true,
+        "association": false,
+        "dissociation": false,
+        "formless": false,
+        "abbreviated": true
+      },
+      {
+        "i": 95,
+        "path": false,
+        "association": true,
+        "dissociation": false,
+        "formless": false,
+        "abbreviated": true
+      },
+      {
+        "i": 96,
+        "path": false,
+        "association": true,
+        "dissociation": false,
+        "formless": false,
+        "abbreviated": true
+      },
+      {
+        "i": 97,
+        "path": false,
+        "association": false,
+        "dissociation": false,
+        "formless": false,
+        "abbreviated": true
+      },
+      {
+        "i": 98,
+        "path": false,
+        "association": false,
+        "dissociation": true,
+        "formless": true,
+        "abbreviated": true
+      },
+      {
+        "i": 99,
+        "path": false,
+        "association": false,
+        "dissociation": true,
+        "formless": true,
+        "abbreviated": true
+      },
+      {
+        "i": 100,
+        "path": false,
+        "association": false,
+        "dissociation": true,
+        "formless": true,
+        "abbreviated": true
+      },
+      {
+        "i": 101,
+        "path": false,
+        "association": false,
+        "dissociation": false,
+        "formless": false,
+        "abbreviated": true
+      }
+    ],
+    "base": {
+      "nahetuyā": 10,
+      "naārammaṇe": 5,
+      "naadhipatiyā": 13,
+      "naanantare": 5,
+      "nasamanantare": 5,
+      "naaññamaññe": 5,
+      "naupanissaye": 5,
+      "napurejāte": 12,
+      "napacchājāte": 13,
+      "naāsevane": 13,
+      "nakamme": 2,
+      "navipāke": 5,
+      "naāhāre": 1,
+      "naindriye": 1,
+      "najhāne": 2,
+      "namagge": 9,
+      "nasampayutte": 5,
+      "navippayutte": 3,
+      "nonatthiyā": 5,
+      "novigate": 5
+    },
+    "restricted": {
+      "naārammaṇe": 3,
+      "naadhipatiyā": 10,
+      "naanantare": 3,
+      "nasamanantare": 3,
+      "naaññamaññe": 3,
+      "naupanissaye": 3,
+      "napurejāte": 10,
+      "napacchājāte": 10,
+      "naāsevane": 10,
+      "nakamme": 1,
+      "navipāke": 2,
+      "naāhāre": 1,
+      "naindriye": 1,
+      "najhāne": 2,
+      "namagge": 9,
+      "nasampayutte": 3,
+      "navippayutte": 2,
+      "nonatthiyā": 3,
+      "novigate": 3
+    },
+    "removed": [
+      "nahetuyā"
+    ]
+  }
+}
