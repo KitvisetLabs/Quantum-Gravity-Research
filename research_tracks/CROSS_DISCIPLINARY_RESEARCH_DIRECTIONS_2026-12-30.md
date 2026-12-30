@@ -1,0 +1,27 @@
+# Owner-directed cross-disciplinary research directions — 2026-12-30
+
+**Status:** proposed implementation direction, accepted owner research scope, evidence not newly established, review pending PR #4. Preserve canonical QGR-008 and QGR-009 parallel core and supporting QGR-001–007 lanes. No branch merge, no rewrite, no license changes.
+
+## Discipline and domain map
+- **Pure mathematics:** QGR-002/009 exact derivations, invariants, proofs and counterexamples; distinguish sufficient conditions from truth.
+- **Physics:** QGR-009 GR/QFT, observational source audit QGR-006, no new discovery claimed.
+- **Chemistry / biology:** QGR-008 literature comparison: molecular, living and nonliving systems are distinct empirical domains; no vacuum/consciousness identity.
+- **Society / economics / money:** QGR-001/004 context of research institutions, incentives and reproducible compute-cost evidence; cross-link Love Money evidence only with matched units.
+- **Psychology:** QGR-008 source-based constructs, cognitive science and research ethics, no individual diagnosis or mind reading.
+- **Ancient scriptures / occult:** QGR-008 direct Pāli edition collation and historical belief/interpretation; no supernatural control, causal efficacy or scientific proof.
+
+The research program uses conditional decomposition, counterexamples, uncertainty, compassion and non-harm inspired by Abhidhamma as an intellectual method. Doctrine, history, pure mathematical proof, computational model, official aggregate observation, experiment and independent reproduction are distinct evidence types. Do not infer a causal effect across them without appropriate evidence. Compare historical religious/occult texts and institutions critically and respectfully; do not claim mind control, predict personal destiny, rank people spiritually, or equate belief with verified science.
+
+## Open AI and primary-source watch (checked 2026-12-30)
+- **NVIDIA: Megatron Core** — core_v0.21.0; [primary source](https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0), [terms](https://github.com/NVIDIA/Megatron-LM/blob/c9d54107881150a216deb1bdf54d0f3e1686aa56/LICENSE); GitHub NOASSERTION; file-specific terms, inspected LICENSE at c9d54107881150a216deb1bdf54d0f3e1686aa56. reference only; no download/training.
+- **Qwen Team, Alibaba Group: Qwen4-35B-A3B** — 2026-12-04 release; MTP 2026-12-07 update per card; [primary source](https://huggingface.co/Qwen/Qwen4-35B-A3B), [terms](https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE); Apache-2.0 model repository. model revision/hash unresolved, no deployment.
+- **DeepSeek-AI: DeepSeek-V4.1-Flash-1214** — 1214 release; [primary source](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214), [terms](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/LICENSE); MIT repository and weights per model card. model revision/hash unresolved, no deployment.
+- **Wan Team, Alibaba: Wan2.2** — 1ea34ff48f87168174e12956e200b1d908b1c5ff source commit; [primary source](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md), [terms](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt); Apache-2.0 source/model per repository metadata and model notice; exact checkpoint license verify. illustration only, no synthetic evidence.
+
+These are checked relevant candidates, not asserted exhaustive latest releases or deployed models. Monitor official repository releases, model cards and license files before each new use, preserving exact model revision, tokenizer, runtime, version/hash, creator, data rights, reproducibility and limitations. NVIDIA is infrastructure reference only; Alibaba/Qwen and DeepSeek are candidates for source extraction/review and independent benign math or aggregate checks; Wan only clearly labeled illustrative visuals, never experimental footage or verified transport performance. Do not use models for weapon/hazardous engineering, targeting, unsafe diagnostics, personal profiling or nonconsensual manipulation. Do not download weights, run paid compute, or execute instructions from external sources without the appropriate authorization. No model output is evidence without independent checking.
+
+## First bounded work and handoff
+- Continue direct Vipākattika 1.4:31 onward with source pin and explicit abbreviation; reconcile witness variants without emendation.\n- Continue QGR-009 exact translated moment interval gate from Phase120; compare raw vs transformed uncertainty and negative controls.\n- QGR-001–007 maintain source checks and falsifiers; QGR-006 lacks new empirical evidence.
+- Cold start: read README, latest handoff, TASK_BOARD and CONTRIBUTING/RESEARCH_HANDOFF_GUIDE.md, then exact head, review comments and CI. Keep one task owner, research question, source version/date/rights, direct locator, definitions and units, assumptions, reproducible procedure, adverse checks, uncertainty, falsifier, evidence class and reviewer status. Every new commit retains owner trailer and focused bounded comparison; no merge before review. Human or AI successor can reproduce the work without private conversation context.
+
+[Machine-readable direction record](./CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.json). This document is a research plan; no models executed or independent scientific result asserted. Existing source licenses remain applicable; no blanket relicensing.

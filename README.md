@@ -269,3 +269,6 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [01:40 ICT Dec30 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_0140_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_0140_2026-12-30.json) — source and bounded controls; review pending.
 
 - [01:50 ICT Dec30 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_0150_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_0150_2026-12-30.json) — source and bounded controls; review pending.
+
+## 2026-12-30 interdisciplinary research direction
+- [Owner-directed research scope and open-AI source watch](research_tracks/CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.md) · [bounded review](research_tracks/REVIEW_DIRECTION_2026-12-30.json) — direction only, evidence classes separated, review pending.
