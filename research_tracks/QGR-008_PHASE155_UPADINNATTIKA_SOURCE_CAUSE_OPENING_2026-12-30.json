@@ -1,0 +1,38 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [new triad file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), title0.3, anchors1–15 and closure369.1; fresh source 486 keys. Original analysis.",
+  "result": {
+    "cause": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "mixedIn": [
+      8,
+      9
+    ],
+    "mixedOut": [
+      3,
+      7
+    ],
+    "rebirth": [
+      1
+    ],
+    "object": [
+      10,
+      11,
+      12
+    ],
+    "predominance": [
+      13,
+      14,
+      15
+    ],
+    "scope": "visible textual clauses only"
+  }
+}

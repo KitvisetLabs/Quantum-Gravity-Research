@@ -1,0 +1,36 @@
+{
+  "source": "Original finite formal polynomial algebra, prior Phase146 quadratic and Phase147 cubic thresholds; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "checks": 48
+      },
+      {
+        "n": 4,
+        "checks": 64
+      },
+      {
+        "n": 5,
+        "checks": 80
+      },
+      {
+        "n": 6,
+        "checks": 96
+      },
+      {
+        "n": 7,
+        "checks": 112
+      },
+      {
+        "n": 8,
+        "checks": 128
+      },
+      {
+        "n": 9,
+        "checks": 144
+      }
+    ],
+    "formula": "Delta p_k = k sum_{r=1..floor(k/n)} (-1)^r delta^r/r [z^(k-rn)] H^r"
+  }
+}
