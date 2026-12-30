@@ -1,0 +1,21 @@
+{
+  "source": "Original exact cubic discriminant and Newton identities, Phase167; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "lower": {
+      "n": "-11844301000000000",
+      "d": "8000000000000",
+      "value": -1480.537625
+    },
+    "upper": [
+      {
+        "delta": 1857.453,
+        "disc": "30232481278464000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "delta": 1857.454,
+        "disc": "-3044458649088000000000000000000000000000000000000000000000000000000"
+      }
+    ],
+    "lowerDisc": "66717632397306604032000000000000000000000000000000000000000000000000000000"
+  }
+}
