@@ -1,0 +1,53 @@
+{
+  "source": "Original theoretical finite algebra, Newton identities and Phase130 higher moments; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "brackets": [
+      {
+        "lo": 0.99,
+        "hi": 1.01,
+        "exactSigns": [
+          "7110601",
+          "-4890599"
+        ]
+      },
+      {
+        "lo": 1.99,
+        "hi": 2.01,
+        "exactSigns": [
+          "-1009799",
+          "2989801"
+        ]
+      },
+      {
+        "lo": 2.99,
+        "hi": 3.01,
+        "exactSigns": [
+          "2989801",
+          "-1009799"
+        ]
+      },
+      {
+        "lo": 3.99,
+        "hi": 4.01,
+        "exactSigns": [
+          "-4890599",
+          "7110601"
+        ]
+      }
+    ],
+    "epsilon": 0.01,
+    "baseMoments": [
+      10,
+      30,
+      100,
+      354
+    ],
+    "perturbedMoments": [
+      10,
+      30,
+      100,
+      353.96
+    ],
+    "scope": "four distinct positive roots guaranteed by disjoint sign brackets; no numerical root approximation needed"
+  }
+}

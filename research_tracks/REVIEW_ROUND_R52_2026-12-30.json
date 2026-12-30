@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R52",
+  "base": "d03fec5322e553e36259c0a2441e11594a9d9751",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE138_VIPAKA_PREDOMINANCE_MUTUALITY_CONTEXT_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE138_VIPAKA_PREDOMINANCE_MUTUALITY_CONTEXT_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE131_MATCHED_FIRST_THREE_MOMENTS_QUARTIC_CONTROL_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE131_MATCHED_FIRST_THREE_MOMENTS_QUARTIC_CONTROL_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R52_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R52_2026-12-30.json",
+    "scripts/qgr008_phase138_predominance_mutuality.mjs",
+    "scripts/qgr009_phase131_quartic_matched_moments.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
