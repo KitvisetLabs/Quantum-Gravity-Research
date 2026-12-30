@@ -1,0 +1,95 @@
+{
+  "source": "Mahāsaṅgīti Pāli Tipiṭaka, SuttaCentral Bilara root ancient Pāli public-domain text; [pinned 1.6](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), §§1–9 and heading, [license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE). Exact lexical flags only.",
+  "result": {
+    "heading": "1.6 Saṅkiliṭṭhattika",
+    "rows": [
+      [
+        "patthana1.6:1.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:2.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:3.1",
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:4.1",
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:5.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:6.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:7.1",
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:8.1",
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        "patthana1.6:9.1",
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "columns": [
+      "locator",
+      "rebirth",
+      "cause",
+      "pluralOutput",
+      "mixedInput",
+      "abbreviated"
+    ],
+    "sums": [
+      1,
+      9,
+      2,
+      2,
+      1
+    ]
+  }
+}

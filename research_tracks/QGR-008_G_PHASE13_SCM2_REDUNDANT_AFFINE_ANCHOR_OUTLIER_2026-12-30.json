@@ -1,0 +1,46 @@
+{
+  "source": "QGR [R102 independent affine anchors](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/4b797f58c8f9971d3b95b22d600c6d4ddbc61109/research_tracks/QGR-008_G_PHASE12_SCM2_INDEPENDENT_AFFINE_TIME_REFERENCE_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20) CC BY-ND4.0 reference only; synthetic numbers original.",
+  "result": {
+    "all": {
+      "fit": false,
+      "lo": 9982,
+      "hi": 9
+    },
+    "leaveOneOut": [
+      {
+        "omitted": "A",
+        "fit": false,
+        "lo": 9982,
+        "hi": 15
+      },
+      {
+        "omitted": "B",
+        "fit": false,
+        "lo": 9982,
+        "hi": 9
+      },
+      {
+        "omitted": "C",
+        "fit": false,
+        "lo": 4988.5,
+        "hi": 20
+      },
+      {
+        "omitted": "D",
+        "fit": true,
+        "lo": -11,
+        "hi": 9,
+        "d": -1,
+        "offsetInterval": [
+          -6,
+          10
+        ]
+      }
+    ],
+    "referenceErrorMicroseconds": 10,
+    "priorDriftPPM": 20,
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}

@@ -1,0 +1,7 @@
+# SCM2 crosswalk — redundant toy affine anchors and outlier bounds
+
+Four independently stipulated anchors at 0/1/2/3 sec with residuals0,3,−2,10000µs, ±10µs error and prior drift±20ppm. For each pair difference constrains slope; intersect intervals then verify common intercept at midpoint slope. All four inconsistent. Leave-one-out only D omission yields feasible slope/intercept, under this declared one-outlier scenario. That is a synthetic fault-isolation result, not permission to remove observations to fit a desired signal; inconsistent inputs should remain recorded and identified cause unknown. No camera/sensor/people/entity/communication or source identity. UQ SCM historical home. Next two-outlier ambiguity.
+
+Source: QGR [R102 independent affine anchors](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/4b797f58c8f9971d3b95b22d600c6d4ddbc61109/research_tracks/QGR-008_G_PHASE12_SCM2_INDEPENDENT_AFFINE_TIME_REFERENCE_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20) CC BY-ND4.0 reference only; synthetic numbers original.
+
+[Structured result](QGR-008_G_PHASE13_SCM2_REDUNDANT_AFFINE_ANCHOR_OUTLIER_2026-12-30.json), reproduce `node scripts/qgr008g_phase13_redundant_anchors.mjs`; V8 independently evaluated, independent review pending.
