@@ -1,0 +1,30 @@
+{
+  "source": "UQPU SCM [evidence roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md), crosswalk QGR008-G; mathematical probability counterexamples original; no third-party code.",
+  "result": {
+    "marginal": "1/20 for each of twenty null tests",
+    "fixtures": [
+      {
+        "name": "perfectly shared",
+        "n": "1",
+        "d": "20",
+        "value": 0.05
+      },
+      {
+        "name": "independent",
+        "n": "67267626542454041806644399",
+        "d": "104857600000000000000000000",
+        "value": 0.6415140775914578
+      },
+      {
+        "name": "mutually exclusive",
+        "n": "1",
+        "d": "1",
+        "value": 1
+      }
+    ],
+    "unionBound": "20/20=1",
+    "controlledUnion": "20/400=1/20",
+    "spiritDetectionEvidence": null,
+    "communicationEvidence": null
+  }
+}
