@@ -1,0 +1,20 @@
+{
+  "source": "NIST [Traceability Considerations for the Characterization and Use of Measuring Systems](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) measurement influence quantities/repeatability; [NIST/SEMATECH handbook 2.2.3.4](https://www.itl.nist.gov/div898/handbook/mpc/section2/mpc234.htm) environmental change and repeat measurements; both reference-only. UQ SCM [evidence roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md). Synthetic arrays original.",
+  "result": {
+    "fixedThreshold": 3,
+    "calibration": {
+      "fpr": 0.05,
+      "sensitivity": 0.45
+    },
+    "heldoutShift": {
+      "fpr": 0.15,
+      "sensitivity": 0.35
+    },
+    "noOutputControl": {
+      "fpr": 0,
+      "sensitivity": 0
+    },
+    "spiritDetectionEvidence": null,
+    "communicationEvidence": null
+  }
+}

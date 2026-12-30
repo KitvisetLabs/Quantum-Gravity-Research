@@ -1,0 +1,7 @@
+# SCM crosswalk — synthetic calibration shift
+
+Keep threshold 3 selected from Phase3 calibration fixture (FPR5%, known ordinary-artifact sensitivity45%). A deliberately changed held-out synthetic set (100 null/100 known artifacts) raises FPR to15% and lowers sensitivity35%. No-output threshold4 gives both zero. This illustrates condition-dependent calibration, not real sensor measurement. NIST emphasizes measurement influence quantities and repeatability; changed operating conditions require separate characterization. Unknown recording does not identify cause. UQ SCM historical home, no detection/communication evidence, no device/surveillance. Next uncertainty intervals on held-out proportion.
+
+Source: NIST [Traceability Considerations for the Characterization and Use of Measuring Systems](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) measurement influence quantities/repeatability; [NIST/SEMATECH handbook 2.2.3.4](https://www.itl.nist.gov/div898/handbook/mpc/section2/mpc234.htm) environmental change and repeat measurements; both reference-only. UQ SCM [evidence roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md). Synthetic arrays original.
+
+[Structured result](QGR-008_G_PHASE4_SYNTHETIC_CALIBRATION_SHIFT_CONTROL_2026-12-30.json), reproduce `node scripts/qgr008g_phase4_calibration_shift.mjs`; V8 independently evaluated, independent review pending.
