@@ -1,0 +1,139 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), public domain ancient Pāli, supported translations CC0 per pin.",
+  "result": {
+    "rows": [
+      {
+        "key": "patthana1.4:54.1",
+        "negativeCause": true,
+        "negativeObject": false,
+        "negativePredominance": false,
+        "rebirth": false,
+        "rootlessRebirth": false,
+        "material": true,
+        "external": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:55.1",
+        "negativeCause": true,
+        "negativeObject": false,
+        "negativePredominance": false,
+        "rebirth": true,
+        "rootlessRebirth": true,
+        "material": false,
+        "external": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:56.1",
+        "negativeCause": true,
+        "negativeObject": false,
+        "negativePredominance": false,
+        "rebirth": true,
+        "rootlessRebirth": true,
+        "material": true,
+        "external": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:57.1",
+        "negativeCause": true,
+        "negativeObject": false,
+        "negativePredominance": false,
+        "rebirth": true,
+        "rootlessRebirth": true,
+        "material": false,
+        "external": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:58.1",
+        "negativeCause": true,
+        "negativeObject": false,
+        "negativePredominance": false,
+        "rebirth": true,
+        "rootlessRebirth": true,
+        "material": true,
+        "external": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:59.1",
+        "negativeCause": true,
+        "negativeObject": false,
+        "negativePredominance": false,
+        "rebirth": true,
+        "rootlessRebirth": true,
+        "material": true,
+        "external": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:60.1",
+        "negativeCause": false,
+        "negativeObject": true,
+        "negativePredominance": false,
+        "rebirth": true,
+        "rootlessRebirth": false,
+        "material": true,
+        "external": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:61.1",
+        "negativeCause": false,
+        "negativeObject": true,
+        "negativePredominance": false,
+        "rebirth": false,
+        "rootlessRebirth": false,
+        "material": true,
+        "external": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:62.1",
+        "negativeCause": false,
+        "negativeObject": true,
+        "negativePredominance": false,
+        "rebirth": false,
+        "rootlessRebirth": false,
+        "material": true,
+        "external": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:63.1",
+        "negativeCause": false,
+        "negativeObject": true,
+        "negativePredominance": false,
+        "rebirth": true,
+        "rootlessRebirth": false,
+        "material": true,
+        "external": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:64.1",
+        "negativeCause": false,
+        "negativeObject": true,
+        "negativePredominance": false,
+        "rebirth": false,
+        "rootlessRebirth": false,
+        "material": true,
+        "external": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:65.1",
+        "negativeCause": false,
+        "negativeObject": false,
+        "negativePredominance": true,
+        "rebirth": false,
+        "rootlessRebirth": false,
+        "material": false,
+        "external": false,
+        "abbreviated": true
+      }
+    ]
+  }
+}
