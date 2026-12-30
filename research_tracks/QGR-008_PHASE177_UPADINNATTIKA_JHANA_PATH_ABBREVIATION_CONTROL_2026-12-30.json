@@ -1,0 +1,166 @@
+{
+  "source": "Mahāsaṅgīti Pāli Tipiṭaka, SuttaCentral Bilara root, ancient Pāli public-domain text; [pinned 1.5](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), §§277–290, [license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE). Lexical flags only.",
+  "result": {
+    "columns": [
+      "associated",
+      "mindOrigin",
+      "rebirth",
+      "kammaProduced",
+      "abbreviation"
+    ],
+    "rows": [
+      [
+        "patthana1.5:277.1",
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        "patthana1.5:278.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:279.1",
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:280.1",
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:281.1",
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:282.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:283.1",
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:284.1",
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        "patthana1.5:285.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:286.1",
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:287.1",
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:288.1",
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:289.1",
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.5:290.1",
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "pairs": [
+      {
+        "jhana": "patthana1.5:277.1",
+        "path": "patthana1.5:284.1",
+        "differ": [
+          3,
+          4
+        ]
+      },
+      {
+        "jhana": "patthana1.5:278.1",
+        "path": "patthana1.5:285.1",
+        "differ": []
+      },
+      {
+        "jhana": "patthana1.5:279.1",
+        "path": "patthana1.5:286.1",
+        "differ": []
+      },
+      {
+        "jhana": "patthana1.5:280.1",
+        "path": "patthana1.5:287.1",
+        "differ": []
+      },
+      {
+        "jhana": "patthana1.5:281.1",
+        "path": "patthana1.5:288.1",
+        "differ": []
+      },
+      {
+        "jhana": "patthana1.5:282.1",
+        "path": "patthana1.5:289.1",
+        "differ": []
+      },
+      {
+        "jhana": "patthana1.5:283.1",
+        "path": "patthana1.5:290.1",
+        "differ": []
+      }
+    ]
+  }
+}

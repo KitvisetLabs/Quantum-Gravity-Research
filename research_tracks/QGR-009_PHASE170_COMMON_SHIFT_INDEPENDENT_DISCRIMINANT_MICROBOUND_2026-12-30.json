@@ -1,0 +1,24 @@
+{
+  "source": "Original exact cubic discriminant and Newton identities, Phase169 radical bracket; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "lowerZero": {
+      "delta": -1480.537625,
+      "constantNumerator": "0",
+      "disc": "667176298856427824640000000000000000000000000000000000000000000000000000000000000000000000",
+      "adjacent": [
+        "8000000000000",
+        "-8000000000000"
+      ]
+    },
+    "upper": [
+      {
+        "delta": 1857.4539085,
+        "disc": "3816852405166080000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "delta": 1857.4539086,
+        "disc": "-29460090775515955200000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  }
+}
