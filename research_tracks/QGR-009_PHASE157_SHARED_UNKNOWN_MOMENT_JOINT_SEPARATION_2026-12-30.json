@@ -1,0 +1,18 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase156 marginal interval adverse; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "sharedUnknownQ1": [
+      19.9,
+      20.1
+    ],
+    "jointGap": [
+      3,
+      5
+    ],
+    "gridChecks": 27,
+    "gridMin": 3,
+    "gridMax": 5,
+    "marginalIntervalsOverlap": true,
+    "jointEqualityImpossible": true
+  }
+}
