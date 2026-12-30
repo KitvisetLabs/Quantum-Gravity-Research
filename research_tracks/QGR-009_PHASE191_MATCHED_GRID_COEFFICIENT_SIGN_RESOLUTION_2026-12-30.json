@@ -1,0 +1,141 @@
+{
+  "source": "Original integer-grid calculation; [Phase190](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/016f2eb00a036680f6d5c8dc1fd861346d860b99/research_tracks/QGR-009_PHASE190_MATCHED_GRID_SCALAR_CONTAINMENT_2026-12-30.md).",
+  "result": [
+    {
+      "scale": "1000000000000000000000000000000",
+      "epsilon": "1/1000000000000",
+      "direct": [
+        "374112534921066",
+        "374112534921067"
+      ],
+      "twoRoots": [
+        "374112534921066",
+        "374112534921068"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "unresolved",
+      "pairedCoefficientSign": "unresolved"
+    },
+    {
+      "scale": "1000000000000000000000000000000",
+      "epsilon": "1/10000000000000000",
+      "direct": [
+        "37411253492",
+        "37411253493"
+      ],
+      "twoRoots": [
+        "37411253491",
+        "37411253493"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "unresolved",
+      "pairedCoefficientSign": "unresolved"
+    },
+    {
+      "scale": "1000000000000000000000000000000",
+      "epsilon": "1/100000000000000000000",
+      "direct": [
+        "3741125",
+        "3741126"
+      ],
+      "twoRoots": [
+        "3741125",
+        "3741127"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "unresolved",
+      "pairedCoefficientSign": "unresolved"
+    },
+    {
+      "scale": "1000000000000000000000000000000",
+      "epsilon": "1/1000000000000000000000000",
+      "direct": [
+        "374",
+        "375"
+      ],
+      "twoRoots": [
+        "373",
+        "375"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "unresolved",
+      "pairedCoefficientSign": "unresolved"
+    },
+    {
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "epsilon": "1/1000000000000",
+      "direct": [
+        "37411253492106694480041000094309119",
+        "37411253492106694480041000094309120"
+      ],
+      "twoRoots": [
+        "37411253492106694480041000094309119",
+        "37411253492106694480041000094309121"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "positive",
+      "pairedCoefficientSign": "positive"
+    },
+    {
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "epsilon": "1/10000000000000000",
+      "direct": [
+        "3741125349210669315396675976430",
+        "3741125349210669315396675976431"
+      ],
+      "twoRoots": [
+        "3741125349210669315396675976430",
+        "3741125349210669315396675976432"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "positive",
+      "pairedCoefficientSign": "positive"
+    },
+    {
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "epsilon": "1/100000000000000000000",
+      "direct": [
+        "374112534921066931538341523",
+        "374112534921066931538341524"
+      ],
+      "twoRoots": [
+        "374112534921066931538341523",
+        "374112534921066931538341525"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "positive",
+      "pairedCoefficientSign": "positive"
+    },
+    {
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "epsilon": "1/1000000000000000000000000",
+      "direct": [
+        "37411253492106693153834",
+        "37411253492106693153835"
+      ],
+      "twoRoots": [
+        "37411253492106693153833",
+        "37411253492106693153835"
+      ],
+      "directWidth": "1",
+      "pairedWidth": "2",
+      "contained": true,
+      "directCoefficientSign": "unresolved",
+      "pairedCoefficientSign": "unresolved"
+    }
+  ]
+}
