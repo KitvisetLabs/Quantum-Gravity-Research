@@ -1,0 +1,86 @@
+{
+  "source": "SuttaCentral ancient Pāli root public domain, [Bilara exact source](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), [rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE).",
+  "result": {
+    "columns": [
+      "locator",
+      "jhana",
+      "path",
+      "association",
+      "dissociation",
+      "coarisingHeading",
+      "prearisingHeading",
+      "postarisingHeading"
+    ],
+    "rows": [
+      [
+        "patthana1.6:83.1",
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "patthana1.6:84.1",
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        "patthana1.6:85.1",
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "patthana1.6:86.1",
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        "patthana1.6:87.1",
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        "patthana1.6:88.1",
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "sums": [
+      1,
+      1,
+      1,
+      5,
+      3,
+      3,
+      3
+    ]
+  }
+}
