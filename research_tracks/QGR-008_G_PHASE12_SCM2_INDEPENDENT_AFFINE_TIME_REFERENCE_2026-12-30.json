@@ -1,0 +1,57 @@
+{
+  "source": "QGR [R101 calibrated time](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/994720192fb0f052e43a632aead64a443490c2eb/research_tracks/QGR-008_G_PHASE11_SCM2_CALIBRATED_TIME_VS_ARBITRARY_RESCALE_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), Basler [rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter), EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20) CC BY-ND4.0 reference only.",
+  "result": {
+    "anchor": [
+      {
+        "t": 0,
+        "ref": 0,
+        "r": 0.00001
+      },
+      {
+        "t": 1,
+        "ref": 1,
+        "r": 0.00001
+      }
+    ],
+    "scaleBounds": [
+      0.99998,
+      1.00002
+    ],
+    "offsetBounds": [
+      -0.00001,
+      0.00001
+    ],
+    "rows": [
+      {
+        "f": 100,
+        "arbitrarySlope": 1,
+        "anchorPass": true,
+        "scaleBoundAllows": true,
+        "residualRange": 5.551115123125783e-17,
+        "necessaryLimit": 0.16931677860089636,
+        "exclusion": false
+      },
+      {
+        "f": 76,
+        "arbitrarySlope": 1.3157894736842106,
+        "anchorPass": false,
+        "scaleBoundAllows": false,
+        "residualRange": 0.5194397724967348,
+        "necessaryLimit": 0.1618879111706844,
+        "exclusion": true
+      },
+      {
+        "f": 4,
+        "arbitrarySlope": 25,
+        "anchorPass": false,
+        "scaleBoundAllows": false,
+        "residualRange": 1.693315879630101,
+        "necessaryLimit": 0.1396013088800486,
+        "exclusion": true
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
