@@ -1,0 +1,64 @@
+{
+  "source": "Original finite polynomial algebra, prior Phases141/142 extremum theorems; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "delta": "1",
+        "normalizedPerturbation": "1/27",
+        "nthMomentDifference": "-3",
+        "unchangedCount": 2,
+        "positiveBrackets": 3
+      },
+      {
+        "n": 4,
+        "delta": "1",
+        "normalizedPerturbation": "1/81",
+        "nthMomentDifference": "-4",
+        "unchangedCount": 3,
+        "positiveBrackets": 4
+      },
+      {
+        "n": 5,
+        "delta": "1",
+        "normalizedPerturbation": "1/243",
+        "nthMomentDifference": "-5",
+        "unchangedCount": 4,
+        "positiveBrackets": 5
+      },
+      {
+        "n": 6,
+        "delta": "1",
+        "normalizedPerturbation": "1/729",
+        "nthMomentDifference": "-6",
+        "unchangedCount": 5,
+        "positiveBrackets": 6
+      },
+      {
+        "n": 7,
+        "delta": "1",
+        "normalizedPerturbation": "1/2187",
+        "nthMomentDifference": "-7",
+        "unchangedCount": 6,
+        "positiveBrackets": 7
+      },
+      {
+        "n": 8,
+        "delta": "1",
+        "normalizedPerturbation": "1/6561",
+        "nthMomentDifference": "-8",
+        "unchangedCount": 7,
+        "positiveBrackets": 8
+      },
+      {
+        "n": 9,
+        "delta": "1",
+        "normalizedPerturbation": "1/19683",
+        "nthMomentDifference": "-9",
+        "unchangedCount": 8,
+        "positiveBrackets": 9
+      }
+    ],
+    "scaleRule": "delta = h^n epsilon; nth moment difference = -n delta"
+  }
+}
