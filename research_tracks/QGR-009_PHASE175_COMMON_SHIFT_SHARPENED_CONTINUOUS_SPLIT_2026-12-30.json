@@ -1,0 +1,19 @@
+{
+  "source": "Original inequalities, Phase174 local cubic; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "inner": {
+      "n": 265,
+      "d": 1728
+    },
+    "outer": {
+      "n": 230,
+      "d": 1331
+    },
+    "target": {
+      "n": 1,
+      "d": 6
+    },
+    "offsets": "sqrt(epsilon)/12 < |h| < sqrt(epsilon)/11",
+    "epsilon": "0<eps<=1"
+  }
+}

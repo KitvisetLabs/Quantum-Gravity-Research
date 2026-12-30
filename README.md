@@ -382,3 +382,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R94 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R94_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R94_2026-12-30.json) — source and adverse controls; review pending.
 
 - [R95 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R95_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R95_2026-12-30.json) — source and adverse controls; review pending.
+
+- [R96 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R96_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R96_2026-12-30.json) — source and adverse controls; review pending.

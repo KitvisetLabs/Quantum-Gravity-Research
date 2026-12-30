@@ -1,0 +1,51 @@
+{
+  "source": "QGR Phase5 [pinned R95](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/d64751569d4a679b94fb7ddecaaedd993fd9bdbc/research_tracks/QGR-008_G_PHASE5_SCM2_OPTICAL_ALIAS_TIMESTAMP_NULLS_2026-12-30.md); Basler [rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter), EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20), June16 2021 CC BY-ND4.0, reference-only; NIST [traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) reference-only. UQ SCM canonical home.",
+  "result": {
+    "cases": [
+      {
+        "jitter": 0,
+        "distance": 2.3203661214665772e-14,
+        "analyticBound": 0,
+        "intervalOverlap": true,
+        "noiseTol": 0.02
+      },
+      {
+        "jitter": 0.00001,
+        "distance": 0.005648690038347948,
+        "analyticBound": 0.0059331262919989905,
+        "intervalOverlap": true,
+        "noiseTol": 0.02
+      },
+      {
+        "jitter": 0.0001,
+        "distance": 0.05698755306876063,
+        "analyticBound": 0.0593312629199899,
+        "intervalOverlap": false,
+        "noiseTol": 0.02
+      },
+      {
+        "jitter": 0.001,
+        "distance": 0.5843128593715239,
+        "analyticBound": 0.593312629199899,
+        "intervalOverlap": false,
+        "noiseTol": 0.02
+      }
+    ],
+    "knownOffsetConfound": {
+      "a": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "b": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "offset": 0.2,
+      "centeredResidual": 2.7755575615628914e-17
+    },
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
