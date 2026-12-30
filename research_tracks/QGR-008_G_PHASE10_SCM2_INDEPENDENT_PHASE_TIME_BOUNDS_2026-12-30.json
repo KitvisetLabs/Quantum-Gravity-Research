@@ -1,0 +1,55 @@
+{
+  "source": "QGR [R99 held-out phase nuisance](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/204018648a633d2bfb55c119c50fc4f329b7206d/research_tracks/QGR-008_G_PHASE9_SCM2_HELDOUT_TIMESTAMP_PHASE_NUISANCE_2026-12-30.md); Basler [rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter), EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20) CC BY-ND4.0 reference only; NIST [traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only.",
+  "result": {
+    "cases": [
+      {
+        "f": 100,
+        "offsetFreeResidualRange": 1.1102230246251565e-16,
+        "phaseTimestampDeviationBound": 0.05536192204167225,
+        "necessaryRangeMax": 0.1507238440833445,
+        "excluded": false,
+        "fixed": {
+          "fit": true,
+          "l": 0.08000000000000008,
+          "h": 0.11999999999999998
+        }
+      },
+      {
+        "f": 76,
+        "offsetFreeResidualRange": 0.5060697371127663,
+        "phaseTimestampDeviationBound": 0.0538786404686725,
+        "necessaryRangeMax": 0.147757280937345,
+        "excluded": true,
+        "fixed": {
+          "fit": false,
+          "l": 0.3552331995624954,
+          "h": -0.1108365375502708
+        }
+      },
+      {
+        "f": 4,
+        "offsetFreeResidualRange": 1.7454885629227719,
+        "phaseTimestampDeviationBound": 0.04942879574967326,
+        "necessaryRangeMax": 0.1388575914993465,
+        "excluded": true,
+        "fixed": {
+          "fit": false,
+          "l": 1.1924349217124854,
+          "h": -0.5130536412102863
+        }
+      }
+    ],
+    "phaseBound": 0.05,
+    "timeBound": 0.00001,
+    "noiseBound": 0.02,
+    "widePhase76": {
+      "fit": true,
+      "l": 0.0800000000000451,
+      "h": 0.11999999999998327
+    },
+    "widePhaseAdjustment": 0.30159289474462014,
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
