@@ -1,0 +1,39 @@
+{
+  "source": "Original finite polynomial algebra; previous Phase134 quartic and Phase132 first n−1 invariant moments; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "thresholdSquared": "(950-58*sqrt(145))/125",
+    "thresholdApprox": 1.418696625582924,
+    "cases": [
+      {
+        "epsilonNumerator": -15,
+        "denominator": 10,
+        "inside": false
+      },
+      {
+        "epsilonNumerator": -14,
+        "denominator": 10,
+        "inside": true
+      },
+      {
+        "epsilonNumerator": 0,
+        "denominator": 10,
+        "inside": true
+      },
+      {
+        "epsilonNumerator": 14,
+        "denominator": 10,
+        "inside": true
+      },
+      {
+        "epsilonNumerator": 15,
+        "denominator": 10,
+        "inside": false
+      }
+    ],
+    "criticalY": [
+      "(15-sqrt(145))/10",
+      "(15+sqrt(145))/10"
+    ],
+    "powerSumChange": "-5 epsilon for fifth moment"
+  }
+}

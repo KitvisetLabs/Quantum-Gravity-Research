@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R56",
+  "base": "ecb78908f0b3dc16385341366ae473e691f7d29c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE142_VIPAKA_INVERSE_DEPENDENCE_COMPARISON_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE142_VIPAKA_INVERSE_DEPENDENCE_COMPARISON_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE135_QUINTIC_REAL_ROOT_ADMISSIBILITY_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE135_QUINTIC_REAL_ROOT_ADMISSIBILITY_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R56_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R56_2026-12-30.json",
+    "scripts/qgr008_phase142_inverse_dependence.mjs",
+    "scripts/qgr009_phase135_quintic_admissibility.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
