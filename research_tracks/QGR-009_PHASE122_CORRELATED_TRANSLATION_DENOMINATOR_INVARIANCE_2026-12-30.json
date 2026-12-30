@@ -1,0 +1,70 @@
+{
+  "source": "Original finite theoretical algebra Phase121; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "rows": [
+      {
+        "gap": 1,
+        "records": [
+          {
+            "shift": 0,
+            "lo": "7973999000000",
+            "hi": "8025999000000"
+          },
+          {
+            "shift": 1,
+            "lo": "7973999000000",
+            "hi": "8025999000000"
+          },
+          {
+            "shift": 5,
+            "lo": "7973999000000",
+            "hi": "8025999000000"
+          }
+        ],
+        "certificate": true
+      },
+      {
+        "gap": 0.1,
+        "records": [
+          {
+            "shift": 0,
+            "lo": "61199000000",
+            "hi": "98799000000"
+          },
+          {
+            "shift": 1,
+            "lo": "61199000000",
+            "hi": "98799000000"
+          },
+          {
+            "shift": 5,
+            "lo": "61199000000",
+            "hi": "98799000000"
+          }
+        ],
+        "certificate": true
+      },
+      {
+        "gap": 0.01,
+        "records": [
+          {
+            "shift": 0,
+            "lo": "-17281000000",
+            "hi": "18879000000"
+          },
+          {
+            "shift": 1,
+            "lo": "-17281000000",
+            "hi": "18879000000"
+          },
+          {
+            "shift": 5,
+            "lo": "-17281000000",
+            "hi": "18879000000"
+          }
+        ],
+        "certificate": false
+      }
+    ]
+  }
+}
