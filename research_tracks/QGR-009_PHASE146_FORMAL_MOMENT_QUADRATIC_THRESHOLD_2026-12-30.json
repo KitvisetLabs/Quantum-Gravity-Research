@@ -1,0 +1,57 @@
+{
+  "source": "Original finite polynomial algebra, prior Phases144/145 normalized sign and higher moments; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "h_n": "0",
+        "deltaMinusOne": "3",
+        "deltaPlusOne": "3",
+        "meanShift": "3"
+      },
+      {
+        "n": 4,
+        "h_n": "91",
+        "deltaMinusOne": "732",
+        "deltaPlusOne": "-724",
+        "meanShift": "4"
+      },
+      {
+        "n": 5,
+        "h_n": "0",
+        "deltaMinusOne": "5",
+        "deltaPlusOne": "5",
+        "meanShift": "5"
+      },
+      {
+        "n": 6,
+        "h_n": "24970",
+        "deltaMinusOne": "299646",
+        "deltaPlusOne": "-299634",
+        "meanShift": "6"
+      },
+      {
+        "n": 7,
+        "h_n": "0",
+        "deltaMinusOne": "7",
+        "deltaPlusOne": "7",
+        "meanShift": "7"
+      },
+      {
+        "n": 8,
+        "h_n": "14057043",
+        "deltaMinusOne": "224912696",
+        "deltaPlusOne": "-224912680",
+        "meanShift": "8"
+      },
+      {
+        "n": 9,
+        "h_n": "0",
+        "deltaMinusOne": "9",
+        "deltaPlusOne": "9",
+        "meanShift": "9"
+      }
+    ],
+    "scope": "formal power series coefficient comparison"
+  }
+}
