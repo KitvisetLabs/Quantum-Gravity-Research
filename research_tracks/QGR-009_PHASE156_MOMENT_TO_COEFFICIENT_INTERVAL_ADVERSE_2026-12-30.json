@@ -1,0 +1,51 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase155 coefficient separation and Phase149 centered n4 moments; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "delta": -1,
+        "den": "200",
+        "center": "23200",
+        "independent": [
+          "22701",
+          "23701"
+        ],
+        "knownShared": [
+          "23100",
+          "23300"
+        ],
+        "numericIndependent": [
+          113.505,
+          118.505
+        ],
+        "numericKnownShared": [
+          115.5,
+          116.5
+        ]
+      },
+      {
+        "delta": 1,
+        "den": "200",
+        "center": "24000",
+        "independent": [
+          "23501",
+          "24501"
+        ],
+        "knownShared": [
+          "23900",
+          "24100"
+        ],
+        "numericIndependent": [
+          117.505,
+          122.505
+        ],
+        "numericKnownShared": [
+          119.5,
+          120.5
+        ]
+      }
+    ],
+    "independentOverlap": true,
+    "knownSharedDisjoint": true
+  }
+}
