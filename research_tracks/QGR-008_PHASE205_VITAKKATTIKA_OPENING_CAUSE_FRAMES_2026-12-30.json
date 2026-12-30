@@ -1,0 +1,89 @@
+{
+  "source": "SuttaCentral ancient Pāli public domain, [1.6 closure](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), [1.7 opening](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json) freshly fetched; [rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE).",
+  "result": {
+    "closure": "patthana1.6:133.1",
+    "opening": "patthana1.7:0.3",
+    "columns": [
+      "locator",
+      "cause",
+      "pluralOutput",
+      "rebirth",
+      "vitakkaToken",
+      "mindOriginToken",
+      "abbreviation"
+    ],
+    "rows": [
+      [
+        "patthana1.7:2.1",
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        "patthana1.7:3.1",
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "patthana1.7:4.1",
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        "patthana1.7:5.1",
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        "patthana1.7:6.1",
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        "patthana1.7:7.1",
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        "patthana1.7:8.1",
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "sums": [
+      7,
+      4,
+      7,
+      4,
+      4,
+      4
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R119",
+  "base": "fd354a23b885540119dd88b2cdc5ebbefa0362ea",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE29_SCM2_TOY_WIDE_SYMMETRIC_REGRET_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE29_SCM2_TOY_WIDE_SYMMETRIC_REGRET_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE205_VITAKKATTIKA_OPENING_CAUSE_FRAMES_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE205_VITAKKATTIKA_OPENING_CAUSE_FRAMES_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE198_POINT_ZERO_ZERO_ZERO_ONE_PERCENT_WIDTH_GRID_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE198_POINT_ZERO_ZERO_ZERO_ONE_PERCENT_WIDTH_GRID_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R119_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R119_2026-12-30.json",
+    "scripts/qgr008_phase205.mjs",
+    "scripts/qgr008g_phase29_wide_symmetric.mjs",
+    "scripts/qgr009_phase198_width.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
