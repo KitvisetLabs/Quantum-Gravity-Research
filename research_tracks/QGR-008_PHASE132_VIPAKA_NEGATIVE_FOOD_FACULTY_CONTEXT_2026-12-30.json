@@ -1,0 +1,151 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin.",
+  "result": {
+    "rows": [
+      {
+        "key": "patthana1.4:79.1",
+        "negativeKamma": false,
+        "negativeResultant": false,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": false
+      },
+      {
+        "key": "patthana1.4:80.1",
+        "negativeKamma": false,
+        "negativeResultant": false,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": true
+      },
+      {
+        "key": "patthana1.4:81.1",
+        "negativeKamma": true,
+        "negativeResultant": false,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": true,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": false
+      },
+      {
+        "key": "patthana1.4:82.1",
+        "negativeKamma": true,
+        "negativeResultant": false,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": true,
+        "external": true,
+        "nutritionOrigin": true,
+        "temperatureOrigin": true,
+        "abbrev": true
+      },
+      {
+        "key": "patthana1.4:83.1",
+        "negativeKamma": false,
+        "negativeResultant": true,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": true
+      },
+      {
+        "key": "patthana1.4:84.1",
+        "negativeKamma": false,
+        "negativeResultant": true,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": false
+      },
+      {
+        "key": "patthana1.4:85.1",
+        "negativeKamma": false,
+        "negativeResultant": true,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": true
+      },
+      {
+        "key": "patthana1.4:86.1",
+        "negativeKamma": false,
+        "negativeResultant": true,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": true,
+        "nutritionOrigin": true,
+        "temperatureOrigin": true,
+        "abbrev": true
+      },
+      {
+        "key": "patthana1.4:87.1",
+        "negativeKamma": false,
+        "negativeResultant": true,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": false
+      },
+      {
+        "key": "patthana1.4:88.1",
+        "negativeKamma": false,
+        "negativeResultant": false,
+        "negativeFood": true,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": true,
+        "nutritionOrigin": false,
+        "temperatureOrigin": true,
+        "abbrev": true
+      },
+      {
+        "key": "patthana1.4:89.1",
+        "negativeKamma": false,
+        "negativeResultant": false,
+        "negativeFood": false,
+        "negativeFaculty": true,
+        "intention": false,
+        "external": true,
+        "nutritionOrigin": true,
+        "temperatureOrigin": true,
+        "abbrev": true
+      },
+      {
+        "key": "patthana1.4:90.1",
+        "negativeKamma": false,
+        "negativeResultant": false,
+        "negativeFood": false,
+        "negativeFaculty": false,
+        "intention": false,
+        "external": false,
+        "nutritionOrigin": false,
+        "temperatureOrigin": false,
+        "abbrev": true
+      }
+    ]
+  }
+}
