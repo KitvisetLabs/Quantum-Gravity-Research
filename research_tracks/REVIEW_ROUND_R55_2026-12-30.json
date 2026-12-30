@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R55",
+  "base": "a8539cced3b0abd73401c537f36b5310e9e1e0c3",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE141_VIPAKA_NEGATIVE_DEPENDENCE_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE141_VIPAKA_NEGATIVE_DEPENDENCE_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE134_QUARTIC_EXACT_REAL_ROOT_INTERVAL_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE134_QUARTIC_EXACT_REAL_ROOT_INTERVAL_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R55_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R55_2026-12-30.json",
+    "scripts/qgr008_phase141_negative_dependence.mjs",
+    "scripts/qgr009_phase134_quartic_root_interval.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
