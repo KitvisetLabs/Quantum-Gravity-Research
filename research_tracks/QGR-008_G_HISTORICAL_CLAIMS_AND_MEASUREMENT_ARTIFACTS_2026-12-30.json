@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "owner": "Kanutsanan Pongpanna",
+  "id": "QGR-008-G",
+  "status": "owner-directed historical and artifact research, no detection evidence",
+  "sources": [
+    {
+      "author": "EMVA",
+      "title": "EMVA 1288 General Release 4.0",
+      "date": "2021-06-16",
+      "url": "https://www.emva.org/wp-content/uploads/EMVA1288General_4.0Release.pdf#page=23",
+      "rights": "reference only; no redistribution rights inferred"
+    },
+    {
+      "author": "NIST",
+      "title": "Traceability Considerations for the Characterization and Use of Measuring Systems",
+      "url": "https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems",
+      "rights": "reference only"
+    },
+    {
+      "author": "NIST/SEMATECH",
+      "title": "Engineering Statistics Handbook 2.2.3.4",
+      "url": "https://www.itl.nist.gov/div898/handbook/mpc/section2/mpc234.htm",
+      "rights": "reference only"
+    },
+    {
+      "author": "KitvisetLabs",
+      "title": "QGR008 canonical brief",
+      "url": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/9daa032da371c26bbbce68a9ac50fdab9f4a322c/research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md",
+      "rights": "repository terms, third-party citations distinct"
+    },
+    {
+      "author": "KitvisetLabs",
+      "title": "SCM research program and evidence roadmap",
+      "url": "https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md",
+      "rights": "repository terms, reference only"
+    },
+    {
+      "author": "KitvisetLabs",
+      "title": "SCM Lokathibodi formalism",
+      "url": "https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_LOKATHIBODI_MIND_MENTAL_FACTORS_CONTROL_FORMALISM_V0_1_2026-09-28.md",
+      "rights": "repository terms, reference only"
+    }
+  ],
+  "legacyScope": "No explicit QGR canonical instrument lane located; historical SCM home located and read in UQPU, crosswalk only",
+  "result": {
+    "assumption": "20 independent hypothetical null tests, each false positive probability 1/20",
+    "anyFalsePositive": {
+      "n": "67267626542454041806644399",
+      "d": "104857600000000000000000000",
+      "value": 0.6415140775914578
+    },
+    "unionBoundControlledEach": {
+      "n": "1",
+      "d": "400",
+      "familyBound": "1/20"
+    },
+    "unknownArtifactDoesNotIdentifyCause": true,
+    "spiritDetectionEvidence": null,
+    "communicationEvidence": null
+  }
+}

@@ -136,3 +136,7 @@ See [QGR-008 Phase 6](QGR-008_PHASE6_NONFABRICATIVE_AWARENESS_JHANA_AND_AI_2026-
 ## 16. Phase 7 — advanced mathematics and scientific modeling
 
 See [QGR-008 Phase 7 — Advanced Mathematics and Scientific Modeling](QGR-008_PHASE7_ADVANCED_MATHEMATICS_AND_SCIENTIFIC_MODELING_2026-12-17.md). This phase adds a typed multi-domain vocabulary, conditional-relation graphs, state-space models, information theory, Bayesian inference, Lean proof engineering, dimensional analysis and conservation-law accounting. It distinguishes the November Riemann-hypothesis announcement from the later December number-theory claims, and treats *absolute shtukas* as an arithmetic-geometry topic requiring its own exact definition—not as evidence for a consciousness/vacuum connection. Next priorities are the typed Pāli relation matrix and a vacuum-energy claim-audit template.
+
+
+### QGR-008-G — Historical claims and measurement-artifact research
+See [new recurring owner-directed sublane](QGR-008_G_HISTORICAL_CLAIMS_AND_MEASUREMENT_ARTIFACTS_2026-12-30.md). It extends C/F and scientific-method work; historical terms and safe artifact controls only, no verified detection or communication. Existing tracks A–F unchanged.

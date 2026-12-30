@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-30",
+  "base": "9daa032da371c26bbbce68a9ac50fdab9f4a322c",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_ABHIDHAMMA_CONSCIOUSNESS_VACUUM_ENERGY.md",
+    "research_tracks/QGR-008_G_HISTORICAL_CLAIMS_AND_MEASUREMENT_ARTIFACTS_2026-12-30.json",
+    "research_tracks/QGR-008_G_HISTORICAL_CLAIMS_AND_MEASUREMENT_ARTIFACTS_2026-12-30.md",
+    "research_tracks/REVIEW_QGR008G_2026-12-30.json",
+    "scripts/qgr008g_artifact_null_control.mjs"
+  ],
+  "expectedCount": 6,
+  "review": "Existing PR4 only; no merge"
+}

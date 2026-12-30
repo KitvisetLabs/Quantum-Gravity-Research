@@ -372,3 +372,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R90 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R90_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R90_2026-12-30.json) — source and adverse controls; review pending.
 
 - [R91 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R91_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R91_2026-12-30.json) — source and adverse controls; review pending.
+
+- [QGR008-G historical unusual-detection claims and measurement-artifact controls](research_tracks/QGR-008_G_HISTORICAL_CLAIMS_AND_MEASUREMENT_ARTIFACTS_2026-12-30.md) — owner research direction, no established detection or communication; review pending.
