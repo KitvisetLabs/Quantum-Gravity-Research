@@ -1,0 +1,155 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase143 affine scale and Phases141/142 admissibility theorems; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "cases": [
+          {
+            "h": "10",
+            "T": "600",
+            "dp": "-300",
+            "num": "90000",
+            "den": "216000000"
+          },
+          {
+            "h": "20",
+            "T": "2400",
+            "dp": "-2400",
+            "num": "5760000",
+            "den": "13824000000"
+          }
+        ],
+        "rawDifferenceFactor": "8",
+        "normalizedExactEqual": true
+      },
+      {
+        "n": 4,
+        "cases": [
+          {
+            "h": "10",
+            "T": "2000",
+            "dp": "-4000",
+            "num": "16000000",
+            "den": "16000000000000"
+          },
+          {
+            "h": "20",
+            "T": "8000",
+            "dp": "-64000",
+            "num": "4096000000",
+            "den": "4096000000000000"
+          }
+        ],
+        "rawDifferenceFactor": "16",
+        "normalizedExactEqual": true
+      },
+      {
+        "n": 5,
+        "cases": [
+          {
+            "h": "10",
+            "T": "5000",
+            "dp": "-50000",
+            "num": "2500000000",
+            "den": "3125000000000000000"
+          },
+          {
+            "h": "20",
+            "T": "20000",
+            "dp": "-1600000",
+            "num": "2560000000000",
+            "den": "3200000000000000000000"
+          }
+        ],
+        "rawDifferenceFactor": "32",
+        "normalizedExactEqual": true
+      },
+      {
+        "n": 6,
+        "cases": [
+          {
+            "h": "10",
+            "T": "10500",
+            "dp": "-600000",
+            "num": "360000000000",
+            "den": "1340095640625000000000000"
+          },
+          {
+            "h": "20",
+            "T": "42000",
+            "dp": "-38400000",
+            "num": "1474560000000000",
+            "den": "5489031744000000000000000000"
+          }
+        ],
+        "rawDifferenceFactor": "64",
+        "normalizedExactEqual": true
+      },
+      {
+        "n": 7,
+        "cases": [
+          {
+            "h": "10",
+            "T": "19600",
+            "dp": "-7000000",
+            "num": "49000000000000",
+            "den": "1111200682555801600000000000000"
+          },
+          {
+            "h": "20",
+            "T": "78400",
+            "dp": "-896000000",
+            "num": "802816000000000000",
+            "den": "18205911982994253414400000000000000"
+          }
+        ],
+        "rawDifferenceFactor": "128",
+        "normalizedExactEqual": true
+      },
+      {
+        "n": 8,
+        "cases": [
+          {
+            "h": "10",
+            "T": "33600",
+            "dp": "-80000000",
+            "num": "6400000000000000",
+            "den": "1624479439967024578560000000000000000"
+          },
+          {
+            "h": "20",
+            "T": "134400",
+            "dp": "-20480000000",
+            "num": "419430400000000000000",
+            "den": "106461884577678922780508160000000000000000"
+          }
+        ],
+        "rawDifferenceFactor": "256",
+        "normalizedExactEqual": true
+      },
+      {
+        "n": 9,
+        "cases": [
+          {
+            "h": "10",
+            "T": "54000",
+            "dp": "-900000000",
+            "num": "810000000000000000",
+            "den": "3904305912313344000000000000000000000000000"
+          },
+          {
+            "h": "20",
+            "T": "216000",
+            "dp": "-460800000000",
+            "num": "212336640000000000000000",
+            "den": "1023490369077469249536000000000000000000000000000"
+          }
+        ],
+        "rawDifferenceFactor": "512",
+        "normalizedExactEqual": true
+      }
+    ],
+    "scope": "squared normalized difference only"
+  }
+}
