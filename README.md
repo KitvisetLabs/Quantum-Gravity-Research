@@ -376,3 +376,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [QGR008-G historical unusual-detection claims and measurement-artifact controls](research_tracks/QGR-008_G_HISTORICAL_CLAIMS_AND_MEASUREMENT_ARTIFACTS_2026-12-30.md) — owner research direction, no established detection or communication; review pending.
 
 - [R92 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R92_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R92_2026-12-30.json) — source and adverse controls; review pending.
+
+- [R93 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R93_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R93_2026-12-30.json) — source and adverse controls; review pending.
