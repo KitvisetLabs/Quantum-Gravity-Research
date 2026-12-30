@@ -1,0 +1,69 @@
+{
+  "source": "QGR [R108 joint anchors](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/26c752f2da118564eec00cf8818b8230a106adc5/research_tracks/QGR-008_G_PHASE18_SCM2_TWO_ANCHORS_JOINT_VS_MARGINAL_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only; synthetic numbers original.",
+  "result": {
+    "prior": {
+      "fit": true,
+      "lo": -15,
+      "hi": -15,
+      "d": -15,
+      "offset": [
+        140,
+        140
+      ]
+    },
+    "heldout": [
+      {
+        "e": 39,
+        "fit": false,
+        "lo": -15,
+        "hi": -15.333333333333334
+      },
+      {
+        "e": 40,
+        "fit": true,
+        "lo": -15,
+        "hi": -15,
+        "d": -15,
+        "offset": [
+          140,
+          140
+        ]
+      },
+      {
+        "e": 50,
+        "fit": true,
+        "lo": -15,
+        "hi": -15,
+        "d": -15,
+        "offset": [
+          140,
+          140
+        ]
+      },
+      {
+        "e": 60,
+        "fit": true,
+        "lo": -15,
+        "hi": -15,
+        "d": -15,
+        "offset": [
+          140,
+          140
+        ]
+      },
+      {
+        "e": 61,
+        "fit": false,
+        "lo": -14,
+        "hi": -15
+      }
+    ],
+    "prediction": [
+      40,
+      60
+    ],
+    "entityEvidence": null,
+    "sourceIdentity": null,
+    "communicationEvidence": null
+  }
+}
