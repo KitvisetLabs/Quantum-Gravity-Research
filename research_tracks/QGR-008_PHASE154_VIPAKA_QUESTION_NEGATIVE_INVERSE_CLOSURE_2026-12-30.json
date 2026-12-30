@@ -1,0 +1,57 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), anchors196,364,368–396 and section headings368.0/384.0.1. Original analysis.",
+  "result": {
+    "negativeOutlineAnchors": [
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383
+    ],
+    "newNegativeLabels": [
+      "nasahajāte",
+      "nanissaye",
+      "noatthiyā",
+      "noavigate"
+    ],
+    "increase": [
+      "Nahetuyā",
+      "naārammaṇe",
+      "naanantare",
+      "nasamanantare",
+      "naaññamaññe",
+      "naupanissaye",
+      "napurejāte",
+      "nakamme",
+      "navipāke",
+      "naāhāre",
+      "naindriye",
+      "najhāne",
+      "namagge",
+      "nasampayutte",
+      "navippayutte",
+      "nonatthiyā",
+      "novigate"
+    ],
+    "decrease": [
+      "naadhipatiyā",
+      "napacchājāte",
+      "naāsevane"
+    ],
+    "inverseLabelsMatchingPositive": 23,
+    "omittedPositiveCause": "Hetuyā",
+    "closure": 396,
+    "scope": "visible textual counts only"
+  }
+}
