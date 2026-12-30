@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R54",
+  "base": "37ddf44ce2b6e175a283216a3accd9da2eb7834b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE140_VIPAKA_DEPENDENCE_COUNT_COMPARISON_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE140_VIPAKA_DEPENDENCE_COUNT_COMPARISON_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE133_CONSTANT_PERTURBATION_BRACKET_BOUND_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE133_CONSTANT_PERTURBATION_BRACKET_BOUND_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R54_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R54_2026-12-30.json",
+    "scripts/qgr008_phase140_dependence_count_comparison.mjs",
+    "scripts/qgr009_phase133_perturbation_bracket_bound.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

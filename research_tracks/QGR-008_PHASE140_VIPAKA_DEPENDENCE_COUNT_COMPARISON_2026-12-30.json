@@ -1,0 +1,149 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin.",
+  "result": {
+    "changes": [
+      {
+        "k": "hetuyā",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "ārammaṇe",
+        "prior": 5,
+        "next": 7,
+        "delta": 2
+      },
+      {
+        "k": "adhipatiyā",
+        "prior": 9,
+        "next": 17,
+        "delta": 8
+      },
+      {
+        "k": "anantare",
+        "prior": 5,
+        "next": 7,
+        "delta": 2
+      },
+      {
+        "k": "samanantare",
+        "prior": 5,
+        "next": 7,
+        "delta": 2
+      },
+      {
+        "k": "sahajāte",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "aññamaññe",
+        "prior": 7,
+        "next": 9,
+        "delta": 2
+      },
+      {
+        "k": "nissaye",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "upanissaye",
+        "prior": 5,
+        "next": 7,
+        "delta": 2
+      },
+      {
+        "k": "purejāte",
+        "prior": 3,
+        "next": 7,
+        "delta": 4
+      },
+      {
+        "k": "āsevane",
+        "prior": 2,
+        "next": 4,
+        "delta": 2
+      },
+      {
+        "k": "kamme",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "vipāke",
+        "prior": 9,
+        "next": 9,
+        "delta": 0
+      },
+      {
+        "k": "āhāre",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "indriye",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "jhāne",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "magge",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "sampayutte",
+        "prior": 5,
+        "next": 7,
+        "delta": 2
+      },
+      {
+        "k": "vippayutte",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "atthiyā",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      },
+      {
+        "k": "natthiyā",
+        "prior": 5,
+        "next": 7,
+        "delta": 2
+      },
+      {
+        "k": "vigate",
+        "prior": 5,
+        "next": 7,
+        "delta": 2
+      },
+      {
+        "k": "avigate",
+        "prior": 13,
+        "next": 17,
+        "delta": 4
+      }
+    ],
+    "baseCount": 23,
+    "dependenceCount": 23,
+    "abbreviated184": true,
+    "closure186": "Anulomaṁ."
+  }
+}

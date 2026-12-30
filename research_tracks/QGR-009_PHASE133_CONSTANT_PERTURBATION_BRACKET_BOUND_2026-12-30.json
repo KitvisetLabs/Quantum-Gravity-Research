@@ -1,0 +1,55 @@
+{
+  "source": "Original finite abstract algebra Phase131/132; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "rows": [
+      {
+        "n": 4,
+        "boundNumerator": "1989801",
+        "denominator": "100000000",
+        "bound": 0.01989801,
+        "safeBoth": true,
+        "adverseFixedBrackets": false
+      },
+      {
+        "n": 5,
+        "boundNumerator": "399950001",
+        "denominator": "10000000000",
+        "bound": 0.0399950001,
+        "safeBoth": true,
+        "adverseFixedBrackets": false
+      },
+      {
+        "n": 6,
+        "boundNumerator": "119585050299",
+        "denominator": "1000000000000",
+        "bound": 0.119585050299,
+        "safeBoth": true,
+        "adverseFixedBrackets": false
+      },
+      {
+        "n": 7,
+        "boundNumerator": "35995100139999",
+        "denominator": "100000000000000",
+        "bound": 0.35995100139999,
+        "safeBoth": true,
+        "adverseFixedBrackets": false
+      },
+      {
+        "n": 8,
+        "boundNumerator": "14362044955859601",
+        "denominator": "10000000000000000",
+        "bound": 1.43620449558596,
+        "safeBoth": true,
+        "adverseFixedBrackets": false
+      },
+      {
+        "n": 9,
+        "boundNumerator": "5759180027299700001",
+        "denominator": "1000000000000000000",
+        "bound": 5.7591800272997,
+        "safeBoth": true,
+        "adverseFixedBrackets": false
+      }
+    ]
+  }
+}
