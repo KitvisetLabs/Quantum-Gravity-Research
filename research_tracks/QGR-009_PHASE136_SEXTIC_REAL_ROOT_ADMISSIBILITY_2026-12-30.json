@@ -1,0 +1,47 @@
+{
+  "source": "Original finite polynomial algebra; previous Phase135 quintic and Phase132 invariant first n−1 moments; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "lower": "(160-112*sqrt(7))/27",
+    "upper": "225/64",
+    "lowerApprox": -5.049042475527192,
+    "upperApprox": 3.515625,
+    "cases": [
+      {
+        "epsilonNumerator": -60,
+        "denominator": 10,
+        "lower": false,
+        "upper": true,
+        "inside": false
+      },
+      {
+        "epsilonNumerator": -50,
+        "denominator": 10,
+        "lower": true,
+        "upper": true,
+        "inside": true
+      },
+      {
+        "epsilonNumerator": 0,
+        "denominator": 10,
+        "lower": true,
+        "upper": true,
+        "inside": true
+      },
+      {
+        "epsilonNumerator": 35,
+        "denominator": 10,
+        "lower": true,
+        "upper": true,
+        "inside": true
+      },
+      {
+        "epsilonNumerator": 36,
+        "denominator": 10,
+        "lower": true,
+        "upper": false,
+        "inside": false
+      }
+    ],
+    "powerSumChange": "-6 epsilon for sixth moment"
+  }
+}
