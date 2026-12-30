@@ -1,0 +1,31 @@
+{
+  "source": "Original exact algebra, Newton identities; conceptual reference David Tong, [QM section 2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference-only, no redistribution license assumed.",
+  "result": {
+    "rows": [
+      {
+        "r1": 0.001,
+        "r2": 0.04,
+        "lower": 0.18082833333333334,
+        "witness": 0.18088338316666666,
+        "lowerNumerator": "1084970000000",
+        "witnessNumerator": "1085300299000"
+      },
+      {
+        "r1": 0.0011,
+        "r2": 0.04,
+        "lower": 0.005777833333333334,
+        "witness": 0.0058422436115,
+        "lowerNumerator": "34667000000",
+        "witnessNumerator": "35053461669"
+      },
+      {
+        "r1": 0.0012,
+        "r2": 0.04,
+        "lower": -0.16927266666666665,
+        "witness": -0.16919819495466668,
+        "lowerNumerator": "-1015636000000",
+        "witnessNumerator": "-1015189169728"
+      }
+    ]
+  }
+}
