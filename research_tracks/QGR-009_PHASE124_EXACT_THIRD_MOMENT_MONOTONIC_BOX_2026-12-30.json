@@ -1,0 +1,55 @@
+{
+  "source": "Original finite algebra Phase123 correlated invariance; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "rows": [
+      {
+        "gap": 1,
+        "error": 0.001,
+        "derivativeLo": "275862006000000",
+        "lo": "-16491922002000000000",
+        "hi": "-15507921998000000000",
+        "samples": 125
+      },
+      {
+        "gap": 1,
+        "error": 0.1,
+        "derivativeLo": "262260000000000",
+        "lo": "-64422000000000000000",
+        "hi": "33982000000000000000",
+        "samples": 125
+      },
+      {
+        "gap": 0.1,
+        "error": 0.001,
+        "derivativeLo": "122545206000000",
+        "lo": "-289783602000000000",
+        "hi": "257896402000000000",
+        "samples": 125
+      },
+      {
+        "gap": 0.1,
+        "error": 0.1,
+        "derivativeLo": "113220000000000",
+        "lo": "-26838000000000000000",
+        "hi": "27934000000000000000",
+        "samples": 125
+      },
+      {
+        "gap": 0.01,
+        "error": 0.001,
+        "derivativeLo": "109351926000000",
+        "lo": "-254124162000000000",
+        "hi": "254200642000000000",
+        "samples": 125
+      },
+      {
+        "gap": 0.01,
+        "error": 0.1,
+        "derivativeLo": "100454400000000",
+        "lo": "-24875856000000000000",
+        "hi": "25960624000000000000",
+        "samples": 125
+      }
+    ]
+  }
+}

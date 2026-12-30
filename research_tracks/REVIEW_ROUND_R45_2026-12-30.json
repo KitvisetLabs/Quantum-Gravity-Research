@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R45",
+  "base": "c35228ebe952a12f4cbf2b9b6ea89442fe88d17d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE131_VIPAKA_NEGATIVE_PRIOR_ARISING_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE131_VIPAKA_NEGATIVE_PRIOR_ARISING_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE124_EXACT_THIRD_MOMENT_MONOTONIC_BOX_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE124_EXACT_THIRD_MOMENT_MONOTONIC_BOX_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R45_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R45_2026-12-30.json",
+    "scripts/qgr008_phase131_negative_prior_arising.mjs",
+    "scripts/qgr009_phase124_third_moment_monotonic_box.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
