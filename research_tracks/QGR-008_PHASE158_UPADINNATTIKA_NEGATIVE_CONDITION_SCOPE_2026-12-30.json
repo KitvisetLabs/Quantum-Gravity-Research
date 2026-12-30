@@ -1,0 +1,42 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), anchors50–72. Original analysis.",
+  "result": {
+    "negativePredominance": [
+      50,
+      51,
+      52,
+      53
+    ],
+    "chain54": [
+      "naanantara",
+      "nasamanantara",
+      "naaññamañña",
+      "naupanissaya",
+      "napurejāta",
+      "napacchājāta",
+      "naāsevana"
+    ],
+    "negativeKamma": [
+      56,
+      57
+    ],
+    "negativeResultant": [
+      58,
+      59,
+      60,
+      61
+    ],
+    "foodOriginExplicit": {
+      "63": false,
+      "65": true,
+      "67": true
+    },
+    "associationAnalogy": 69,
+    "negativeDissociationFormless": [
+      70,
+      71,
+      72
+    ],
+    "scope": "visible textual clauses only"
+  }
+}
