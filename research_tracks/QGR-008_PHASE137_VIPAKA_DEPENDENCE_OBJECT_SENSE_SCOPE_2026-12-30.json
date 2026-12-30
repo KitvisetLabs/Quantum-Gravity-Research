@@ -1,0 +1,125 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin.",
+  "result": {
+    "rows": [
+      {
+        "key": "patthana1.4:141.1",
+        "object": false,
+        "predominance": false,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:142.1",
+        "object": true,
+        "predominance": false,
+        "rebirth": true,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:143.1",
+        "object": true,
+        "predominance": false,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:144.1",
+        "object": true,
+        "predominance": false,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:145.1",
+        "object": true,
+        "predominance": false,
+        "rebirth": true,
+        "exclusion": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:146.1",
+        "object": true,
+        "predominance": false,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:147.1",
+        "object": true,
+        "predominance": false,
+        "rebirth": true,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:148.1",
+        "object": true,
+        "predominance": false,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:149.1",
+        "object": false,
+        "predominance": true,
+        "rebirth": true,
+        "exclusion": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:150.1",
+        "object": false,
+        "predominance": false,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:151.1",
+        "object": false,
+        "predominance": true,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:152.1",
+        "object": false,
+        "predominance": true,
+        "rebirth": false,
+        "exclusion": false,
+        "abbreviated": false
+      }
+    ],
+    "paired": [
+      {
+        "x": "cakkhu",
+        "pair": true
+      },
+      {
+        "x": "sota",
+        "pair": true
+      },
+      {
+        "x": "ghāna",
+        "pair": true
+      },
+      {
+        "x": "jivhā",
+        "pair": true
+      },
+      {
+        "x": "kāya",
+        "pair": true
+      }
+    ]
+  }
+}
