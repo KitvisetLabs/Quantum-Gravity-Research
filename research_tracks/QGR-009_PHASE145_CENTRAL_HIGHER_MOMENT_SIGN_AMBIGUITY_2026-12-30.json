@@ -1,0 +1,148 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase144 scale-normalized moment separation; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "p2": "8",
+        "cases": [
+          {
+            "delta": "-1",
+            "dn": "3",
+            "dn1": "0",
+            "dn2": "20",
+            "squared": "9"
+          },
+          {
+            "delta": "1",
+            "dn": "-3",
+            "dn1": "0",
+            "dn2": "-20",
+            "squared": "9"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "p2": "20",
+        "cases": [
+          {
+            "delta": "-1",
+            "dn": "4",
+            "dn1": "0",
+            "dn2": "60",
+            "squared": "16"
+          },
+          {
+            "delta": "1",
+            "dn": "-4",
+            "dn1": "0",
+            "dn2": "-60",
+            "squared": "16"
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "p2": "40",
+        "cases": [
+          {
+            "delta": "-1",
+            "dn": "5",
+            "dn1": "0",
+            "dn2": "140",
+            "squared": "25"
+          },
+          {
+            "delta": "1",
+            "dn": "-5",
+            "dn1": "0",
+            "dn2": "-140",
+            "squared": "25"
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "p2": "70",
+        "cases": [
+          {
+            "delta": "-1",
+            "dn": "6",
+            "dn1": "0",
+            "dn2": "280",
+            "squared": "36"
+          },
+          {
+            "delta": "1",
+            "dn": "-6",
+            "dn1": "0",
+            "dn2": "-280",
+            "squared": "36"
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "p2": "112",
+        "cases": [
+          {
+            "delta": "-1",
+            "dn": "7",
+            "dn1": "0",
+            "dn2": "504",
+            "squared": "49"
+          },
+          {
+            "delta": "1",
+            "dn": "-7",
+            "dn1": "0",
+            "dn2": "-504",
+            "squared": "49"
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "p2": "168",
+        "cases": [
+          {
+            "delta": "-1",
+            "dn": "8",
+            "dn1": "0",
+            "dn2": "840",
+            "squared": "64"
+          },
+          {
+            "delta": "1",
+            "dn": "-8",
+            "dn1": "0",
+            "dn2": "-840",
+            "squared": "64"
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "p2": "240",
+        "cases": [
+          {
+            "delta": "-1",
+            "dn": "9",
+            "dn1": "0",
+            "dn2": "1320",
+            "squared": "81"
+          },
+          {
+            "delta": "1",
+            "dn": "-9",
+            "dn1": "0",
+            "dn2": "-1320",
+            "squared": "81"
+          }
+        ]
+      }
+    ],
+    "scope": "central moments and sign ambiguity"
+  }
+}
