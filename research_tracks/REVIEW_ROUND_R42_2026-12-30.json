@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R42",
+  "base": "de42ad9dce8b2deb9e20edcccdc53c4d4d5e3266",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE128_VIPAKA_MUTUAL_REPETITION_RESULTANT_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE128_VIPAKA_MUTUAL_REPETITION_RESULTANT_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE121_TRANSLATED_GATE_ADVERSE_SHIFT_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE121_TRANSLATED_GATE_ADVERSE_SHIFT_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R42_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R42_2026-12-30.json",
+    "scripts/qgr008_phase128_vipaka_conditions.mjs",
+    "scripts/qgr009_phase121_translated_gate.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

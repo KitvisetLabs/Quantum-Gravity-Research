@@ -272,3 +272,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ## 2026-12-30 interdisciplinary research direction
 - [Owner-directed research scope and open-AI source watch](research_tracks/CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.md) · [bounded review](research_tracks/REVIEW_DIRECTION_2026-12-30.json) — direction only, evidence classes separated, review pending.
+
+- [R42 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R42_2026-12-30.md) and [bounded review](research_tracks/REVIEW_ROUND_R42_2026-12-30.json) — source and adverse controls; review pending.
