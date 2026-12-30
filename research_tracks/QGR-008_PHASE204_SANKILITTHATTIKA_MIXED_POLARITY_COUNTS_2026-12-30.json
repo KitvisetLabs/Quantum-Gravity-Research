@@ -1,0 +1,219 @@
+{
+  "source": "SuttaCentral ancient Pāli public domain, [Bilara pinned source](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), [rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE).",
+  "result": {
+    "causeNegative": [
+      {
+        "label": "naārammaṇe",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "naadhipatiyā",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "naanantare",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "nasamanantare",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "naaññamaññe",
+        "n": 3,
+        "reference": 10
+      },
+      {
+        "label": "naupanissaye",
+        "n": 7,
+        "reference": 13
+      },
+      {
+        "label": "napurejāte",
+        "n": 7,
+        "reference": 12
+      },
+      {
+        "label": "napacchājāte",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "naāsevane",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "nakamme",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "navipāke",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "naāhāre",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "naindriye",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "najhāne",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "namagge",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "nasampayutte",
+        "n": 3,
+        "reference": 10
+      },
+      {
+        "label": "navippayutte",
+        "n": 3,
+        "reference": 8
+      },
+      {
+        "label": "nonatthiyā",
+        "n": 7,
+        "reference": 14
+      },
+      {
+        "label": "novigate",
+        "n": 7,
+        "reference": 14
+      }
+    ],
+    "negativeCausePositive": [
+      {
+        "label": "ārammaṇe",
+        "n": 6,
+        "reference": 6
+      },
+      {
+        "label": "adhipatiyā",
+        "n": 8,
+        "reference": 8
+      },
+      {
+        "label": "anantare",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "samanantare",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "sahajāte",
+        "n": 9,
+        "reference": 9
+      },
+      {
+        "label": "aññamaññe",
+        "n": 3,
+        "reference": 3
+      },
+      {
+        "label": "nissaye",
+        "n": 13,
+        "reference": 13
+      },
+      {
+        "label": "upanissaye",
+        "n": 8,
+        "reference": 8
+      },
+      {
+        "label": "purejāte",
+        "n": 3,
+        "reference": 3
+      },
+      {
+        "label": "pacchājāte",
+        "n": 3,
+        "reference": 3
+      },
+      {
+        "label": "āsevane",
+        "n": 3,
+        "reference": 3
+      },
+      {
+        "label": "kamme",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "vipāke",
+        "n": 4,
+        "reference": 4
+      },
+      {
+        "label": "āhāre",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "indriye",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "jhāne",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "magge",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "sampayutte",
+        "n": 3,
+        "reference": 3
+      },
+      {
+        "label": "vippayutte",
+        "n": 5,
+        "reference": 5
+      },
+      {
+        "label": "atthiyā",
+        "n": 13,
+        "reference": 13
+      },
+      {
+        "label": "natthiyā",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "vigate",
+        "n": 7,
+        "reference": 7
+      },
+      {
+        "label": "avigate",
+        "n": 13,
+        "reference": 13
+      }
+    ]
+  }
+}
