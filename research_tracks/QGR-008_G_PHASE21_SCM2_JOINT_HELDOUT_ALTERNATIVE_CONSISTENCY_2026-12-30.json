@@ -1,0 +1,86 @@
+{
+  "source": "[Phase20](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/caf71c8207d2de407b28212d372dd8ab55585080/research_tracks/QGR-008_G_PHASE20_SCM2_PRIOR_ANCHOR_ERROR_PREDICTION_SENSITIVITY_2026-12-30.md); [NIST measurement traceability context](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only; UQPU SCM canonical home [roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md).",
+  "result": {
+    "cases": [
+      {
+        "g": 33,
+        "h": 48,
+        "G": {
+          "fit": true,
+          "lo": -17,
+          "hi": -17
+        },
+        "H": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        },
+        "joint": {
+          "fit": false,
+          "lo": -5,
+          "hi": -17
+        }
+      },
+      {
+        "g": 62,
+        "h": 48,
+        "G": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        },
+        "H": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        },
+        "joint": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        }
+      },
+      {
+        "g": 33,
+        "h": 16,
+        "G": {
+          "fit": true,
+          "lo": -17,
+          "hi": -17
+        },
+        "H": {
+          "fit": true,
+          "lo": -17,
+          "hi": -17
+        },
+        "joint": {
+          "fit": true,
+          "lo": -17,
+          "hi": -17
+        }
+      },
+      {
+        "g": 62,
+        "h": 16,
+        "G": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        },
+        "H": {
+          "fit": true,
+          "lo": -17,
+          "hi": -17
+        },
+        "joint": {
+          "fit": false,
+          "lo": -14,
+          "hi": -26
+        }
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
