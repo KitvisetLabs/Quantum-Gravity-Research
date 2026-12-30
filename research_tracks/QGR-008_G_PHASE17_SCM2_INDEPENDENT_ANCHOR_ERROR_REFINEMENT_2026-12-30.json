@@ -1,0 +1,122 @@
+{
+  "source": "QGR [R106 fifth anchor projected overlap](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/3b30befe29b79e2f9bd0cbe96ced22c8a79bb3b0/research_tracks/QGR-008_G_PHASE16_SCM2_EXTRA_ANCHOR_FEASIBLE_INTERVAL_OVERLAP_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) reference only; original synthetic numbers.",
+  "result": {
+    "baseAB": [
+      -50,
+      75
+    ],
+    "baseCD": [
+      80,
+      135
+    ],
+    "cases": [
+      {
+        "r": 0,
+        "AB": [
+          -50,
+          75
+        ],
+        "CD": [
+          80,
+          135
+        ],
+        "overlap": null,
+        "overlapLength": 0
+      },
+      {
+        "r": 1,
+        "AB": [
+          -51,
+          76
+        ],
+        "CD": [
+          79,
+          136
+        ],
+        "overlap": null,
+        "overlapLength": 0
+      },
+      {
+        "r": 2,
+        "AB": [
+          -52,
+          77
+        ],
+        "CD": [
+          78,
+          137
+        ],
+        "overlap": null,
+        "overlapLength": 0
+      },
+      {
+        "r": 2.5,
+        "AB": [
+          -52.5,
+          77.5
+        ],
+        "CD": [
+          77.5,
+          137.5
+        ],
+        "overlap": [
+          77.5,
+          77.5
+        ],
+        "overlapLength": 0
+      },
+      {
+        "r": 3,
+        "AB": [
+          -53,
+          78
+        ],
+        "CD": [
+          77,
+          138
+        ],
+        "overlap": [
+          77,
+          78
+        ],
+        "overlapLength": 1
+      },
+      {
+        "r": 5,
+        "AB": [
+          -55,
+          80
+        ],
+        "CD": [
+          75,
+          140
+        ],
+        "overlap": [
+          75,
+          80
+        ],
+        "overlapLength": 5
+      },
+      {
+        "r": 10,
+        "AB": [
+          -60,
+          85
+        ],
+        "CD": [
+          70,
+          145
+        ],
+        "overlap": [
+          70,
+          85
+        ],
+        "overlapLength": 15
+      }
+    ],
+    "criticalError": 2.5,
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
