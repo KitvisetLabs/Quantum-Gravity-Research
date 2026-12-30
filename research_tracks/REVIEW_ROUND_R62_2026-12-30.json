@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R62",
+  "base": "ec5fe5b02997899f593e4ad549a3d85f0d8808f5",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE148_VIPAKA_DECISIVE_SUPPORT_SUBTYPE_PAIRS_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE148_VIPAKA_DECISIVE_SUPPORT_SUBTYPE_PAIRS_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE141_ODD_DEGREE_CENTRAL_EXTREMUM_LEMMA_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE141_ODD_DEGREE_CENTRAL_EXTREMUM_LEMMA_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R62_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R62_2026-12-30.json",
+    "scripts/qgr008_phase148_decisive_support_pairs.mjs",
+    "scripts/qgr009_phase141_odd_central_extremum.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

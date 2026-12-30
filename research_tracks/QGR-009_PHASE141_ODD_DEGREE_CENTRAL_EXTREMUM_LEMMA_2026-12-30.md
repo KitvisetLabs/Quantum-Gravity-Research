@@ -1,0 +1,7 @@
+# Phase 141 — General odd-degree central extremum lemma
+
+For P(u)=∏(u−j), j=−m…m, m≥1, P(u+1)(u−m)=P(u)(u+m+1). For noninteger 0<u<m, ratio of magnitudes exceeds1, since u+m+1>m−u. Therefore maximum magnitude in each successive positive unit interval strictly increases by evaluating the shifted maximizer from the prior interval. Odd symmetry gives mirrored extrema; central pair is strictly smallest E, not merely a numerical pattern at degrees5,7,9. Rolle and degree give one critical point per adjacent zero pair. Alternating extrema imply exactly 2m+1 distinct real roots for P+ε iff |ε|<E; equality repeats. Also E<P(m+1) because shifting a central maximizer repeatedly outwards increases magnitude, and P grows on outside positive ray. Hence after translation x=u+m+1 all roots strictly positive. Exact rational ratio and strict inequality tested for degrees3…17, illustrative tests not the proof. First n−1 power sums stay fixed. Abstract finite math only.
+
+Source: Original finite polynomial algebra, prior Phases135/138/140 odd degree critical values, Phase137 midpoint; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.
+
+[Structured result](QGR-009_PHASE141_ODD_DEGREE_CENTRAL_EXTREMUM_LEMMA_2026-12-30.json), reproduce `node scripts/qgr009_phase141_odd_central_extremum.mjs`; V8 independently evaluated, independent review pending.
