@@ -1,0 +1,47 @@
+{
+  "source": "Original exact cubic discriminant and Newton identities, Phase166 fixed brackets; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "lower": [
+      {
+        "delta": -1481,
+        "valid": false,
+        "disc": "66720725916657854976000000000000000000000000000000000000000000",
+        "e3Positive": false
+      },
+      {
+        "delta": -1480,
+        "valid": true,
+        "disc": "66714027845380286976000000000000000000000000000000000000000000",
+        "e3Positive": true
+      }
+    ],
+    "upper": [
+      {
+        "delta": 1857,
+        "valid": true,
+        "disc": "15103867463870976000000000000000000000000000000000000000000",
+        "e3Positive": true
+      },
+      {
+        "delta": 1858,
+        "valid": false,
+        "disc": "-18173442725697024000000000000000000000000000000000000000000",
+        "e3Positive": true
+      }
+    ],
+    "bracketFailureControls": [
+      {
+        "delta": -5,
+        "valid": true,
+        "disc": "48166658355767486976000000000000000000000000000000000000000000",
+        "e3Positive": true
+      },
+      {
+        "delta": 29,
+        "valid": true,
+        "disc": "47534860577450174976000000000000000000000000000000000000000000",
+        "e3Positive": true
+      }
+    ]
+  }
+}

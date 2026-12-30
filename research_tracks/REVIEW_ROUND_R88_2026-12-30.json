@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R88",
+  "base": "aace5e47dc7155cc1a5343ac37747a2c2498b4ed",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE174_UPADINNATTIKA_NUTRIENT_CONTEXT_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE174_UPADINNATTIKA_NUTRIENT_CONTEXT_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE167_COMMON_SHIFT_DISCRIMINANT_REALIZABILITY_RANGE_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE167_COMMON_SHIFT_DISCRIMINANT_REALIZABILITY_RANGE_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R88_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R88_2026-12-30.json",
+    "scripts/qgr008_phase174.mjs",
+    "scripts/qgr009_phase167.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}
