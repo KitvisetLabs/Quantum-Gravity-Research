@@ -1,0 +1,44 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase157 joint gap and Phase154 squared-root polynomial; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 4,
+        "k": 2,
+        "checks": 27,
+        "magnitude": [
+          3,
+          5
+        ]
+      },
+      {
+        "n": 6,
+        "k": 3,
+        "checks": 81,
+        "magnitude": [
+          3.3333333333333335,
+          4.666666666666667
+        ]
+      },
+      {
+        "n": 8,
+        "k": 4,
+        "checks": 243,
+        "magnitude": [
+          3.5,
+          4.5
+        ]
+      },
+      {
+        "n": 10,
+        "k": 5,
+        "checks": 729,
+        "magnitude": [
+          3.6,
+          4.4
+        ]
+      }
+    ],
+    "scope": "shared lower moments exact dependency, synthetic interval errors"
+  }
+}
