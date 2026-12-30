@@ -1,0 +1,71 @@
+{
+  "source": "QGR [R107 fifth-anchor error refinement](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/404198590cb36e9be0a2eb7c52d3003135d4a038/research_tracks/QGR-008_G_PHASE17_SCM2_INDEPENDENT_ANCHOR_ERROR_REFINEMENT_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) reference only; original synthetic numbers.",
+  "result": {
+    "cases": [
+      {
+        "name": "AB",
+        "first": {
+          "fit": true,
+          "lo": 20,
+          "hi": 20,
+          "d": 20,
+          "offset": [
+            -5,
+            -5
+          ]
+        },
+        "second": {
+          "fit": true,
+          "lo": 7.5,
+          "hi": 15,
+          "d": 11.25,
+          "offset": [
+            -10,
+            3.75
+          ]
+        },
+        "joint": {
+          "fit": false,
+          "lo": 20,
+          "hi": -10
+        }
+      },
+      {
+        "name": "CD",
+        "first": {
+          "fit": true,
+          "lo": -15,
+          "hi": 0,
+          "d": -7.5,
+          "offset": [
+            117.5,
+            125
+          ]
+        },
+        "second": {
+          "fit": true,
+          "lo": -15,
+          "hi": -15,
+          "d": -15,
+          "offset": [
+            140,
+            140
+          ]
+        },
+        "joint": {
+          "fit": true,
+          "lo": -15,
+          "hi": -15,
+          "d": -15,
+          "offset": [
+            140,
+            140
+          ]
+        }
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
