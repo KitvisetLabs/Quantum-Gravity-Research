@@ -1,0 +1,1 @@
+const result={deltaProductBound:"K²-(K-v)(K+u)=K(v-u)+uv < eps/50",proofNumerator:BigInt(22*121+2541)*50n+"",proofDenominator:String(2541*121),bound:"0 < (v-u)/eps -1/(6K²) < eps*(1/(50*6*21*20*41*21)+1/(2541²*21))",coefficient:1/(50*6*21*20*41*21)+1/(2541**2*21)};if(!((22/2541+1/121)<1/50))throw Error("bound");if(typeof console!=="undefined")console.log(JSON.stringify(result));

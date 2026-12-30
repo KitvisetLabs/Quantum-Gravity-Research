@@ -1,0 +1,66 @@
+{
+  "source": "Mahāsaṅgīti Pāli Tipiṭaka, SuttaCentral Bilara root, ancient Pāli public-domain text; [pinned 1.5](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), §§362–363, [license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE). Exact lexical numeric transcription.",
+  "result": {
+    "full": 19,
+    "abbreviated": 9,
+    "shared": [
+      {
+        "k": "naārammaṇe",
+        "v": 7,
+        "prior": 7
+      },
+      {
+        "k": "naadhipatiyā",
+        "v": 7,
+        "prior": 7
+      },
+      {
+        "k": "naanantare",
+        "v": 7,
+        "prior": 7
+      },
+      {
+        "k": "naaññamaññe",
+        "v": 4,
+        "prior": 4
+      },
+      {
+        "k": "navipāke",
+        "v": 4,
+        "prior": 4
+      },
+      {
+        "k": "nasampayutte",
+        "v": 4,
+        "prior": 4
+      },
+      {
+        "k": "navippayutte",
+        "v": 3,
+        "prior": 3
+      },
+      {
+        "k": "nonatthiyā",
+        "v": 7,
+        "prior": 7
+      },
+      {
+        "k": "novigate",
+        "v": 7,
+        "prior": 7
+      }
+    ],
+    "omitted": [
+      "nasamanantare",
+      "naupanissaye",
+      "napurejāte",
+      "napacchājāte",
+      "naāsevane",
+      "nakamme",
+      "naāhāre",
+      "naindriye",
+      "najhāne",
+      "namagge"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "source": "QGR [R100 independent phase/time bounds](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/f50e3a9fb9b2fadca2050590d5bb8bb915076066/research_tracks/QGR-008_G_PHASE10_SCM2_INDEPENDENT_PHASE_TIME_BOUNDS_2026-12-30.md); Basler [rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter); EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20), CC BY-ND4.0 reference only; NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only.",
+  "result": {
+    "rows": [
+      {
+        "f": 100,
+        "fixed": {
+          "fit": true,
+          "lo": 0.08000000000000003,
+          "hi": 0.11999999999999998
+        },
+        "phaseAdjusted": {
+          "fit": true,
+          "lo": 0.08000000000000003,
+          "hi": 0.11999999999999998
+        },
+        "arbitraryTime": {
+          "fit": true,
+          "lo": 0.08000000000000003,
+          "hi": 0.11999999999999998
+        }
+      },
+      {
+        "f": 76,
+        "fixed": {
+          "fit": false,
+          "lo": 0.3468219049532985,
+          "hi": -0.1326178675434362
+        },
+        "phaseAdjusted": {
+          "fit": true,
+          "lo": 0.09323569833402191,
+          "hi": 0.10676430166600452
+        },
+        "arbitraryTime": {
+          "fit": true,
+          "lo": 0.0800000000000501,
+          "hi": 0.11999999999999299
+        }
+      },
+      {
+        "f": 4,
+        "fixed": {
+          "fit": false,
+          "lo": 1.139892317816768,
+          "hi": -0.5134235618133332
+        },
+        "phaseAdjusted": {
+          "fit": false,
+          "lo": 0.13231610609459946,
+          "hi": 0.06768389390538403
+        },
+        "arbitraryTime": {
+          "fit": true,
+          "lo": 0.0800000000000501,
+          "hi": 0.11999999999999654
+        }
+      }
+    ],
+    "knownTimestampUncertainty": 0.00001,
+    "arbitraryTimeWarning": "candidate-dependent rescaling violates independent timestamp constraint",
+    "maxRescale76": 0.23750526315789466,
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
