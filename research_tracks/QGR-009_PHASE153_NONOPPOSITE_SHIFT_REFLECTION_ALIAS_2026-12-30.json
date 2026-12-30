@@ -1,0 +1,46 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase152 first odd distinction and Phase151 five-root example; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "roots": [
+          -3,
+          1,
+          2
+        ],
+        "reflectedRoots": [
+          3,
+          -1,
+          -2
+        ],
+        "delta": "-12",
+        "centerOfReflectionShift": "-6",
+        "allEvenChecks": 9,
+        "allOddChecks": 9
+      },
+      {
+        "n": 5,
+        "roots": [
+          -9,
+          -5,
+          -1,
+          7,
+          8
+        ],
+        "reflectedRoots": [
+          9,
+          5,
+          1,
+          -7,
+          -8
+        ],
+        "delta": "-5040",
+        "centerOfReflectionShift": "-2520",
+        "allEvenChecks": 15,
+        "allOddChecks": 15
+      }
+    ],
+    "scope": "reflection alias at nonopposite shift values"
+  }
+}
