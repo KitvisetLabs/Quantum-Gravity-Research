@@ -1,0 +1,504 @@
+{
+  "source": "[Phase26](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/042c3680bd4d886799f92cb087d676864c52187d/research_tracks/QGR-008_G_PHASE26_SCM2_TOY_WEIGHT_INTERVAL_MINIMAX_REGRET_2026-12-30.md); [NIST traceability context](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) reference only; [UQPU SCM](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md).",
+  "result": {
+    "scale": 2,
+    "slopeScale": 120,
+    "frontier": [
+      {
+        "g": 20,
+        "h": 44,
+        "yes": {
+          "fit": true,
+          "lo": -2040,
+          "hi": -2040
+        },
+        "no": {
+          "fit": false,
+          "lo": -1980,
+          "hi": -2040
+        }
+      },
+      {
+        "g": 21,
+        "h": 43,
+        "yes": {
+          "fit": true,
+          "lo": -2028,
+          "hi": -2020
+        },
+        "no": {
+          "fit": false,
+          "lo": -1980,
+          "hi": -2020
+        }
+      },
+      {
+        "g": 22,
+        "h": 42,
+        "yes": {
+          "fit": true,
+          "lo": -2016,
+          "hi": -2000
+        },
+        "no": {
+          "fit": false,
+          "lo": -1980,
+          "hi": -2000
+        }
+      },
+      {
+        "g": 23,
+        "h": 40,
+        "yes": {
+          "fit": true,
+          "lo": -1980,
+          "hi": -1980
+        },
+        "no": {
+          "fit": false,
+          "lo": -1920,
+          "hi": -1980
+        }
+      },
+      {
+        "g": 24,
+        "h": 39,
+        "yes": {
+          "fit": true,
+          "lo": -1980,
+          "hi": -1960
+        },
+        "no": {
+          "fit": false,
+          "lo": -1920,
+          "hi": -1960
+        }
+      },
+      {
+        "g": 25,
+        "h": 38,
+        "yes": {
+          "fit": true,
+          "lo": -1968,
+          "hi": -1940
+        },
+        "no": {
+          "fit": false,
+          "lo": -1920,
+          "hi": -1940
+        }
+      },
+      {
+        "g": 26,
+        "h": 36,
+        "yes": {
+          "fit": true,
+          "lo": -1920,
+          "hi": -1920
+        },
+        "no": {
+          "fit": false,
+          "lo": -1860,
+          "hi": -1920
+        }
+      },
+      {
+        "g": 27,
+        "h": 35,
+        "yes": {
+          "fit": true,
+          "lo": -1920,
+          "hi": -1900
+        },
+        "no": {
+          "fit": false,
+          "lo": -1860,
+          "hi": -1900
+        }
+      },
+      {
+        "g": 28,
+        "h": 34,
+        "yes": {
+          "fit": true,
+          "lo": -1920,
+          "hi": -1880
+        },
+        "no": {
+          "fit": false,
+          "lo": -1860,
+          "hi": -1880
+        }
+      },
+      {
+        "g": 29,
+        "h": 32,
+        "yes": {
+          "fit": true,
+          "lo": -1860,
+          "hi": -1860
+        },
+        "no": {
+          "fit": false,
+          "lo": -1800,
+          "hi": -1860
+        }
+      },
+      {
+        "g": 30,
+        "h": 31,
+        "yes": {
+          "fit": true,
+          "lo": -1860,
+          "hi": -1840
+        },
+        "no": {
+          "fit": false,
+          "lo": -1800,
+          "hi": -1840
+        }
+      },
+      {
+        "g": 31,
+        "h": 30,
+        "yes": {
+          "fit": true,
+          "lo": -1860,
+          "hi": -1820
+        },
+        "no": {
+          "fit": false,
+          "lo": -1800,
+          "hi": -1820
+        }
+      },
+      {
+        "g": 32,
+        "h": 28,
+        "yes": {
+          "fit": true,
+          "lo": -1800,
+          "hi": -1800
+        },
+        "no": {
+          "fit": false,
+          "lo": -1740,
+          "hi": -1800
+        }
+      },
+      {
+        "g": 33,
+        "h": 27,
+        "yes": {
+          "fit": true,
+          "lo": -1800,
+          "hi": -1780
+        },
+        "no": {
+          "fit": false,
+          "lo": -1740,
+          "hi": -1780
+        }
+      },
+      {
+        "g": 34,
+        "h": 26,
+        "yes": {
+          "fit": true,
+          "lo": -1800,
+          "hi": -1760
+        },
+        "no": {
+          "fit": false,
+          "lo": -1740,
+          "hi": -1760
+        }
+      },
+      {
+        "g": 35,
+        "h": 24,
+        "yes": {
+          "fit": true,
+          "lo": -1740,
+          "hi": -1740
+        },
+        "no": {
+          "fit": false,
+          "lo": -1680,
+          "hi": -1740
+        }
+      },
+      {
+        "g": 36,
+        "h": 23,
+        "yes": {
+          "fit": true,
+          "lo": -1740,
+          "hi": -1720
+        },
+        "no": {
+          "fit": false,
+          "lo": -1680,
+          "hi": -1720
+        }
+      },
+      {
+        "g": 37,
+        "h": 22,
+        "yes": {
+          "fit": true,
+          "lo": -1740,
+          "hi": -1700
+        },
+        "no": {
+          "fit": false,
+          "lo": -1680,
+          "hi": -1700
+        }
+      },
+      {
+        "g": 38,
+        "h": 20,
+        "yes": {
+          "fit": true,
+          "lo": -1680,
+          "hi": -1680
+        },
+        "no": {
+          "fit": false,
+          "lo": -1620,
+          "hi": -1680
+        }
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null,
+    "robust": {
+      "weights": [
+        [
+          397,
+          300
+        ],
+        [
+          400,
+          300
+        ],
+        [
+          406,
+          300
+        ]
+      ],
+      "minima": [
+        21086,
+        21200,
+        21320
+      ],
+      "best": 36,
+      "candidates": [
+        {
+          "g": 20,
+          "h": 44,
+          "regret": [
+            54,
+            0,
+            0
+          ],
+          "worst": 54
+        },
+        {
+          "g": 21,
+          "h": 43,
+          "regret": [
+            151,
+            100,
+            106
+          ],
+          "worst": 151
+        },
+        {
+          "g": 22,
+          "h": 42,
+          "regret": [
+            248,
+            200,
+            212
+          ],
+          "worst": 248
+        },
+        {
+          "g": 23,
+          "h": 40,
+          "regret": [
+            45,
+            0,
+            18
+          ],
+          "worst": 45
+        },
+        {
+          "g": 24,
+          "h": 39,
+          "regret": [
+            142,
+            100,
+            124
+          ],
+          "worst": 142
+        },
+        {
+          "g": 25,
+          "h": 38,
+          "regret": [
+            239,
+            200,
+            230
+          ],
+          "worst": 239
+        },
+        {
+          "g": 26,
+          "h": 36,
+          "regret": [
+            36,
+            0,
+            36
+          ],
+          "worst": 36
+        },
+        {
+          "g": 27,
+          "h": 35,
+          "regret": [
+            133,
+            100,
+            142
+          ],
+          "worst": 142
+        },
+        {
+          "g": 28,
+          "h": 34,
+          "regret": [
+            230,
+            200,
+            248
+          ],
+          "worst": 248
+        },
+        {
+          "g": 29,
+          "h": 32,
+          "regret": [
+            27,
+            0,
+            54
+          ],
+          "worst": 54
+        },
+        {
+          "g": 30,
+          "h": 31,
+          "regret": [
+            124,
+            100,
+            160
+          ],
+          "worst": 160
+        },
+        {
+          "g": 31,
+          "h": 30,
+          "regret": [
+            221,
+            200,
+            266
+          ],
+          "worst": 266
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regret": [
+            18,
+            0,
+            72
+          ],
+          "worst": 72
+        },
+        {
+          "g": 33,
+          "h": 27,
+          "regret": [
+            115,
+            100,
+            178
+          ],
+          "worst": 178
+        },
+        {
+          "g": 34,
+          "h": 26,
+          "regret": [
+            212,
+            200,
+            284
+          ],
+          "worst": 284
+        },
+        {
+          "g": 35,
+          "h": 24,
+          "regret": [
+            9,
+            0,
+            90
+          ],
+          "worst": 90
+        },
+        {
+          "g": 36,
+          "h": 23,
+          "regret": [
+            106,
+            100,
+            196
+          ],
+          "worst": 196
+        },
+        {
+          "g": 37,
+          "h": 22,
+          "regret": [
+            203,
+            200,
+            302
+          ],
+          "worst": 302
+        },
+        {
+          "g": 38,
+          "h": 20,
+          "regret": [
+            0,
+            0,
+            108
+          ],
+          "worst": 108
+        }
+      ],
+      "optimal": [
+        {
+          "g": 26,
+          "h": 36,
+          "regret": [
+            36,
+            0,
+            36
+          ],
+          "worst": 36
+        }
+      ]
+    }
+  }
+}
