@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R98",
+  "base": "151cfbbffe7669908815b7451a1cab1bf01f13da",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE8_SCM2_MULTI_CANDIDATE_NUISANCE_VALIDITY_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE8_SCM2_MULTI_CANDIDATE_NUISANCE_VALIDITY_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE184_UPADINNATTIKA_CONDENSED_POSITIVE_RELATION_FLAGS_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE184_UPADINNATTIKA_CONDENSED_POSITIVE_RELATION_FLAGS_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE177_COMMON_SHIFT_ASYMMETRY_QUANTITATIVE_BOUND_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE177_COMMON_SHIFT_ASYMMETRY_QUANTITATIVE_BOUND_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R98_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R98_2026-12-30.json",
+    "scripts/qgr008_phase184.mjs",
+    "scripts/qgr008g_phase8_nuisance_validity.mjs",
+    "scripts/qgr009_phase177.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

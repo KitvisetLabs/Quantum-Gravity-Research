@@ -1,0 +1,65 @@
+{
+  "source": "QGR [R97 third candidate](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/151cfbbffe7669908815b7451a1cab1bf01f13da/research_tracks/QGR-008_G_PHASE7_SCM2_THIRD_ORDINARY_CANDIDATE_AMBIGUITY_2026-12-30.md); Basler [rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter); EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20) CC BY-ND4.0 reference only; NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) reference only.",
+  "result": {
+    "candidates": [
+      {
+        "f": 100,
+        "fixed": {
+          "fit": true,
+          "lo": 0,
+          "hi": 0
+        },
+        "offset": {
+          "fit": true,
+          "lo": -0.0128307705453438,
+          "hi": 0.012830770545361424
+        }
+      },
+      {
+        "f": 76,
+        "fixed": {
+          "fit": true,
+          "lo": 0,
+          "hi": 0
+        },
+        "offset": {
+          "fit": true,
+          "lo": -0.012830770545361397,
+          "hi": 0.0128307705453438
+        }
+      },
+      {
+        "f": 4,
+        "fixed": {
+          "fit": false,
+          "lo": 0.02981832361412114,
+          "hi": -0.02981832361410443
+        },
+        "offset": {
+          "fit": false,
+          "lo": 0.02981832361412114,
+          "hi": -0.02981832361410443
+        }
+      }
+    ],
+    "fixedShift": {
+      "fit": false,
+      "lo": 0.08716922945465617,
+      "hi": 0
+    },
+    "offsetShift": {
+      "fit": true,
+      "lo": 0.08716922945465617,
+      "hi": 0.11283077054536143
+    },
+    "malformed": [
+      false,
+      false,
+      false
+    ],
+    "valid": true,
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}
