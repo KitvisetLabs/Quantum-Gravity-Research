@@ -1,0 +1,108 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "locator",
+    "decisiveSupport",
+    "objectDecisive",
+    "immediateDecisive",
+    "naturalDecisive",
+    "naturalBold",
+    "ellipsis",
+    "bodilyPleasure",
+    "bodilyPain"
+  ],
+  "rows": [
+    [
+      "patthana1.7:444.1",
+      2,
+      0,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      "patthana1.7:445.1",
+      2,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:446.1",
+      2,
+      1,
+      1,
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:447.1",
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:448.1",
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:449.1",
+      2,
+      0,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      "patthana1.7:450.1",
+      2,
+      0,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    14,
+    3,
+    7,
+    14,
+    7,
+    11,
+    2,
+    2
+  ]
+}

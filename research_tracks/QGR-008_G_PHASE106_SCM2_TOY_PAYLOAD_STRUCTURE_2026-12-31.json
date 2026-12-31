@@ -1,0 +1,86 @@
+{
+  "expected": {
+    "id": "a",
+    "version": "toy-v1",
+    "payload": {
+      "value": "red",
+      "unit": "toy"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "pairMatch": true,
+      "shapeMatch": true,
+      "valueMatch": true,
+      "unitMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "pairMatch": true,
+      "shapeMatch": true,
+      "valueMatch": true,
+      "unitMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_unit",
+      "pairMatch": true,
+      "shapeMatch": true,
+      "valueMatch": true,
+      "unitMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_value",
+      "pairMatch": true,
+      "shapeMatch": true,
+      "valueMatch": false,
+      "unitMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_field",
+      "pairMatch": true,
+      "shapeMatch": false,
+      "valueMatch": true,
+      "unitMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_unit",
+      "pairMatch": true,
+      "shapeMatch": false,
+      "valueMatch": true,
+      "unitMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string_payload",
+      "pairMatch": true,
+      "shapeMatch": false,
+      "valueMatch": false,
+      "unitMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
