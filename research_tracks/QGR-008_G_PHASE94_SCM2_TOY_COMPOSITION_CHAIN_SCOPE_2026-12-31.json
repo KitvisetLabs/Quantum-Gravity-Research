@@ -1,0 +1,92 @@
+{
+  "expected": {
+    "first": {
+      "r1": "x",
+      "r2": "y"
+    },
+    "second": {
+      "x": "u",
+      "y": "v"
+    },
+    "composed": {
+      "r1": "u",
+      "r2": "v"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "firstMatch": true,
+      "secondMatch": true,
+      "declaredEndpointMatch": true,
+      "sameEndpoint": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "firstMatch": true,
+      "secondMatch": true,
+      "declaredEndpointMatch": true,
+      "sameEndpoint": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "coshift",
+      "firstMatch": false,
+      "secondMatch": false,
+      "declaredEndpointMatch": true,
+      "sameEndpoint": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_order",
+      "firstMatch": false,
+      "secondMatch": false,
+      "declaredEndpointMatch": true,
+      "sameEndpoint": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown",
+      "firstMatch": false,
+      "secondMatch": true,
+      "declaredEndpointMatch": true,
+      "sameEndpoint": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "firstMatch": true,
+      "secondMatch": false,
+      "declaredEndpointMatch": true,
+      "sameEndpoint": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_endpoint",
+      "firstMatch": true,
+      "secondMatch": true,
+      "declaredEndpointMatch": false,
+      "sameEndpoint": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
