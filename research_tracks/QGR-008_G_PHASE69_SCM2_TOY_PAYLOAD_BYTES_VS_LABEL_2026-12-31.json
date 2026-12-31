@@ -1,0 +1,90 @@
+{
+  "expected": {
+    "origin": "toyFixture1",
+    "revision": "r2",
+    "payload": "p2",
+    "bytes": [
+      65,
+      66,
+      67
+    ]
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "originMatch": true,
+      "revisionMatch": true,
+      "labelMatch": true,
+      "byteMatch": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_label_same_bytes",
+      "originMatch": true,
+      "revisionMatch": true,
+      "labelMatch": false,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "right_label_wrong_bytes",
+      "originMatch": true,
+      "revisionMatch": true,
+      "labelMatch": true,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "right_label_truncated",
+      "originMatch": true,
+      "revisionMatch": true,
+      "labelMatch": true,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "right_label_appended",
+      "originMatch": true,
+      "revisionMatch": true,
+      "labelMatch": true,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_origin",
+      "originMatch": false,
+      "revisionMatch": true,
+      "labelMatch": true,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "stale_revision",
+      "originMatch": true,
+      "revisionMatch": false,
+      "labelMatch": true,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "same_bytes_copy",
+      "originMatch": true,
+      "revisionMatch": true,
+      "labelMatch": true,
+      "byteMatch": true,
+      "pass": true,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

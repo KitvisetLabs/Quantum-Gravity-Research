@@ -1,0 +1,127 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "columns": [
+    "locator",
+    "conjoinedVatthuPaccaya",
+    "conjoinedMahabhutaPaccaya",
+    "literalRupa",
+    "conjoinedRupa",
+    "rebirth",
+    "explicitPluralVerb",
+    "ellipsis",
+    "sevenQuestions",
+    "four",
+    "twoCombinations"
+  ],
+  "rows": [
+    [
+      "patthana1.7:210.1",
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      5,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:211.1",
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:212.1",
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:213.1",
+      1,
+      2,
+      3,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:214.1",
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:215.1",
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:216.1",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    8,
+    4,
+    5,
+    1,
+    8,
+    2,
+    20,
+    1,
+    1,
+    1
+  ]
+}
