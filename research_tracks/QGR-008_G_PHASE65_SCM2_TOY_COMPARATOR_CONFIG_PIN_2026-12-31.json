@@ -1,0 +1,70 @@
+{
+  "expected": {
+    "mode": "normalized",
+    "version": "toyNorm1",
+    "config": "NFKC|trim|lower|case-sensitive-values"
+  },
+  "configMeaning": "literal toy configuration pin; not cryptographic digest or software identity",
+  "checks": [
+    {
+      "id": "exact",
+      "match": true,
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "alias",
+      "match": true,
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "config_drop_trim",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "config_value_trim",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "config_reorder",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_config",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "collision",
+      "match": true,
+      "collision": true,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
