@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R139",
+  "base": "6f02d15d269e23f6c16b877d09c9fde172181a54",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE49_SCM2_TOY_PROVENANCE_ROOT_CONTROL_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE49_SCM2_TOY_PROVENANCE_ROOT_CONTROL_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE225_VITAKKATTIKA_NEGATIVE_CAUSE_VITAKKA_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE225_VITAKKATTIKA_NEGATIVE_CAUSE_VITAKKA_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE218_AFFINE_CORRELATION_ENDPOINT_CONTROL_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE218_AFFINE_CORRELATION_ENDPOINT_CONTROL_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R139_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R139_2026-12-31.json",
+    "scripts/qgr008_phase225.mjs",
+    "scripts/qgr008g_phase49_root.mjs",
+    "scripts/qgr009_phase218_affine.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
