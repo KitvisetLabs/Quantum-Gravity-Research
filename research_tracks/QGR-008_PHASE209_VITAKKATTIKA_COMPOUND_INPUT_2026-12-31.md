@@ -1,0 +1,5 @@
+# Phase209 — compound input dependency
+
+Pinned Bilara 1.7:28–32: five cause frames, two plural outputs, 10 rebirth tokens, seven combined vatthu dependencies, ten combined vicāra dependencies, five literal mahābhūta dependencies and six abbreviations. Row 30 shows four literal mahābhūte ca paṭicca, row31 one; rows29 and32 each have three abbreviations and four vicārañca paṭicca. Lexical differences are not physiological or physical laws, nor independent evidence of SCM. No expansion of abbreviated text.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE209_VITAKKATTIKA_COMPOUND_INPUT_2026-12-31.json), `node scripts/qgr008_phase209.mjs`. V8 totals verified; specialist review pending. Next 33 onward.

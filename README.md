@@ -436,3 +436,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R121 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R121_2026-12-31.md) and [bounded review](research_tracks/REVIEW_ROUND_R121_2026-12-31.json) — source, finite grid and ordinary null-model adverse controls; review pending.
 
 - [R122 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R122_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R122_2026-12-31.json) — new lexical and synthetic controls, independent review pending.
+
+- [R123 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R123_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R123_2026-12-31.json) — lexical and synthetic controls; independent review pending.
