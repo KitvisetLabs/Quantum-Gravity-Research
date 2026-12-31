@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R150",
+  "base": "405e379fe56543cce9871ab69aa304958993e888",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE60_SCM2_TOY_DUPLICATE_KEY_VALUE_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE60_SCM2_TOY_DUPLICATE_KEY_VALUE_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE236_VITAKKATTIKA_NEGATIVE_POSTNASCENCE_TRANSITION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE236_VITAKKATTIKA_NEGATIVE_POSTNASCENCE_TRANSITION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE229_TWO_SIGNED_PARAMETER_REGION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE229_TWO_SIGNED_PARAMETER_REGION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R150_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R150_2026-12-31.json",
+    "scripts/qgr008_phase236.mjs",
+    "scripts/qgr008g_phase60_duplicate_keys.mjs",
+    "scripts/qgr009_phase229_two_parameters.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
