@@ -1,0 +1,78 @@
+{
+  "expected": {
+    "fixture": "toy3",
+    "mask": [
+      false,
+      false,
+      true
+    ],
+    "cap": 240,
+    "weight": [
+      1,
+      1,
+      8
+    ],
+    "metric": "max-regret"
+  },
+  "receipts": [
+    {
+      "id": "match",
+      "status": "conditional_only_incomplete",
+      "keys": [],
+      "expectationUpper": 120,
+      "robustUpper": 240,
+      "accepted": false
+    },
+    {
+      "id": "favorableClaim",
+      "status": "scope_mismatch",
+      "keys": [
+        "cap"
+      ],
+      "accepted": false
+    },
+    {
+      "id": "otherFixture",
+      "status": "scope_mismatch",
+      "keys": [
+        "fixture"
+      ],
+      "accepted": false
+    },
+    {
+      "id": "otherMask",
+      "status": "scope_mismatch",
+      "keys": [
+        "mask"
+      ],
+      "accepted": false
+    },
+    {
+      "id": "changedWeights",
+      "status": "scope_mismatch",
+      "keys": [
+        "weight"
+      ],
+      "accepted": false
+    },
+    {
+      "id": "changedMetric",
+      "status": "scope_mismatch",
+      "keys": [
+        "metric"
+      ],
+      "accepted": false
+    },
+    {
+      "id": "missingCap",
+      "status": "scope_mismatch",
+      "keys": [
+        "cap"
+      ],
+      "accepted": false
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

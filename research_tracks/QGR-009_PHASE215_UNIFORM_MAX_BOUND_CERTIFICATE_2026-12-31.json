@@ -1,0 +1,84 @@
+{
+  "rows": [
+    {
+      "id": "exact",
+      "L": "1710715200000000000000",
+      "H": "1710715200000000000000",
+      "step": "855357600000000000000",
+      "m": "2",
+      "minimumMax": "2",
+      "maximumMax": "2",
+      "status": "accepted_uniform_max"
+    },
+    {
+      "id": "inside",
+      "L": "1710715200000000000000",
+      "H": "2566072799999999999999",
+      "step": "855357600000000000000",
+      "m": "2",
+      "minimumMax": "2",
+      "maximumMax": "2",
+      "status": "accepted_uniform_max"
+    },
+    {
+      "id": "edge_cross",
+      "L": "1710715199999999999999",
+      "H": "1710715200000000000000",
+      "step": "855357600000000000000",
+      "m": "1",
+      "minimumMax": "1",
+      "maximumMax": "2",
+      "status": "not_maximal_for_all"
+    },
+    {
+      "id": "overclaim",
+      "L": "1710715199999999999999",
+      "H": "1710715200000000000000",
+      "step": "855357600000000000000",
+      "m": "2",
+      "minimumMax": "1",
+      "maximumMax": "2",
+      "status": "not_feasible_for_all"
+    },
+    {
+      "id": "upper_cross",
+      "L": "1710715200000000000000",
+      "H": "2566072800000000000000",
+      "step": "855357600000000000000",
+      "m": "2",
+      "minimumMax": "2",
+      "maximumMax": "3",
+      "status": "not_maximal_for_all"
+    },
+    {
+      "id": "lower_nonpositive",
+      "L": "0",
+      "H": "855357600000000000000",
+      "step": "855357600000000000000",
+      "m": "1",
+      "minimumMax": null,
+      "maximumMax": "1",
+      "status": "invalid_bounds"
+    },
+    {
+      "id": "reversed",
+      "L": "1710715200000000000000",
+      "H": "855357600000000000000",
+      "step": "855357600000000000000",
+      "m": "1",
+      "minimumMax": "2",
+      "maximumMax": "1",
+      "status": "invalid_bounds"
+    },
+    {
+      "id": "underclaim",
+      "L": "1710715200000000000000",
+      "H": "2566072799999999999999",
+      "step": "855357600000000000000",
+      "m": "1",
+      "minimumMax": "2",
+      "maximumMax": "2",
+      "status": "not_maximal_for_all"
+    }
+  ]
+}
