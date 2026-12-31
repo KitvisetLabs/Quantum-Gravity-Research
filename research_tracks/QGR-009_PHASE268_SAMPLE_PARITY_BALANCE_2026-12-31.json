@@ -1,0 +1,232 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 0,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 1,
+      "delta": 7,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 2,
+      "delta": 21,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 3,
+      "delta": 35,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 4,
+      "delta": 35,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 5,
+      "delta": 21,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 6,
+      "delta": 7,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 7,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 0,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 1,
+      "delta": 2,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 2,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 0,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 1,
+      "delta": -2,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 2,
+      "delta": 0,
+      "fixedComplementForcesZero": true,
+      "exactZero": true
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 3,
+      "delta": 2,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 4,
+      "delta": -1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 0,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 1,
+      "delta": 0,
+      "fixedComplementForcesZero": true,
+      "exactZero": true
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 2,
+      "delta": -1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "delta": 1,
+      "fixedComplementForcesZero": false,
+      "exactZero": false
+    }
+  ],
+  "forcedCount": 2,
+  "zeroCount": 2,
+  "physicalInference": null
+}
