@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R154",
+  "base": "6331f1d77c9636cb7eadeb92433b7c97e00daa1c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE64_SCM2_TOY_EXPECTED_MODE_VERSION_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE64_SCM2_TOY_EXPECTED_MODE_VERSION_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE240_VITAKKATTIKA_NEGATIVE_DISSOCIATION_CLOSURE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE240_VITAKKATTIKA_NEGATIVE_DISSOCIATION_CLOSURE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE233_TRANSLATED_GRID_OFFSET_COUNT_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE233_TRANSLATED_GRID_OFFSET_COUNT_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R154_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R154_2026-12-31.json",
+    "scripts/qgr008_phase240.mjs",
+    "scripts/qgr008g_phase64_mode_version.mjs",
+    "scripts/qgr009_phase233_grid_offsets.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

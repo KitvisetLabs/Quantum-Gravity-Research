@@ -1,0 +1,1 @@
+let rows=[];for(let d=1;d<=8;d++)for(let A=0;A<4;A++)for(let B=0;B<4;B++){let full=0;for(let i=-1;i<=3*d;i++)for(let j=-1;j<=2*d;j++){let R=4*i+A,U=4*j+B;if(R>=0&&R<12*d&&U>=0&&U<6*d)full++}let formula=3*d*Math.ceil((6*d-B)/4);if(full!==formula)throw Error("count");rows.push({d,A,B,offsetDen:4,full})}console.log(JSON.stringify({rows,physicalInference:null}));
