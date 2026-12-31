@@ -1,0 +1,100 @@
+{
+  "expected": {
+    "list": [
+      [
+        "a",
+        "r1"
+      ],
+      [
+        "b",
+        "r1"
+      ],
+      [
+        "c",
+        "r2"
+      ],
+      [
+        "d",
+        "r2"
+      ]
+    ],
+    "actual": 0,
+    "independent": 0
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "unique": true,
+      "labelMatch": true,
+      "partitionMatch": true,
+      "countMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "reverse",
+      "unique": true,
+      "labelMatch": true,
+      "partitionMatch": true,
+      "countMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "renamed",
+      "unique": true,
+      "labelMatch": false,
+      "partitionMatch": true,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "swapped_labels",
+      "unique": true,
+      "labelMatch": false,
+      "partitionMatch": true,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "swapped_members",
+      "unique": true,
+      "labelMatch": false,
+      "partitionMatch": false,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "duplicate",
+      "unique": false,
+      "labelMatch": false,
+      "partitionMatch": false,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "wrong_count",
+      "unique": true,
+      "labelMatch": true,
+      "partitionMatch": true,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
