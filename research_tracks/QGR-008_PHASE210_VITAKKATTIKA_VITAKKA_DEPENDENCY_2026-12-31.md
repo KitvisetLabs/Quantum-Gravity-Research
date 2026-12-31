@@ -1,0 +1,5 @@
+# Phase210 — explicit vitakka dependency variants
+
+Pinned Bilara 1.7:33–37 five cause, one plural-output, five rebirth tokens, ten exact vitakkañca paṭicca, two vitakkañca vatthuñca paṭicca and two vitakkañca mahābhūte ca paṭicca; five abbreviations. Last two rows have no direct phrase but do contain longer strings. Counts are observed tokens only, not theological equivalence, events or empirical/physical evidence; never infer an interaction mechanism from literal phrases.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE210_VITAKKATTIKA_VITAKKA_DEPENDENCY_2026-12-31.json), `node scripts/qgr008_phase210.mjs`. V8 checked; specialist review pending. Next 38 onward.

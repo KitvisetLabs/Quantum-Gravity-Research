@@ -1,0 +1,5 @@
+# Phase34 SCM — toy abstention boundary
+
+Frozen prior alternatives (29,32) and (32,28), tolerance130, test stipulated symmetric objective weights (400−d,300), (400+d,300), d=12–17. Finite six-row identity worst regret 9d and 12d respectively. First choice passes through d14 (126) and abstains d15 (135), former abstains all six. No refit, no statistical claim of transfer or observed performance. Ordinary synthetic objective sensitivity only; no sensing, entity detection, surveillance or cross-plane communication efficacy.
+
+Original toy [Phase33](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/f4df700aa2281705f3ec3e55422686e7d3845ab0/research_tracks/QGR-008_G_PHASE33_SCM2_TOY_HELDOUT_ABSTENTION_2026-12-31.md), [SCM roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md). [Result](./QGR-008_G_PHASE34_SCM2_TOY_ABSTENTION_BOUNDARY_2026-12-31.json), `node scripts/qgr008g_phase34_boundary.mjs`; V8 verified. Next asymmetric held control. Independent review pending.

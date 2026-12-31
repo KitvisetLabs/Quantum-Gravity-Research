@@ -1,0 +1,218 @@
+{
+  "tolerance": 130,
+  "resultRows": [
+    {
+      "d": 12,
+      "weights": [
+        [
+          388,
+          300
+        ],
+        [
+          412,
+          300
+        ]
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            108,
+            108
+          ],
+          "worst": 108,
+          "accepted": true
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            72,
+            144
+          ],
+          "worst": 144,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "d": 13,
+      "weights": [
+        [
+          387,
+          300
+        ],
+        [
+          413,
+          300
+        ]
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            117,
+            117
+          ],
+          "worst": 117,
+          "accepted": true
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            78,
+            156
+          ],
+          "worst": 156,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "d": 14,
+      "weights": [
+        [
+          386,
+          300
+        ],
+        [
+          414,
+          300
+        ]
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            126,
+            126
+          ],
+          "worst": 126,
+          "accepted": true
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            84,
+            168
+          ],
+          "worst": 168,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "d": 15,
+      "weights": [
+        [
+          385,
+          300
+        ],
+        [
+          415,
+          300
+        ]
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            135,
+            135
+          ],
+          "worst": 135,
+          "accepted": false
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            90,
+            180
+          ],
+          "worst": 180,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "d": 16,
+      "weights": [
+        [
+          384,
+          300
+        ],
+        [
+          416,
+          300
+        ]
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            144,
+            144
+          ],
+          "worst": 144,
+          "accepted": false
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            96,
+            192
+          ],
+          "worst": 192,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "d": 17,
+      "weights": [
+        [
+          383,
+          300
+        ],
+        [
+          417,
+          300
+        ]
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            153,
+            153
+          ],
+          "worst": 153,
+          "accepted": false
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            102,
+            204
+          ],
+          "worst": 204,
+          "accepted": false
+        }
+      ]
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
