@@ -1,0 +1,91 @@
+{
+  "expected": [
+    {
+      "id": "a",
+      "domain": "r",
+      "codomain": "x",
+      "map": {
+        "r1": "x1",
+        "r2": "x2"
+      }
+    },
+    {
+      "id": "b",
+      "domain": "x",
+      "codomain": "u",
+      "map": {
+        "x1": "u1",
+        "x2": "u2"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "mapMatch": true,
+      "scopeMatch": true,
+      "adjacentMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reorder",
+      "mapMatch": true,
+      "scopeMatch": true,
+      "adjacentMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_domain",
+      "mapMatch": true,
+      "scopeMatch": false,
+      "adjacentMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_codomain",
+      "mapMatch": true,
+      "scopeMatch": false,
+      "adjacentMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "broken_binding",
+      "mapMatch": true,
+      "scopeMatch": false,
+      "adjacentMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "consistent_wrong_binding",
+      "mapMatch": true,
+      "scopeMatch": false,
+      "adjacentMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown_fields",
+      "mapMatch": true,
+      "scopeMatch": false,
+      "adjacentMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
