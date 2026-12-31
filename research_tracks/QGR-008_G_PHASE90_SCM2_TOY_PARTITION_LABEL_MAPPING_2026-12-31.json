@@ -1,0 +1,95 @@
+{
+  "expected": {
+    "pairs": [
+      [
+        "a",
+        "r1"
+      ],
+      [
+        "b",
+        "r1"
+      ],
+      [
+        "c",
+        "r2"
+      ],
+      [
+        "d",
+        "r2"
+      ]
+    ],
+    "authorizedMap": {
+      "r1": "r1",
+      "r2": "r2"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "bijection": true,
+      "declaredMatches": true,
+      "authorized": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "reverse",
+      "bijection": true,
+      "declaredMatches": true,
+      "authorized": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "renamed",
+      "bijection": true,
+      "declaredMatches": true,
+      "authorized": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "swapped",
+      "bijection": true,
+      "declaredMatches": true,
+      "authorized": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "wrong_members",
+      "bijection": false,
+      "declaredMatches": false,
+      "authorized": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "conflict_map",
+      "bijection": true,
+      "declaredMatches": false,
+      "authorized": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "missing_map",
+      "bijection": true,
+      "declaredMatches": false,
+      "authorized": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
