@@ -1,0 +1,71 @@
+{
+  "expected": {
+    "root": "toyA",
+    "prior": "r1",
+    "current": "r2",
+    "scope": "fixture1"
+  },
+  "modeDefinition": "predeclared toy comparator only, not real source identity",
+  "checks": [
+    {
+      "id": "strict_exact",
+      "mode": "strict",
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "strict_alias",
+      "mode": "strict",
+      "collision": false,
+      "projected": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "normalized_alias",
+      "mode": "normalized",
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "normalized_duplicate_wrong",
+      "mode": "normalized",
+      "collision": true,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "normalized_duplicate_identical",
+      "mode": "normalized",
+      "collision": true,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "normalized_value_space",
+      "mode": "normalized",
+      "collision": false,
+      "projected": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown_mode",
+      "mode": "unknown",
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
