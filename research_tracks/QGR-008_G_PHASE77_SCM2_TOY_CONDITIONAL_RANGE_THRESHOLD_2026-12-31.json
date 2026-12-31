@@ -1,0 +1,73 @@
+{
+  "interval": {
+    "lo": 10,
+    "hi": 25,
+    "den": 6
+  },
+  "checks": [
+    {
+      "threshold": [
+        1,
+        1
+      ],
+      "status": "conditional_gt",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "threshold": [
+        5,
+        3
+      ],
+      "status": "conditional_unresolved",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "threshold": [
+        2,
+        1
+      ],
+      "status": "conditional_unresolved",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "threshold": [
+        4,
+        1
+      ],
+      "status": "conditional_unresolved",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "threshold": [
+        25,
+        6
+      ],
+      "status": "conditional_le",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "threshold": [
+        5,
+        1
+      ],
+      "status": "conditional_le",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
