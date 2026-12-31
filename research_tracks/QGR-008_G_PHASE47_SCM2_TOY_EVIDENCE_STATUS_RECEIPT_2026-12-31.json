@@ -1,0 +1,85 @@
+{
+  "expected": {
+    "fixture": "toy3",
+    "cap": 240,
+    "mask": [
+      false,
+      false,
+      true
+    ],
+    "weight": [
+      1,
+      1,
+      8
+    ],
+    "metric": "max-regret",
+    "capEvidence": "synthetic_assumption",
+    "observedCoverage": [
+      8,
+      10
+    ],
+    "independentMeasurement": false
+  },
+  "tested": [
+    {
+      "id": "exact",
+      "status": "synthetic_conditional_only",
+      "mismatch": [],
+      "expectationUpper": 120,
+      "robustUpper": 240,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "promote",
+      "status": "scope_mismatch",
+      "mismatch": [
+        "capEvidence"
+      ],
+      "acceptedEvidence": false
+    },
+    {
+      "id": "claimIndependent",
+      "status": "scope_mismatch",
+      "mismatch": [
+        "independentMeasurement"
+      ],
+      "acceptedEvidence": false
+    },
+    {
+      "id": "claimComplete",
+      "status": "scope_mismatch",
+      "mismatch": [
+        "observedCoverage"
+      ],
+      "acceptedEvidence": false
+    },
+    {
+      "id": "promoteAndCap",
+      "status": "scope_mismatch",
+      "mismatch": [
+        "cap",
+        "capEvidence"
+      ],
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missingEvidence",
+      "status": "scope_mismatch",
+      "mismatch": [
+        "capEvidence"
+      ],
+      "acceptedEvidence": false
+    },
+    {
+      "id": "changedMetric",
+      "status": "scope_mismatch",
+      "mismatch": [
+        "metric"
+      ],
+      "acceptedEvidence": false
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

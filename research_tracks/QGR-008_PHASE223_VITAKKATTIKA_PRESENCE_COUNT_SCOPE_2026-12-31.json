@@ -1,0 +1,125 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "presenceLocator": "patthana1.7:98.1",
+  "presenceExactTokens": [
+    [
+      "atthipaccayā",
+      1
+    ],
+    [
+      "natthipaccayā",
+      1
+    ],
+    [
+      "vigatapaccayā",
+      1
+    ],
+    [
+      "avigatapaccayā",
+      1
+    ]
+  ],
+  "countLocator": "patthana1.7:99.1",
+  "declaredCounts": [
+    [
+      "hetuyā",
+      37
+    ],
+    [
+      "ārammaṇe",
+      21
+    ],
+    [
+      "adhipatiyā",
+      23
+    ],
+    [
+      "anantare",
+      21
+    ],
+    [
+      "samanantare",
+      21
+    ],
+    [
+      "sahajāte",
+      37
+    ],
+    [
+      "aññamaññe",
+      28
+    ],
+    [
+      "nissaye",
+      37
+    ],
+    [
+      "upanissaye",
+      21
+    ],
+    [
+      "purejāte",
+      11
+    ],
+    [
+      "āsevane",
+      11
+    ],
+    [
+      "kamme",
+      37
+    ],
+    [
+      "vipāke",
+      37
+    ],
+    [
+      "āhāre",
+      37
+    ],
+    [
+      "indriye",
+      37
+    ],
+    [
+      "jhāne",
+      37
+    ],
+    [
+      "magge",
+      37
+    ],
+    [
+      "sampayutte",
+      21
+    ],
+    [
+      "vippayutte",
+      37
+    ],
+    [
+      "atthiyā",
+      37
+    ],
+    [
+      "natthiyā",
+      21
+    ],
+    [
+      "vigate",
+      21
+    ],
+    [
+      "avigate",
+      37
+    ]
+  ],
+  "displayedLabels": 23,
+  "printedCountSum": 664,
+  "empiricalInference": null
+}
