@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "id": "same_ratio",
+      "declaredPairs": [
+        {
+          "n": "1710715200000000000000",
+          "s": "855357600000000000000",
+          "maximum": "2",
+          "pass": true
+        },
+        {
+          "n": "1710715200000000000002",
+          "s": "855357600000000000001",
+          "maximum": "2",
+          "pass": true
+        }
+      ],
+      "finitePairPass": true,
+      "rectanglePass": false
+    },
+    {
+      "id": "different_ratio",
+      "declaredPairs": [
+        {
+          "n": "1710715200000000000000",
+          "s": "855357600000000000000",
+          "maximum": "2",
+          "pass": true
+        },
+        {
+          "n": "1710715200000000000000",
+          "s": "855357600000000000001",
+          "maximum": "1",
+          "pass": false
+        }
+      ],
+      "finitePairPass": false,
+      "rectanglePass": false
+    },
+    {
+      "id": "lower_cross",
+      "declaredPairs": [
+        {
+          "n": "2566072799999999999999",
+          "s": "855357600000000000000",
+          "maximum": "2",
+          "pass": true
+        },
+        {
+          "n": "2566072799999999999996",
+          "s": "855357599999999999999",
+          "maximum": "2",
+          "pass": true
+        }
+      ],
+      "finitePairPass": true,
+      "rectanglePass": false
+    },
+    {
+      "id": "cartesian_cross",
+      "declaredPairs": [
+        {
+          "n": "1710715200000000000000",
+          "s": "855357600000000000000",
+          "maximum": "2",
+          "pass": true
+        },
+        {
+          "n": "1710715200000000000002",
+          "s": "855357600000000000001",
+          "maximum": "2",
+          "pass": true
+        },
+        {
+          "n": "1710715200000000000000",
+          "s": "855357600000000000001",
+          "maximum": "1",
+          "pass": false
+        }
+      ],
+      "finitePairPass": false,
+      "rectanglePass": false
+    }
+  ]
+}
