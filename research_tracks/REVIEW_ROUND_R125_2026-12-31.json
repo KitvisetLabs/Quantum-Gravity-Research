@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R125",
+  "base": "553a21c3fdbd684e2e2262cffed0f185da40803a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE35_SCM2_TOY_ASYMMETRIC_ABSTENTION_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE35_SCM2_TOY_ASYMMETRIC_ABSTENTION_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE211_VITAKKATTIKA_CAUSE_OBJECT_TRANSITION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE211_VITAKKATTIKA_CAUSE_OBJECT_TRANSITION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE204_FRACTIONAL_DECADE_WIDTH_GRID_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE204_FRACTIONAL_DECADE_WIDTH_GRID_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R125_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R125_2026-12-31.json",
+    "scripts/qgr008_phase211.mjs",
+    "scripts/qgr008g_phase35_asymmetric.mjs",
+    "scripts/qgr009_phase204_fractional.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
