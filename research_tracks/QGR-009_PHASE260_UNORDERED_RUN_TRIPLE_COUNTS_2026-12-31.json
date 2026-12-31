@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "total": 35,
+      "same": 35,
+      "mixed": 0,
+      "mixedFraction": [
+        0,
+        35
+      ]
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "total": 0,
+      "same": 0,
+      "mixed": 0,
+      "mixedFraction": null
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "total": 0,
+      "same": 0,
+      "mixed": 0,
+      "mixedFraction": null
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "total": 4,
+      "same": 1,
+      "mixed": 3,
+      "mixedFraction": [
+        3,
+        4
+      ]
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "total": 0,
+      "same": 0,
+      "mixed": 0,
+      "mixedFraction": null
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "total": 0,
+      "same": 0,
+      "mixed": 0,
+      "mixedFraction": null
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "total": 0,
+      "same": 0,
+      "mixed": 0,
+      "mixedFraction": null
+    }
+  ],
+  "physicalInference": null
+}
