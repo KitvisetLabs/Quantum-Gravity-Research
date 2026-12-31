@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R190",
+  "base": "cd6f01fc77e7d0d93fde9d3ff360c6080fb6da58",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE100_SCM2_TOY_UNICODE_LITERAL_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE100_SCM2_TOY_UNICODE_LITERAL_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE276_VITAKKATTIKA_PANHA_MUTUALITY_SUPPORT_BOUNDARY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE276_VITAKKATTIKA_PANHA_MUTUALITY_SUPPORT_BOUNDARY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE269_PARITY_GENERATING_FACTORIZATION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE269_PARITY_GENERATING_FACTORIZATION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R190_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R190_2026-12-31.json",
+    "scripts/qgr008_phase276.mjs",
+    "scripts/qgr008g_phase100_unicode_literal.mjs",
+    "scripts/qgr009_phase269_parity_factorization.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
