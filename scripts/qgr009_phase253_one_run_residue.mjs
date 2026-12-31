@@ -1,0 +1,1 @@
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}let rows=[];for(let d=1;d<15;d+=2){let g=gcd(d,15),m=15/g,n=d/g,s=((-(n*(m+1)/2))%m+m)%m,k=Math.min(s,m-s),oneRun=k===1,pred=n===m-2;if(oneRun!==pred||pred!==(d===15-2*g))throw Error("class");rows.push({d,g,m,n,s,k,oneRun,pred})}console.log(JSON.stringify({rows,physicalInference:null}));

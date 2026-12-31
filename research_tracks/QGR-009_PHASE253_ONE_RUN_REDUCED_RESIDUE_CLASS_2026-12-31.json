@@ -1,0 +1,75 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "g": 1,
+      "m": 15,
+      "n": 1,
+      "s": 7,
+      "k": 7,
+      "oneRun": false,
+      "pred": false
+    },
+    {
+      "d": 3,
+      "g": 3,
+      "m": 5,
+      "n": 1,
+      "s": 2,
+      "k": 2,
+      "oneRun": false,
+      "pred": false
+    },
+    {
+      "d": 5,
+      "g": 5,
+      "m": 3,
+      "n": 1,
+      "s": 1,
+      "k": 1,
+      "oneRun": true,
+      "pred": true
+    },
+    {
+      "d": 7,
+      "g": 1,
+      "m": 15,
+      "n": 7,
+      "s": 4,
+      "k": 4,
+      "oneRun": false,
+      "pred": false
+    },
+    {
+      "d": 9,
+      "g": 3,
+      "m": 5,
+      "n": 3,
+      "s": 1,
+      "k": 1,
+      "oneRun": true,
+      "pred": true
+    },
+    {
+      "d": 11,
+      "g": 1,
+      "m": 15,
+      "n": 11,
+      "s": 2,
+      "k": 2,
+      "oneRun": false,
+      "pred": false
+    },
+    {
+      "d": 13,
+      "g": 1,
+      "m": 15,
+      "n": 13,
+      "s": 1,
+      "k": 1,
+      "oneRun": true,
+      "pred": true
+    }
+  ],
+  "physicalInference": null
+}
