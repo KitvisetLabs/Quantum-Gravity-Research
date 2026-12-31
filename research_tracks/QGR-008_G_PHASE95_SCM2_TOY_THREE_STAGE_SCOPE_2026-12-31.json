@@ -1,0 +1,106 @@
+{
+  "expected": [
+    {
+      "r1": "x",
+      "r2": "y"
+    },
+    {
+      "x": "u",
+      "y": "v"
+    },
+    {
+      "u": "m",
+      "v": "n"
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "stageMatch": [
+        true,
+        true,
+        true
+      ],
+      "terminalMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reorder",
+      "stageMatch": [
+        true,
+        true,
+        true
+      ],
+      "terminalMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "earlycoshift",
+      "stageMatch": [
+        false,
+        false,
+        true
+      ],
+      "terminalMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "latecoshift",
+      "stageMatch": [
+        true,
+        false,
+        false
+      ],
+      "terminalMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "stageMatch": [
+        true,
+        true,
+        false
+      ],
+      "terminalMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "stageMatch": [
+        true,
+        true,
+        true
+      ],
+      "terminalMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongterminal",
+      "stageMatch": [
+        true,
+        true,
+        false
+      ],
+      "terminalMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
