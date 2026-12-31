@@ -1,0 +1,458 @@
+[
+  {
+    "e": 13,
+    "p": 37,
+    "rows": [
+      {
+        "k": 7541,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": false
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 15081,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 22622,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 30163,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "e": 17,
+    "p": 45,
+    "rows": [
+      {
+        "k": 7541,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": false
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 15081,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 22622,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 30163,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "e": 21,
+    "p": 53,
+    "rows": [
+      {
+        "k": 7541,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": false
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 15081,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 22622,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 30163,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "e": 25,
+    "p": 61,
+    "rows": [
+      {
+        "k": 7541,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": false
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 15081,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": false
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 22622,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": false
+          }
+        ]
+      },
+      {
+        "k": 30163,
+        "direct": [
+          {
+            "d": 0,
+            "width": "1",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "3",
+            "accept": true
+          }
+        ],
+        "paired": [
+          {
+            "d": 0,
+            "width": "2",
+            "accept": true
+          },
+          {
+            "d": 1,
+            "width": "4",
+            "accept": true
+          }
+        ]
+      }
+    ]
+  }
+]

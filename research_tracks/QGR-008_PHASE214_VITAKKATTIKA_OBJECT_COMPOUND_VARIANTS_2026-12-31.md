@@ -1,0 +1,5 @@
+# Phase214 — object compound variants
+
+Pinned Bilara 1.7:54–58: five object frames, one plural-output row, six rebirth tokens, six compound vatthuñca paṭicca, four compound vicārañca paṭicca (55 only), two compound vitakkañca paṭicca (58 only), six abbreviations. Row58 differs from preceding compound-base rows, including abbreviated rebirth portion; literal count cannot establish absence of conceptual relation. No physiological, physical or SCM efficacy evidence.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE214_VITAKKATTIKA_OBJECT_COMPOUND_VARIANTS_2026-12-31.json), `node scripts/qgr008_phase214.mjs`. V8 checked; specialist review pending. Next 59 onward.
