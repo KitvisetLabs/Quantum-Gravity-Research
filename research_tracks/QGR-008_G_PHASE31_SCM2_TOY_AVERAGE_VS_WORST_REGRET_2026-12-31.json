@@ -1,0 +1,330 @@
+{
+  "weights": [
+    [
+      391,
+      300
+    ],
+    [
+      400,
+      300
+    ],
+    [
+      406,
+      300
+    ]
+  ],
+  "scoring": [
+    {
+      "g": 20,
+      "h": 44,
+      "regret": [
+        162,
+        0,
+        0
+      ],
+      "worst": 162,
+      "meanEqual": 162,
+      "meanLowHeavy": 648,
+      "meanHighHeavy": 162
+    },
+    {
+      "g": 21,
+      "h": 43,
+      "regret": [
+        253,
+        100,
+        106
+      ],
+      "worst": 253,
+      "meanEqual": 459,
+      "meanLowHeavy": 1218,
+      "meanHighHeavy": 777
+    },
+    {
+      "g": 22,
+      "h": 42,
+      "regret": [
+        344,
+        200,
+        212
+      ],
+      "worst": 344,
+      "meanEqual": 756,
+      "meanLowHeavy": 1788,
+      "meanHighHeavy": 1392
+    },
+    {
+      "g": 23,
+      "h": 40,
+      "regret": [
+        135,
+        0,
+        18
+      ],
+      "worst": 135,
+      "meanEqual": 153,
+      "meanLowHeavy": 558,
+      "meanHighHeavy": 207
+    },
+    {
+      "g": 24,
+      "h": 39,
+      "regret": [
+        226,
+        100,
+        124
+      ],
+      "worst": 226,
+      "meanEqual": 450,
+      "meanLowHeavy": 1128,
+      "meanHighHeavy": 822
+    },
+    {
+      "g": 25,
+      "h": 38,
+      "regret": [
+        317,
+        200,
+        230
+      ],
+      "worst": 317,
+      "meanEqual": 747,
+      "meanLowHeavy": 1698,
+      "meanHighHeavy": 1437
+    },
+    {
+      "g": 26,
+      "h": 36,
+      "regret": [
+        108,
+        0,
+        36
+      ],
+      "worst": 108,
+      "meanEqual": 144,
+      "meanLowHeavy": 468,
+      "meanHighHeavy": 252
+    },
+    {
+      "g": 27,
+      "h": 35,
+      "regret": [
+        199,
+        100,
+        142
+      ],
+      "worst": 199,
+      "meanEqual": 441,
+      "meanLowHeavy": 1038,
+      "meanHighHeavy": 867
+    },
+    {
+      "g": 28,
+      "h": 34,
+      "regret": [
+        290,
+        200,
+        248
+      ],
+      "worst": 290,
+      "meanEqual": 738,
+      "meanLowHeavy": 1608,
+      "meanHighHeavy": 1482
+    },
+    {
+      "g": 29,
+      "h": 32,
+      "regret": [
+        81,
+        0,
+        54
+      ],
+      "worst": 81,
+      "meanEqual": 135,
+      "meanLowHeavy": 378,
+      "meanHighHeavy": 297
+    },
+    {
+      "g": 30,
+      "h": 31,
+      "regret": [
+        172,
+        100,
+        160
+      ],
+      "worst": 172,
+      "meanEqual": 432,
+      "meanLowHeavy": 948,
+      "meanHighHeavy": 912
+    },
+    {
+      "g": 31,
+      "h": 30,
+      "regret": [
+        263,
+        200,
+        266
+      ],
+      "worst": 266,
+      "meanEqual": 729,
+      "meanLowHeavy": 1518,
+      "meanHighHeavy": 1527
+    },
+    {
+      "g": 32,
+      "h": 28,
+      "regret": [
+        54,
+        0,
+        72
+      ],
+      "worst": 72,
+      "meanEqual": 126,
+      "meanLowHeavy": 288,
+      "meanHighHeavy": 342
+    },
+    {
+      "g": 33,
+      "h": 27,
+      "regret": [
+        145,
+        100,
+        178
+      ],
+      "worst": 178,
+      "meanEqual": 423,
+      "meanLowHeavy": 858,
+      "meanHighHeavy": 957
+    },
+    {
+      "g": 34,
+      "h": 26,
+      "regret": [
+        236,
+        200,
+        284
+      ],
+      "worst": 284,
+      "meanEqual": 720,
+      "meanLowHeavy": 1428,
+      "meanHighHeavy": 1572
+    },
+    {
+      "g": 35,
+      "h": 24,
+      "regret": [
+        27,
+        0,
+        90
+      ],
+      "worst": 90,
+      "meanEqual": 117,
+      "meanLowHeavy": 198,
+      "meanHighHeavy": 387
+    },
+    {
+      "g": 36,
+      "h": 23,
+      "regret": [
+        118,
+        100,
+        196
+      ],
+      "worst": 196,
+      "meanEqual": 414,
+      "meanLowHeavy": 768,
+      "meanHighHeavy": 1002
+    },
+    {
+      "g": 37,
+      "h": 22,
+      "regret": [
+        209,
+        200,
+        302
+      ],
+      "worst": 302,
+      "meanEqual": 711,
+      "meanLowHeavy": 1338,
+      "meanHighHeavy": 1617
+    },
+    {
+      "g": 38,
+      "h": 20,
+      "regret": [
+        0,
+        0,
+        108
+      ],
+      "worst": 108,
+      "meanEqual": 108,
+      "meanLowHeavy": 108,
+      "meanHighHeavy": 432
+    }
+  ],
+  "outcomes": {
+    "worst": {
+      "best": 72,
+      "optimal": [
+        {
+          "g": 32,
+          "h": 28,
+          "regret": [
+            54,
+            0,
+            72
+          ],
+          "worst": 72
+        }
+      ]
+    },
+    "meanEqual": {
+      "best": 108,
+      "optimal": [
+        {
+          "g": 38,
+          "h": 20,
+          "regret": [
+            0,
+            0,
+            108
+          ],
+          "worst": 108
+        }
+      ]
+    },
+    "meanLowHeavy": {
+      "best": 108,
+      "optimal": [
+        {
+          "g": 38,
+          "h": 20,
+          "regret": [
+            0,
+            0,
+            108
+          ],
+          "worst": 108
+        }
+      ]
+    },
+    "meanHighHeavy": {
+      "best": 162,
+      "optimal": [
+        {
+          "g": 20,
+          "h": 44,
+          "regret": [
+            162,
+            0,
+            0
+          ],
+          "worst": 162
+        }
+      ]
+    }
+  },
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
