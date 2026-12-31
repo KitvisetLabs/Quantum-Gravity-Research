@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R153",
+  "base": "2a57aaf88be5393f31a447b44d9fc22da567e714",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE63_SCM2_TOY_EXPECTED_MODE_MISMATCH_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE63_SCM2_TOY_EXPECTED_MODE_MISMATCH_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE239_VITAKKATTIKA_NEGATIVE_DISSOCIATION_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE239_VITAKKATTIKA_NEGATIVE_DISSOCIATION_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE232_GRID_AREA_PARITY_ERROR_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE232_GRID_AREA_PARITY_ERROR_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R153_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R153_2026-12-31.json",
+    "scripts/qgr008_phase239.mjs",
+    "scripts/qgr008g_phase63_expected_mode.mjs",
+    "scripts/qgr009_phase232_grid_parity.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

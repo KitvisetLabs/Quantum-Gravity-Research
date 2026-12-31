@@ -1,0 +1,84 @@
+{
+  "expected": {
+    "root": "toyA",
+    "prior": "r1",
+    "current": "r2",
+    "scope": "fixture1"
+  },
+  "checks": [
+    {
+      "id": "strict_exact",
+      "expectedMode": "strict",
+      "mode": "strict",
+      "match": true,
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "strict_alias_switch",
+      "expectedMode": "strict",
+      "mode": "normalized",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "strict_exact_switch",
+      "expectedMode": "strict",
+      "mode": "normalized",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "normalized_alias",
+      "expectedMode": "normalized",
+      "mode": "normalized",
+      "match": true,
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "normalized_downgrade",
+      "expectedMode": "normalized",
+      "mode": "strict",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown_mode",
+      "expectedMode": "strict",
+      "mode": "unknown",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "normalized_collision",
+      "expectedMode": "normalized",
+      "mode": "normalized",
+      "match": true,
+      "collision": true,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
