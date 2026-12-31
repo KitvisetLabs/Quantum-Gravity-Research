@@ -1,0 +1,118 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "columns": [
+    "locator",
+    "hetuCondition",
+    "standalonePaccaya",
+    "vatthuPaccaya",
+    "mahābhūtaPaccaya",
+    "literalRupa",
+    "conjoinedRupa",
+    "rebirth",
+    "explicitPluralVerb",
+    "ellipsis"
+  ],
+  "rows": [
+    [
+      "patthana1.7:203.1",
+      1,
+      6,
+      2,
+      0,
+      1,
+      1,
+      1,
+      0,
+      3
+    ],
+    [
+      "patthana1.7:204.1",
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:205.1",
+      0,
+      4,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:206.1",
+      0,
+      3,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      "patthana1.7:207.1",
+      0,
+      7,
+      3,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:208.1",
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:209.1",
+      0,
+      3,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    1,
+    27,
+    11,
+    4,
+    5,
+    2,
+    7,
+    1,
+    15
+  ]
+}
