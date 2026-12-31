@@ -1,0 +1,90 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "locator",
+    "decisiveSupport",
+    "prenascence",
+    "objectBold",
+    "baseBold",
+    "ellipsis",
+    "threeCharacterPhrase"
+  ],
+  "rows": [
+    [
+      "patthana1.7:451.1",
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      "patthana1.7:452.0",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:452.1",
+      0,
+      3,
+      1,
+      1,
+      3,
+      0
+    ],
+    [
+      "patthana1.7:453.1",
+      0,
+      2,
+      1,
+      1,
+      2,
+      2
+    ],
+    [
+      "patthana1.7:454.1",
+      0,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      "patthana1.7:455.1",
+      0,
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:456.1",
+      0,
+      2,
+      1,
+      1,
+      0,
+      2
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    2,
+    11,
+    4,
+    5,
+    8,
+    6
+  ]
+}

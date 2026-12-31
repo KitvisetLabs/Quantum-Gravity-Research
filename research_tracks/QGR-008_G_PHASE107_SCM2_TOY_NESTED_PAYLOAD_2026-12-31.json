@@ -1,0 +1,88 @@
+{
+  "expected": {
+    "id": "a",
+    "payload": {
+      "value": {
+        "label": "red",
+        "type": "toy"
+      },
+      "scope": "demo"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "outerMatch": true,
+      "shapeMatch": true,
+      "labelMatch": true,
+      "typeMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "outerMatch": true,
+      "shapeMatch": true,
+      "labelMatch": true,
+      "typeMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nested_extra",
+      "outerMatch": true,
+      "shapeMatch": false,
+      "labelMatch": true,
+      "typeMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nested_missing",
+      "outerMatch": true,
+      "shapeMatch": false,
+      "labelMatch": true,
+      "typeMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nested_type",
+      "outerMatch": true,
+      "shapeMatch": true,
+      "labelMatch": true,
+      "typeMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "outer_scope",
+      "outerMatch": false,
+      "shapeMatch": true,
+      "labelMatch": true,
+      "typeMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_container",
+      "outerMatch": true,
+      "shapeMatch": false,
+      "labelMatch": false,
+      "typeMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
