@@ -1,0 +1,81 @@
+{
+  "denominator": 2,
+  "rows": [
+    {
+      "id": "vertex",
+      "w": [
+        2,
+        0,
+        0
+      ],
+      "sum": 2,
+      "r2": 0,
+      "C2": 0,
+      "lower8": 0,
+      "upper8": 24,
+      "convex": true,
+      "actual": true
+    },
+    {
+      "id": "edge",
+      "w": [
+        0,
+        1,
+        1
+      ],
+      "sum": 2,
+      "r2": 2,
+      "C2": 0,
+      "lower8": 8,
+      "upper8": 16,
+      "convex": true,
+      "actual": true
+    },
+    {
+      "id": "signed_lower",
+      "w": [
+        2,
+        1,
+        -1
+      ],
+      "sum": 2,
+      "r2": 0,
+      "C2": -8,
+      "lower8": -8,
+      "upper8": 24,
+      "convex": false,
+      "actual": false
+    },
+    {
+      "id": "signed_upper",
+      "w": [
+        -4,
+        3,
+        3
+      ],
+      "sum": 2,
+      "r2": 6,
+      "C2": 0,
+      "lower8": 24,
+      "upper8": 0,
+      "convex": false,
+      "actual": false
+    },
+    {
+      "id": "wrong_sum",
+      "w": [
+        1,
+        1,
+        1
+      ],
+      "sum": 3,
+      "r2": 2,
+      "C2": 0,
+      "lower8": 8,
+      "upper8": 16,
+      "convex": false,
+      "actual": null
+    }
+  ],
+  "physicalInference": null
+}
