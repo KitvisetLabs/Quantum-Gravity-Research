@@ -1,0 +1,79 @@
+{
+  "expected": {
+    "path": [
+      "payload",
+      "é",
+      "label"
+    ],
+    "value": "red"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "literal": true,
+      "nfc": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "literal": true,
+      "nfc": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "decomposed",
+      "literal": false,
+      "nfc": true,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "case",
+      "literal": false,
+      "nfc": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "whitespace",
+      "literal": false,
+      "nfc": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fullwidth",
+      "literal": false,
+      "nfc": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_value",
+      "literal": true,
+      "nfc": true,
+      "valueMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
