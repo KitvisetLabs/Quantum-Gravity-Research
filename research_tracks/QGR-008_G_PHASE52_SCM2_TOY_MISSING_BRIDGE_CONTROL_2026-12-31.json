@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "id": "complete",
+      "missing": [],
+      "components": [
+        [
+          "a",
+          "ab",
+          "bc",
+          "c"
+        ],
+        [
+          "d"
+        ]
+      ],
+      "observedComponentCount": 2,
+      "complete": true,
+      "independenceConclusion": null
+    },
+    {
+      "id": "missing_bridge",
+      "missing": [
+        "bc"
+      ],
+      "components": [
+        [
+          "a",
+          "ab"
+        ],
+        [
+          "c"
+        ],
+        [
+          "d"
+        ]
+      ],
+      "observedComponentCount": 3,
+      "complete": false,
+      "independenceConclusion": null
+    },
+    {
+      "id": "only_endpoints",
+      "missing": [
+        "ab",
+        "bc"
+      ],
+      "components": [
+        [
+          "a"
+        ],
+        [
+          "c"
+        ],
+        [
+          "d"
+        ]
+      ],
+      "observedComponentCount": 3,
+      "complete": false,
+      "independenceConclusion": null
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "acceptedEvidence": false,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

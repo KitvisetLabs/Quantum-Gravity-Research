@@ -474,3 +474,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R140 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R140_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R140_2026-12-31.json) — lexical and synthetic controls; independent review pending.
 
 - [R141 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R141_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R141_2026-12-31.json) — lexical and synthetic controls; independent review pending.
+
+- [R142 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R142_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R142_2026-12-31.json) — lexical and synthetic controls; independent review pending.

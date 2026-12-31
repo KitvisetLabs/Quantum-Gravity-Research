@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R142",
+  "base": "2f3fd6b2b83d8317a02cbd6086803fa03f51cbc6",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE52_SCM2_TOY_MISSING_BRIDGE_CONTROL_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE52_SCM2_TOY_MISSING_BRIDGE_CONTROL_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE228_VITAKKATTIKA_NEGATIVE_CAUSE_COMPOUND_PLURAL_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE228_VITAKKATTIKA_NEGATIVE_CAUSE_COMPOUND_PLURAL_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE221_SIGNED_CURVATURE_BOUNDARY_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE221_SIGNED_CURVATURE_BOUNDARY_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R142_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R142_2026-12-31.json",
+    "scripts/qgr008_phase228.mjs",
+    "scripts/qgr008g_phase52_bridge.mjs",
+    "scripts/qgr009_phase221_signed_curvature.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
