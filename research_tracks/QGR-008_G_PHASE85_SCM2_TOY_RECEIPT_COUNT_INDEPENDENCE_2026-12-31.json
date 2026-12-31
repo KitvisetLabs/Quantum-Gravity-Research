@@ -1,0 +1,89 @@
+{
+  "expected": {
+    "ids": [
+      "toyA",
+      "toyB"
+    ],
+    "fixtureCount": 2,
+    "actual": 0,
+    "independent": 0
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "unique": true,
+      "fixtureMatch": true,
+      "countMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "reordered",
+      "unique": true,
+      "fixtureMatch": true,
+      "countMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "duplicate",
+      "unique": false,
+      "fixtureMatch": false,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "extra_duplicate",
+      "unique": false,
+      "fixtureMatch": false,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "inflate_independent",
+      "unique": true,
+      "fixtureMatch": true,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "inflate_actual",
+      "unique": true,
+      "fixtureMatch": true,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "wrong_id",
+      "unique": true,
+      "fixtureMatch": false,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "missing",
+      "unique": true,
+      "fixtureMatch": false,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

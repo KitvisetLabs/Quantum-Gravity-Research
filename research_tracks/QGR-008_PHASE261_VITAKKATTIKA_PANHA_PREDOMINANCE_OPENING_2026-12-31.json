@@ -1,0 +1,118 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "columns": [
+    "locator",
+    "predominancePhrase",
+    "boldObjectPredominance",
+    "boldConascencePredominance",
+    "garuKatva",
+    "reviewSingular",
+    "reviewPlural",
+    "associatedAggregates",
+    "literalRupaOrigin",
+    "conjoinedRupaOrigin"
+  ],
+  "rows": [
+    [
+      "patthana1.7:303.1",
+      2,
+      1,
+      1,
+      5,
+      3,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:304.1",
+      2,
+      1,
+      1,
+      7,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:305.1",
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:306.1",
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:307.1",
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:308.1",
+      2,
+      1,
+      1,
+      7,
+      3,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:309.1",
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    14,
+    3,
+    7,
+    19,
+    8,
+    1,
+    4,
+    1,
+    3
+  ]
+}
