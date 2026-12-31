@@ -1,0 +1,107 @@
+{
+  "tolerance": 130,
+  "selection": [
+    1,
+    1,
+    8
+  ],
+  "frozen": {
+    "g": 29,
+    "h": 32,
+    "orientationWorst": [
+      180,
+      180,
+      90
+    ],
+    "worst": 180
+  },
+  "censor": [
+    {
+      "mask": [
+        false,
+        false,
+        true
+      ],
+      "total": 10,
+      "observed": 8,
+      "unknown": 2,
+      "naiveZero": {
+        "numerator": 720,
+        "denominator": 10
+      },
+      "available": {
+        "numerator": 720,
+        "denominator": 8
+      },
+      "acceptedEvidence": false,
+      "fullObservedNumerator": null,
+      "robustEvidence": null
+    },
+    {
+      "mask": [
+        true,
+        false,
+        true
+      ],
+      "total": 10,
+      "observed": 9,
+      "unknown": 1,
+      "naiveZero": {
+        "numerator": 900,
+        "denominator": 10
+      },
+      "available": {
+        "numerator": 900,
+        "denominator": 9
+      },
+      "acceptedEvidence": false,
+      "fullObservedNumerator": null,
+      "robustEvidence": null
+    },
+    {
+      "mask": [
+        true,
+        true,
+        true
+      ],
+      "total": 10,
+      "observed": 10,
+      "unknown": 0,
+      "naiveZero": {
+        "numerator": 1080,
+        "denominator": 10
+      },
+      "available": {
+        "numerator": 1080,
+        "denominator": 10
+      },
+      "acceptedEvidence": true,
+      "fullObservedNumerator": 1080,
+      "robustEvidence": 180
+    },
+    {
+      "mask": [
+        false,
+        true,
+        true
+      ],
+      "total": 10,
+      "observed": 9,
+      "unknown": 1,
+      "naiveZero": {
+        "numerator": 900,
+        "denominator": 10
+      },
+      "available": {
+        "numerator": 900,
+        "denominator": 9
+      },
+      "acceptedEvidence": false,
+      "fullObservedNumerator": null,
+      "robustEvidence": null
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

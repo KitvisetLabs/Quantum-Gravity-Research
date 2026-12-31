@@ -1,0 +1,271 @@
+{
+  "q": "213839400000000000000",
+  "step": "855357600000000000000",
+  "delta": "427678800000000000000",
+  "rows": [
+    {
+      "upper": {
+        "numerator": "-213839400000000000000",
+        "trunc": "0",
+        "remainder": "-213839400000000000000",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "-641518200000000000000",
+        "trunc": "0",
+        "remainder": "-641518200000000000000",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": false
+    },
+    {
+      "upper": {
+        "numerator": "0",
+        "trunc": "0",
+        "remainder": "0",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "-427678800000000000000",
+        "trunc": "0",
+        "remainder": "-427678800000000000000",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": false
+    },
+    {
+      "upper": {
+        "numerator": "213839399999999999999",
+        "trunc": "0",
+        "remainder": "213839399999999999999",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "-213839400000000000001",
+        "trunc": "0",
+        "remainder": "-213839400000000000001",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": true
+    },
+    {
+      "upper": {
+        "numerator": "213839400000000000000",
+        "trunc": "0",
+        "remainder": "213839400000000000000",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "-213839400000000000000",
+        "trunc": "0",
+        "remainder": "-213839400000000000000",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": true
+    },
+    {
+      "upper": {
+        "numerator": "427678799999999999999",
+        "trunc": "0",
+        "remainder": "427678799999999999999",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "-1",
+        "trunc": "0",
+        "remainder": "-1",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": true
+    },
+    {
+      "upper": {
+        "numerator": "427678800000000000000",
+        "trunc": "0",
+        "remainder": "427678800000000000000",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "0",
+        "trunc": "0",
+        "remainder": "0",
+        "positiveDomain": false,
+        "maxPositiveMultiplier": null,
+        "accept0": false,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": true
+    },
+    {
+      "upper": {
+        "numerator": "427678800000000000001",
+        "trunc": "0",
+        "remainder": "427678800000000000001",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "1",
+        "trunc": "0",
+        "remainder": "1",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": false
+    },
+    {
+      "upper": {
+        "numerator": "855357599999999999999",
+        "trunc": "0",
+        "remainder": "855357599999999999999",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "lower": {
+        "numerator": "427678799999999999999",
+        "trunc": "0",
+        "remainder": "427678799999999999999",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "sameTrunc": true,
+      "domainMismatch": false
+    },
+    {
+      "upper": {
+        "numerator": "855357600000000000000",
+        "trunc": "1",
+        "remainder": "0",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "1",
+        "accept0": true,
+        "accept1": true
+      },
+      "lower": {
+        "numerator": "427678800000000000000",
+        "trunc": "0",
+        "remainder": "427678800000000000000",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "sameTrunc": false,
+      "domainMismatch": false
+    },
+    {
+      "upper": {
+        "numerator": "855357600000000000001",
+        "trunc": "1",
+        "remainder": "1",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "1",
+        "accept0": true,
+        "accept1": true
+      },
+      "lower": {
+        "numerator": "427678800000000000001",
+        "trunc": "0",
+        "remainder": "427678800000000000001",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "sameTrunc": false,
+      "domainMismatch": false
+    },
+    {
+      "upper": {
+        "numerator": "1283036399999999999999",
+        "trunc": "1",
+        "remainder": "427678799999999999999",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "1",
+        "accept0": true,
+        "accept1": true
+      },
+      "lower": {
+        "numerator": "855357599999999999999",
+        "trunc": "0",
+        "remainder": "855357599999999999999",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "0",
+        "accept0": true,
+        "accept1": false
+      },
+      "sameTrunc": false,
+      "domainMismatch": false
+    },
+    {
+      "upper": {
+        "numerator": "1283036400000000000000",
+        "trunc": "1",
+        "remainder": "427678800000000000000",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "1",
+        "accept0": true,
+        "accept1": true
+      },
+      "lower": {
+        "numerator": "855357600000000000000",
+        "trunc": "1",
+        "remainder": "0",
+        "positiveDomain": true,
+        "maxPositiveMultiplier": "1",
+        "accept0": true,
+        "accept1": true
+      },
+      "sameTrunc": true,
+      "domainMismatch": false
+    }
+  ]
+}
