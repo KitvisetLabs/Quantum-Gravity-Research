@@ -1,0 +1,5 @@
+# Phase217 — extended dissociation body
+
+Pinned Bilara 1.7:69–73: five explicit dissociation frames, twenty-two literal label tokens, two plural outputs, six rebirth tokens, seven vatthuṁ and five khandhe vippayuttapaccayā, nine abbreviations. Row73 alone has ten labels, three vatthu and three khandhe, explicit dependency and two rebirth tokens. Do not interpret repeated labels as independent events or expand abbreviation. Lexical evidence only; no physiological, physical or SCM efficacy claims.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE217_VITAKKATTIKA_DISSOCIATION_EXTENDED_BODY_2026-12-31.json), `node scripts/qgr008_phase217.mjs`. V8 checked; specialist review pending. Next row74 onward.

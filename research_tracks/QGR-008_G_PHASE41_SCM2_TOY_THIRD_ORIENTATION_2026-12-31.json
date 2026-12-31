@@ -1,0 +1,114 @@
+{
+  "tolerance": 130,
+  "orientations": [
+    [
+      20,
+      10
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "mixtures": [
+    {
+      "w": [
+        1,
+        1,
+        1
+      ],
+      "numerator": 450,
+      "denominator": 3,
+      "optimal": [
+        {
+          "g": 29,
+          "h": 32,
+          "orientationWorst": [
+            180,
+            180,
+            90
+          ],
+          "worst": 180,
+          "expectedAccepted": false,
+          "robustAccepted": false
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        2
+      ],
+      "numerator": 540,
+      "denominator": 4,
+      "optimal": [
+        {
+          "g": 29,
+          "h": 32,
+          "orientationWorst": [
+            180,
+            180,
+            90
+          ],
+          "worst": 180,
+          "expectedAccepted": false,
+          "robustAccepted": false
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        3
+      ],
+      "numerator": 630,
+      "denominator": 5,
+      "optimal": [
+        {
+          "g": 29,
+          "h": 32,
+          "orientationWorst": [
+            180,
+            180,
+            90
+          ],
+          "worst": 180,
+          "expectedAccepted": true,
+          "robustAccepted": false
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        8
+      ],
+      "numerator": 1080,
+      "denominator": 10,
+      "optimal": [
+        {
+          "g": 29,
+          "h": 32,
+          "orientationWorst": [
+            180,
+            180,
+            90
+          ],
+          "worst": 180,
+          "expectedAccepted": true,
+          "robustAccepted": false
+        }
+      ]
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
