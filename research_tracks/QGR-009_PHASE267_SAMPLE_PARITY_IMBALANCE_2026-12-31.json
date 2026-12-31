@@ -1,0 +1,255 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 0,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 1,
+      "even": 7,
+      "odd": 0,
+      "delta": 7,
+      "complement": 7
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 2,
+      "even": 21,
+      "odd": 0,
+      "delta": 21,
+      "complement": 21
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 3,
+      "even": 35,
+      "odd": 0,
+      "delta": 35,
+      "complement": 35
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 4,
+      "even": 35,
+      "odd": 0,
+      "delta": 35,
+      "complement": 35
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 5,
+      "even": 21,
+      "odd": 0,
+      "delta": 21,
+      "complement": 21
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 6,
+      "even": 7,
+      "odd": 0,
+      "delta": 7,
+      "complement": 7
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 7,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 0,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 1,
+      "even": 2,
+      "odd": 0,
+      "delta": 2,
+      "complement": 2
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 2,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 0,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": -1
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 1,
+      "even": 1,
+      "odd": 3,
+      "delta": -2,
+      "complement": 2
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 2,
+      "even": 3,
+      "odd": 3,
+      "delta": 0,
+      "complement": 0
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 3,
+      "even": 3,
+      "odd": 1,
+      "delta": 2,
+      "complement": -2
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 4,
+      "even": 0,
+      "odd": 1,
+      "delta": -1,
+      "complement": 1
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 0,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": -1
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 1,
+      "even": 1,
+      "odd": 1,
+      "delta": 0,
+      "complement": 0
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 2,
+      "even": 0,
+      "odd": 1,
+      "delta": -1,
+      "complement": 1
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "even": 1,
+      "odd": 0,
+      "delta": 1,
+      "complement": 1
+    }
+  ],
+  "physicalInference": null
+}
