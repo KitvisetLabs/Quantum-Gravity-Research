@@ -1,0 +1,77 @@
+{
+  "config": {
+    "mode": "normalized",
+    "version": "toyNorm1",
+    "config": "NFKC|trim|lower|case-sensitive-values"
+  },
+  "root": "toyA",
+  "checks": [
+    {
+      "id": "exact",
+      "configMatch": true,
+      "expectedValueMatch": true,
+      "collision": false,
+      "selfProjection": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "alias",
+      "configMatch": true,
+      "expectedValueMatch": true,
+      "collision": false,
+      "selfProjection": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_expected_value",
+      "configMatch": true,
+      "expectedValueMatch": false,
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_receipt_value",
+      "configMatch": true,
+      "expectedValueMatch": true,
+      "collision": false,
+      "selfProjection": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "changed_config",
+      "configMatch": false,
+      "expectedValueMatch": true,
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "self_consistent_wrong",
+      "configMatch": false,
+      "expectedValueMatch": false,
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "collision",
+      "configMatch": true,
+      "expectedValueMatch": true,
+      "collision": true,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

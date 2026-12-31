@@ -1,0 +1,89 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "positiveRootNegative": {
+    "locator": "195.1",
+    "printed": [
+      [
+        "naārammaṇe",
+        7
+      ],
+      [
+        "novigate",
+        7
+      ]
+    ],
+    "abbreviation": 1,
+    "printedValueSum": 14
+  },
+  "negativeRootPositive": {
+    "locator": "197.1",
+    "printed": [
+      [
+        "ārammaṇe",
+        14
+      ],
+      [
+        "anantare samanantare",
+        14
+      ],
+      [
+        "sahajāte",
+        33
+      ],
+      [
+        "aññamaññe",
+        22
+      ],
+      [
+        "nissaye",
+        33
+      ],
+      [
+        "upanissaye",
+        14
+      ],
+      [
+        "purejāte",
+        6
+      ],
+      [
+        "āsevane",
+        5
+      ],
+      [
+        "kamme",
+        33
+      ],
+      [
+        "jhāne",
+        33
+      ],
+      [
+        "magge",
+        3
+      ],
+      [
+        "sampayutte",
+        14
+      ],
+      [
+        "vippayutte",
+        33
+      ],
+      [
+        "avigate",
+        33
+      ]
+    ],
+    "abbreviation": 2,
+    "printedValueSum": 290,
+    "expandedLabelConditionalSum": 304
+  },
+  "editorial196198": "count by analogy to differently directed Kusalattika enumerations; 199 closes Paṭiccavāra",
+  "empiricalInference": null
+}

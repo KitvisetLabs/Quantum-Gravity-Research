@@ -1,0 +1,1 @@
+let rows=[];for(let d=1;d<=8;d++)for(let B=0;B<4;B++)for(let C=0;C<4;C++){let N=3*d*Math.ceil((6*d-B)/4),M=3*d*Math.ceil((6*d-C)/4),delta=N+M-9*d*d,pred=d%2?3*d*((B<2?1:0)+(C<2?1:0)-1):0;if(delta!==pred)throw Error("bias");rows.push({d,B,C,offsetDen:4,delta,meanDensityError:[delta,2*d*d]})}console.log(JSON.stringify({rows,physicalInference:null}));
