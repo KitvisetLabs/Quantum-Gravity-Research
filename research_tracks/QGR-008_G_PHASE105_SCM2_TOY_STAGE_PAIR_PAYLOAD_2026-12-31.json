@@ -1,0 +1,83 @@
+{
+  "expected": [
+    {
+      "id": "a",
+      "version": "toy-v1",
+      "payload": "red"
+    },
+    {
+      "id": "b",
+      "version": "toy-v2",
+      "payload": "blue"
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "pairMatch": true,
+      "payloadMatch": true,
+      "shapeMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "pairMatch": true,
+      "payloadMatch": true,
+      "shapeMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "payload_swap",
+      "pairMatch": true,
+      "payloadMatch": false,
+      "shapeMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_version",
+      "pairMatch": false,
+      "payloadMatch": true,
+      "shapeMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_payload",
+      "pairMatch": true,
+      "payloadMatch": false,
+      "shapeMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null_payload",
+      "pairMatch": true,
+      "payloadMatch": false,
+      "shapeMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_payload",
+      "pairMatch": true,
+      "payloadMatch": true,
+      "shapeMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

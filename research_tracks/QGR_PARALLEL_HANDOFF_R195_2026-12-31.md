@@ -1,0 +1,3 @@
+# R195 — Kanutsanan Pongpanna
+
+PR #4 unmerged. Original A: [008 textual](./QGR-008_PHASE281_VITAKKATTIKA_PANHA_DECISIVE_SUPPORT_CONDITIONS_2026-12-31.md), [009 math](./QGR-009_PHASE274_INTEGER_PARITY_RECURRENCE_GENERATION_2026-12-31.md). Separate B: [SCM ordinary synthetic](./QGR-008_G_PHASE105_SCM2_TOY_STAGE_PAIR_PAYLOAD_2026-12-31.md). Owner charter and R194. No empirical result.
