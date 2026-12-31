@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R203",
+  "base": "cbdd9b41a54b216395e6002f4d9b0813718f0082",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE113_SCM2_TOY_PATH_NFC_EQUAL_VALUE_COLLISION_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE113_SCM2_TOY_PATH_NFC_EQUAL_VALUE_COLLISION_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE289_VITAKKATTIKA_PANHA_VIPAKA_BOUNDARY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE289_VITAKKATTIKA_PANHA_VIPAKA_BOUNDARY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE282_PARITY_COEFFICIENT_REVERSAL_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE282_PARITY_COEFFICIENT_REVERSAL_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R203_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R203_2026-12-31.json",
+    "scripts/qgr008_phase289.mjs",
+    "scripts/qgr008g_phase113_equal_value_collision.mjs",
+    "scripts/qgr009_phase282_coefficient_reversal.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

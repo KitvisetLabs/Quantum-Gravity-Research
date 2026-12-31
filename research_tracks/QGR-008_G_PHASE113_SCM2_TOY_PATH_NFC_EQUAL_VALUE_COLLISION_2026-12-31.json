@@ -1,0 +1,80 @@
+{
+  "expected": [
+    {
+      "path": [
+        "p",
+        "é"
+      ],
+      "value": "red"
+    },
+    {
+      "path": [
+        "p",
+        "x"
+      ],
+      "value": "blue"
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "unique": true,
+      "exact": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "decomposed",
+      "unique": true,
+      "exact": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "same_value_collision",
+      "unique": false,
+      "exact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "different_value_collision",
+      "unique": false,
+      "exact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "value_swap",
+      "unique": true,
+      "exact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "unique": true,
+      "exact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "unique": true,
+      "exact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
