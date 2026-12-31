@@ -1,0 +1,110 @@
+{
+  "expected": {
+    "total": 3,
+    "mask": [
+      true,
+      false,
+      true
+    ],
+    "known": 2
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "self": true,
+      "scope": true,
+      "apparentCoverage": [
+        2,
+        3
+      ],
+      "pass": true,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "copy",
+      "self": true,
+      "scope": true,
+      "apparentCoverage": [
+        2,
+        3
+      ],
+      "pass": true,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "drop_unknown",
+      "self": true,
+      "scope": false,
+      "apparentCoverage": [
+        2,
+        2
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "count_missing_as_known",
+      "self": false,
+      "scope": false,
+      "apparentCoverage": [
+        3,
+        3
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "mask_invented",
+      "self": true,
+      "scope": false,
+      "apparentCoverage": [
+        3,
+        3
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "zero_total",
+      "self": true,
+      "scope": false,
+      "apparentCoverage": null,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_mask_same_counts",
+      "self": true,
+      "scope": false,
+      "apparentCoverage": [
+        2,
+        3
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_known",
+      "self": false,
+      "scope": false,
+      "apparentCoverage": [
+        1,
+        3
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

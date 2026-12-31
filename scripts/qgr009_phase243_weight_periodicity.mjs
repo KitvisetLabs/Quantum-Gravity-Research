@@ -1,0 +1,1 @@
+function C(d,W){let K=Math.floor(W*d/15);return K+(K%2===W%2?1:0)}let rows=[];for(let d=1;d<15;d+=2)for(let W=1;W<=64;W++){let count=C(d,W),next=C(d,W+15),delta=15*count-d*(W+1),nextDelta=15*next-d*(W+16);if(next-count!==d||delta!==nextDelta)throw Error("period");rows.push({d,W,count,next,delta,nextDelta})}console.log(JSON.stringify({rows,physicalInference:null}));
