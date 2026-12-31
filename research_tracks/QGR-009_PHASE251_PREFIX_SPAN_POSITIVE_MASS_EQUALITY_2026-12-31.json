@@ -1,0 +1,103 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "g": 1,
+      "m": 15,
+      "span": 32,
+      "mass": 56,
+      "signChanges": 14,
+      "oneRun": false,
+      "equal": false,
+      "spanToMass": [
+        32,
+        56
+      ]
+    },
+    {
+      "d": 3,
+      "g": 3,
+      "m": 5,
+      "span": 12,
+      "mass": 18,
+      "signChanges": 4,
+      "oneRun": false,
+      "equal": false,
+      "spanToMass": [
+        12,
+        18
+      ]
+    },
+    {
+      "d": 5,
+      "g": 5,
+      "m": 3,
+      "span": 10,
+      "mass": 10,
+      "signChanges": 2,
+      "oneRun": true,
+      "equal": true,
+      "spanToMass": [
+        10,
+        10
+      ]
+    },
+    {
+      "d": 7,
+      "g": 1,
+      "m": 15,
+      "span": 24,
+      "mass": 56,
+      "signChanges": 8,
+      "oneRun": false,
+      "equal": false,
+      "spanToMass": [
+        24,
+        56
+      ]
+    },
+    {
+      "d": 9,
+      "g": 3,
+      "m": 5,
+      "span": 18,
+      "mass": 18,
+      "signChanges": 2,
+      "oneRun": true,
+      "equal": true,
+      "spanToMass": [
+        18,
+        18
+      ]
+    },
+    {
+      "d": 11,
+      "g": 1,
+      "m": 15,
+      "span": 32,
+      "mass": 56,
+      "signChanges": 4,
+      "oneRun": false,
+      "equal": false,
+      "spanToMass": [
+        32,
+        56
+      ]
+    },
+    {
+      "d": 13,
+      "g": 1,
+      "m": 15,
+      "span": 56,
+      "mass": 56,
+      "signChanges": 2,
+      "oneRun": true,
+      "equal": true,
+      "spanToMass": [
+        56,
+        56
+      ]
+    }
+  ],
+  "physicalInference": null
+}

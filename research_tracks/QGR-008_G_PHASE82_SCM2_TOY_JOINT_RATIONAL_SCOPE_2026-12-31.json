@@ -1,0 +1,127 @@
+{
+  "expected": {
+    "lo": [
+      10,
+      6
+    ],
+    "hi": [
+      25,
+      6
+    ],
+    "cut": [
+      25,
+      6
+    ],
+    "mode": "le"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "lowMatch": true,
+      "highMatch": true,
+      "cutMatch": true,
+      "modeMatch": true,
+      "ordered": true,
+      "pass": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "equivalent",
+      "lowMatch": true,
+      "highMatch": true,
+      "cutMatch": true,
+      "modeMatch": true,
+      "ordered": true,
+      "pass": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "bound_shift",
+      "lowMatch": true,
+      "highMatch": false,
+      "cutMatch": true,
+      "modeMatch": true,
+      "ordered": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "cut_shift",
+      "lowMatch": true,
+      "highMatch": true,
+      "cutMatch": false,
+      "modeMatch": true,
+      "ordered": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "co_shift",
+      "lowMatch": true,
+      "highMatch": false,
+      "cutMatch": false,
+      "modeMatch": true,
+      "ordered": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "mode_shift",
+      "lowMatch": true,
+      "highMatch": true,
+      "cutMatch": true,
+      "modeMatch": false,
+      "ordered": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "invalid_den",
+      "lowMatch": true,
+      "highMatch": true,
+      "cutMatch": false,
+      "modeMatch": true,
+      "ordered": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "reversed",
+      "lowMatch": false,
+      "highMatch": false,
+      "cutMatch": true,
+      "modeMatch": true,
+      "ordered": false,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
