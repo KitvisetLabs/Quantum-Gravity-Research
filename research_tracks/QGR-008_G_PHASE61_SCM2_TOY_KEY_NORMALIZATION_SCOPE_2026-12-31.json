@@ -1,0 +1,71 @@
+{
+  "expected": {
+    "root": "toyA",
+    "prior": "r1",
+    "current": "r2",
+    "scope": "fixture1"
+  },
+  "normalization": "NFKC then trim then lowercase (unsafe comparator only)",
+  "checks": [
+    {
+      "id": "exact",
+      "rawDuplicate": false,
+      "normalizedDuplicate": false,
+      "rawPass": true,
+      "normalizedProjectionMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "uppercase",
+      "rawDuplicate": false,
+      "normalizedDuplicate": false,
+      "rawPass": false,
+      "normalizedProjectionMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "space",
+      "rawDuplicate": false,
+      "normalizedDuplicate": false,
+      "rawPass": false,
+      "normalizedProjectionMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fullwidth",
+      "rawDuplicate": false,
+      "normalizedDuplicate": false,
+      "rawPass": false,
+      "normalizedProjectionMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_first",
+      "rawDuplicate": false,
+      "normalizedDuplicate": true,
+      "rawPass": false,
+      "normalizedProjectionMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_last",
+      "rawDuplicate": false,
+      "normalizedDuplicate": true,
+      "rawPass": false,
+      "normalizedProjectionMatch": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "value_space",
+      "rawDuplicate": false,
+      "normalizedDuplicate": false,
+      "rawPass": false,
+      "normalizedProjectionMatch": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
