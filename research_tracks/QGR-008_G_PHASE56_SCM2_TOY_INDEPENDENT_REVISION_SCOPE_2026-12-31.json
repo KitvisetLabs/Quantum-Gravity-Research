@@ -1,0 +1,55 @@
+{
+  "expected": {
+    "current": "r2",
+    "predecessor": "r1",
+    "root": "toyA"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "pass": true,
+      "status": "synthetic_scope_only",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reverse",
+      "pass": true,
+      "status": "synthetic_scope_only",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "stale",
+      "pass": false,
+      "status": "hold",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_prev",
+      "pass": false,
+      "status": "hold",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_root",
+      "pass": false,
+      "status": "hold",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "branch_duplicate",
+      "pass": false,
+      "status": "hold",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_prior",
+      "pass": false,
+      "status": "hold",
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
