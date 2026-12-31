@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R163",
+  "base": "2a015ff3a2506c8806adb7d0aefdcb101db9d3de",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE73_SCM2_TOY_PARTIAL_EXPECTED_MASK_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE73_SCM2_TOY_PARTIAL_EXPECTED_MASK_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE249_VITAKKATTIKA_PACCAYA_NEGATIVE_KAMMA_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE249_VITAKKATTIKA_PACCAYA_NEGATIVE_KAMMA_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE242_ADMISSIBLE_WEIGHT_PARITY_COUNT_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE242_ADMISSIBLE_WEIGHT_PARITY_COUNT_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R163_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R163_2026-12-31.json",
+    "scripts/qgr008_phase249.mjs",
+    "scripts/qgr008g_phase73_partial_mask.mjs",
+    "scripts/qgr009_phase242_parity_count.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

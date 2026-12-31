@@ -1,0 +1,1 @@
+let rows=[];for(let d=1;d<=16;d++)for(let W=1;W<=64;W++){let K=Math.floor(W*d/15),count=d%2===0||d>=15?W+1:K+(K%2===W%2?1:0),brute=0;for(let H=0;H<=W;H++)if(d%2===0||15*Math.abs(2*H-W)<=W*d)brute++;if(count!==brute)throw Error("parity");rows.push({d,W,K,count})}console.log(JSON.stringify({rows,physicalInference:null}));
