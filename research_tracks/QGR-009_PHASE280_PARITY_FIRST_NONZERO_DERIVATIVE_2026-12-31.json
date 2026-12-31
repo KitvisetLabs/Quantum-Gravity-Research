@@ -1,0 +1,643 @@
+{
+  "rows": [
+    {
+      "k": 0,
+      "b": 0,
+      "plus": 1,
+      "minus": 1,
+      "actualMinusDerivative": 1
+    },
+    {
+      "k": 1,
+      "b": 0,
+      "plus": 2,
+      "minus": -1,
+      "actualMinusDerivative": 1
+    },
+    {
+      "k": 1,
+      "b": 1,
+      "plus": -1,
+      "minus": 2,
+      "actualMinusDerivative": 2
+    },
+    {
+      "k": 2,
+      "b": 0,
+      "plus": 4,
+      "minus": 2,
+      "actualMinusDerivative": 2
+    },
+    {
+      "k": 2,
+      "b": 1,
+      "plus": -2,
+      "minus": -2,
+      "actualMinusDerivative": 2
+    },
+    {
+      "k": 2,
+      "b": 2,
+      "plus": 2,
+      "minus": 4,
+      "actualMinusDerivative": 4
+    },
+    {
+      "k": 3,
+      "b": 0,
+      "plus": 8,
+      "minus": -6,
+      "actualMinusDerivative": 6
+    },
+    {
+      "k": 3,
+      "b": 1,
+      "plus": -4,
+      "minus": 4,
+      "actualMinusDerivative": 4
+    },
+    {
+      "k": 3,
+      "b": 2,
+      "plus": 4,
+      "minus": -4,
+      "actualMinusDerivative": 4
+    },
+    {
+      "k": 3,
+      "b": 3,
+      "plus": -6,
+      "minus": 8,
+      "actualMinusDerivative": 8
+    },
+    {
+      "k": 4,
+      "b": 0,
+      "plus": 16,
+      "minus": 24,
+      "actualMinusDerivative": 24
+    },
+    {
+      "k": 4,
+      "b": 1,
+      "plus": -8,
+      "minus": -12,
+      "actualMinusDerivative": 12
+    },
+    {
+      "k": 4,
+      "b": 2,
+      "plus": 8,
+      "minus": 8,
+      "actualMinusDerivative": 8
+    },
+    {
+      "k": 4,
+      "b": 3,
+      "plus": -12,
+      "minus": -8,
+      "actualMinusDerivative": 8
+    },
+    {
+      "k": 4,
+      "b": 4,
+      "plus": 24,
+      "minus": 16,
+      "actualMinusDerivative": 16
+    },
+    {
+      "k": 5,
+      "b": 0,
+      "plus": 32,
+      "minus": -120,
+      "actualMinusDerivative": 120
+    },
+    {
+      "k": 5,
+      "b": 1,
+      "plus": -16,
+      "minus": 48,
+      "actualMinusDerivative": 48
+    },
+    {
+      "k": 5,
+      "b": 2,
+      "plus": 16,
+      "minus": -24,
+      "actualMinusDerivative": 24
+    },
+    {
+      "k": 5,
+      "b": 3,
+      "plus": -24,
+      "minus": 16,
+      "actualMinusDerivative": 16
+    },
+    {
+      "k": 5,
+      "b": 4,
+      "plus": 48,
+      "minus": -16,
+      "actualMinusDerivative": 16
+    },
+    {
+      "k": 5,
+      "b": 5,
+      "plus": -120,
+      "minus": 32,
+      "actualMinusDerivative": 32
+    },
+    {
+      "k": 6,
+      "b": 0,
+      "plus": 64,
+      "minus": 720,
+      "actualMinusDerivative": 720
+    },
+    {
+      "k": 6,
+      "b": 1,
+      "plus": -32,
+      "minus": -240,
+      "actualMinusDerivative": 240
+    },
+    {
+      "k": 6,
+      "b": 2,
+      "plus": 32,
+      "minus": 96,
+      "actualMinusDerivative": 96
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "plus": -48,
+      "minus": -48,
+      "actualMinusDerivative": 48
+    },
+    {
+      "k": 6,
+      "b": 4,
+      "plus": 96,
+      "minus": 32,
+      "actualMinusDerivative": 32
+    },
+    {
+      "k": 6,
+      "b": 5,
+      "plus": -240,
+      "minus": -32,
+      "actualMinusDerivative": 32
+    },
+    {
+      "k": 6,
+      "b": 6,
+      "plus": 720,
+      "minus": 64,
+      "actualMinusDerivative": 64
+    },
+    {
+      "k": 7,
+      "b": 0,
+      "plus": 128,
+      "minus": -5040,
+      "actualMinusDerivative": 5040
+    },
+    {
+      "k": 7,
+      "b": 1,
+      "plus": -64,
+      "minus": 1440,
+      "actualMinusDerivative": 1440
+    },
+    {
+      "k": 7,
+      "b": 2,
+      "plus": 64,
+      "minus": -480,
+      "actualMinusDerivative": 480
+    },
+    {
+      "k": 7,
+      "b": 3,
+      "plus": -96,
+      "minus": 192,
+      "actualMinusDerivative": 192
+    },
+    {
+      "k": 7,
+      "b": 4,
+      "plus": 192,
+      "minus": -96,
+      "actualMinusDerivative": 96
+    },
+    {
+      "k": 7,
+      "b": 5,
+      "plus": -480,
+      "minus": 64,
+      "actualMinusDerivative": 64
+    },
+    {
+      "k": 7,
+      "b": 6,
+      "plus": 1440,
+      "minus": -64,
+      "actualMinusDerivative": 64
+    },
+    {
+      "k": 7,
+      "b": 7,
+      "plus": -5040,
+      "minus": 128,
+      "actualMinusDerivative": 128
+    },
+    {
+      "k": 8,
+      "b": 0,
+      "plus": 256,
+      "minus": 40320,
+      "actualMinusDerivative": 40320
+    },
+    {
+      "k": 8,
+      "b": 1,
+      "plus": -128,
+      "minus": -10080,
+      "actualMinusDerivative": 10080
+    },
+    {
+      "k": 8,
+      "b": 2,
+      "plus": 128,
+      "minus": 2880,
+      "actualMinusDerivative": 2880
+    },
+    {
+      "k": 8,
+      "b": 3,
+      "plus": -192,
+      "minus": -960,
+      "actualMinusDerivative": 960
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "plus": 384,
+      "minus": 384,
+      "actualMinusDerivative": 384
+    },
+    {
+      "k": 8,
+      "b": 5,
+      "plus": -960,
+      "minus": -192,
+      "actualMinusDerivative": 192
+    },
+    {
+      "k": 8,
+      "b": 6,
+      "plus": 2880,
+      "minus": 128,
+      "actualMinusDerivative": 128
+    },
+    {
+      "k": 8,
+      "b": 7,
+      "plus": -10080,
+      "minus": -128,
+      "actualMinusDerivative": 128
+    },
+    {
+      "k": 8,
+      "b": 8,
+      "plus": 40320,
+      "minus": 256,
+      "actualMinusDerivative": 256
+    },
+    {
+      "k": 9,
+      "b": 0,
+      "plus": 512,
+      "minus": -362880,
+      "actualMinusDerivative": 362880
+    },
+    {
+      "k": 9,
+      "b": 1,
+      "plus": -256,
+      "minus": 80640,
+      "actualMinusDerivative": 80640
+    },
+    {
+      "k": 9,
+      "b": 2,
+      "plus": 256,
+      "minus": -20160,
+      "actualMinusDerivative": 20160
+    },
+    {
+      "k": 9,
+      "b": 3,
+      "plus": -384,
+      "minus": 5760,
+      "actualMinusDerivative": 5760
+    },
+    {
+      "k": 9,
+      "b": 4,
+      "plus": 768,
+      "minus": -1920,
+      "actualMinusDerivative": 1920
+    },
+    {
+      "k": 9,
+      "b": 5,
+      "plus": -1920,
+      "minus": 768,
+      "actualMinusDerivative": 768
+    },
+    {
+      "k": 9,
+      "b": 6,
+      "plus": 5760,
+      "minus": -384,
+      "actualMinusDerivative": 384
+    },
+    {
+      "k": 9,
+      "b": 7,
+      "plus": -20160,
+      "minus": 256,
+      "actualMinusDerivative": 256
+    },
+    {
+      "k": 9,
+      "b": 8,
+      "plus": 80640,
+      "minus": -256,
+      "actualMinusDerivative": 256
+    },
+    {
+      "k": 9,
+      "b": 9,
+      "plus": -362880,
+      "minus": 512,
+      "actualMinusDerivative": 512
+    },
+    {
+      "k": 10,
+      "b": 0,
+      "plus": 1024,
+      "minus": 3628800,
+      "actualMinusDerivative": 3628800
+    },
+    {
+      "k": 10,
+      "b": 1,
+      "plus": -512,
+      "minus": -725760,
+      "actualMinusDerivative": 725760
+    },
+    {
+      "k": 10,
+      "b": 2,
+      "plus": 512,
+      "minus": 161280,
+      "actualMinusDerivative": 161280
+    },
+    {
+      "k": 10,
+      "b": 3,
+      "plus": -768,
+      "minus": -40320,
+      "actualMinusDerivative": 40320
+    },
+    {
+      "k": 10,
+      "b": 4,
+      "plus": 1536,
+      "minus": 11520,
+      "actualMinusDerivative": 11520
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "plus": -3840,
+      "minus": -3840,
+      "actualMinusDerivative": 3840
+    },
+    {
+      "k": 10,
+      "b": 6,
+      "plus": 11520,
+      "minus": 1536,
+      "actualMinusDerivative": 1536
+    },
+    {
+      "k": 10,
+      "b": 7,
+      "plus": -40320,
+      "minus": -768,
+      "actualMinusDerivative": 768
+    },
+    {
+      "k": 10,
+      "b": 8,
+      "plus": 161280,
+      "minus": 512,
+      "actualMinusDerivative": 512
+    },
+    {
+      "k": 10,
+      "b": 9,
+      "plus": -725760,
+      "minus": -512,
+      "actualMinusDerivative": 512
+    },
+    {
+      "k": 10,
+      "b": 10,
+      "plus": 3628800,
+      "minus": 1024,
+      "actualMinusDerivative": 1024
+    },
+    {
+      "k": 11,
+      "b": 0,
+      "plus": 2048,
+      "minus": -39916800,
+      "actualMinusDerivative": 39916800
+    },
+    {
+      "k": 11,
+      "b": 1,
+      "plus": -1024,
+      "minus": 7257600,
+      "actualMinusDerivative": 7257600
+    },
+    {
+      "k": 11,
+      "b": 2,
+      "plus": 1024,
+      "minus": -1451520,
+      "actualMinusDerivative": 1451520
+    },
+    {
+      "k": 11,
+      "b": 3,
+      "plus": -1536,
+      "minus": 322560,
+      "actualMinusDerivative": 322560
+    },
+    {
+      "k": 11,
+      "b": 4,
+      "plus": 3072,
+      "minus": -80640,
+      "actualMinusDerivative": 80640
+    },
+    {
+      "k": 11,
+      "b": 5,
+      "plus": -7680,
+      "minus": 23040,
+      "actualMinusDerivative": 23040
+    },
+    {
+      "k": 11,
+      "b": 6,
+      "plus": 23040,
+      "minus": -7680,
+      "actualMinusDerivative": 7680
+    },
+    {
+      "k": 11,
+      "b": 7,
+      "plus": -80640,
+      "minus": 3072,
+      "actualMinusDerivative": 3072
+    },
+    {
+      "k": 11,
+      "b": 8,
+      "plus": 322560,
+      "minus": -1536,
+      "actualMinusDerivative": 1536
+    },
+    {
+      "k": 11,
+      "b": 9,
+      "plus": -1451520,
+      "minus": 1024,
+      "actualMinusDerivative": 1024
+    },
+    {
+      "k": 11,
+      "b": 10,
+      "plus": 7257600,
+      "minus": -1024,
+      "actualMinusDerivative": 1024
+    },
+    {
+      "k": 11,
+      "b": 11,
+      "plus": -39916800,
+      "minus": 2048,
+      "actualMinusDerivative": 2048
+    },
+    {
+      "k": 12,
+      "b": 0,
+      "plus": 4096,
+      "minus": 479001600,
+      "actualMinusDerivative": 479001600
+    },
+    {
+      "k": 12,
+      "b": 1,
+      "plus": -2048,
+      "minus": -79833600,
+      "actualMinusDerivative": 79833600
+    },
+    {
+      "k": 12,
+      "b": 2,
+      "plus": 2048,
+      "minus": 14515200,
+      "actualMinusDerivative": 14515200
+    },
+    {
+      "k": 12,
+      "b": 3,
+      "plus": -3072,
+      "minus": -2903040,
+      "actualMinusDerivative": 2903040
+    },
+    {
+      "k": 12,
+      "b": 4,
+      "plus": 6144,
+      "minus": 645120,
+      "actualMinusDerivative": 645120
+    },
+    {
+      "k": 12,
+      "b": 5,
+      "plus": -15360,
+      "minus": -161280,
+      "actualMinusDerivative": 161280
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "plus": 46080,
+      "minus": 46080,
+      "actualMinusDerivative": 46080
+    },
+    {
+      "k": 12,
+      "b": 7,
+      "plus": -161280,
+      "minus": -15360,
+      "actualMinusDerivative": 15360
+    },
+    {
+      "k": 12,
+      "b": 8,
+      "plus": 645120,
+      "minus": 6144,
+      "actualMinusDerivative": 6144
+    },
+    {
+      "k": 12,
+      "b": 9,
+      "plus": -2903040,
+      "minus": -3072,
+      "actualMinusDerivative": 3072
+    },
+    {
+      "k": 12,
+      "b": 10,
+      "plus": 14515200,
+      "minus": 2048,
+      "actualMinusDerivative": 2048
+    },
+    {
+      "k": 12,
+      "b": 11,
+      "plus": -79833600,
+      "minus": -2048,
+      "actualMinusDerivative": 2048
+    },
+    {
+      "k": 12,
+      "b": 12,
+      "plus": 479001600,
+      "minus": 4096,
+      "actualMinusDerivative": 4096
+    }
+  ],
+  "identityChecks": 182,
+  "physicalInference": null
+}

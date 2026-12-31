@@ -1,0 +1,80 @@
+{
+  "expected": {
+    "policy": "NFC",
+    "path": [
+      "payload",
+      "é",
+      "label"
+    ],
+    "value": "red"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "policyMatch": true,
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "decomposed",
+      "policyMatch": true,
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_policy",
+      "policyMatch": false,
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_policy",
+      "policyMatch": false,
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "case",
+      "policyMatch": true,
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "space",
+      "policyMatch": true,
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_value",
+      "policyMatch": true,
+      "pathMatch": true,
+      "valueMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
