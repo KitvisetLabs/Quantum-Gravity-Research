@@ -1,0 +1,202 @@
+{
+  "rows": [
+    {
+      "r": "735072937499999999999",
+      "C": "855357600000000000000",
+      "minimumUpperNumerator": "3421430400000000000000",
+      "minimumUpperDenominator": "3421430400000000000000",
+      "accepted": true,
+      "controls": [
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "120284662500000000001",
+          "pass": true
+        },
+        {
+          "t": [
+            "641518200000000000000",
+            "1710715200000000000000"
+          ],
+          "upperMargin": "2926546495511040000000000000000000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "1"
+          ],
+          "upperMargin": "334124062500000000001",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "735072937500000000000",
+      "C": "855357600000000000000",
+      "minimumUpperNumerator": "0",
+      "minimumUpperDenominator": "3421430400000000000000",
+      "accepted": false,
+      "controls": [
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "120284662500000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "641518200000000000000",
+            "1710715200000000000000"
+          ],
+          "upperMargin": "0",
+          "pass": false
+        },
+        {
+          "t": [
+            "1",
+            "1"
+          ],
+          "upperMargin": "334124062500000000000",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "735072937500000000001",
+      "C": "855357600000000000000",
+      "minimumUpperNumerator": "-3421430400000000000000",
+      "minimumUpperDenominator": "3421430400000000000000",
+      "accepted": false,
+      "controls": [
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "120284662499999999999",
+          "pass": true
+        },
+        {
+          "t": [
+            "641518200000000000000",
+            "1710715200000000000000"
+          ],
+          "upperMargin": "-2926546495511040000000000000000000000000000",
+          "pass": false
+        },
+        {
+          "t": [
+            "1",
+            "1"
+          ],
+          "upperMargin": "334124062499999999999",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "855357599999999999999",
+      "C": "213839400000000000000",
+      "minimumUpperNumerator": "1",
+      "minimumUpperDenominator": "1",
+      "accepted": true,
+      "controls": [
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "1",
+          "pass": true
+        },
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "1",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "1"
+          ],
+          "upperMargin": "213839400000000000001",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "855357600000000000000",
+      "C": "213839400000000000000",
+      "minimumUpperNumerator": "0",
+      "minimumUpperDenominator": "1",
+      "accepted": false,
+      "controls": [
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "0",
+          "pass": false
+        },
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "0",
+          "pass": false
+        },
+        {
+          "t": [
+            "1",
+            "1"
+          ],
+          "upperMargin": "213839400000000000000",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "0",
+      "C": "0",
+      "minimumUpperNumerator": "855357600000000000000",
+      "minimumUpperDenominator": "1",
+      "accepted": true,
+      "controls": [
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "855357600000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "0",
+            "1"
+          ],
+          "upperMargin": "855357600000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "1"
+          ],
+          "upperMargin": "1069197000000000000000",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

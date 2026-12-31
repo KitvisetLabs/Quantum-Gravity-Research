@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R141",
+  "base": "a9b528aab285808cfa13d7f1ec80881149b98606",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE51_SCM2_TOY_TRANSITIVE_ORIGIN_OVERLAP_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE51_SCM2_TOY_TRANSITIVE_ORIGIN_OVERLAP_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE227_VITAKKATTIKA_NEGATIVE_CAUSE_COMPOUND_BASE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE227_VITAKKATTIKA_NEGATIVE_CAUSE_COMPOUND_BASE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE220_OPPOSITE_CURVATURE_VERTEX_CONTROL_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE220_OPPOSITE_CURVATURE_VERTEX_CONTROL_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R141_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R141_2026-12-31.json",
+    "scripts/qgr008_phase227.mjs",
+    "scripts/qgr008g_phase51_components.mjs",
+    "scripts/qgr009_phase220_vertex.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
