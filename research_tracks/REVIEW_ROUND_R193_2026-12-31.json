@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R193",
+  "base": "784eb532bc4e6d9cf9ccb40b04133751c0fff2cf",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE103_SCM2_TOY_POLICY_VERSION_BINDING_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE103_SCM2_TOY_POLICY_VERSION_BINDING_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE279_VITAKKATTIKA_PANHA_DECISIVE_SUPPORT_BOUNDARY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE279_VITAKKATTIKA_PANHA_DECISIVE_SUPPORT_BOUNDARY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE272_DIFFERENCE_TWO_PARITY_COEFFICIENTS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE272_DIFFERENCE_TWO_PARITY_COEFFICIENTS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R193_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R193_2026-12-31.json",
+    "scripts/qgr008_phase279.mjs",
+    "scripts/qgr008g_phase103_policy_version.mjs",
+    "scripts/qgr009_phase272_difference_two_parity.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
