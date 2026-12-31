@@ -1,0 +1,111 @@
+{
+  "interval": {
+    "lo": 10,
+    "hi": 25,
+    "den": 6
+  },
+  "checks": [
+    {
+      "id": "inclusive_le",
+      "expectedMode": "le",
+      "declaredMode": "le",
+      "threshold": [
+        25,
+        6
+      ],
+      "match": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "strict_lt",
+      "expectedMode": "lt",
+      "declaredMode": "lt",
+      "threshold": [
+        5,
+        3
+      ],
+      "match": true,
+      "status": "conditional_fail",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "lower_ge",
+      "expectedMode": "ge",
+      "declaredMode": "ge",
+      "threshold": [
+        5,
+        3
+      ],
+      "match": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "strict_gt",
+      "expectedMode": "gt",
+      "declaredMode": "gt",
+      "threshold": [
+        25,
+        6
+      ],
+      "match": true,
+      "status": "conditional_fail",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_direction",
+      "expectedMode": "le",
+      "declaredMode": "ge",
+      "threshold": [
+        25,
+        6
+      ],
+      "match": false,
+      "status": "hold_mode",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_strictness",
+      "expectedMode": "le",
+      "declaredMode": "lt",
+      "threshold": [
+        25,
+        6
+      ],
+      "match": false,
+      "status": "hold_mode",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "unknown",
+      "expectedMode": "le",
+      "declaredMode": "other",
+      "threshold": [
+        25,
+        6
+      ],
+      "match": false,
+      "status": "hold_mode",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
