@@ -1,0 +1,144 @@
+{
+  "tolerance": 130,
+  "orientations": [
+    [
+      20,
+      10
+    ],
+    [
+      10,
+      20
+    ]
+  ],
+  "selected": [
+    {
+      "g": 29,
+      "h": 32,
+      "regrets": [
+        180,
+        90,
+        90,
+        180
+      ],
+      "worst": 180
+    }
+  ],
+  "orientationUnknownAccepted": false,
+  "evaluations": [
+    {
+      "pair": [
+        19,
+        9
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            171,
+            81
+          ],
+          "worst": 171,
+          "accepted": false
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            114,
+            108
+          ],
+          "worst": 114,
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "pair": [
+        9,
+        19
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            81,
+            171
+          ],
+          "worst": 171,
+          "accepted": false
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            54,
+            228
+          ],
+          "worst": 228,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        21,
+        11
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            189,
+            99
+          ],
+          "worst": 189,
+          "accepted": false
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            126,
+            132
+          ],
+          "worst": 132,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        11,
+        21
+      ],
+      "scores": [
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            99,
+            189
+          ],
+          "worst": 189,
+          "accepted": false
+        },
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            66,
+            252
+          ],
+          "worst": 252,
+          "accepted": false
+        }
+      ]
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
