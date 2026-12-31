@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R132",
+  "base": "633f12c8ff313ba8223b806bbcbf87169d903c65",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE42_SCM2_TOY_FAVORABLE_REMOVAL_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE42_SCM2_TOY_FAVORABLE_REMOVAL_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE218_VITAKKATTIKA_DISSOCIATION_BASE_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE218_VITAKKATTIKA_DISSOCIATION_BASE_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE211_TWO_TICK_REMAINDER_CRITERION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE211_TWO_TICK_REMAINDER_CRITERION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R132_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R132_2026-12-31.json",
+    "scripts/qgr008_phase218.mjs",
+    "scripts/qgr008g_phase42_removal.mjs",
+    "scripts/qgr009_phase211_two_ticks.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
