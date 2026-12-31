@@ -1,0 +1,106 @@
+{
+  "expected": {
+    "lo": [
+      10,
+      6
+    ],
+    "hi": [
+      25,
+      6
+    ]
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "validBoth": true,
+      "ordered": true,
+      "lowMatch": true,
+      "highMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "equivalent",
+      "validBoth": true,
+      "ordered": true,
+      "lowMatch": true,
+      "highMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_lo",
+      "validBoth": true,
+      "ordered": true,
+      "lowMatch": false,
+      "highMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_hi",
+      "validBoth": true,
+      "ordered": true,
+      "lowMatch": true,
+      "highMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "reversed",
+      "validBoth": true,
+      "ordered": false,
+      "lowMatch": false,
+      "highMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "zero_den",
+      "validBoth": false,
+      "ordered": false,
+      "lowMatch": false,
+      "highMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "negative_den",
+      "validBoth": false,
+      "ordered": false,
+      "lowMatch": false,
+      "highMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "missing",
+      "validBoth": false,
+      "ordered": false,
+      "lowMatch": true,
+      "highMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
