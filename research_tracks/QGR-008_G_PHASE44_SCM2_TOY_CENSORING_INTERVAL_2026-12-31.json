@@ -1,0 +1,105 @@
+{
+  "tolerance": 130,
+  "cap": 240,
+  "rows": [
+    {
+      "mask": [
+        false,
+        false,
+        true
+      ],
+      "coverage": [
+        8,
+        10
+      ],
+      "expectationNumerator": [
+        720,
+        1200
+      ],
+      "denominator": 10,
+      "robust": [
+        90,
+        240
+      ],
+      "expectationBoundPass": true,
+      "robustBoundPass": false,
+      "robustKnownReject": false,
+      "complete": false
+    },
+    {
+      "mask": [
+        true,
+        false,
+        true
+      ],
+      "coverage": [
+        9,
+        10
+      ],
+      "expectationNumerator": [
+        900,
+        1140
+      ],
+      "denominator": 10,
+      "robust": [
+        180,
+        240
+      ],
+      "expectationBoundPass": true,
+      "robustBoundPass": false,
+      "robustKnownReject": true,
+      "complete": false
+    },
+    {
+      "mask": [
+        true,
+        true,
+        true
+      ],
+      "coverage": [
+        10,
+        10
+      ],
+      "expectationNumerator": [
+        1080,
+        1080
+      ],
+      "denominator": 10,
+      "robust": [
+        180,
+        180
+      ],
+      "expectationBoundPass": true,
+      "robustBoundPass": false,
+      "robustKnownReject": true,
+      "complete": true
+    },
+    {
+      "mask": [
+        false,
+        true,
+        true
+      ],
+      "coverage": [
+        9,
+        10
+      ],
+      "expectationNumerator": [
+        900,
+        1140
+      ],
+      "denominator": 10,
+      "robust": [
+        180,
+        240
+      ],
+      "expectationBoundPass": true,
+      "robustBoundPass": false,
+      "robustKnownReject": true,
+      "complete": false
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
