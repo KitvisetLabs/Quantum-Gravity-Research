@@ -1,0 +1,65 @@
+{
+  "interval": {
+    "lower": [
+      -3,
+      2
+    ],
+    "lowerInclusive": false,
+    "upper": [
+      0,
+      1
+    ],
+    "upperInclusive": true
+  },
+  "controls": [
+    {
+      "pNum": -7,
+      "pDen": 4,
+      "C": 14,
+      "lower4": 0,
+      "upper4": -2,
+      "pass": false
+    },
+    {
+      "pNum": -6,
+      "pDen": 4,
+      "C": 12,
+      "lower4": 0,
+      "upper4": 0,
+      "pass": false
+    },
+    {
+      "pNum": -5,
+      "pDen": 4,
+      "C": 10,
+      "lower4": 0,
+      "upper4": 2,
+      "pass": true
+    },
+    {
+      "pNum": -1,
+      "pDen": 4,
+      "C": 2,
+      "lower4": 0,
+      "upper4": 10,
+      "pass": true
+    },
+    {
+      "pNum": 0,
+      "pDen": 4,
+      "C": 0,
+      "lower4": 0,
+      "upper4": 12,
+      "pass": true
+    },
+    {
+      "pNum": 1,
+      "pDen": 4,
+      "C": -2,
+      "lower4": -2,
+      "upper4": 12,
+      "pass": false
+    }
+  ],
+  "physicalInference": null
+}

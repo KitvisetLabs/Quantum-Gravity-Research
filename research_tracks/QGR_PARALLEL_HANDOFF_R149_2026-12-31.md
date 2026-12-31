@@ -1,0 +1,3 @@
+# R149 — Kanutsanan Pongpanna
+
+PR #4 unmerged. [008 textual](./QGR-008_PHASE235_VITAKKATTIKA_NEGATIVE_PRENASCENCE_RUPA_SCOPE_2026-12-31.md), [009 math](./QGR-009_PHASE228_SIGNED_LINE_EXACT_INTERVAL_2026-12-31.md), [SCM ordinary synthetic](./QGR-008_G_PHASE59_SCM2_TOY_DECLARED_KEY_SCOPE_2026-12-31.md). Read TASK_BOARD and R148. 003/006/007 no empirical activity/effect. Next per lane.
