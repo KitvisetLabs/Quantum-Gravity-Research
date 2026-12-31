@@ -1,0 +1,81 @@
+{
+  "expected": {
+    "forward": {
+      "r1": "x",
+      "r2": "y"
+    },
+    "inverse": {
+      "x": "r1",
+      "y": "r2"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "forwardMatch": true,
+      "inverseMatch": true,
+      "consistent": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reorder",
+      "forwardMatch": true,
+      "inverseMatch": true,
+      "consistent": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_inverse",
+      "forwardMatch": true,
+      "inverseMatch": false,
+      "consistent": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_inverse",
+      "forwardMatch": true,
+      "inverseMatch": false,
+      "consistent": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_both",
+      "forwardMatch": false,
+      "inverseMatch": false,
+      "consistent": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_inverse",
+      "forwardMatch": true,
+      "inverseMatch": false,
+      "consistent": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "noninjective",
+      "forwardMatch": false,
+      "inverseMatch": false,
+      "consistent": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
