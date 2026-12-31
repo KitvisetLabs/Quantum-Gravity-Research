@@ -1,0 +1,106 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "columns": [
+    "locator",
+    "rootConditionPhrase",
+    "rebirth",
+    "ellipsis",
+    "associatedAggregates",
+    "vitakkassa",
+    "literalRupaOrigin",
+    "conjoinedRupaOrigin",
+    "katattaLiteral",
+    "katattaConjoined"
+  ],
+  "rows": [
+    [
+      "patthana1.7:271.1",
+      2,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:272.1",
+      2,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:273.1",
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:274.1",
+      3,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:275.1",
+      3,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:276.1",
+      3,
+      1,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    16,
+    6,
+    2,
+    5,
+    5,
+    1,
+    2,
+    1,
+    2
+  ]
+}
