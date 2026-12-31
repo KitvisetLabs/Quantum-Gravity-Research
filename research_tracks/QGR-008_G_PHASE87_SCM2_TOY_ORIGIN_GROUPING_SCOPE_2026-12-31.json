@@ -1,0 +1,107 @@
+{
+  "expected": {
+    "list": [
+      [
+        "a",
+        "root1"
+      ],
+      [
+        "b",
+        "root1"
+      ],
+      [
+        "c",
+        "root2"
+      ]
+    ],
+    "groups": 2,
+    "actual": 0,
+    "independent": 0
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "unique": true,
+      "originScope": true,
+      "computedGroups": 2,
+      "countMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "reverse",
+      "unique": true,
+      "originScope": true,
+      "computedGroups": 2,
+      "countMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "split",
+      "unique": true,
+      "originScope": false,
+      "computedGroups": 3,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "merge",
+      "unique": true,
+      "originScope": false,
+      "computedGroups": 1,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "duplicate",
+      "unique": false,
+      "originScope": false,
+      "computedGroups": 2,
+      "countMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "group_inflate",
+      "unique": true,
+      "originScope": true,
+      "computedGroups": 2,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "independent_inflate",
+      "unique": true,
+      "originScope": true,
+      "computedGroups": 2,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "actual_inflate",
+      "unique": true,
+      "originScope": true,
+      "computedGroups": 2,
+      "countMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
