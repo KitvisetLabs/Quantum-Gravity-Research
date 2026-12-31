@@ -1,0 +1,81 @@
+{
+  "expected": [
+    {
+      "id": "stage-a",
+      "version": "toy-v1"
+    },
+    {
+      "id": "stage-b",
+      "version": "toy-v2"
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "pairUnique": true,
+      "idUnique": true,
+      "orderedMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered_fields",
+      "pairUnique": true,
+      "idUnique": true,
+      "orderedMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_pair",
+      "pairUnique": true,
+      "idUnique": true,
+      "orderedMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate_pair",
+      "pairUnique": false,
+      "idUnique": false,
+      "orderedMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate_id",
+      "pairUnique": true,
+      "idUnique": false,
+      "orderedMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_pair",
+      "pairUnique": true,
+      "idUnique": true,
+      "orderedMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_pair",
+      "pairUnique": true,
+      "idUnique": true,
+      "orderedMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
