@@ -1,0 +1,103 @@
+{
+  "expectedManifest": [
+    {
+      "id": "a",
+      "roots": [
+        "A"
+      ]
+    },
+    {
+      "id": "ab",
+      "roots": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "bc",
+      "roots": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "c",
+      "roots": [
+        "C"
+      ]
+    },
+    {
+      "id": "d",
+      "roots": [
+        "D"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "changed": [],
+      "scopeComplete": true,
+      "status": "synthetic_scope_only",
+      "independentMeasurement": false
+    },
+    {
+      "id": "missing",
+      "missing": [
+        "bc"
+      ],
+      "extra": [],
+      "duplicates": [],
+      "changed": [],
+      "scopeComplete": false,
+      "status": "hold_scope_mismatch",
+      "independentMeasurement": false
+    },
+    {
+      "id": "duplicate",
+      "missing": [
+        "bc"
+      ],
+      "extra": [],
+      "duplicates": [
+        "ab"
+      ],
+      "changed": [],
+      "scopeComplete": false,
+      "status": "hold_scope_mismatch",
+      "independentMeasurement": false
+    },
+    {
+      "id": "swappedBridge",
+      "missing": [],
+      "extra": [],
+      "duplicates": [],
+      "changed": [
+        "bc"
+      ],
+      "scopeComplete": false,
+      "status": "hold_scope_mismatch",
+      "independentMeasurement": false
+    },
+    {
+      "id": "extra",
+      "missing": [],
+      "extra": [
+        "other"
+      ],
+      "duplicates": [],
+      "changed": [],
+      "scopeComplete": false,
+      "status": "hold_scope_mismatch",
+      "independentMeasurement": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "acceptedEvidence": false,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
