@@ -1,0 +1,48 @@
+{
+  "vertices": [
+    {
+      "r": "0",
+      "C": "0",
+      "q": "0",
+      "lower4": "0",
+      "upperNum": "3",
+      "accepted": true
+    },
+    {
+      "r": "1",
+      "C": "-4",
+      "q": "0",
+      "lower4": "0",
+      "upperNum": "2",
+      "accepted": true
+    },
+    {
+      "r": "1",
+      "C": "4",
+      "q": "0",
+      "lower4": "4",
+      "upperNum": "16",
+      "accepted": true
+    }
+  ],
+  "convexHullCertified": true,
+  "outsideControls": [
+    {
+      "r": "0",
+      "C": "-4",
+      "q": "0",
+      "lower4": "-4",
+      "upperNum": "3",
+      "accepted": false
+    },
+    {
+      "r": "1",
+      "C": "12",
+      "q": "0",
+      "lower4": "4",
+      "upperNum": "-48",
+      "accepted": false
+    }
+  ],
+  "physicalInference": null
+}
