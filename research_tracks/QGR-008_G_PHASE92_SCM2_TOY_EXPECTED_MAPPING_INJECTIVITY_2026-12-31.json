@@ -1,0 +1,102 @@
+{
+  "expected": {
+    "pairs": [
+      [
+        "a",
+        "r1"
+      ],
+      [
+        "b",
+        "r1"
+      ],
+      [
+        "c",
+        "r2"
+      ],
+      [
+        "d",
+        "r2"
+      ]
+    ],
+    "map": {
+      "r1": "x",
+      "r2": "y"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "domain": true,
+      "injective": true,
+      "authorized": true,
+      "mapped": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reverse",
+      "domain": true,
+      "injective": true,
+      "authorized": true,
+      "mapped": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "noninjective",
+      "domain": true,
+      "injective": false,
+      "authorized": false,
+      "mapped": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_domain",
+      "domain": false,
+      "injective": false,
+      "authorized": false,
+      "mapped": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_domain",
+      "domain": false,
+      "injective": false,
+      "authorized": false,
+      "mapped": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "different_bijection",
+      "domain": true,
+      "injective": true,
+      "authorized": false,
+      "mapped": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_receipt",
+      "domain": true,
+      "injective": true,
+      "authorized": true,
+      "mapped": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
