@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "id": "positive",
+      "serialized": "0",
+      "serializationMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh",
+      "serialized": "0",
+      "serializationMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "negative",
+      "serialized": "0",
+      "serializationMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string",
+      "serialized": "\"0\"",
+      "serializationMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "bool",
+      "serialized": "false",
+      "serializationMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null",
+      "serialized": "null",
+      "serializationMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "one",
+      "serialized": "1",
+      "serializationMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
