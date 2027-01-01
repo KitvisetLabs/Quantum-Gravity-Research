@@ -1,0 +1,182 @@
+{
+  "rows": [
+    {
+      "k": 0,
+      "hist": {
+        "1": 1,
+        "2": 0,
+        "4": 0
+      },
+      "orbitCount": 1,
+      "zeroOrbits": 0,
+      "covered": 1
+    },
+    {
+      "k": 1,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 1
+      },
+      "orbitCount": 1,
+      "zeroOrbits": 0,
+      "covered": 4
+    },
+    {
+      "k": 2,
+      "hist": {
+        "1": 1,
+        "2": 2,
+        "4": 1
+      },
+      "orbitCount": 4,
+      "zeroOrbits": 1,
+      "covered": 9
+    },
+    {
+      "k": 3,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 4
+      },
+      "orbitCount": 4,
+      "zeroOrbits": 0,
+      "covered": 16
+    },
+    {
+      "k": 4,
+      "hist": {
+        "1": 1,
+        "2": 4,
+        "4": 4
+      },
+      "orbitCount": 9,
+      "zeroOrbits": 2,
+      "covered": 25
+    },
+    {
+      "k": 5,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 9
+      },
+      "orbitCount": 9,
+      "zeroOrbits": 0,
+      "covered": 36
+    },
+    {
+      "k": 6,
+      "hist": {
+        "1": 1,
+        "2": 6,
+        "4": 9
+      },
+      "orbitCount": 16,
+      "zeroOrbits": 3,
+      "covered": 49
+    },
+    {
+      "k": 7,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 16
+      },
+      "orbitCount": 16,
+      "zeroOrbits": 0,
+      "covered": 64
+    },
+    {
+      "k": 8,
+      "hist": {
+        "1": 1,
+        "2": 8,
+        "4": 16
+      },
+      "orbitCount": 25,
+      "zeroOrbits": 4,
+      "covered": 81
+    },
+    {
+      "k": 9,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 25
+      },
+      "orbitCount": 25,
+      "zeroOrbits": 2,
+      "covered": 100
+    },
+    {
+      "k": 10,
+      "hist": {
+        "1": 1,
+        "2": 10,
+        "4": 25
+      },
+      "orbitCount": 36,
+      "zeroOrbits": 5,
+      "covered": 121
+    },
+    {
+      "k": 11,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 36
+      },
+      "orbitCount": 36,
+      "zeroOrbits": 0,
+      "covered": 144
+    },
+    {
+      "k": 12,
+      "hist": {
+        "1": 1,
+        "2": 12,
+        "4": 36
+      },
+      "orbitCount": 49,
+      "zeroOrbits": 6,
+      "covered": 169
+    },
+    {
+      "k": 13,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 49
+      },
+      "orbitCount": 49,
+      "zeroOrbits": 0,
+      "covered": 196
+    },
+    {
+      "k": 14,
+      "hist": {
+        "1": 1,
+        "2": 14,
+        "4": 49
+      },
+      "orbitCount": 64,
+      "zeroOrbits": 7,
+      "covered": 225
+    },
+    {
+      "k": 15,
+      "hist": {
+        "1": 0,
+        "2": 0,
+        "4": 64
+      },
+      "orbitCount": 64,
+      "zeroOrbits": 0,
+      "covered": 256
+    }
+  ],
+  "identityChecks": 1496,
+  "physicalInference": null
+}
