@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "own": true,
+      "serialized": "{\"case\":{\"id\":null}}",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh",
+      "own": true,
+      "serialized": "{\"case\":{\"id\":null}}",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "undefined",
+      "own": true,
+      "serialized": "{\"case\":{}}",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "own": false,
+      "serialized": "{\"case\":{}}",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inheritedUndefined",
+      "own": false,
+      "serialized": "{\"case\":{}}",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string",
+      "own": true,
+      "serialized": "{\"case\":{\"id\":\"undefined\"}}",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inheritedNull",
+      "own": false,
+      "serialized": "{\"case\":{}}",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

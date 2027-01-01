@@ -1,0 +1,118 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "segment": "patthana1.8:12.1",
+  "counts": [
+    {
+      "label": "Hetuyā",
+      "declared": 10
+    },
+    {
+      "label": "ārammaṇe",
+      "declared": 10
+    },
+    {
+      "label": "adhipatiyā",
+      "declared": 10
+    },
+    {
+      "label": "anantare",
+      "declared": 10
+    },
+    {
+      "label": "samanantare",
+      "declared": 10
+    },
+    {
+      "label": "sahajāte",
+      "declared": 10
+    },
+    {
+      "label": "aññamaññe",
+      "declared": 10
+    },
+    {
+      "label": "nissaye",
+      "declared": 10
+    },
+    {
+      "label": "upanissaye",
+      "declared": 10
+    },
+    {
+      "label": "purejāte",
+      "declared": 10
+    },
+    {
+      "label": "āsevane",
+      "declared": 10
+    },
+    {
+      "label": "kamme",
+      "declared": 10
+    },
+    {
+      "label": "vipāke",
+      "declared": 10
+    },
+    {
+      "label": "āhāre",
+      "declared": 10
+    },
+    {
+      "label": "indriye",
+      "declared": 10
+    },
+    {
+      "label": "jhāne",
+      "declared": 10
+    },
+    {
+      "label": "magge",
+      "declared": 10
+    },
+    {
+      "label": "sampayutte",
+      "declared": 10
+    },
+    {
+      "label": "vippayutte",
+      "declared": 10
+    },
+    {
+      "label": "atthiyā",
+      "declared": 10
+    },
+    {
+      "label": "natthiyā",
+      "declared": 10
+    },
+    {
+      "label": "vigate",
+      "declared": 10
+    },
+    {
+      "label": "avigate",
+      "declared": 10
+    }
+  ],
+  "sum": 230,
+  "explicitExceptions": [
+    {
+      "condition": "adhipati",
+      "scope": "paṭisandhi"
+    },
+    {
+      "condition": "purejāta",
+      "scope": "paṭisandhi"
+    },
+    {
+      "condition": "āsevana",
+      "scope": "vipāka"
+    }
+  ],
+  "empiricalInference": null
+}
