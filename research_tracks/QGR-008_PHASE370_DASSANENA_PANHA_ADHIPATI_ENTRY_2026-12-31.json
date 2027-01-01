@@ -1,0 +1,34 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "condition",
+    "uppajjati count",
+    "literal abbreviation count",
+    "subheadings"
+  ],
+  "rows": [
+    [
+      165,
+      "ārammaṇa",
+      6,
+      4,
+      []
+    ],
+    [
+      166,
+      "adhipati",
+      4,
+      0,
+      [
+        "Ārammaṇādhipati",
+        "Sahajātādhipati"
+      ]
+    ]
+  ],
+  "empiricalInference": null
+}

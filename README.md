@@ -766,3 +766,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R282 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R282_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R282_2026-12-31.json) — independent review pending.
 
 - [R283 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R283_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R283_2026-12-31.json) — independent review pending.
+
+- [R284 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R284_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R284_2026-12-31.json) — independent review pending.
