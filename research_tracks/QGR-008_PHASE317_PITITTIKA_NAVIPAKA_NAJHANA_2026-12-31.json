@@ -1,0 +1,44 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "28.1",
+      "condition": "navipāka",
+      "input": "pīti",
+      "output": "pīti",
+      "ellipsis": true,
+      "paṭisandhiAbsent": true
+    },
+    {
+      "id": "29.1",
+      "condition": "najhāna",
+      "input": "sukha",
+      "output": "sukha",
+      "consciousness": "kāyaviññāṇa"
+    },
+    {
+      "id": "30.1",
+      "condition": "najhāna",
+      "input": "upekkhā",
+      "output": "upekkhā",
+      "consciousness": "catuviññāṇa"
+    },
+    {
+      "id": "31.1",
+      "condition": "namagga",
+      "comparison": "nahetu",
+      "mohoAbsent": true
+    },
+    {
+      "id": "31.1",
+      "condition": "navippayutta",
+      "arūpaOnly": true
+    }
+  ],
+  "distinctSegments": 4,
+  "empiricalInference": null
+}
