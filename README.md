@@ -1,5 +1,12 @@
 # AI-Assisted Quantum Gravity Research
 
+> **หลักจริยธรรมสำคัญสูงสุดข้ามโครงการ** • [บารมีจากความสำรวมและการลดความสำคัญตน](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) · [สันติภาพ P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) · [กรอบวิจัยร่วม](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)
+>
+> ในการวิจัยมานะและอนัตตา ให้ตรวจข้อโต้แย้งโดยไม่ยึดฐานะผู้เสนอ บันทึกผลที่หักล้างแบบจำลอง และแยกวิบากในคัมภีร์ออกจากแรงหรือพลังงานที่วัดได้
+>
+> Review counterexamples regardless of seniority. A textual account of intention supplies no measurement of energy or gravity.
+
+
 **Canonical repository:** https://github.com/KitvisetLabs/Quantum-Gravity-Research  
 **Status:** Research program established; source audit and mathematical reproduction are pending. No new physical discovery is claimed.
 
