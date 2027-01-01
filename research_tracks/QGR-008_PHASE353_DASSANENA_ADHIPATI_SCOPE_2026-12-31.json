@@ -1,0 +1,45 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "90.1",
+      "labels": [
+        "adhipati",
+        "anantara",
+        "samanantara"
+      ],
+      "comparison": "ārammaṇa"
+    },
+    {
+      "id": "91.1",
+      "labels": [
+        "sahajāta"
+      ],
+      "declared": 3
+    },
+    {
+      "id": "92.1",
+      "labels": [],
+      "declared": 3
+    },
+    {
+      "id": "93.1",
+      "labels": [
+        "sahajāta"
+      ],
+      "ellipsis": true
+    },
+    {
+      "id": "94.1",
+      "labels": [
+        "sahajāta"
+      ],
+      "comparison": "hetu"
+    }
+  ],
+  "empiricalInference": null
+}
