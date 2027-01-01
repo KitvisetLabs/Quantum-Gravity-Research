@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "id": "distinct",
+      "wrapperAlias": false,
+      "leafAlias": false,
+      "wrapperDistinctPolicy": true,
+      "fullDistinctPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "leafAlias",
+      "wrapperAlias": false,
+      "leafAlias": true,
+      "wrapperDistinctPolicy": true,
+      "fullDistinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrapperAlias",
+      "wrapperAlias": true,
+      "leafAlias": true,
+      "wrapperDistinctPolicy": false,
+      "fullDistinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "distinctFresh",
+      "wrapperAlias": false,
+      "leafAlias": false,
+      "wrapperDistinctPolicy": true,
+      "fullDistinctPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong",
+      "wrapperAlias": false,
+      "leafAlias": false,
+      "wrapperDistinctPolicy": false,
+      "fullDistinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "wrapperAlias": false,
+      "leafAlias": false,
+      "wrapperDistinctPolicy": false,
+      "fullDistinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "mutable",
+      "wrapperAlias": false,
+      "leafAlias": false,
+      "wrapperDistinctPolicy": false,
+      "fullDistinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
