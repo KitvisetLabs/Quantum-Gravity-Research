@@ -1,0 +1,79 @@
+{
+  "expected": {
+    "context": "case-a",
+    "payload": {
+      "inner": {
+        "value": "1"
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "outer": true,
+      "inner": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "outer": true,
+      "inner": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inner_wrong_key",
+      "outer": true,
+      "inner": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "outer_wrong_key",
+      "outer": false,
+      "inner": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "case_key",
+      "outer": true,
+      "inner": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "empty_key",
+      "outer": true,
+      "inner": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_context",
+      "outer": true,
+      "inner": true,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
