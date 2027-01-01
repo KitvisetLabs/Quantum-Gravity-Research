@@ -1,0 +1,3 @@
+# R241 — Kanutsanan Pongpanna
+
+**[Ethical methodology: noncoercion and dignity](./ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md)**. A [text](./QGR-008_PHASE327_PITITTIKA_UPANISSAYA_SCOPE_2026-12-31.md), [math](./QGR-009_PHASE320_PARITY_COMPLETE_SIGNED_DISCREPANCY_2026-12-31.md); B separate [synthetic SCM](./QGR-008_G_PHASE151_SCM2_TOY_CONTEXT_PARTITION_SCOPED_HASH_2026-12-31.md). PR4 held, prior CI absent, no rebase.

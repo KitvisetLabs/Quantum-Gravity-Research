@@ -1,0 +1,66 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "patthana1.8:87.1",
+      "object": true,
+      "immediate": true,
+      "natural": true,
+      "abhinna": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:88.1",
+      "object": true,
+      "immediate": true,
+      "natural": true,
+      "abhinna": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:89.1",
+      "object": true,
+      "immediate": true,
+      "natural": true,
+      "abhinna": true,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:90.1",
+      "object": true,
+      "immediate": true,
+      "natural": true,
+      "abhinna": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:91.1",
+      "object": true,
+      "immediate": true,
+      "natural": true,
+      "abhinna": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:92.1",
+      "object": true,
+      "immediate": true,
+      "natural": true,
+      "abhinna": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:93.1",
+      "object": true,
+      "immediate": true,
+      "natural": true,
+      "abhinna": true,
+      "ellipsis": true
+    }
+  ],
+  "empiricalInference": null
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R241",
+  "base": "b3f80b63c7e668e618292d1468630287cab149be",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE151_SCM2_TOY_CONTEXT_PARTITION_SCOPED_HASH_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE151_SCM2_TOY_CONTEXT_PARTITION_SCOPED_HASH_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE327_PITITTIKA_UPANISSAYA_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE327_PITITTIKA_UPANISSAYA_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE320_PARITY_COMPLETE_SIGNED_DISCREPANCY_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE320_PARITY_COMPLETE_SIGNED_DISCREPANCY_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R241_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R241_2026-12-31.json",
+    "scripts/qgr008_phase327.mjs",
+    "scripts/qgr008g_phase151_context_partition_scoped_hash.mjs",
+    "scripts/qgr009_phase320_complete_signed_discrepancy.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

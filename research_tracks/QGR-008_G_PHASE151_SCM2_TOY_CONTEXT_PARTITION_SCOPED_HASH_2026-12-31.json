@@ -1,0 +1,58 @@
+{
+  "algorithm": "toy FNV-1a-style ASCII 64-bit, not cryptographic; bytes checked independently",
+  "checks": [
+    {
+      "id": "exact",
+      "digest": "a3c60ce621311ea7",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "digest": "a3c60ce621311ea7",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "differentScope",
+      "digest": "621c6e36353d37a6",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "differentVersion",
+      "digest": "f6b7c57cb6c8da0c",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "differentMembership",
+      "digest": "ecf970eee4054303",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate",
+      "digest": null,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "typedVersion",
+      "digest": null,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
