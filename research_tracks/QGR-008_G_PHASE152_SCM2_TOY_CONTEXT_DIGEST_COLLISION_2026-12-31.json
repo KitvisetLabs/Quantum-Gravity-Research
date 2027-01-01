@@ -1,0 +1,65 @@
+{
+  "algorithm": "deliberately weak toy sum-mod256, not cryptographic",
+  "checks": [
+    {
+      "id": "exact",
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "scopeCollision",
+      "digestMatch": true,
+      "bytesMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "membershipCollision",
+      "digestMatch": true,
+      "bytesMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "version",
+      "digestMatch": false,
+      "bytesMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "otherScope",
+      "digestMatch": false,
+      "bytesMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "invalid",
+      "digestMatch": false,
+      "bytesMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
