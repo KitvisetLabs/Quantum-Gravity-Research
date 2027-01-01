@@ -1,0 +1,70 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "groups": [
+    {
+      "labels": [
+        "ārammaṇe"
+      ],
+      "count": 10
+    },
+    {
+      "labels": [
+        "anantare"
+      ],
+      "count": 10
+    },
+    {
+      "labels": [
+        "samanantare"
+      ],
+      "count": 10
+    },
+    {
+      "labels": [
+        "sahajāte",
+        "aññamaññe",
+        "nissaye",
+        "upanissaye",
+        "purejāte",
+        "āsevane",
+        "kamme",
+        "vipāke",
+        "āhāre",
+        "indriye",
+        "jhāne"
+      ],
+      "count": 10,
+      "all": true
+    },
+    {
+      "labels": [
+        "magge"
+      ],
+      "count": 1
+    },
+    {
+      "labels": [
+        "sampayutte"
+      ],
+      "count": 10
+    },
+    {
+      "labels": [
+        "vippayutte",
+        "atthiyā",
+        "natthiyā",
+        "vigate",
+        "avigate"
+      ],
+      "count": 10,
+      "all": true
+    }
+  ],
+  "n": 21,
+  "sum": 201,
+  "empiricalInference": null
+}

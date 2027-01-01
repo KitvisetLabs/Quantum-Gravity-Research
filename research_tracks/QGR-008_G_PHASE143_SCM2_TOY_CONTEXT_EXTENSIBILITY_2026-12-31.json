@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "id": "plain",
+      "extensible": true,
+      "descriptorPolicy": false,
+      "wholePolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nonextensible",
+      "extensible": false,
+      "descriptorPolicy": false,
+      "wholePolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "sealed",
+      "extensible": false,
+      "descriptorPolicy": false,
+      "wholePolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "frozen",
+      "extensible": false,
+      "descriptorPolicy": true,
+      "wholePolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "descriptorOnly",
+      "extensible": true,
+      "descriptorPolicy": true,
+      "wholePolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "descriptorNonextensible",
+      "extensible": false,
+      "descriptorPolicy": true,
+      "wholePolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong",
+      "extensible": false,
+      "descriptorPolicy": false,
+      "wholePolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
