@@ -1,0 +1,37 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "segment": "66.1",
+  "three": [
+    "ārammaṇa",
+    "anantara",
+    "samanantara",
+    "sahajāta",
+    "aññamañña",
+    "nissaya",
+    "upanissaya",
+    "purejāta",
+    "āsevana",
+    "kamma",
+    "āhāra",
+    "indriya",
+    "jhāna",
+    "sampayutta",
+    "vippayutta",
+    "atthi",
+    "natthi",
+    "vigata",
+    "avigate"
+  ],
+  "one": [
+    "vipāka"
+  ],
+  "two": [
+    "magga"
+  ],
+  "sum": 60,
+  "empiricalInference": null
+}
