@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R234",
+  "base": "ea003cbaa2adba8b7e548837f59f224e14499a82",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE144_SCM2_TOY_CONTEXT_NESTED_FREEZE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE144_SCM2_TOY_CONTEXT_NESTED_FREEZE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE320_PITITTIKA_VARA_PANHA_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE320_PITITTIKA_VARA_PANHA_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE313_PARITY_Q_IMBALANCE_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE313_PARITY_Q_IMBALANCE_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R234_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R234_2026-12-31.json",
+    "scripts/qgr008_phase320.mjs",
+    "scripts/qgr008g_phase144_context_nested_freeze.mjs",
+    "scripts/qgr009_phase313_q_imbalance.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

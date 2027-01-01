@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "id": "plain",
+      "shallowPolicy": false,
+      "deepPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "shallow",
+      "shallowPolicy": true,
+      "deepPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "deep",
+      "shallowPolicy": true,
+      "deepPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "onlyInner",
+      "shallowPolicy": false,
+      "deepPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "sealedInner",
+      "shallowPolicy": true,
+      "deepPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong",
+      "shallowPolicy": false,
+      "deepPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "shallowPolicy": false,
+      "deepPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
