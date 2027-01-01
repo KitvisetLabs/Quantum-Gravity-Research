@@ -1,0 +1,51 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    [
+      "48.1",
+      [
+        "napacchājāta",
+        "naāsevana"
+      ]
+    ],
+    [
+      "49.1",
+      [
+        "nakamma",
+        "cetanā"
+      ]
+    ],
+    [
+      "50.1",
+      [
+        "nakamma",
+        "cetanā"
+      ]
+    ],
+    [
+      "51.1",
+      [
+        "nakamma",
+        "cetanā"
+      ]
+    ],
+    [
+      "52.1",
+      [
+        "navipāka",
+        "naadhipati comparison"
+      ]
+    ],
+    [
+      "53.1",
+      [
+        "naāhāra"
+      ]
+    ]
+  ],
+  "empiricalInference": null
+}
