@@ -1,0 +1,72 @@
+{
+  "algorithm": "toy-sum8-v1 deliberately noncryptographic",
+  "checks": [
+    {
+      "id": "exact",
+      "algorithmMatch": true,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh",
+      "algorithmMatch": true,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongAlgorithm",
+      "algorithmMatch": false,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongVersion",
+      "algorithmMatch": false,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missingAlgorithm",
+      "algorithmMatch": false,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "digestCollision",
+      "algorithmMatch": true,
+      "digestMatch": true,
+      "bytesMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongDigest",
+      "algorithmMatch": true,
+      "digestMatch": false,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

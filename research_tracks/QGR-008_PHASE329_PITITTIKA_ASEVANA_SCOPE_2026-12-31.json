@@ -1,0 +1,73 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "102.1",
+      "condition": "upanissaya",
+      "roots": "pīti+sukha",
+      "targets": [
+        "pīti+sukha"
+      ],
+      "supportLabels": 3
+    },
+    {
+      "id": "103.1",
+      "condition": "āsevana",
+      "roots": "pīti",
+      "targets": [
+        "pīti"
+      ]
+    },
+    {
+      "id": "104.1",
+      "condition": "āsevana",
+      "roots": "pīti",
+      "targets": [
+        "sukha"
+      ]
+    },
+    {
+      "id": "105.1",
+      "condition": "āsevana",
+      "roots": "pīti",
+      "targets": [
+        "pīti+sukha"
+      ]
+    },
+    {
+      "id": "106.1",
+      "condition": "āsevana",
+      "roots": "sukha",
+      "targets": [
+        "sukha",
+        "pīti",
+        "pīti+sukha"
+      ],
+      "abbreviated": true
+    },
+    {
+      "id": "107.1",
+      "condition": "āsevana",
+      "roots": "upekkhā",
+      "targets": [
+        "upekkhā"
+      ]
+    },
+    {
+      "id": "108.1",
+      "condition": "āsevana",
+      "roots": "pīti+sukha",
+      "targets": [
+        "pīti",
+        "sukha",
+        "pīti+sukha"
+      ]
+    }
+  ],
+  "asevanaPairs": 10,
+  "empiricalInference": null
+}
