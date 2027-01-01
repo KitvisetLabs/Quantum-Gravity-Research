@@ -1,0 +1,66 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "patthana1.9:98.1",
+      "moho": true,
+      "vicikiccha": true,
+      "uddhacca": false,
+      "vatthu": false,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.9:99.1",
+      "moho": true,
+      "vicikiccha": false,
+      "uddhacca": true,
+      "vatthu": false,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.9:100.1",
+      "moho": false,
+      "vicikiccha": false,
+      "uddhacca": false,
+      "vatthu": true,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.9:101.1",
+      "moho": true,
+      "vicikiccha": true,
+      "uddhacca": false,
+      "vatthu": true,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.9:102.1",
+      "moho": true,
+      "vicikiccha": false,
+      "uddhacca": true,
+      "vatthu": true,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.9:103.1",
+      "moho": true,
+      "vicikiccha": true,
+      "uddhacca": false,
+      "vatthu": true,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.9:104.1",
+      "moho": true,
+      "vicikiccha": false,
+      "uddhacca": true,
+      "vatthu": true,
+      "ellipsis": false
+    }
+  ],
+  "empiricalInference": null
+}

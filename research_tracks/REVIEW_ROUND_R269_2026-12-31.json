@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R269",
+  "base": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE179_SCM2_TOY_CONTEXT_TAG_LENGTH_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE179_SCM2_TOY_CONTEXT_TAG_LENGTH_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE355_DASSANENA_PACCAYA_NAHETU_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE355_DASSANENA_PACCAYA_NAHETU_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE348_PARITY_SIXTEENTH_ORDER_LIMIT_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE348_PARITY_SIXTEENTH_ORDER_LIMIT_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R269_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R269_2026-12-31.json",
+    "scripts/qgr008_phase355.mjs",
+    "scripts/qgr008g_phase179_context_tag_length.mjs",
+    "scripts/qgr009_phase348_sixteenth_order_limit.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
