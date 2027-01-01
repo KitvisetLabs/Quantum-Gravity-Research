@@ -1,0 +1,1 @@
+let rows=[["rāga",2],["diṭṭhi",4],["vicikicchā",4],["domanassa",4]];if(rows.reduce((s,x)=>s+x[1],0)!==14)throw Error("scope");console.log(JSON.stringify({source:{revision:"995417f177901d74fd036aca3903cb9f1deff02b",blob:"5011a9eebab3e034daef13852dde13c4117fd2fb",segment:"158.1",rights:"ancient Pāli PD, derived metadata"},rows,empiricalInference:null}));

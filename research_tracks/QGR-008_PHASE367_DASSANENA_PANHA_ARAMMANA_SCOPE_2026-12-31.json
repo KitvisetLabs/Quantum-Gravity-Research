@@ -1,0 +1,27 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "segment": "158.1",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    [
+      "rāga",
+      2
+    ],
+    [
+      "diṭṭhi",
+      4
+    ],
+    [
+      "vicikicchā",
+      4
+    ],
+    [
+      "domanassa",
+      4
+    ]
+  ],
+  "empiricalInference": null
+}
