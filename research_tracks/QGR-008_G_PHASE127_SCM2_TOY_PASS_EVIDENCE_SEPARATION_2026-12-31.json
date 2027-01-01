@@ -1,0 +1,84 @@
+{
+  "expected": {
+    "toyPass": true,
+    "actualOutcome": null,
+    "acceptedEvidence": false,
+    "independentMeasurementCount": 0
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "toy": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "zero": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "toy": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "zero": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "accepted",
+      "toy": true,
+      "notAccepted": false,
+      "nullOutcome": true,
+      "zero": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "toy_false",
+      "toy": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "zero": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "toy": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "zero": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "non_null",
+      "toy": true,
+      "notAccepted": true,
+      "nullOutcome": false,
+      "zero": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "measurement",
+      "toy": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "zero": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
