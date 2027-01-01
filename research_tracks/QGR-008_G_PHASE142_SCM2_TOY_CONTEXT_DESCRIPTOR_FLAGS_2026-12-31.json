@@ -1,0 +1,78 @@
+{
+  "checks": [
+    {
+      "id": "TT",
+      "writable": true,
+      "configurable": true,
+      "data": true,
+      "valuePolicy": true,
+      "frozenDescriptorPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "TF",
+      "writable": true,
+      "configurable": false,
+      "data": true,
+      "valuePolicy": true,
+      "frozenDescriptorPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "FT",
+      "writable": false,
+      "configurable": true,
+      "data": true,
+      "valuePolicy": true,
+      "frozenDescriptorPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "FF",
+      "writable": false,
+      "configurable": false,
+      "data": true,
+      "valuePolicy": true,
+      "frozenDescriptorPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "hidden",
+      "writable": true,
+      "configurable": true,
+      "data": true,
+      "valuePolicy": false,
+      "frozenDescriptorPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong",
+      "writable": true,
+      "configurable": true,
+      "data": true,
+      "valuePolicy": false,
+      "frozenDescriptorPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "accessor",
+      "writable": null,
+      "configurable": false,
+      "data": false,
+      "valuePolicy": false,
+      "frozenDescriptorPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
