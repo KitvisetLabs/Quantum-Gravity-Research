@@ -1,0 +1,90 @@
+{
+  "expected": [
+    [
+      0,
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "norm": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "norm": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongMembership",
+      "norm": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate",
+      "norm": null,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "norm": null,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongType",
+      "norm": null,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "norm": null,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

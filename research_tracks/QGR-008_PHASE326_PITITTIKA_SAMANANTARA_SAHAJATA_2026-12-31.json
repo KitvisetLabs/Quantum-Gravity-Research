@@ -1,0 +1,32 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "records": [
+    {
+      "id": "84.1",
+      "condition": "samanantara",
+      "explicitPair": "pīti→pīti",
+      "comparison": "anantara",
+      "declaredCount": null
+    },
+    {
+      "id": "85.1",
+      "condition": "sahajāta",
+      "explicitPair": "pīti→pīti",
+      "comparison": "paṭicca",
+      "declaredCount": 10,
+      "ellipsis": true
+    },
+    {
+      "id": "86.1",
+      "condition": "aññamañña+nissaya",
+      "explicitPair": "pīti→pīti",
+      "declaredCount": 10,
+      "scope": "joint instruction"
+    }
+  ],
+  "empiricalInference": null
+}
