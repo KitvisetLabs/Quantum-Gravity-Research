@@ -1,0 +1,1 @@
+let rows=[];for(let j=1n;j<=10000n;j++){let T=46n+96n*j+48n*j*j,n=-(398280n*j+264638n),d=165888n*j**6n*T,p=-16595n,q=331776n*j**7n,r=1063844n*j+763370n,s=q*T;if((n*q-p*d)*s!==r*d*q||r<=0n)throw Error("scope");if([1n,10n,100n,1000n,10000n].includes(j))rows.push({j:String(j),remainder:[String(r),String(s)]})}console.log(JSON.stringify({rows,checks:10000,physicalInference:null}));
