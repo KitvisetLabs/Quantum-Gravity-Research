@@ -1,0 +1,76 @@
+{
+  "expected": {
+    "bytes": [
+      65,
+      0,
+      67
+    ],
+    "mask": [
+      true,
+      true,
+      true
+    ]
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "maskMatch": true,
+      "byteMatch": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "copy",
+      "maskMatch": true,
+      "byteMatch": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_zero",
+      "maskMatch": false,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_zero_hole",
+      "maskMatch": false,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_mask",
+      "maskMatch": false,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_mask_type",
+      "maskMatch": false,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_mask",
+      "maskMatch": false,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "false_claim",
+      "maskMatch": true,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

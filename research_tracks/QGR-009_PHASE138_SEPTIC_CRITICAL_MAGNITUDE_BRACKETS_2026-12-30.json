@@ -1,0 +1,45 @@
+{
+  "source": "Original finite polynomial algebra; prior Phase137 midpoint and Phase135 odd degree critical values; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "brackets": [
+      {
+        "lo": "281594",
+        "hi": "281595",
+        "magnitudeSquaredLower": "152738861643970300739906616161719159079906250",
+        "magnitudeSquaredUpper": "152739946462371516083024249053148585182384320",
+        "den": "1000000000000000000000000000000000000000000",
+        "magnitudeApprox": [
+          12.358756476440917,
+          12.3588003650181
+        ]
+      },
+      {
+        "lo": "2546520",
+        "hi": "2546521",
+        "magnitudeSquaredLower": "535875002047463337779415226336915131123648000",
+        "magnitudeSquaredUpper": "535876808933719558714220504857790658869760000",
+        "den": "1000000000000000000000000000000000000000000",
+        "magnitudeApprox": [
+          23.148974103563713,
+          23.1490131308814
+        ]
+      },
+      {
+        "lo": "7171885",
+        "hi": "7171886",
+        "magnitudeSquaredLower": "9185660355410136837076973661017241745519912500",
+        "magnitudeSquaredUpper": "9185680454084951364240322104300771074838917600",
+        "den": "1000000000000000000000000000000000000000000",
+        "magnitudeApprox": [
+          95.84185075117308,
+          95.84195560444785
+        ]
+      }
+    ],
+    "minimumCriticalMagnitude": [
+      12.358756476440917,
+      12.3588003650181
+    ],
+    "midpoint": 12.3046875
+  }
+}

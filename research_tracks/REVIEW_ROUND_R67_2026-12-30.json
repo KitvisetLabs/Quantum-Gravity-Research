@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R67",
+  "base": "4562e98cfcecc59d234a2e15f284516a900efebe",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE153_VIPAKA_QUESTION_POSITIVE_COUNT_COMPARISON_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE153_VIPAKA_QUESTION_POSITIVE_COUNT_COMPARISON_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE146_FORMAL_MOMENT_QUADRATIC_THRESHOLD_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE146_FORMAL_MOMENT_QUADRATIC_THRESHOLD_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R67_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R67_2026-12-30.json",
+    "scripts/qgr008_phase153_question_positive_counts.mjs",
+    "scripts/qgr009_phase146_formal_moment_quadratic_threshold.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

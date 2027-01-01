@@ -1,0 +1,32 @@
+{
+  "source": "Original exact Newton-identity algebra; prior Phase161 coordinate box. Conceptual reference David Tong [QM section 2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference-only, license not established.",
+  "result": [
+    {
+      "r1": 0.001,
+      "r2": 0.04,
+      "minNumerator": "1085300299000",
+      "maxNumerator": "46914699701000",
+      "denominator": "6000000000000",
+      "min": 0.18088338316666666,
+      "max": 7.819116616833333
+    },
+    {
+      "r1": 0.0011,
+      "r2": 0.04,
+      "minNumerator": "35053461669",
+      "maxNumerator": "47964946538331",
+      "denominator": "6000000000000",
+      "min": 0.0058422436115,
+      "max": 7.9941577563885
+    },
+    {
+      "r1": 0.0012,
+      "r2": 0.04,
+      "minNumerator": "-1015189169728",
+      "maxNumerator": "49015189169728",
+      "denominator": "6000000000000",
+      "min": -0.16919819495466668,
+      "max": 8.169198194954667
+    }
+  ]
+}

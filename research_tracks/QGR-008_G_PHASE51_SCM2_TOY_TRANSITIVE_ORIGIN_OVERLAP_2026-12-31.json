@@ -1,0 +1,91 @@
+{
+  "resolved": [
+    {
+      "id": "a",
+      "status": "resolved",
+      "roots": [
+        "A"
+      ]
+    },
+    {
+      "id": "ab",
+      "status": "resolved",
+      "roots": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "bc",
+      "status": "resolved",
+      "roots": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "c",
+      "status": "resolved",
+      "roots": [
+        "C"
+      ]
+    },
+    {
+      "id": "d",
+      "status": "resolved",
+      "roots": [
+        "D"
+      ]
+    },
+    {
+      "id": "mixed",
+      "status": "incomplete_parent",
+      "roots": []
+    },
+    {
+      "id": "loop",
+      "status": "incomplete_parent",
+      "roots": []
+    }
+  ],
+  "edges": [
+    {
+      "a": "a",
+      "b": "ab",
+      "shared": [
+        "A"
+      ]
+    },
+    {
+      "a": "ab",
+      "b": "bc",
+      "shared": [
+        "B"
+      ]
+    },
+    {
+      "a": "bc",
+      "b": "c",
+      "shared": [
+        "C"
+      ]
+    }
+  ],
+  "components": [
+    [
+      "a",
+      "ab",
+      "bc",
+      "c"
+    ],
+    [
+      "d"
+    ]
+  ],
+  "syntheticComponentCount": 2,
+  "independentMeasurementCount": 0,
+  "acceptedEvidence": false,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,62 @@
+{
+  "source": "[Phase21](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/016f2eb00a036680f6d5c8dc1fd861346d860b99/research_tracks/QGR-008_G_PHASE21_SCM2_JOINT_HELDOUT_ALTERNATIVE_CONSISTENCY_2026-12-30.md), [NIST traceability context](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference-only; [canonical UQPU SCM](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md).",
+  "result": {
+    "cases": [
+      {
+        "r": 18,
+        "relaxH": {
+          "fit": false,
+          "lo": -13,
+          "hi": -17
+        },
+        "relaxG": {
+          "fit": false,
+          "lo": -13,
+          "hi": -14.333333333333334
+        }
+      },
+      {
+        "r": 19,
+        "relaxH": {
+          "fit": false,
+          "lo": -14,
+          "hi": -17
+        },
+        "relaxG": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        }
+      },
+      {
+        "r": 21,
+        "relaxH": {
+          "fit": false,
+          "lo": -16,
+          "hi": -17
+        },
+        "relaxG": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        }
+      },
+      {
+        "r": 22,
+        "relaxH": {
+          "fit": true,
+          "lo": -17,
+          "hi": -17
+        },
+        "relaxG": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        }
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}

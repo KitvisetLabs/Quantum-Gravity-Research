@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "d": 3,
+      "planes": {
+        "12": -3,
+        "01": 1,
+        "02": 2
+      },
+      "scalar": 0,
+      "ricci_diagonal": [
+        -3,
+        -2,
+        -1
+      ],
+      "riemann_nonzero": 12,
+      "weyl_nonzero": 0,
+      "bianchi_max": 0,
+      "weyl_trace_max": 0
+    },
+    {
+      "d": 4,
+      "planes": {
+        "12": 0,
+        "13": -1,
+        "23": 1,
+        "01": 1,
+        "02": -1,
+        "03": 0
+      },
+      "scalar": 0,
+      "ricci_diagonal": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "riemann_nonzero": 16,
+      "weyl_nonzero": 16,
+      "bianchi_max": 0,
+      "weyl_trace_max": 0
+    },
+    {
+      "d": 4,
+      "planes": {
+        "12": 1,
+        "13": 1,
+        "23": 1,
+        "01": 1,
+        "02": 1,
+        "03": 1
+      },
+      "scalar": 12,
+      "ricci_diagonal": [
+        -3,
+        3,
+        3,
+        3
+      ],
+      "riemann_nonzero": 24,
+      "weyl_nonzero": 0,
+      "bianchi_max": 0,
+      "weyl_trace_max": 0
+    }
+  ],
+  "scope": "algebraic local curvature tensors, no global metric dynamics",
+  "source": "David Tong, General Relativity chapter 4, Weyl tensor decomposition under conformal transformations, https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; Carroll, Lecture Notes on General Relativity, 1997, §3 curvature symmetries https://ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll3.html . Source references only, exact licences/Tong revision unverified. Own algebraic tensor examples and code."
+}

@@ -1,0 +1,95 @@
+{
+  "expected": {
+    "pairs": [
+      [
+        "a",
+        "r1"
+      ],
+      [
+        "b",
+        "r1"
+      ],
+      [
+        "c",
+        "r2"
+      ],
+      [
+        "d",
+        "r2"
+      ]
+    ],
+    "authorized": {
+      "r1": "x",
+      "r2": "y"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "unique": true,
+      "mapped": true,
+      "declared": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reverse",
+      "unique": true,
+      "mapped": true,
+      "declared": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "identity",
+      "unique": true,
+      "mapped": false,
+      "declared": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "swap",
+      "unique": true,
+      "mapped": false,
+      "declared": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "split",
+      "unique": true,
+      "mapped": false,
+      "declared": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_decl",
+      "unique": true,
+      "mapped": true,
+      "declared": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "unique": true,
+      "mapped": true,
+      "declared": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

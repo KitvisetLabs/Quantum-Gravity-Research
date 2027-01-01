@@ -1,0 +1,55 @@
+{
+  "expected": {
+    "current": "r2",
+    "prior": "r1",
+    "root": "toyA"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "pass": true,
+      "lastPriorWouldMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reverse",
+      "pass": true,
+      "lastPriorWouldMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_prior",
+      "pass": false,
+      "lastPriorWouldMatch": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_first",
+      "pass": false,
+      "lastPriorWouldMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_last",
+      "pass": false,
+      "lastPriorWouldMatch": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "identical_repeat",
+      "pass": false,
+      "lastPriorWouldMatch": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown_extra",
+      "pass": false,
+      "lastPriorWouldMatch": true,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

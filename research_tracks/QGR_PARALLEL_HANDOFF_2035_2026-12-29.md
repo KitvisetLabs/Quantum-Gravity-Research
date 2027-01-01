@@ -1,0 +1,3 @@
+# 20:35 ICT handoff
+
+008 [association/dissociation temporal scope](QGR-008_PHASE77_ASSOCIATION_DISSOCIATION_TEMPORAL_SCOPE_2026-12-29.md), 009 [adjoint complement positivity](QGR-009_PHASE70_ADJOINT_COMPLEMENT_POSITIVITY_2026-12-29.md). 001 source,002 math,003 contrast,004 adverse controls,005 replay advance; 006 empirical absent,007 theory. R08 LKL method. Reviewer confirm local bold tags and sign/gap identity.

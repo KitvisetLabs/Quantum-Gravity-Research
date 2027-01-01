@@ -1,0 +1,3 @@
+# R192 — Kanutsanan Pongpanna
+
+PR #4 unmerged. Original A: [008 textual](./QGR-008_PHASE278_VITAKKATTIKA_PANHA_SUPPORT_REBIRTH_SCOPE_2026-12-31.md), [009 math](./QGR-009_PHASE271_NEAR_BALANCED_PARITY_COEFFICIENTS_2026-12-31.md). Separate B: [SCM ordinary synthetic](./QGR-008_G_PHASE102_SCM2_TOY_STAGE_NORMALIZATION_BINDING_2026-12-31.md). Owner charter and R191. No empirical result.

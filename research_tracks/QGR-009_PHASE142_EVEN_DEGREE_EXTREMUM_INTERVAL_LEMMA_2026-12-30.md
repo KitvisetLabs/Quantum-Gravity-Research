@@ -1,0 +1,7 @@
+# Phase 142 — General even-degree extremum interval lemma
+
+Center degree n=2m≥4 polynomial P(u)=∏_{j=1…m}(u²−(j−1/2)²). Exact identity P(u+1)(u−m+1/2)=P(u)(u+m+1/2). For −1/2<u<m−1/2 away from roots, magnitude ratio >1 since 2u+1>0. Each successive interval's maximum magnitude strictly increases by shifting earlier maximizer. Even symmetry and one critical point per inter-root interval imply central critical magnitude C=∏(j−1/2)², sign (−1)^m, first side magnitude E>C opposite sign. All other extrema less restrictive. Therefore exactly n distinct real roots for shift ε iff −C<ε<E when m even; −E<ε<C when m odd. At equality repeated. Shift-central and first-side extrema cannot exceed outer-ray endpoint magnitude at u=m+1/2 (by repeated shift then monotonicity outside all roots), hence translation gives all positive roots. Rational identity and C verified degree4–18; samples complement proof. First n−1 moments unchanged. Abstract finite math only.
+
+Source: Original finite polynomial algebra, prior Phase141 odd-degree lemma and Phases134/136/139 even cases; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.
+
+[Structured result](QGR-009_PHASE142_EVEN_DEGREE_EXTREMUM_INTERVAL_LEMMA_2026-12-30.json), reproduce `node scripts/qgr009_phase142_even_extremum_lemma.mjs`; V8 independently evaluated, independent review pending.

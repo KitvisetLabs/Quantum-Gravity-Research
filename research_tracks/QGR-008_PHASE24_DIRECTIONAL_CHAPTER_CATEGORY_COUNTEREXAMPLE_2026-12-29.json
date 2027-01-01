@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "id": "root",
+      "dependent": [
+        "K>K",
+        "K>N",
+        "K>KN",
+        "A>A",
+        "A>N",
+        "A>AN",
+        "N>N",
+        "KN>N",
+        "AN>N"
+      ],
+      "question": [
+        "K>K",
+        "K>N",
+        "K>KN",
+        "A>A",
+        "A>N",
+        "A>AN",
+        "N>N"
+      ],
+      "added": [],
+      "removed": [
+        "KN>N",
+        "AN>N"
+      ]
+    },
+    {
+      "id": "object",
+      "dependent": [
+        "K>K",
+        "A>A",
+        "N>N"
+      ],
+      "question": [
+        "K>K",
+        "K>A",
+        "K>N",
+        "A>K",
+        "A>A",
+        "A>N",
+        "N>K",
+        "N>A",
+        "N>N"
+      ],
+      "added": [
+        "K>A",
+        "K>N",
+        "A>K",
+        "A>N",
+        "N>K",
+        "N>A"
+      ],
+      "removed": []
+    }
+  ],
+  "scope": "Kusalattika 1.2.1.1 versus 1.2.7.1; relation arguments differ in source grammar",
+  "source": "Ancient Pāli canonical Paṭṭhāna Kusalattika §§1.2.1.1 and 1.2.7.1 Vibhaṅgavāra Hetu and Ārammaṇa; Pañhāvāra Suddha counts. Archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision unverified."
+}

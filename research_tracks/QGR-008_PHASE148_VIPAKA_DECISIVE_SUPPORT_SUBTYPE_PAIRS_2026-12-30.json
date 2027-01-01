@@ -1,0 +1,24 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), anchors289–306. Original analysis.",
+  "result": {
+    "categories": {
+      "anantarūpanissayo+pakatūpanissayo": [
+        289,
+        297
+      ],
+      "ārammaṇūpanissayo+pakatūpanissayo": [
+        291,
+        299
+      ],
+      "ārammaṇūpanissayo+anantarūpanissayo+pakatūpanissayo": [
+        293,
+        295,
+        301,
+        303,
+        305
+      ]
+    },
+    "nineHeadingCommentaryPairs": 9,
+    "scope": "visible textual subtype headings only"
+  }
+}

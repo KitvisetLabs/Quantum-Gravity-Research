@@ -1,0 +1,192 @@
+{
+  "source": "Mahāsaṅgīti Pāli Tipiṭaka, SuttaCentral Bilara root, ancient Pāli public-domain text; [pinned 1.5](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), §§330,366–369, [license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE). Exact label/numeral flags.",
+  "result": {
+    "common": [
+      {
+        "k": "ārammaṇe",
+        "v": 6,
+        "n": "cha",
+        "prior": 6,
+        "priorSpelling": "cha"
+      },
+      {
+        "k": "adhipatiyā",
+        "v": 5,
+        "n": "pañca",
+        "prior": 5,
+        "priorSpelling": "pañca"
+      },
+      {
+        "k": "anantare",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "samanantare",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "sahajāte",
+        "v": 9,
+        "n": "nava",
+        "prior": 9,
+        "priorSpelling": "nava"
+      },
+      {
+        "k": "aññamaññe",
+        "v": 3,
+        "n": "tīṇi",
+        "prior": 3,
+        "priorSpelling": "tīṇi"
+      },
+      {
+        "k": "nissaye",
+        "v": 11,
+        "n": "ekādasa",
+        "prior": 11,
+        "priorSpelling": "ekādasa"
+      },
+      {
+        "k": "upanissaye",
+        "v": 9,
+        "n": "nava",
+        "prior": 9,
+        "priorSpelling": "nava"
+      },
+      {
+        "k": "purejāte",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "pacchājāte",
+        "v": 9,
+        "n": "nava",
+        "prior": 9,
+        "priorSpelling": "nava"
+      },
+      {
+        "k": "āsevane",
+        "v": 2,
+        "n": "dve",
+        "prior": 2,
+        "priorSpelling": "dve"
+      },
+      {
+        "k": "kamme",
+        "v": 8,
+        "n": "aṭṭha",
+        "prior": 8,
+        "priorSpelling": "aṭṭha"
+      },
+      {
+        "k": "vipāke",
+        "v": 6,
+        "n": "cha",
+        "prior": 6,
+        "priorSpelling": "cha"
+      },
+      {
+        "k": "āhāre",
+        "v": 12,
+        "n": "dvādasa",
+        "prior": 12,
+        "priorSpelling": "dvādasa"
+      },
+      {
+        "k": "indriye",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "jhāne",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "magge",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "sampayutte",
+        "v": 3,
+        "n": "tīṇi",
+        "prior": 3,
+        "priorSpelling": "tīṇi"
+      },
+      {
+        "k": "vippayutte",
+        "v": 10,
+        "n": "dasa",
+        "prior": 10,
+        "priorSpelling": "dasa"
+      },
+      {
+        "k": "atthiyā",
+        "v": 23,
+        "n": "tevīsati",
+        "prior": 23,
+        "priorSpelling": "tevīsa"
+      },
+      {
+        "k": "natthiyā",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "vigate",
+        "v": 7,
+        "n": "satta",
+        "prior": 7,
+        "priorSpelling": "satta"
+      },
+      {
+        "k": "avigate",
+        "v": 23,
+        "n": "tevīsati",
+        "prior": 23,
+        "priorSpelling": "tevīsa"
+      }
+    ],
+    "missing": [
+      [
+        "Hetuyā",
+        7,
+        "satta"
+      ]
+    ],
+    "spellingVariants": [
+      {
+        "k": "atthiyā",
+        "v": 23,
+        "n": "tevīsati",
+        "prior": 23,
+        "priorSpelling": "tevīsa"
+      },
+      {
+        "k": "avigate",
+        "v": 23,
+        "n": "tevīsati",
+        "prior": 23,
+        "priorSpelling": "tevīsa"
+      }
+    ],
+    "closure": "369 Upādinnattikaṁ niṭṭhitaṁ"
+  }
+}

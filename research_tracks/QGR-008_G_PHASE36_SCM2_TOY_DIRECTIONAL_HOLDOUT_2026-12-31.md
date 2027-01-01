@@ -1,0 +1,5 @@
+# Phase36 SCM — directional synthetic selection/evaluation control
+
+Stipulated asymmetric selection offsets lower20/upper10 choose unique minimax (32,28) worst120. Freeze it and prior (29,32), tolerance130, held pairs 21/10,22/11,10/21. New chosen worst126/132/252; prior189/198/189. Only chosen first case accepted; no retuning. Directional selection improves one stipulated region and not reversed stress. Ordinary synthetic decision control, not independent observations, real sensing, identity evidence, surveillance or cross-realm communication efficacy.
+
+Original toy [Phase35](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/ec4c57538c1e013dfede0162ca413ec7aee37d14/research_tracks/QGR-008_G_PHASE35_SCM2_TOY_ASYMMETRIC_ABSTENTION_2026-12-31.md), [SCM roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md). [Result](./QGR-008_G_PHASE36_SCM2_TOY_DIRECTIONAL_HOLDOUT_2026-12-31.json), `node scripts/qgr008g_phase36_direction.mjs`; V8 verified. Next bounded decision when orientation unknown. Review pending.

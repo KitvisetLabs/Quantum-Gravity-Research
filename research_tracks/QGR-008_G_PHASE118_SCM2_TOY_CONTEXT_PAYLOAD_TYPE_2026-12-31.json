@@ -1,0 +1,83 @@
+{
+  "expected": {
+    "context": "case-a",
+    "policy": "reject",
+    "payload": "1"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "context": true,
+      "policy": true,
+      "type": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "context": true,
+      "policy": true,
+      "type": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "numeric",
+      "context": true,
+      "policy": true,
+      "type": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "boolean",
+      "context": true,
+      "policy": true,
+      "type": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "array",
+      "context": true,
+      "policy": true,
+      "type": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null",
+      "context": true,
+      "policy": true,
+      "type": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_context",
+      "context": false,
+      "policy": true,
+      "type": true,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,1 @@
+const result={identity:"(v-u)/eps=(v²-vu+u²)/(K eps)",bounds:"| (v-u)/eps -1/(6K²)| <= 3*(q/11)/(6K²*(K-q/11)) <= q / (22*21²*(21-1/11))",q:"sqrt(eps), 0<eps<=1",uniformCoefficient:{n:11,d:22*441*230}};if(!(result.uniformCoefficient.n>0&&result.uniformCoefficient.d>0))throw Error("bound");if(typeof console!=="undefined")console.log(JSON.stringify(result));

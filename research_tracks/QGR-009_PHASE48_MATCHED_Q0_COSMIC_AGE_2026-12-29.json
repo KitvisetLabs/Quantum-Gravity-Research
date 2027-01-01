@@ -1,0 +1,32 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Enrico Pajer Cambridge Cosmology PartIII age integral PDF p28 https://www.damtp.cam.ac.uk/user/ep551/cosmology_my_lecture_notes_2.pdf#page=28 ; David Tong Cambridge Cosmology flat matter/vacuum solution https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html ; reference only, original substitution and numerical check.",
+  "result": {
+    "rows": [
+      {
+        "r": 0,
+        "m": 0.6,
+        "v": 0.4,
+        "ageH0": 0.7858240532212983,
+        "refinement": 9.992007221626409e-16,
+        "analyticDustLambda": 0.7858240532212988
+      },
+      {
+        "r": 0.15,
+        "m": 0.4,
+        "v": 0.44999999999999996,
+        "ageH0": 0.7102461713657972,
+        "refinement": 7.327471962526033e-15,
+        "analyticDustLambda": null
+      },
+      {
+        "r": 0.3,
+        "m": 0.2,
+        "v": 0.5,
+        "ageH0": 0.6711710442625237,
+        "refinement": 1.9984014443252818e-15,
+        "analyticDustLambda": null
+      }
+    ],
+    "scope": "ideal flat GR synthetic mixtures; dimensionless age"
+  }
+}

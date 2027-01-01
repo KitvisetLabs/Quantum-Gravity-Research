@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R57",
+  "base": "9c987608c078603e6fc042a10019de4766025cd4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE143_VIPAKA_ASSOCIATION_COUNT_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE143_VIPAKA_ASSOCIATION_COUNT_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE136_SEXTIC_REAL_ROOT_ADMISSIBILITY_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE136_SEXTIC_REAL_ROOT_ADMISSIBILITY_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R57_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R57_2026-12-30.json",
+    "scripts/qgr008_phase143_association_scope.mjs",
+    "scripts/qgr009_phase136_sextic_admissibility.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

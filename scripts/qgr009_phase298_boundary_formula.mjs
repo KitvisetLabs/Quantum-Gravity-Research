@@ -1,0 +1,1 @@
+function C(n,j){if(j<0||j>n)return 0;let v=1;for(let i=1;i<=j;i++)v=v*(n-i+1)/i;return v}let rows=[];for(let k=1;k<=15;k++)for(let q=0;q<=k;q++){let n=C(k-1,q)-C(k-1,q-1),den=C(k,q),rhs=k-2*q;if(n*k!==rhs*den)throw Error("boundary");rows.push({k,q,n,den,normalized:[rhs,k]})}console.log(JSON.stringify({rows,identityChecks:rows.length,physicalInference:null}));

@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "K": 0,
+      "scalar": 0,
+      "ric2": 0,
+      "riem2": 0,
+      "Weyl2": 0,
+      "E4": 0
+    },
+    {
+      "K": 1,
+      "scalar": 12,
+      "ric2": 36,
+      "riem2": 24,
+      "Weyl2": 0,
+      "E4": 24
+    },
+    {
+      "K": -1,
+      "scalar": -12,
+      "ric2": 36,
+      "riem2": 24,
+      "Weyl2": 0,
+      "E4": 24
+    },
+    {
+      "K": 2,
+      "scalar": 24,
+      "ric2": 144,
+      "riem2": 96,
+      "Weyl2": 0,
+      "E4": 96
+    }
+  ],
+  "status": "local constant-curvature invariant check, no quantum coefficient prediction",
+  "source": "Sean M. Carroll, Lecture Notes on General Relativity (1997), §3 eq.3.106, https://ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll3.html ; Sergey N. Solodukhin, Conformal a-charge, correlation functions and conical defects, arXiv:1406.5368v2, 10 July 2014, §4, eq.4.1–4.2 https://arxiv.org/abs/1406.5368v2 ; Hanno Gottschalk and Daniel Siemssen, 2021, §1 discussion of conformal anomaly, https://doi.org/10.1007/s00023-021-01060-1 . Reference only, exact licences not verified; no imported text or code."
+}

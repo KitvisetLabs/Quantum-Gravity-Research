@@ -1,0 +1,4 @@
+// Cubic scaled by positive denominator L=6T^3; discriminant exact.
+const T=20000n,a=701000n,b=14130000n,L=6n*T**3n,B=-6n*a*T*T,C=3n*T*(a*a-b*T);
+function calc(d){let c=327100000n+10000n*BigInt(d),D=-(a*a*a-3n*a*b*T+2n*c*T*T),disc=B*B*C*C-4n*L*C**3n-4n*B**3n*D-27n*L*L*D*D+18n*L*B*C*D;return {valid:disc>0n&&D<0n,disc:disc.toString(),e3Positive:D<0n}}
+let low=-100000n,high=0n;while(high-low>1n){let m=(high+low)/2n;if(calc(m).valid)high=m;else low=m}let l=[low,high];low=0n;high=100000n;while(high-low>1n){let m=(high+low)/2n;if(calc(m).valid)low=m;else high=m}let h=[low,high];const result={lower:l.map(x=>({delta:Number(x),...calc(x)})),upper:h.map(x=>({delta:Number(x),...calc(x)})),bracketFailureControls:[-5,29].map(x=>({delta:x,...calc(x)}))};if(!result.bracketFailureControls.every(x=>x.valid)||!result.lower[1].valid||!result.upper[0].valid)throw Error("boundary");if(typeof console!=="undefined")console.log(JSON.stringify(result));

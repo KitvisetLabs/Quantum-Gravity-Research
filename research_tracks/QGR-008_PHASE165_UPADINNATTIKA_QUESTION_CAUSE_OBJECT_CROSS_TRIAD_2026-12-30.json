@@ -1,0 +1,72 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json) anchors170–182, [1.4 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json) anchors233–248. Original analysis.",
+  "result": {
+    "upadinnattika": {
+      "cause": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176
+      ],
+      "object": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "rebirth": [
+        170
+      ],
+      "threeCharacteristics": [
+        177,
+        178,
+        179,
+        180
+      ]
+    },
+    "vipakattika": {
+      "cause": [
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239
+      ],
+      "object": [
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248
+      ],
+      "rebirth": [
+        233,
+        234,
+        235
+      ],
+      "threeCharacteristics": [
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248
+      ]
+    },
+    "scope": "visible textual clauses only"
+  }
+}

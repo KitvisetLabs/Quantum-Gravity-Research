@@ -1,0 +1,1 @@
+008 Phase84 source pair grids and reciprocal R72/R12; 009 Phase77 Gram cross terms. 001 source,002 algebra,003 contrast,004 adverse,005 replay support; 006 empirical absent,007 foundational theory only. Separate doctrine/math/measurement; review pending.

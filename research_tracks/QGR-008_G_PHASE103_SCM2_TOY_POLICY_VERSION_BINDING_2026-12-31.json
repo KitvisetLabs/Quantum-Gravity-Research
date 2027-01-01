@@ -1,0 +1,164 @@
+{
+  "expected": [
+    {
+      "policy": "NFC",
+      "version": "toy-v1",
+      "keys": [
+        "é"
+      ]
+    },
+    {
+      "policy": "literal",
+      "version": "toy-v2",
+      "keys": [
+        "é"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "stages": [
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "first_decomposed",
+      "stages": [
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_first_version",
+      "stages": [
+        {
+          "policyMatch": true,
+          "versionMatch": false,
+          "keyMatch": true,
+          "pass": false
+        },
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_version",
+      "stages": [
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": true,
+          "versionMatch": false,
+          "keyMatch": true,
+          "pass": false
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "numeric_version",
+      "stages": [
+        {
+          "policyMatch": true,
+          "versionMatch": false,
+          "keyMatch": true,
+          "pass": false
+        },
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "swapped_versions",
+      "stages": [
+        {
+          "policyMatch": true,
+          "versionMatch": false,
+          "keyMatch": true,
+          "pass": false
+        },
+        {
+          "policyMatch": true,
+          "versionMatch": false,
+          "keyMatch": true,
+          "pass": false
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "second_decomposed",
+      "stages": [
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": true,
+          "versionMatch": true,
+          "keyMatch": false,
+          "pass": false
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

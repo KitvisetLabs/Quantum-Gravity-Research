@@ -1,0 +1,156 @@
+{
+  "source": "KitvisetLabs R06 context_and_operator_path / paired_denominator groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; David Tong Cambridge QM §2.2 oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html and QFT §2.2 free modes https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original path proof and computation.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "k": 2,
+        "pad": 1,
+        "insufficient": 0.9999999999999999,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "k": 3,
+        "pad": 1,
+        "insufficient": 0.7071067811865476,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "k": 4,
+        "pad": 2,
+        "insufficient": 1.5,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "k": 5,
+        "pad": 2,
+        "insufficient": 1.0606601717798212,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "k": 6,
+        "pad": 3,
+        "insufficient": 3,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "k": 7,
+        "pad": 3,
+        "insufficient": 2.121320343559643,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "k": 8,
+        "pad": 4,
+        "insufficient": 7.499999999999993,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "k": 2,
+        "pad": 1,
+        "insufficient": 1.5,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "k": 3,
+        "pad": 1,
+        "insufficient": 1.5,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "k": 4,
+        "pad": 2,
+        "insufficient": 3,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "k": 5,
+        "pad": 2,
+        "insufficient": 3,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "k": 6,
+        "pad": 3,
+        "insufficient": 7.5,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "k": 7,
+        "pad": 3,
+        "insufficient": 7.5,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "k": 8,
+        "pad": 4,
+        "insufficient": 22.5,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "k": 2,
+        "pad": 1,
+        "insufficient": 2.5000000000000004,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "k": 3,
+        "pad": 1,
+        "insufficient": 3.5355339059327386,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "k": 4,
+        "pad": 2,
+        "insufficient": 7.5,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "k": 5,
+        "pad": 2,
+        "insufficient": 10.606601717798213,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "k": 6,
+        "pad": 3,
+        "insufficient": 26.25,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "k": 7,
+        "pad": 3,
+        "insufficient": 37.12310601229376,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "k": 8,
+        "pad": 4,
+        "insufficient": 105,
+        "sufficient": 0
+      }
+    ],
+    "total": 21,
+    "scope": "whole projected abstract oscillator matrix; finite polynomial power only"
+  }
+}

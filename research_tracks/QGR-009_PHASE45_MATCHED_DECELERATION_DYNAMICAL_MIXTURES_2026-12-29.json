@@ -1,0 +1,35 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; David Tong Cambridge Cosmology §§1.1–1.2 flat Friedmann components https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html ; David Tong Cambridge General Relativity §4.4 https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; reference only, original calculation.",
+  "result": {
+    "rows": [
+      {
+        "m": 0.6,
+        "r": 0,
+        "v": 0.4,
+        "q0": -0.10000000000000003,
+        "H0": 1,
+        "H1": 2.280350850198276,
+        "qAt1": 0.3846153846153845
+      },
+      {
+        "m": 0.4,
+        "r": 0.15,
+        "v": 0.44999999999999996,
+        "q0": -0.09999999999999998,
+        "H0": 1,
+        "H1": 2.4596747752497685,
+        "qAt1": 0.5867768595041323
+      },
+      {
+        "m": 0.2,
+        "r": 0.3,
+        "v": 0.5,
+        "q0": -0.09999999999999998,
+        "H0": 1,
+        "H1": 2.6267851073127395,
+        "qAt1": 0.7391304347826086
+      }
+    ],
+    "scope": "ideal flat GR noninteracting dust radiation positive Lambda; fractions synthetic"
+  }
+}

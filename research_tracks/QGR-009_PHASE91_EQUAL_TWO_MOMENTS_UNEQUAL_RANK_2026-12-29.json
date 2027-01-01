@@ -1,0 +1,91 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only; no redistribution rights established. Original abstract algebra.",
+  "result": {
+    "rows": [
+      {
+        "N": 3,
+        "spectrum": [
+          3,
+          3,
+          0
+        ],
+        "moments": [
+          5.999999999999999,
+          17.999999999999996,
+          53.99999999999998
+        ],
+        "rank": 2
+      },
+      {
+        "N": 3,
+        "spectrum": [
+          4,
+          1,
+          1
+        ],
+        "moments": [
+          6,
+          18,
+          66
+        ],
+        "rank": 3
+      },
+      {
+        "N": 5,
+        "spectrum": [
+          3,
+          3,
+          0
+        ],
+        "moments": [
+          5.999999999999999,
+          17.999999999999996,
+          53.99999999999998
+        ],
+        "rank": 2
+      },
+      {
+        "N": 5,
+        "spectrum": [
+          4,
+          1,
+          1
+        ],
+        "moments": [
+          6,
+          18,
+          66
+        ],
+        "rank": 3
+      },
+      {
+        "N": 8,
+        "spectrum": [
+          3,
+          3,
+          0
+        ],
+        "moments": [
+          5.999999999999999,
+          17.999999999999996,
+          53.99999999999998
+        ],
+        "rank": 2
+      },
+      {
+        "N": 8,
+        "spectrum": [
+          4,
+          1,
+          1
+        ],
+        "moments": [
+          6,
+          18,
+          66
+        ],
+        "rank": 3
+      }
+    ]
+  }
+}

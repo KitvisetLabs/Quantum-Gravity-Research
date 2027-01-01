@@ -1,0 +1,31 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only; no redistribution rights established. Original matrix derivation.",
+  "result": {
+    "rows": [
+      {
+        "N": 2,
+        "gap": 0,
+        "gapNext": 1,
+        "retainedNorm": 1
+      },
+      {
+        "N": 3,
+        "gap": 0,
+        "gapNext": 1,
+        "retainedNorm": 2
+      },
+      {
+        "N": 5,
+        "gap": 0,
+        "gapNext": 1,
+        "retainedNorm": 4
+      },
+      {
+        "N": 8,
+        "gap": 0,
+        "gapNext": 1,
+        "retainedNorm": 7
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "source": "Original finite theoretical algebra, Phase111 conditional multiplicity gap; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "checks": 100,
+    "rows": [
+      {
+        "n": 6,
+        "m": 1,
+        "D": "20",
+        "W": "-160",
+        "ratio": 3.2,
+        "candidates": [
+          1
+        ]
+      },
+      {
+        "n": 6,
+        "m": 2,
+        "D": "32",
+        "W": "-128",
+        "ratio": 0.5,
+        "candidates": [
+          2
+        ]
+      },
+      {
+        "n": 6,
+        "m": 3,
+        "D": "36",
+        "W": "0",
+        "ratio": 0,
+        "candidates": [
+          3
+        ]
+      }
+    ],
+    "assumptions": "Exactly two distinct real values, integer positive multiplicities, exact moments and known n; m vs n−m unordered."
+  }
+}

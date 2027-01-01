@@ -1,0 +1,48 @@
+{
+  "source": "KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; David Tong Cambridge QFT free scalar field oscillator §2.2 https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html and Cambridge Cosmology oscillator spectrum https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S3.html ; reference only, original parity/moment construction.",
+  "result": {
+    "rows": [
+      {
+        "name": "even parity",
+        "p": [
+          0.125,
+          0,
+          0.75,
+          0,
+          0.125
+        ],
+        "moments": [
+          2.5,
+          7.25,
+          23.125,
+          80.5625
+        ],
+        "parity": 1
+      },
+      {
+        "name": "odd parity",
+        "p": [
+          0,
+          0.5,
+          0,
+          0.5,
+          0
+        ],
+        "moments": [
+          2.5,
+          7.25,
+          23.125,
+          77.5625
+        ],
+        "parity": -1
+      }
+    ],
+    "delta": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "scope": "synthetic diagonal free scalar mode, units hbar omega=1"
+  }
+}

@@ -1,0 +1,1 @@
+let rows=[];for(let d=1;d<=16;d++)for(let B=0;B<8;B++){let partner=(B+4)%8,N=3*d*Math.ceil((12*d-B)/8),M=3*d*Math.ceil((12*d-partner)/8);if(N+M!==9*d*d)throw Error("complement");rows.push({d,B,partner,offsetDen:8,N,M,pairSum:N+M})}console.log(JSON.stringify({rows,normalizedPairMean:[9,2],physicalInference:null}));

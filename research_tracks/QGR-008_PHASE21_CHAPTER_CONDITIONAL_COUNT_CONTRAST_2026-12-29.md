@@ -1,0 +1,7 @@
+# QGR008 Phase 21 — chapter-specific conditional counts
+
+Canonical ancient Pāli Paṭṭhāna Kusalattika 1.2.1.1 and 1.2.3.1 Saṅkhyāvāra/Suddha, SuttaCentral archived 2016 VRI/CST with Dhamma Society corrections. https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain, https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision timestamp unverified. Independent keyed numeric transcription.
+
+Transcribe the 23 listed single-positive count entries in each chapter with identical condition IDs. Paṭiccavāra (dependent) and Paccayavāra (conditioned) are distinct frames. 12 rows increase from 9 to 17, 10 from 3 to 7, and condition 14 (vipāka) stays 1. Condition 11 is unlisted in both enumeration rows, recorded as missing, not as a universal impossibility. This is a concrete disconfirmation of a context-invariant count per condition name, while condition 14 is a useful non-increase control. No total interpreted as number of world states or causal effects. Independent reviewer must verify headings and numeric association.
+
+Method: classify conditioning frame before counting; seek exception; retain uncertainty. Doctrine distinct from physical proof. Exact JS arithmetic tested in V8. Rerun node scripts/qgr008_phase21_chapter_counts.mjs. Next: compare explicit answer category expansion for selected 9→17 relation and independently review the numeric transcription.

@@ -1,0 +1,5 @@
+# Phase213 — object compound base strings
+
+Pinned Bilara 1.7:49–53: five object frames, three plural-output rows, five rebirth tokens; two literal vatthuṁ paṭicca (49/50), five compound vatthuñca paṭicca (51–53), two abbreviations. The first string alone misses all last-three base references. Do not collapse exact tokens or infer absence from abbreviations. Lexical evidence only; no physiological, physical or SCM efficacy claim.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE213_VITAKKATTIKA_OBJECT_COMPOUND_BASE_2026-12-31.json), `node scripts/qgr008_phase213.mjs`. V8 checked; specialist review pending. Next 54 onward.

@@ -1,0 +1,53 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1269,1274,1291](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R84 corrected](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b82d00064f01ea2c7f0d6088001cd2eb12835f54/RESEARCH_METHOD/LKL_WP05_R84_MIXED_DECISIVE_PREARISING.md), [Love Money R18](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/955d44c1e64061cf6d377698c250e68823a4056e/research/integration/CROSS_PROJECT_INTEGRATION_R18.md), project-original same-witness method. Accessed 2026-12-29.",
+  "result": {
+    "count": 23,
+    "words": [
+      "nava"
+    ],
+    "b": {
+      "nahetuyā": "tīṇi",
+      "naārammaṇe": "tīṇi",
+      "naadhipatiyā": "tīṇi",
+      "nasahajāte": "tīṇi",
+      "naaññamaññe": "tīṇi",
+      "nanissaye": "tīṇi",
+      "napurejāte": "tīṇi",
+      "napacchājāte": "tīṇi",
+      "nakamme": "tīṇi",
+      "navipāke": "tīṇi",
+      "naāhāre": "tīṇi",
+      "naindriye": "tīṇi",
+      "najhāne": "tīṇi",
+      "namagge": "tīṇi",
+      "nasampayutte": "tīṇi",
+      "navippayutte": "tīṇi",
+      "noatthiyā": "tīṇi",
+      "noavigate": "tīṇi"
+    },
+    "c": {
+      "nahetuyā": "tīṇi",
+      "naārammaṇe": "tīṇi",
+      "naadhipatiyā": "tīṇi",
+      "nasahajāte": "tīṇi",
+      "naaññamaññe": "tīṇi",
+      "nanissaye": "tīṇi",
+      "napurejāte": "tīṇi",
+      "napacchājāte": "tīṇi",
+      "nakamme": "tīṇi",
+      "navipāke": "tīṇi",
+      "naāhāre": "tīṇi",
+      "naindriye": "tīṇi",
+      "najhāne": "tīṇi",
+      "namagge": "tīṇi",
+      "nasampayutte": "tīṇi",
+      "navippayutte": "tīṇi",
+      "noatthiyā": "tīṇi",
+      "noavigate": "tīṇi"
+    },
+    "positive1274": "Upanissaya anantara samanantara āsevana atthi vigatanti",
+    "positive1291": "Āsevana anantara samanantara upanissaya natthi vigatanti",
+    "sameNegativeTail": true,
+    "tailLabels": 18
+  }
+}

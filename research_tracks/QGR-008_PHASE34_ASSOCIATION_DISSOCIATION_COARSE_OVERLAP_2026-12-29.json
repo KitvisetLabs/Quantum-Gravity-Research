@@ -1,0 +1,48 @@
+{
+  "source": "Ancient anonymous Paṭṭhāna, Kusalattika 1.2.7.1, Pañhāvāra, archive SuttaCentral 2016 VRI/CST lineage with Dhamma Society corrections, https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html; public-domain ancient Pāli, rights https://suttacentral.net/licensing?lang=en; accessed 2026-12-29.",
+  "result": {
+    "assoc": [
+      "K>K",
+      "A>A",
+      "N>N"
+    ],
+    "dis": {
+      "K>N": [
+        "co",
+        "post"
+      ],
+      "A>N": [
+        "co",
+        "post"
+      ],
+      "N>N": [
+        "co",
+        "pre",
+        "post"
+      ],
+      "N>K": [
+        "pre"
+      ],
+      "N>A": [
+        "pre"
+      ]
+    },
+    "overlap": [
+      "N>N"
+    ],
+    "union": [
+      "K>K",
+      "A>A",
+      "N>N",
+      "K>N",
+      "A>N",
+      "N>K",
+      "N>A"
+    ],
+    "absent": [
+      "K>A",
+      "A>K"
+    ]
+  },
+  "evidence_class": "textual collation or ideal mathematical control"
+}

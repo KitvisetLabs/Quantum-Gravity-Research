@@ -1,0 +1,1 @@
+const K2=356399/800,K=Math.sqrt(K2);const result={firstLimit:1/(6*K2),secondLimit:1/(18*K**5),symbolic:"1/(18*(356399/800)^(5/2))",terms:["1/(36 K^5)","1/(36 K^5)"],scope:"asymptotic limit not finite equality"};if(!(result.secondLimit>0&&result.secondLimit<1e-7))throw Error("limit");if(typeof console!=="undefined")console.log(JSON.stringify(result));

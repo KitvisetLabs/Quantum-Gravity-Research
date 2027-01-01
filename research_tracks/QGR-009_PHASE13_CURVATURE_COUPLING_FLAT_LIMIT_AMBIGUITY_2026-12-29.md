@@ -1,0 +1,7 @@
+# QGR009 Phase 13 — flat-limit ambiguity of scalar curvature coupling
+
+Harvey S. Reall, General Relativity, Part III, 12 October 2022, §6.2, eq. (6.11), printed p.62, https://www.damtp.cam.ac.uk/user/hsr1000/part3_gr_lectures.pdf . Rights not stated; reference only; independent symbolic arithmetic, no copied prose/code.
+
+Reall's curved scalar equation admits a dimensionless curvature coefficient ξ. Define independent local residual Eξ=Boxφ−(m²+ξR)φ in natural units. For fixed local data, 6(E₁⁄₆−E₀)=−Rφ. Four exact normalized local-jet controls show equality at R=0, inequality for positive and negative R with nonzero φ, and equality for φ=0 despite nonzero R. Difference residual ×6 is respectively 0, −12, 12, 0. No particular global metric or field solution is asserted, nor a measured coefficient. R and m² share inverse-length-squared units. Same flat-space limit alone cannot identify ξ, and neither result selects a theory of quantum gravity. Phase 12's minimal stress conservation was not a selection criterion for nonminimal models.
+
+Method: conditional decomposition from Paṭṭhāna (see Phase20 source), seek opposite sign and zero controls, retain ambiguity. The source of the physical expression is Reall, not doctrine. Evidence class: textbook-derived algebra, independently reproducible, not observation. Run node scripts/qgr009_phase13_curvature_coupling.mjs (exact JS tested in V8). Next: independently inspect curved-space renormalization or conformal limits and relevant observations rather than claim empirical identification.

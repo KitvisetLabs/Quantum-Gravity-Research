@@ -1,0 +1,84 @@
+{
+  "expected": {
+    "policy": "NFC",
+    "paths": [
+      [
+        "p",
+        "é"
+      ],
+      [
+        "p",
+        "x"
+      ]
+    ]
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "unique": true,
+      "policyMatch": true,
+      "pathMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "decomposed",
+      "unique": true,
+      "policyMatch": true,
+      "pathMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "collision",
+      "unique": false,
+      "policyMatch": true,
+      "pathMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate",
+      "unique": false,
+      "policyMatch": true,
+      "pathMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_policy",
+      "unique": true,
+      "policyMatch": false,
+      "pathMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_token",
+      "unique": true,
+      "policyMatch": true,
+      "pathMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "unique": true,
+      "policyMatch": true,
+      "pathMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

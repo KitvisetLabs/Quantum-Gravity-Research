@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R83",
+  "base": "3a43c61c7f7d688282f9d02ffeb75a3a571abe92",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE169_UPADINNATTIKA_DECISIVE_SUPPORT_SUBTYPE_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE169_UPADINNATTIKA_DECISIVE_SUPPORT_SUBTYPE_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE162_SHARP_TWO_PARTIAL_MOMENT_BOX_EXTREMA_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE162_SHARP_TWO_PARTIAL_MOMENT_BOX_EXTREMA_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R83_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R83_2026-12-30.json",
+    "scripts/qgr008_phase169.mjs",
+    "scripts/qgr009_phase162.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

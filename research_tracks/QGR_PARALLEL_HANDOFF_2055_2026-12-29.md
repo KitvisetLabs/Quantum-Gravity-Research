@@ -1,0 +1,1 @@
+008 Phase81 direct pair-grid counts extend LKL R69 and R10; 009 Phase74 signed ordered shift controls. 001 source, 002 algebra, 003 contrast, 004 adverse, 005 replay support; 006 empirical absent, 007 foundational theory only. No doctrinal physical equivalence. Review pending; next source and algebra tasks in packets.

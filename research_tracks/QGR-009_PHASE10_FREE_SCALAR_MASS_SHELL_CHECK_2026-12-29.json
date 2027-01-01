@@ -1,0 +1,66 @@
+{
+  "runtime": "JavaScript V8",
+  "results": [
+    {
+      "name": "massive",
+      "E": 5,
+      "p": 3,
+      "m": 4,
+      "residual": 0,
+      "plusSignResidual": 32,
+      "norm": -16,
+      "alternateConventionResidual": 0,
+      "boosted": [
+        4,
+        0
+      ],
+      "boostedResidual": 0
+    },
+    {
+      "name": "massless",
+      "E": 4,
+      "p": 4,
+      "m": 0,
+      "residual": 0,
+      "plusSignResidual": 0,
+      "norm": 0,
+      "alternateConventionResidual": 0,
+      "boosted": [
+        2,
+        2
+      ],
+      "boostedResidual": 0
+    },
+    {
+      "name": "rest",
+      "E": 3,
+      "p": 0,
+      "m": 3,
+      "residual": 0,
+      "plusSignResidual": 18,
+      "norm": -9,
+      "alternateConventionResidual": 0,
+      "boosted": [
+        3.75,
+        -2.25
+      ],
+      "boostedResidual": 0
+    },
+    {
+      "name": "off-shell negative control",
+      "E": 6,
+      "p": 3,
+      "m": 4,
+      "residual": 11,
+      "plusSignResidual": 43,
+      "norm": -27,
+      "alternateConventionResidual": -11,
+      "boosted": [
+        5.25,
+        -0.75
+      ],
+      "boostedResidual": 11
+    }
+  ],
+  "all_pass": true
+}

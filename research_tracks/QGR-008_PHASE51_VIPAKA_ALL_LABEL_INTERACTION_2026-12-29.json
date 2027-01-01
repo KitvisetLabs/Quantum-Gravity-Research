@@ -1,0 +1,116 @@
+{
+  "source": "Owner corpus LM-028 A01bสมการเหตุการณ์.pdf p1, undated, variable classes; https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights, method reference only. ; Paṭṭhāna Vipākattika World Tipiṭaka Roman 2005 Dhamma Society Fund/SuttaCentral 2016 archive §§1.4.1.1/2 and 1.4.7.1/2 lines119,240,816,857 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.4.html ; Pāli public domain https://suttacentral.net/licensing?lang=en ; independently derived matrix.",
+  "result": {
+    "rows": [
+      {
+        "id": 1,
+        "interaction": 12
+      },
+      {
+        "id": 2,
+        "interaction": 7
+      },
+      {
+        "id": 3,
+        "interaction": 2
+      },
+      {
+        "id": 4,
+        "interaction": 9
+      },
+      {
+        "id": 5,
+        "interaction": 9
+      },
+      {
+        "id": 6,
+        "interaction": null
+      },
+      {
+        "id": 7,
+        "interaction": 7
+      },
+      {
+        "id": 8,
+        "interaction": null
+      },
+      {
+        "id": 9,
+        "interaction": 7
+      },
+      {
+        "id": 10,
+        "interaction": 2
+      },
+      {
+        "id": 11,
+        "interaction": null
+      },
+      {
+        "id": 12,
+        "interaction": 3
+      },
+      {
+        "id": 13,
+        "interaction": 17
+      },
+      {
+        "id": 14,
+        "interaction": 15
+      },
+      {
+        "id": 15,
+        "interaction": 21
+      },
+      {
+        "id": 16,
+        "interaction": 19
+      },
+      {
+        "id": 17,
+        "interaction": 20
+      },
+      {
+        "id": 18,
+        "interaction": 13
+      },
+      {
+        "id": 19,
+        "interaction": 9
+      },
+      {
+        "id": 20,
+        "interaction": 15
+      },
+      {
+        "id": 21,
+        "interaction": null
+      },
+      {
+        "id": 22,
+        "interaction": 9
+      },
+      {
+        "id": 23,
+        "interaction": 9
+      },
+      {
+        "id": 24,
+        "interaction": null
+      }
+    ],
+    "valid": 19,
+    "missing": [
+      6,
+      8,
+      11,
+      21,
+      24
+    ],
+    "positive": 19,
+    "negative": 0,
+    "zero": 0,
+    "min": 2,
+    "max": 21
+  }
+}

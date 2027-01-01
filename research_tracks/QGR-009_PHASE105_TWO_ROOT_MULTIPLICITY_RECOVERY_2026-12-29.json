@@ -1,0 +1,98 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original exact finite-moment algebra.",
+  "result": {
+    "rows": [
+      {
+        "a": [
+          0,
+          0,
+          3
+        ],
+        "roots": [
+          "0",
+          "3"
+        ],
+        "multiplicities": [
+          "2",
+          "1"
+        ],
+        "held": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "rank": "1"
+      },
+      {
+        "a": [
+          1,
+          1,
+          4
+        ],
+        "roots": [
+          "1",
+          "4"
+        ],
+        "multiplicities": [
+          "2",
+          "1"
+        ],
+        "held": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "rank": "3"
+      },
+      {
+        "a": [
+          2,
+          2,
+          5,
+          5
+        ],
+        "roots": [
+          "2",
+          "5"
+        ],
+        "multiplicities": [
+          "2",
+          "2"
+        ],
+        "held": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "rank": "4"
+      },
+      {
+        "a": [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "roots": [
+          "0",
+          "2"
+        ],
+        "multiplicities": [
+          "1",
+          "4"
+        ],
+        "held": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "rank": "4"
+      }
+    ]
+  }
+}

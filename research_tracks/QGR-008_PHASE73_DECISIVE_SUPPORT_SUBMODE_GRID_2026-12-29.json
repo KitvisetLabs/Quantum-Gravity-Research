@@ -1,0 +1,92 @@
+{
+  "source": "KitvisetLabs R06 context_and_operator_path / paired_denominator groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c20c9b1d91e2487bfd1e787de0cae15bbaf5f733/research/integration/CROSS_PROJECT_INTEGRATION_R06.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; independently fetched SuttaCentral Bilara Paṭṭhāna1.2:775–809 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R61 next question https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7f4e78e9c576371c099ff0e9c792b8096a3f20d0/RESEARCH_METHOD/LKL_WP05_R61_COARISING_MUTUAL_SUPPORT_SCOPE.md .",
+  "result": {
+    "rows": [
+      {
+        "label": "K>K",
+        "a": 775,
+        "b": 779,
+        "object": true,
+        "immediate": true,
+        "natural": true
+      },
+      {
+        "label": "K>A",
+        "a": 780,
+        "b": 782,
+        "object": true,
+        "immediate": false,
+        "natural": true
+      },
+      {
+        "label": "K>U",
+        "a": 783,
+        "b": 786,
+        "object": true,
+        "immediate": true,
+        "natural": true
+      },
+      {
+        "label": "A>A",
+        "a": 787,
+        "b": 790,
+        "object": true,
+        "immediate": true,
+        "natural": true
+      },
+      {
+        "label": "A>K",
+        "a": 791,
+        "b": 791,
+        "object": false,
+        "immediate": false,
+        "natural": true
+      },
+      {
+        "label": "A>U",
+        "a": 792,
+        "b": 794,
+        "object": false,
+        "immediate": true,
+        "natural": true
+      },
+      {
+        "label": "U>U",
+        "a": 795,
+        "b": 799,
+        "object": true,
+        "immediate": true,
+        "natural": true
+      },
+      {
+        "label": "U>K",
+        "a": 800,
+        "b": 803,
+        "object": true,
+        "immediate": true,
+        "natural": true
+      },
+      {
+        "label": "U>A",
+        "a": 804,
+        "b": 809,
+        "object": true,
+        "immediate": true,
+        "natural": true
+      }
+    ],
+    "object": 7,
+    "immediate": 7,
+    "natural": 9,
+    "objectImmediateOverlap": 6,
+    "naturalOnly": [
+      "A>K"
+    ],
+    "objectOnlyPlusNatural": [
+      "K>A"
+    ],
+    "immediateOnlyPlusNatural": [
+      "A>U"
+    ]
+  }
+}

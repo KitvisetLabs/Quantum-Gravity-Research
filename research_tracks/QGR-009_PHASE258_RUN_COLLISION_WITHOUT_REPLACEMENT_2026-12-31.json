@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "orderedDistinctPairs": 42,
+      "different": 0,
+      "withoutReplacement": [
+        0,
+        42
+      ],
+      "withReplacement": [
+        0,
+        49
+      ]
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "orderedDistinctPairs": 2,
+      "different": 0,
+      "withoutReplacement": [
+        0,
+        2
+      ],
+      "withReplacement": [
+        0,
+        4
+      ]
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "orderedDistinctPairs": 0,
+      "different": 0,
+      "withoutReplacement": null,
+      "withReplacement": [
+        0,
+        1
+      ]
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "orderedDistinctPairs": 12,
+      "different": 6,
+      "withoutReplacement": [
+        6,
+        12
+      ],
+      "withReplacement": [
+        6,
+        16
+      ]
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "orderedDistinctPairs": 0,
+      "different": 0,
+      "withoutReplacement": null,
+      "withReplacement": [
+        0,
+        1
+      ]
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "orderedDistinctPairs": 2,
+      "different": 2,
+      "withoutReplacement": [
+        2,
+        2
+      ],
+      "withReplacement": [
+        2,
+        4
+      ]
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "orderedDistinctPairs": 0,
+      "different": 0,
+      "withoutReplacement": null,
+      "withReplacement": [
+        0,
+        1
+      ]
+    }
+  ],
+  "physicalInference": null
+}

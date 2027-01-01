@@ -1,0 +1,158 @@
+[
+  {
+    "e": 13,
+    "p": 39,
+    "directFirst": 76,
+    "pairedFirst": 151,
+    "rows": [
+      {
+        "k": 75,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 76,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 77,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 150,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 151,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 152,
+        "direct": true,
+        "paired": true
+      }
+    ],
+    "tested": 201
+  },
+  {
+    "e": 17,
+    "p": 47,
+    "directFirst": 76,
+    "pairedFirst": 151,
+    "rows": [
+      {
+        "k": 75,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 76,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 77,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 150,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 151,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 152,
+        "direct": true,
+        "paired": true
+      }
+    ],
+    "tested": 201
+  },
+  {
+    "e": 21,
+    "p": 55,
+    "directFirst": 76,
+    "pairedFirst": 151,
+    "rows": [
+      {
+        "k": 75,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 76,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 77,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 150,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 151,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 152,
+        "direct": true,
+        "paired": true
+      }
+    ],
+    "tested": 201
+  },
+  {
+    "e": 25,
+    "p": 63,
+    "directFirst": 76,
+    "pairedFirst": 151,
+    "rows": [
+      {
+        "k": 75,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 76,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 77,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 150,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 151,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 152,
+        "direct": true,
+        "paired": true
+      }
+    ],
+    "tested": 201
+  }
+]

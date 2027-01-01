@@ -1,0 +1,44 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1254–1257](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient text [public domain](https://suttacentral.net/licensing?lang=en). [LKL R83](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/57801bf9307abf853debb251335ced0ab6446ee1/RESEARCH_METHOD/LKL_WP05_R83_MIXED_SUPPORT_MISCELLANY.md), [Love Money R17](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/7514840e1b29e476065067b68742a345f3e2a35c/research/integration/CROSS_PROJECT_INTEGRATION_R17.md), same witness; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1254,
+        "j": 1255,
+        "shared": 18,
+        "removed": [
+          "naārammaṇe"
+        ],
+        "changed": 0
+      },
+      {
+        "i": 1255,
+        "j": 1256,
+        "shared": 16,
+        "removed": [
+          "naadhipatiyā",
+          "naupanissaye"
+        ],
+        "changed": 16
+      },
+      {
+        "i": 1254,
+        "j": 1257,
+        "shared": 18,
+        "removed": [
+          "naindriye"
+        ],
+        "changed": 18
+      },
+      {
+        "i": 1256,
+        "j": 1257,
+        "shared": 15,
+        "removed": [
+          "naindriye"
+        ],
+        "changed": 0
+      }
+    ]
+  }
+}

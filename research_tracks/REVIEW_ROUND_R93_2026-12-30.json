@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R93",
+  "base": "b6a9e933da5f2b2ef2551f01552ba118ce59c432",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE3_CRITERION_SENSITIVITY_SYNTHETIC_CONTROL_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE3_CRITERION_SENSITIVITY_SYNTHETIC_CONTROL_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE179_UPADINNATTIKA_PRESENCE_HEADER_CONTINUATION_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE179_UPADINNATTIKA_PRESENCE_HEADER_CONTINUATION_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE172_COMMON_SHIFT_LOWER_ROOT_SENSITIVITY_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE172_COMMON_SHIFT_LOWER_ROOT_SENSITIVITY_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R93_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R93_2026-12-30.json",
+    "scripts/qgr008_phase179.mjs",
+    "scripts/qgr008g_phase3_criterion_sensitivity.mjs",
+    "scripts/qgr009_phase172.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

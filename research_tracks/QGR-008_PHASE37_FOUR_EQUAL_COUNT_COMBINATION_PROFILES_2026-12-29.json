@@ -1,0 +1,106 @@
+{
+  "source": "Anonymous ancient Paṭṭhāna Kusalattika Pañhāvāra 1.2.7.1, SuttaCentral 2016 archive VRI/CST lineage with Dhamma Society corrections, https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html Suddha line 2426 and sabhāga lines 2592,2617,2668,2689; public-domain ancient Pāli, https://suttacentral.net/licensing?lang=en; accessed 2026-12-29.",
+  "result": {
+    "profiles": {
+      "ahara": {
+        "adhipati": 7,
+        "sahajata": 7,
+        "annamanna": 3,
+        "nissaya": 7,
+        "kamma": 7,
+        "vipaka": 1,
+        "indriya": 7,
+        "sampayutta": 3,
+        "vippayutta": 3,
+        "atthi": 7,
+        "avigata": 7
+      },
+      "indriya": {
+        "hetu": 4,
+        "adhipati": 7,
+        "sahajata": 7,
+        "annamanna": 3,
+        "nissaya": 7,
+        "purejata": 1,
+        "vipaka": 1,
+        "ahara": 7,
+        "jhana": 7,
+        "magga": 7,
+        "sampayutta": 3,
+        "vippayutta": 3,
+        "atthi": 7,
+        "avigata": 7
+      },
+      "jhana": {
+        "sahajata": 7,
+        "annamanna": 3,
+        "nissaya": 7,
+        "vipaka": 1,
+        "indriya": 7,
+        "magga": 7,
+        "sampayutta": 3,
+        "vippayutta": 3,
+        "atthi": 7,
+        "avigata": 7
+      },
+      "magga": {
+        "hetu": 4,
+        "adhipati": 7,
+        "sahajata": 7,
+        "annamanna": 3,
+        "nissaya": 7,
+        "vipaka": 1,
+        "indriya": 7,
+        "jhana": 7,
+        "sampayutta": 3,
+        "vippayutta": 3,
+        "atthi": 7,
+        "avigata": 7
+      }
+    },
+    "counts": [
+      11,
+      14,
+      10,
+      12
+    ],
+    "common": [
+      "sahajata",
+      "annamanna",
+      "nissaya",
+      "vipaka",
+      "sampayutta",
+      "vippayutta",
+      "atthi",
+      "avigata"
+    ],
+    "reciprocal": [
+      [
+        "ahara",
+        "indriya",
+        7,
+        7
+      ],
+      [
+        "indriya",
+        "jhana",
+        7,
+        7
+      ],
+      [
+        "indriya",
+        "magga",
+        7,
+        7
+      ],
+      [
+        "jhana",
+        "magga",
+        7,
+        7
+      ]
+    ],
+    "missing_policy": "unlisted, not measured zero"
+  },
+  "evidence_class": "textual collation or ideal mathematical control"
+}

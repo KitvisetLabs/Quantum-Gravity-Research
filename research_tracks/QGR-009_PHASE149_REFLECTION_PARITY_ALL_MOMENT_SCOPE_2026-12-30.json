@@ -1,0 +1,71 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase148 all-order coefficients and Phase145 admissibility; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "checks": 15,
+        "relation": "opposite shifts reflect every moment",
+        "nthMomentPair": [
+          "3",
+          "-3"
+        ]
+      },
+      {
+        "n": 4,
+        "checks": 10,
+        "relation": "each shift preserves even polynomial and odd moments vanish",
+        "nthMomentPair": [
+          "168",
+          "160"
+        ]
+      },
+      {
+        "n": 5,
+        "checks": 25,
+        "relation": "opposite shifts reflect every moment",
+        "nthMomentPair": [
+          "5",
+          "-5"
+        ]
+      },
+      {
+        "n": 6,
+        "checks": 15,
+        "relation": "each shift preserves even polynomial and odd moments vanish",
+        "nthMomentPair": [
+          "32716",
+          "32704"
+        ]
+      },
+      {
+        "n": 7,
+        "checks": 35,
+        "relation": "opposite shifts reflect every moment",
+        "nthMomentPair": [
+          "7",
+          "-7"
+        ]
+      },
+      {
+        "n": 8,
+        "checks": 20,
+        "relation": "each shift preserves even polynomial and odd moments vanish",
+        "nthMomentPair": [
+          "12323984",
+          "12323968"
+        ]
+      },
+      {
+        "n": 9,
+        "checks": 45,
+        "relation": "opposite shifts reflect every moment",
+        "nthMomentPair": [
+          "9",
+          "-9"
+        ]
+      }
+    ],
+    "scope": "centered finite symmetric roots"
+  }
+}

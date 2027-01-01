@@ -1,0 +1,1 @@
+008 Phase85 R73/R12 exact variant diagnostics; 009 Phase78 finite complement cancellation counterexample. Supporting 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 foundational theory only. Doctrine/math/measurement kept distinct, review pending.

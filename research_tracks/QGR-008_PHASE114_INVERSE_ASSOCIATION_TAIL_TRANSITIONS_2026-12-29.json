@@ -1,0 +1,36 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1647–1649](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R102](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e83afda77d0414ee9686aa88de1940203b3ab691/RESEARCH_METHOD/LKL_WP05_R102_PTS_PRINT_APPARATUS_AND_INVERSE.md), original same-witness inverse analysis. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1647,
+        "j": 1648,
+        "sizes": [
+          10,
+          8
+        ],
+        "removed": [
+          "nissaye",
+          "purejāte"
+        ],
+        "changed": [
+          "vippayutte",
+          "atthiyā",
+          "avigate"
+        ]
+      },
+      {
+        "i": 1648,
+        "j": 1649,
+        "sizes": [
+          8,
+          7
+        ],
+        "removed": [
+          "upanissaye"
+        ],
+        "changed": []
+      }
+    ]
+  }
+}

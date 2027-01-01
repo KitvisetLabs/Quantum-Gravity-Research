@@ -1,0 +1,7 @@
+# Phase 68 — Spacing variant changes strict negative-token coverage
+
+Independently test LKL R57 actual Bilara segments with exact token vs optional single space. Strict matching misses 396.1, shrinking paccayā from4 to3; spacing-aware restores 2/2/4/4/2/2. Keep source segment IDs and matching flags, not copied full text. Summary root count15 at1056.1 is a different Pañhā enumeration and not 15 detailed cases. R04 matched conditions method not physical causal claim.
+
+Source: KitvisetLabs R04 matched-conditions-and-marginals group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md ; project-owned Apache-2.0 where authorized; original source terms retained. ; independently inspected actual primary SuttaCentral Bilara Paṭṭhāna1.2 segments87–88,293–294,396–399,563–566,596–597,705–706,1056.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R57 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/8f8c9c3fd1e067b44a65169915c9f31aba58da29/RESEARCH_METHOD/LKL_WP05_R57_NEGATIVE_ROOT_CONTEXTS.md .
+
+[Structured result](QGR-008_PHASE68_LKL_NEGATIVE_SPACING_COVERAGE_2026-12-29.json). Reproduce: `node scripts/qgr008_phase68_negative_spacing.mjs`; V8 checked, independent review pending.

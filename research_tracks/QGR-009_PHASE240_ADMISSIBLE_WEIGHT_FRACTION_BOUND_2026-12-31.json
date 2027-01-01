@@ -1,0 +1,7685 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "W": 1,
+      "count": 0,
+      "fraction": [
+        0,
+        2
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 30
+    },
+    {
+      "d": 1,
+      "W": 2,
+      "count": 1,
+      "fraction": [
+        1,
+        3
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 45
+    },
+    {
+      "d": 1,
+      "W": 3,
+      "count": 0,
+      "fraction": [
+        0,
+        4
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 60
+    },
+    {
+      "d": 1,
+      "W": 4,
+      "count": 1,
+      "fraction": [
+        1,
+        5
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 75
+    },
+    {
+      "d": 1,
+      "W": 5,
+      "count": 0,
+      "fraction": [
+        0,
+        6
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 90
+    },
+    {
+      "d": 1,
+      "W": 6,
+      "count": 1,
+      "fraction": [
+        1,
+        7
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 8,
+      "errorDenominator": 105
+    },
+    {
+      "d": 1,
+      "W": 7,
+      "count": 0,
+      "fraction": [
+        0,
+        8
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 120
+    },
+    {
+      "d": 1,
+      "W": 8,
+      "count": 1,
+      "fraction": [
+        1,
+        9
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 135
+    },
+    {
+      "d": 1,
+      "W": 9,
+      "count": 0,
+      "fraction": [
+        0,
+        10
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 150
+    },
+    {
+      "d": 1,
+      "W": 10,
+      "count": 1,
+      "fraction": [
+        1,
+        11
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 4,
+      "errorDenominator": 165
+    },
+    {
+      "d": 1,
+      "W": 11,
+      "count": 0,
+      "fraction": [
+        0,
+        12
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 180
+    },
+    {
+      "d": 1,
+      "W": 12,
+      "count": 1,
+      "fraction": [
+        1,
+        13
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 195
+    },
+    {
+      "d": 1,
+      "W": 13,
+      "count": 0,
+      "fraction": [
+        0,
+        14
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 210
+    },
+    {
+      "d": 1,
+      "W": 14,
+      "count": 1,
+      "fraction": [
+        1,
+        15
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 1,
+      "W": 15,
+      "count": 2,
+      "fraction": [
+        2,
+        16
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 14,
+      "errorDenominator": 240
+    },
+    {
+      "d": 1,
+      "W": 16,
+      "count": 1,
+      "fraction": [
+        1,
+        17
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 255
+    },
+    {
+      "d": 1,
+      "W": 17,
+      "count": 2,
+      "fraction": [
+        2,
+        18
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 270
+    },
+    {
+      "d": 1,
+      "W": 18,
+      "count": 1,
+      "fraction": [
+        1,
+        19
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 285
+    },
+    {
+      "d": 1,
+      "W": 19,
+      "count": 2,
+      "fraction": [
+        2,
+        20
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 300
+    },
+    {
+      "d": 1,
+      "W": 20,
+      "count": 1,
+      "fraction": [
+        1,
+        21
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 315
+    },
+    {
+      "d": 1,
+      "W": 21,
+      "count": 2,
+      "fraction": [
+        2,
+        22
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 8,
+      "errorDenominator": 330
+    },
+    {
+      "d": 1,
+      "W": 22,
+      "count": 1,
+      "fraction": [
+        1,
+        23
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 345
+    },
+    {
+      "d": 1,
+      "W": 23,
+      "count": 2,
+      "fraction": [
+        2,
+        24
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 360
+    },
+    {
+      "d": 1,
+      "W": 24,
+      "count": 1,
+      "fraction": [
+        1,
+        25
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 375
+    },
+    {
+      "d": 1,
+      "W": 25,
+      "count": 2,
+      "fraction": [
+        2,
+        26
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 4,
+      "errorDenominator": 390
+    },
+    {
+      "d": 1,
+      "W": 26,
+      "count": 1,
+      "fraction": [
+        1,
+        27
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 405
+    },
+    {
+      "d": 1,
+      "W": 27,
+      "count": 2,
+      "fraction": [
+        2,
+        28
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 420
+    },
+    {
+      "d": 1,
+      "W": 28,
+      "count": 1,
+      "fraction": [
+        1,
+        29
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 435
+    },
+    {
+      "d": 1,
+      "W": 29,
+      "count": 2,
+      "fraction": [
+        2,
+        30
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 1,
+      "W": 30,
+      "count": 3,
+      "fraction": [
+        3,
+        31
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 14,
+      "errorDenominator": 465
+    },
+    {
+      "d": 1,
+      "W": 31,
+      "count": 2,
+      "fraction": [
+        2,
+        32
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 480
+    },
+    {
+      "d": 1,
+      "W": 32,
+      "count": 3,
+      "fraction": [
+        3,
+        33
+      ],
+      "limit": [
+        1,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 495
+    },
+    {
+      "d": 2,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 2,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 2,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 2,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 2,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 2,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 2,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 2,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 2,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 2,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 2,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 2,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 2,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 2,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 2,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 2,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 2,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 2,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 2,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 2,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 2,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 2,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 2,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 2,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 2,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 2,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 2,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 2,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 2,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 2,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 2,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 2,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 3,
+      "W": 1,
+      "count": 0,
+      "fraction": [
+        0,
+        2
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 30
+    },
+    {
+      "d": 3,
+      "W": 2,
+      "count": 1,
+      "fraction": [
+        1,
+        3
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 45
+    },
+    {
+      "d": 3,
+      "W": 3,
+      "count": 0,
+      "fraction": [
+        0,
+        4
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 60
+    },
+    {
+      "d": 3,
+      "W": 4,
+      "count": 1,
+      "fraction": [
+        1,
+        5
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 3,
+      "W": 5,
+      "count": 2,
+      "fraction": [
+        2,
+        6
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 90
+    },
+    {
+      "d": 3,
+      "W": 6,
+      "count": 1,
+      "fraction": [
+        1,
+        7
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 105
+    },
+    {
+      "d": 3,
+      "W": 7,
+      "count": 2,
+      "fraction": [
+        2,
+        8
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 120
+    },
+    {
+      "d": 3,
+      "W": 8,
+      "count": 1,
+      "fraction": [
+        1,
+        9
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 135
+    },
+    {
+      "d": 3,
+      "W": 9,
+      "count": 2,
+      "fraction": [
+        2,
+        10
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 3,
+      "W": 10,
+      "count": 3,
+      "fraction": [
+        3,
+        11
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 165
+    },
+    {
+      "d": 3,
+      "W": 11,
+      "count": 2,
+      "fraction": [
+        2,
+        12
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 180
+    },
+    {
+      "d": 3,
+      "W": 12,
+      "count": 3,
+      "fraction": [
+        3,
+        13
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 195
+    },
+    {
+      "d": 3,
+      "W": 13,
+      "count": 2,
+      "fraction": [
+        2,
+        14
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 210
+    },
+    {
+      "d": 3,
+      "W": 14,
+      "count": 3,
+      "fraction": [
+        3,
+        15
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 3,
+      "W": 15,
+      "count": 4,
+      "fraction": [
+        4,
+        16
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 240
+    },
+    {
+      "d": 3,
+      "W": 16,
+      "count": 3,
+      "fraction": [
+        3,
+        17
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 255
+    },
+    {
+      "d": 3,
+      "W": 17,
+      "count": 4,
+      "fraction": [
+        4,
+        18
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 270
+    },
+    {
+      "d": 3,
+      "W": 18,
+      "count": 3,
+      "fraction": [
+        3,
+        19
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 285
+    },
+    {
+      "d": 3,
+      "W": 19,
+      "count": 4,
+      "fraction": [
+        4,
+        20
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 3,
+      "W": 20,
+      "count": 5,
+      "fraction": [
+        5,
+        21
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 315
+    },
+    {
+      "d": 3,
+      "W": 21,
+      "count": 4,
+      "fraction": [
+        4,
+        22
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 330
+    },
+    {
+      "d": 3,
+      "W": 22,
+      "count": 5,
+      "fraction": [
+        5,
+        23
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 345
+    },
+    {
+      "d": 3,
+      "W": 23,
+      "count": 4,
+      "fraction": [
+        4,
+        24
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 360
+    },
+    {
+      "d": 3,
+      "W": 24,
+      "count": 5,
+      "fraction": [
+        5,
+        25
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 3,
+      "W": 25,
+      "count": 6,
+      "fraction": [
+        6,
+        26
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 390
+    },
+    {
+      "d": 3,
+      "W": 26,
+      "count": 5,
+      "fraction": [
+        5,
+        27
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 405
+    },
+    {
+      "d": 3,
+      "W": 27,
+      "count": 6,
+      "fraction": [
+        6,
+        28
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 420
+    },
+    {
+      "d": 3,
+      "W": 28,
+      "count": 5,
+      "fraction": [
+        5,
+        29
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 435
+    },
+    {
+      "d": 3,
+      "W": 29,
+      "count": 6,
+      "fraction": [
+        6,
+        30
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 3,
+      "W": 30,
+      "count": 7,
+      "fraction": [
+        7,
+        31
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 12,
+      "errorDenominator": 465
+    },
+    {
+      "d": 3,
+      "W": 31,
+      "count": 6,
+      "fraction": [
+        6,
+        32
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 480
+    },
+    {
+      "d": 3,
+      "W": 32,
+      "count": 7,
+      "fraction": [
+        7,
+        33
+      ],
+      "limit": [
+        3,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 495
+    },
+    {
+      "d": 4,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 4,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 4,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 4,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 4,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 4,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 4,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 4,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 4,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 4,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 4,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 4,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 4,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 4,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 4,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 4,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 4,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 4,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 4,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 4,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 4,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 4,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 4,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 4,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 4,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 4,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 4,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 4,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 4,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 4,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 4,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 4,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 5,
+      "W": 1,
+      "count": 0,
+      "fraction": [
+        0,
+        2
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 30
+    },
+    {
+      "d": 5,
+      "W": 2,
+      "count": 1,
+      "fraction": [
+        1,
+        3
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 5,
+      "W": 3,
+      "count": 2,
+      "fraction": [
+        2,
+        4
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 60
+    },
+    {
+      "d": 5,
+      "W": 4,
+      "count": 1,
+      "fraction": [
+        1,
+        5
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 75
+    },
+    {
+      "d": 5,
+      "W": 5,
+      "count": 2,
+      "fraction": [
+        2,
+        6
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 5,
+      "W": 6,
+      "count": 3,
+      "fraction": [
+        3,
+        7
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 105
+    },
+    {
+      "d": 5,
+      "W": 7,
+      "count": 2,
+      "fraction": [
+        2,
+        8
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 120
+    },
+    {
+      "d": 5,
+      "W": 8,
+      "count": 3,
+      "fraction": [
+        3,
+        9
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 5,
+      "W": 9,
+      "count": 4,
+      "fraction": [
+        4,
+        10
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 150
+    },
+    {
+      "d": 5,
+      "W": 10,
+      "count": 3,
+      "fraction": [
+        3,
+        11
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 165
+    },
+    {
+      "d": 5,
+      "W": 11,
+      "count": 4,
+      "fraction": [
+        4,
+        12
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 5,
+      "W": 12,
+      "count": 5,
+      "fraction": [
+        5,
+        13
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 195
+    },
+    {
+      "d": 5,
+      "W": 13,
+      "count": 4,
+      "fraction": [
+        4,
+        14
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 210
+    },
+    {
+      "d": 5,
+      "W": 14,
+      "count": 5,
+      "fraction": [
+        5,
+        15
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 5,
+      "W": 15,
+      "count": 6,
+      "fraction": [
+        6,
+        16
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 240
+    },
+    {
+      "d": 5,
+      "W": 16,
+      "count": 5,
+      "fraction": [
+        5,
+        17
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 255
+    },
+    {
+      "d": 5,
+      "W": 17,
+      "count": 6,
+      "fraction": [
+        6,
+        18
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 5,
+      "W": 18,
+      "count": 7,
+      "fraction": [
+        7,
+        19
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 285
+    },
+    {
+      "d": 5,
+      "W": 19,
+      "count": 6,
+      "fraction": [
+        6,
+        20
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 300
+    },
+    {
+      "d": 5,
+      "W": 20,
+      "count": 7,
+      "fraction": [
+        7,
+        21
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 5,
+      "W": 21,
+      "count": 8,
+      "fraction": [
+        8,
+        22
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 330
+    },
+    {
+      "d": 5,
+      "W": 22,
+      "count": 7,
+      "fraction": [
+        7,
+        23
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 345
+    },
+    {
+      "d": 5,
+      "W": 23,
+      "count": 8,
+      "fraction": [
+        8,
+        24
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 5,
+      "W": 24,
+      "count": 9,
+      "fraction": [
+        9,
+        25
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 375
+    },
+    {
+      "d": 5,
+      "W": 25,
+      "count": 8,
+      "fraction": [
+        8,
+        26
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 390
+    },
+    {
+      "d": 5,
+      "W": 26,
+      "count": 9,
+      "fraction": [
+        9,
+        27
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 5,
+      "W": 27,
+      "count": 10,
+      "fraction": [
+        10,
+        28
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 420
+    },
+    {
+      "d": 5,
+      "W": 28,
+      "count": 9,
+      "fraction": [
+        9,
+        29
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 435
+    },
+    {
+      "d": 5,
+      "W": 29,
+      "count": 10,
+      "fraction": [
+        10,
+        30
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 5,
+      "W": 30,
+      "count": 11,
+      "fraction": [
+        11,
+        31
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 10,
+      "errorDenominator": 465
+    },
+    {
+      "d": 5,
+      "W": 31,
+      "count": 10,
+      "fraction": [
+        10,
+        32
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 480
+    },
+    {
+      "d": 5,
+      "W": 32,
+      "count": 11,
+      "fraction": [
+        11,
+        33
+      ],
+      "limit": [
+        5,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 6,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 6,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 6,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 6,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 6,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 6,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 6,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 6,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 6,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 6,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 6,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 6,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 6,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 6,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 6,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 6,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 6,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 6,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 6,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 6,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 6,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 6,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 6,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 6,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 6,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 6,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 6,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 6,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 6,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 6,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 6,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 6,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 7,
+      "W": 1,
+      "count": 0,
+      "fraction": [
+        0,
+        2
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 30
+    },
+    {
+      "d": 7,
+      "W": 2,
+      "count": 1,
+      "fraction": [
+        1,
+        3
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 45
+    },
+    {
+      "d": 7,
+      "W": 3,
+      "count": 2,
+      "fraction": [
+        2,
+        4
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 60
+    },
+    {
+      "d": 7,
+      "W": 4,
+      "count": 1,
+      "fraction": [
+        1,
+        5
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -20,
+      "errorDenominator": 75
+    },
+    {
+      "d": 7,
+      "W": 5,
+      "count": 2,
+      "fraction": [
+        2,
+        6
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 90
+    },
+    {
+      "d": 7,
+      "W": 6,
+      "count": 3,
+      "fraction": [
+        3,
+        7
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 105
+    },
+    {
+      "d": 7,
+      "W": 7,
+      "count": 4,
+      "fraction": [
+        4,
+        8
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 4,
+      "errorDenominator": 120
+    },
+    {
+      "d": 7,
+      "W": 8,
+      "count": 3,
+      "fraction": [
+        3,
+        9
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 135
+    },
+    {
+      "d": 7,
+      "W": 9,
+      "count": 4,
+      "fraction": [
+        4,
+        10
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 150
+    },
+    {
+      "d": 7,
+      "W": 10,
+      "count": 5,
+      "fraction": [
+        5,
+        11
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 165
+    },
+    {
+      "d": 7,
+      "W": 11,
+      "count": 6,
+      "fraction": [
+        6,
+        12
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 180
+    },
+    {
+      "d": 7,
+      "W": 12,
+      "count": 5,
+      "fraction": [
+        5,
+        13
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -16,
+      "errorDenominator": 195
+    },
+    {
+      "d": 7,
+      "W": 13,
+      "count": 6,
+      "fraction": [
+        6,
+        14
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 210
+    },
+    {
+      "d": 7,
+      "W": 14,
+      "count": 7,
+      "fraction": [
+        7,
+        15
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 7,
+      "W": 15,
+      "count": 8,
+      "fraction": [
+        8,
+        16
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 8,
+      "errorDenominator": 240
+    },
+    {
+      "d": 7,
+      "W": 16,
+      "count": 7,
+      "fraction": [
+        7,
+        17
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 255
+    },
+    {
+      "d": 7,
+      "W": 17,
+      "count": 8,
+      "fraction": [
+        8,
+        18
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 270
+    },
+    {
+      "d": 7,
+      "W": 18,
+      "count": 9,
+      "fraction": [
+        9,
+        19
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 285
+    },
+    {
+      "d": 7,
+      "W": 19,
+      "count": 8,
+      "fraction": [
+        8,
+        20
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -20,
+      "errorDenominator": 300
+    },
+    {
+      "d": 7,
+      "W": 20,
+      "count": 9,
+      "fraction": [
+        9,
+        21
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 315
+    },
+    {
+      "d": 7,
+      "W": 21,
+      "count": 10,
+      "fraction": [
+        10,
+        22
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 330
+    },
+    {
+      "d": 7,
+      "W": 22,
+      "count": 11,
+      "fraction": [
+        11,
+        23
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 4,
+      "errorDenominator": 345
+    },
+    {
+      "d": 7,
+      "W": 23,
+      "count": 10,
+      "fraction": [
+        10,
+        24
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 360
+    },
+    {
+      "d": 7,
+      "W": 24,
+      "count": 11,
+      "fraction": [
+        11,
+        25
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 375
+    },
+    {
+      "d": 7,
+      "W": 25,
+      "count": 12,
+      "fraction": [
+        12,
+        26
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 390
+    },
+    {
+      "d": 7,
+      "W": 26,
+      "count": 13,
+      "fraction": [
+        13,
+        27
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 405
+    },
+    {
+      "d": 7,
+      "W": 27,
+      "count": 12,
+      "fraction": [
+        12,
+        28
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -16,
+      "errorDenominator": 420
+    },
+    {
+      "d": 7,
+      "W": 28,
+      "count": 13,
+      "fraction": [
+        13,
+        29
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 435
+    },
+    {
+      "d": 7,
+      "W": 29,
+      "count": 14,
+      "fraction": [
+        14,
+        30
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 7,
+      "W": 30,
+      "count": 15,
+      "fraction": [
+        15,
+        31
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": 8,
+      "errorDenominator": 465
+    },
+    {
+      "d": 7,
+      "W": 31,
+      "count": 14,
+      "fraction": [
+        14,
+        32
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 480
+    },
+    {
+      "d": 7,
+      "W": 32,
+      "count": 15,
+      "fraction": [
+        15,
+        33
+      ],
+      "limit": [
+        7,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 495
+    },
+    {
+      "d": 8,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 8,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 8,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 8,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 8,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 8,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 8,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 8,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 8,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 8,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 8,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 8,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 8,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 8,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 8,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 8,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 8,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 8,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 8,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 8,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 8,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 8,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 8,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 8,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 8,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 8,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 8,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 8,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 8,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 8,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 8,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 8,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 9,
+      "W": 1,
+      "count": 0,
+      "fraction": [
+        0,
+        2
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 30
+    },
+    {
+      "d": 9,
+      "W": 2,
+      "count": 1,
+      "fraction": [
+        1,
+        3
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 45
+    },
+    {
+      "d": 9,
+      "W": 3,
+      "count": 2,
+      "fraction": [
+        2,
+        4
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 60
+    },
+    {
+      "d": 9,
+      "W": 4,
+      "count": 3,
+      "fraction": [
+        3,
+        5
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 9,
+      "W": 5,
+      "count": 4,
+      "fraction": [
+        4,
+        6
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 90
+    },
+    {
+      "d": 9,
+      "W": 6,
+      "count": 3,
+      "fraction": [
+        3,
+        7
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 105
+    },
+    {
+      "d": 9,
+      "W": 7,
+      "count": 4,
+      "fraction": [
+        4,
+        8
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 120
+    },
+    {
+      "d": 9,
+      "W": 8,
+      "count": 5,
+      "fraction": [
+        5,
+        9
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 135
+    },
+    {
+      "d": 9,
+      "W": 9,
+      "count": 6,
+      "fraction": [
+        6,
+        10
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 9,
+      "W": 10,
+      "count": 7,
+      "fraction": [
+        7,
+        11
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 165
+    },
+    {
+      "d": 9,
+      "W": 11,
+      "count": 6,
+      "fraction": [
+        6,
+        12
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 180
+    },
+    {
+      "d": 9,
+      "W": 12,
+      "count": 7,
+      "fraction": [
+        7,
+        13
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 195
+    },
+    {
+      "d": 9,
+      "W": 13,
+      "count": 8,
+      "fraction": [
+        8,
+        14
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 210
+    },
+    {
+      "d": 9,
+      "W": 14,
+      "count": 9,
+      "fraction": [
+        9,
+        15
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 9,
+      "W": 15,
+      "count": 10,
+      "fraction": [
+        10,
+        16
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 240
+    },
+    {
+      "d": 9,
+      "W": 16,
+      "count": 9,
+      "fraction": [
+        9,
+        17
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 255
+    },
+    {
+      "d": 9,
+      "W": 17,
+      "count": 10,
+      "fraction": [
+        10,
+        18
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 270
+    },
+    {
+      "d": 9,
+      "W": 18,
+      "count": 11,
+      "fraction": [
+        11,
+        19
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 285
+    },
+    {
+      "d": 9,
+      "W": 19,
+      "count": 12,
+      "fraction": [
+        12,
+        20
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 9,
+      "W": 20,
+      "count": 13,
+      "fraction": [
+        13,
+        21
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 315
+    },
+    {
+      "d": 9,
+      "W": 21,
+      "count": 12,
+      "fraction": [
+        12,
+        22
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 330
+    },
+    {
+      "d": 9,
+      "W": 22,
+      "count": 13,
+      "fraction": [
+        13,
+        23
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 345
+    },
+    {
+      "d": 9,
+      "W": 23,
+      "count": 14,
+      "fraction": [
+        14,
+        24
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 360
+    },
+    {
+      "d": 9,
+      "W": 24,
+      "count": 15,
+      "fraction": [
+        15,
+        25
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 9,
+      "W": 25,
+      "count": 16,
+      "fraction": [
+        16,
+        26
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 390
+    },
+    {
+      "d": 9,
+      "W": 26,
+      "count": 15,
+      "fraction": [
+        15,
+        27
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 405
+    },
+    {
+      "d": 9,
+      "W": 27,
+      "count": 16,
+      "fraction": [
+        16,
+        28
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 420
+    },
+    {
+      "d": 9,
+      "W": 28,
+      "count": 17,
+      "fraction": [
+        17,
+        29
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 435
+    },
+    {
+      "d": 9,
+      "W": 29,
+      "count": 18,
+      "fraction": [
+        18,
+        30
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 9,
+      "W": 30,
+      "count": 19,
+      "fraction": [
+        19,
+        31
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": 6,
+      "errorDenominator": 465
+    },
+    {
+      "d": 9,
+      "W": 31,
+      "count": 18,
+      "fraction": [
+        18,
+        32
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 480
+    },
+    {
+      "d": 9,
+      "W": 32,
+      "count": 19,
+      "fraction": [
+        19,
+        33
+      ],
+      "limit": [
+        9,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 495
+    },
+    {
+      "d": 10,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 10,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 10,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 10,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 10,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 10,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 10,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 10,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 10,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 10,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 10,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 10,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 10,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 10,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 10,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 10,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 10,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 10,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 10,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 10,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 10,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 10,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 10,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 10,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 10,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 10,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 10,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 10,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 10,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 10,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 10,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 10,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 11,
+      "W": 1,
+      "count": 0,
+      "fraction": [
+        0,
+        2
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -22,
+      "errorDenominator": 30
+    },
+    {
+      "d": 11,
+      "W": 2,
+      "count": 1,
+      "fraction": [
+        1,
+        3
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 45
+    },
+    {
+      "d": 11,
+      "W": 3,
+      "count": 2,
+      "fraction": [
+        2,
+        4
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 60
+    },
+    {
+      "d": 11,
+      "W": 4,
+      "count": 3,
+      "fraction": [
+        3,
+        5
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 75
+    },
+    {
+      "d": 11,
+      "W": 5,
+      "count": 4,
+      "fraction": [
+        4,
+        6
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 90
+    },
+    {
+      "d": 11,
+      "W": 6,
+      "count": 5,
+      "fraction": [
+        5,
+        7
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 105
+    },
+    {
+      "d": 11,
+      "W": 7,
+      "count": 6,
+      "fraction": [
+        6,
+        8
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 120
+    },
+    {
+      "d": 11,
+      "W": 8,
+      "count": 5,
+      "fraction": [
+        5,
+        9
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -24,
+      "errorDenominator": 135
+    },
+    {
+      "d": 11,
+      "W": 9,
+      "count": 6,
+      "fraction": [
+        6,
+        10
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -20,
+      "errorDenominator": 150
+    },
+    {
+      "d": 11,
+      "W": 10,
+      "count": 7,
+      "fraction": [
+        7,
+        11
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -16,
+      "errorDenominator": 165
+    },
+    {
+      "d": 11,
+      "W": 11,
+      "count": 8,
+      "fraction": [
+        8,
+        12
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 180
+    },
+    {
+      "d": 11,
+      "W": 12,
+      "count": 9,
+      "fraction": [
+        9,
+        13
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 195
+    },
+    {
+      "d": 11,
+      "W": 13,
+      "count": 10,
+      "fraction": [
+        10,
+        14
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 210
+    },
+    {
+      "d": 11,
+      "W": 14,
+      "count": 11,
+      "fraction": [
+        11,
+        15
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 11,
+      "W": 15,
+      "count": 12,
+      "fraction": [
+        12,
+        16
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": 4,
+      "errorDenominator": 240
+    },
+    {
+      "d": 11,
+      "W": 16,
+      "count": 11,
+      "fraction": [
+        11,
+        17
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -22,
+      "errorDenominator": 255
+    },
+    {
+      "d": 11,
+      "W": 17,
+      "count": 12,
+      "fraction": [
+        12,
+        18
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 270
+    },
+    {
+      "d": 11,
+      "W": 18,
+      "count": 13,
+      "fraction": [
+        13,
+        19
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 285
+    },
+    {
+      "d": 11,
+      "W": 19,
+      "count": 14,
+      "fraction": [
+        14,
+        20
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 300
+    },
+    {
+      "d": 11,
+      "W": 20,
+      "count": 15,
+      "fraction": [
+        15,
+        21
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 315
+    },
+    {
+      "d": 11,
+      "W": 21,
+      "count": 16,
+      "fraction": [
+        16,
+        22
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 330
+    },
+    {
+      "d": 11,
+      "W": 22,
+      "count": 17,
+      "fraction": [
+        17,
+        23
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 345
+    },
+    {
+      "d": 11,
+      "W": 23,
+      "count": 16,
+      "fraction": [
+        16,
+        24
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -24,
+      "errorDenominator": 360
+    },
+    {
+      "d": 11,
+      "W": 24,
+      "count": 17,
+      "fraction": [
+        17,
+        25
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -20,
+      "errorDenominator": 375
+    },
+    {
+      "d": 11,
+      "W": 25,
+      "count": 18,
+      "fraction": [
+        18,
+        26
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -16,
+      "errorDenominator": 390
+    },
+    {
+      "d": 11,
+      "W": 26,
+      "count": 19,
+      "fraction": [
+        19,
+        27
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 405
+    },
+    {
+      "d": 11,
+      "W": 27,
+      "count": 20,
+      "fraction": [
+        20,
+        28
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 420
+    },
+    {
+      "d": 11,
+      "W": 28,
+      "count": 21,
+      "fraction": [
+        21,
+        29
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 435
+    },
+    {
+      "d": 11,
+      "W": 29,
+      "count": 22,
+      "fraction": [
+        22,
+        30
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 11,
+      "W": 30,
+      "count": 23,
+      "fraction": [
+        23,
+        31
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": 4,
+      "errorDenominator": 465
+    },
+    {
+      "d": 11,
+      "W": 31,
+      "count": 22,
+      "fraction": [
+        22,
+        32
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -22,
+      "errorDenominator": 480
+    },
+    {
+      "d": 11,
+      "W": 32,
+      "count": 23,
+      "fraction": [
+        23,
+        33
+      ],
+      "limit": [
+        11,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 495
+    },
+    {
+      "d": 12,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 12,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 12,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 12,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 12,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 12,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 12,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 12,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 12,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 12,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 12,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 12,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 12,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 12,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 12,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 12,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 12,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 12,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 12,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 12,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 12,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 12,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 12,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 12,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 12,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 12,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 12,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 12,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 12,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 12,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 12,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 12,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 13,
+      "W": 1,
+      "count": 0,
+      "fraction": [
+        0,
+        2
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -26,
+      "errorDenominator": 30
+    },
+    {
+      "d": 13,
+      "W": 2,
+      "count": 1,
+      "fraction": [
+        1,
+        3
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -24,
+      "errorDenominator": 45
+    },
+    {
+      "d": 13,
+      "W": 3,
+      "count": 2,
+      "fraction": [
+        2,
+        4
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -22,
+      "errorDenominator": 60
+    },
+    {
+      "d": 13,
+      "W": 4,
+      "count": 3,
+      "fraction": [
+        3,
+        5
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -20,
+      "errorDenominator": 75
+    },
+    {
+      "d": 13,
+      "W": 5,
+      "count": 4,
+      "fraction": [
+        4,
+        6
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 90
+    },
+    {
+      "d": 13,
+      "W": 6,
+      "count": 5,
+      "fraction": [
+        5,
+        7
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -16,
+      "errorDenominator": 105
+    },
+    {
+      "d": 13,
+      "W": 7,
+      "count": 6,
+      "fraction": [
+        6,
+        8
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 120
+    },
+    {
+      "d": 13,
+      "W": 8,
+      "count": 7,
+      "fraction": [
+        7,
+        9
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 135
+    },
+    {
+      "d": 13,
+      "W": 9,
+      "count": 8,
+      "fraction": [
+        8,
+        10
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 150
+    },
+    {
+      "d": 13,
+      "W": 10,
+      "count": 9,
+      "fraction": [
+        9,
+        11
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 165
+    },
+    {
+      "d": 13,
+      "W": 11,
+      "count": 10,
+      "fraction": [
+        10,
+        12
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 180
+    },
+    {
+      "d": 13,
+      "W": 12,
+      "count": 11,
+      "fraction": [
+        11,
+        13
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 195
+    },
+    {
+      "d": 13,
+      "W": 13,
+      "count": 12,
+      "fraction": [
+        12,
+        14
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 210
+    },
+    {
+      "d": 13,
+      "W": 14,
+      "count": 13,
+      "fraction": [
+        13,
+        15
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 13,
+      "W": 15,
+      "count": 14,
+      "fraction": [
+        14,
+        16
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 240
+    },
+    {
+      "d": 13,
+      "W": 16,
+      "count": 13,
+      "fraction": [
+        13,
+        17
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -26,
+      "errorDenominator": 255
+    },
+    {
+      "d": 13,
+      "W": 17,
+      "count": 14,
+      "fraction": [
+        14,
+        18
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -24,
+      "errorDenominator": 270
+    },
+    {
+      "d": 13,
+      "W": 18,
+      "count": 15,
+      "fraction": [
+        15,
+        19
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -22,
+      "errorDenominator": 285
+    },
+    {
+      "d": 13,
+      "W": 19,
+      "count": 16,
+      "fraction": [
+        16,
+        20
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -20,
+      "errorDenominator": 300
+    },
+    {
+      "d": 13,
+      "W": 20,
+      "count": 17,
+      "fraction": [
+        17,
+        21
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -18,
+      "errorDenominator": 315
+    },
+    {
+      "d": 13,
+      "W": 21,
+      "count": 18,
+      "fraction": [
+        18,
+        22
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -16,
+      "errorDenominator": 330
+    },
+    {
+      "d": 13,
+      "W": 22,
+      "count": 19,
+      "fraction": [
+        19,
+        23
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -14,
+      "errorDenominator": 345
+    },
+    {
+      "d": 13,
+      "W": 23,
+      "count": 20,
+      "fraction": [
+        20,
+        24
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -12,
+      "errorDenominator": 360
+    },
+    {
+      "d": 13,
+      "W": 24,
+      "count": 21,
+      "fraction": [
+        21,
+        25
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -10,
+      "errorDenominator": 375
+    },
+    {
+      "d": 13,
+      "W": 25,
+      "count": 22,
+      "fraction": [
+        22,
+        26
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -8,
+      "errorDenominator": 390
+    },
+    {
+      "d": 13,
+      "W": 26,
+      "count": 23,
+      "fraction": [
+        23,
+        27
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -6,
+      "errorDenominator": 405
+    },
+    {
+      "d": 13,
+      "W": 27,
+      "count": 24,
+      "fraction": [
+        24,
+        28
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -4,
+      "errorDenominator": 420
+    },
+    {
+      "d": 13,
+      "W": 28,
+      "count": 25,
+      "fraction": [
+        25,
+        29
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -2,
+      "errorDenominator": 435
+    },
+    {
+      "d": 13,
+      "W": 29,
+      "count": 26,
+      "fraction": [
+        26,
+        30
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 13,
+      "W": 30,
+      "count": 27,
+      "fraction": [
+        27,
+        31
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": 2,
+      "errorDenominator": 465
+    },
+    {
+      "d": 13,
+      "W": 31,
+      "count": 26,
+      "fraction": [
+        26,
+        32
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -26,
+      "errorDenominator": 480
+    },
+    {
+      "d": 13,
+      "W": 32,
+      "count": 27,
+      "fraction": [
+        27,
+        33
+      ],
+      "limit": [
+        13,
+        15
+      ],
+      "errorNumerator": -24,
+      "errorDenominator": 495
+    },
+    {
+      "d": 14,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 14,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 14,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 14,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 14,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 14,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 14,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 14,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 14,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 14,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 14,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 14,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 14,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 14,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 14,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 14,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 14,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 14,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 14,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 14,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 14,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 14,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 14,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 14,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 14,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 14,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 14,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 14,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 14,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 14,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 14,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 14,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 15,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 15,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 15,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 15,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 15,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 15,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 15,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 15,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 15,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 15,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 15,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 15,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 15,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 15,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 15,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 15,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 15,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 15,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 15,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 15,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 15,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 15,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 15,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 15,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 15,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 15,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 15,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 15,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 15,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 15,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 15,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 15,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    },
+    {
+      "d": 16,
+      "W": 1,
+      "count": 2,
+      "fraction": [
+        2,
+        2
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 30
+    },
+    {
+      "d": 16,
+      "W": 2,
+      "count": 3,
+      "fraction": [
+        3,
+        3
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 45
+    },
+    {
+      "d": 16,
+      "W": 3,
+      "count": 4,
+      "fraction": [
+        4,
+        4
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 60
+    },
+    {
+      "d": 16,
+      "W": 4,
+      "count": 5,
+      "fraction": [
+        5,
+        5
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 75
+    },
+    {
+      "d": 16,
+      "W": 5,
+      "count": 6,
+      "fraction": [
+        6,
+        6
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 90
+    },
+    {
+      "d": 16,
+      "W": 6,
+      "count": 7,
+      "fraction": [
+        7,
+        7
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 105
+    },
+    {
+      "d": 16,
+      "W": 7,
+      "count": 8,
+      "fraction": [
+        8,
+        8
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 120
+    },
+    {
+      "d": 16,
+      "W": 8,
+      "count": 9,
+      "fraction": [
+        9,
+        9
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 135
+    },
+    {
+      "d": 16,
+      "W": 9,
+      "count": 10,
+      "fraction": [
+        10,
+        10
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 150
+    },
+    {
+      "d": 16,
+      "W": 10,
+      "count": 11,
+      "fraction": [
+        11,
+        11
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 165
+    },
+    {
+      "d": 16,
+      "W": 11,
+      "count": 12,
+      "fraction": [
+        12,
+        12
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 180
+    },
+    {
+      "d": 16,
+      "W": 12,
+      "count": 13,
+      "fraction": [
+        13,
+        13
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 195
+    },
+    {
+      "d": 16,
+      "W": 13,
+      "count": 14,
+      "fraction": [
+        14,
+        14
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 210
+    },
+    {
+      "d": 16,
+      "W": 14,
+      "count": 15,
+      "fraction": [
+        15,
+        15
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 225
+    },
+    {
+      "d": 16,
+      "W": 15,
+      "count": 16,
+      "fraction": [
+        16,
+        16
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 240
+    },
+    {
+      "d": 16,
+      "W": 16,
+      "count": 17,
+      "fraction": [
+        17,
+        17
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 255
+    },
+    {
+      "d": 16,
+      "W": 17,
+      "count": 18,
+      "fraction": [
+        18,
+        18
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 270
+    },
+    {
+      "d": 16,
+      "W": 18,
+      "count": 19,
+      "fraction": [
+        19,
+        19
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 285
+    },
+    {
+      "d": 16,
+      "W": 19,
+      "count": 20,
+      "fraction": [
+        20,
+        20
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 300
+    },
+    {
+      "d": 16,
+      "W": 20,
+      "count": 21,
+      "fraction": [
+        21,
+        21
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 315
+    },
+    {
+      "d": 16,
+      "W": 21,
+      "count": 22,
+      "fraction": [
+        22,
+        22
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 330
+    },
+    {
+      "d": 16,
+      "W": 22,
+      "count": 23,
+      "fraction": [
+        23,
+        23
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 345
+    },
+    {
+      "d": 16,
+      "W": 23,
+      "count": 24,
+      "fraction": [
+        24,
+        24
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 360
+    },
+    {
+      "d": 16,
+      "W": 24,
+      "count": 25,
+      "fraction": [
+        25,
+        25
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 375
+    },
+    {
+      "d": 16,
+      "W": 25,
+      "count": 26,
+      "fraction": [
+        26,
+        26
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 390
+    },
+    {
+      "d": 16,
+      "W": 26,
+      "count": 27,
+      "fraction": [
+        27,
+        27
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 405
+    },
+    {
+      "d": 16,
+      "W": 27,
+      "count": 28,
+      "fraction": [
+        28,
+        28
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 420
+    },
+    {
+      "d": 16,
+      "W": 28,
+      "count": 29,
+      "fraction": [
+        29,
+        29
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 435
+    },
+    {
+      "d": 16,
+      "W": 29,
+      "count": 30,
+      "fraction": [
+        30,
+        30
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 450
+    },
+    {
+      "d": 16,
+      "W": 30,
+      "count": 31,
+      "fraction": [
+        31,
+        31
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 465
+    },
+    {
+      "d": 16,
+      "W": 31,
+      "count": 32,
+      "fraction": [
+        32,
+        32
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 480
+    },
+    {
+      "d": 16,
+      "W": 32,
+      "count": 33,
+      "fraction": [
+        33,
+        33
+      ],
+      "limit": [
+        15,
+        15
+      ],
+      "errorNumerator": 0,
+      "errorDenominator": 495
+    }
+  ],
+  "physicalInference": null
+}

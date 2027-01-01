@@ -1,0 +1,3 @@
+# 18:50 ICT handoff
+
+008 [negative interaction counterexample](QGR-008_PHASE56_VITAKKA_INTERACTION_REPLICATION_2026-12-29.md) and 009 [particle horizon mixture](QGR-009_PHASE49_MATCHED_Q0_PARTICLE_HORIZON_2026-12-29.md). 001 source,002 math,003 comparisons,004 adverse conditions,005 replay advance; 006 empirical absent,007 cosmology theory. LM028 method only, no proof. Reviewer verify grouped labels and integration. Continue broader source/physics checks.

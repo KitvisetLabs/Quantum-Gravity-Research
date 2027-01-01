@@ -1,0 +1,95 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.2 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [1.3 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin; [LKL R113 report](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3da3112505927d5facc75d0c9d79bab768556396/RESEARCH_METHOD/LKL_WP05_R113_SIAM_RATH_2470_REPETITION_WITNESS.md), [Chulalongkorn rare-book Siam Rath p290](https://www.car.chula.ac.th/rarebook/book2/clra58_0040.pdf#page=303), historic edition and scan rights separate, no scan reproduced.",
+  "result": {
+    "rows": [
+      {
+        "i": 117,
+        "oneTwo": true,
+        "twoOne": true,
+        "rebirth": true,
+        "explicitExclusion": false
+      },
+      {
+        "i": 118,
+        "oneTwo": true,
+        "twoOne": true,
+        "rebirth": false,
+        "explicitExclusion": true
+      },
+      {
+        "i": 119,
+        "oneTwo": true,
+        "twoOne": true,
+        "rebirth": true,
+        "explicitExclusion": false
+      }
+    ],
+    "heads": [
+      {
+        "i": 121,
+        "object": true,
+        "immediate": true,
+        "natural": true,
+        "abbreviated": true
+      },
+      {
+        "i": 123,
+        "object": false,
+        "immediate": false,
+        "natural": false,
+        "abbreviated": false
+      },
+      {
+        "i": 125,
+        "object": true,
+        "immediate": true,
+        "natural": true,
+        "abbreviated": true
+      },
+      {
+        "i": 127,
+        "object": false,
+        "immediate": true,
+        "natural": true,
+        "abbreviated": true
+      },
+      {
+        "i": 129,
+        "object": false,
+        "immediate": false,
+        "natural": false,
+        "abbreviated": false
+      },
+      {
+        "i": 131,
+        "object": false,
+        "immediate": true,
+        "natural": true,
+        "abbreviated": true
+      },
+      {
+        "i": 133,
+        "object": true,
+        "immediate": true,
+        "natural": true,
+        "abbreviated": true
+      },
+      {
+        "i": 135,
+        "object": true,
+        "immediate": true,
+        "natural": true,
+        "abbreviated": true
+      }
+    ],
+    "laterPrint": {
+      "edition": "Siam Rath 2470 vol40 p290 §881",
+      "root": "natthi-vigata",
+      "tail": [
+        "noatthiyā tīṇi",
+        "noavigate tīṇi"
+      ],
+      "attribution": "LKL R113 visually inspected; QGR direct digital only"
+    }
+  }
+}

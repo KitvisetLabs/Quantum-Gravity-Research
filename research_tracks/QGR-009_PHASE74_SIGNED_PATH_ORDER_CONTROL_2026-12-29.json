@@ -1,0 +1,203 @@
+{
+  "source": "David Tong, University of Cambridge, [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only; redistribution rights not established. Original matrix/path construction.",
+  "result": {
+    "rows": [
+      {
+        "N": 2,
+        "w": [
+          1,
+          1,
+          -2
+        ],
+        "peak": 0,
+        "trough": -2,
+        "projectionError": 0,
+        "orderDifference": 1,
+        "retainedTrace": 0
+      },
+      {
+        "N": 2,
+        "w": [
+          -2,
+          1,
+          1
+        ],
+        "peak": 2,
+        "trough": 0,
+        "projectionError": 1,
+        "orderDifference": 1,
+        "retainedTrace": 2
+      },
+      {
+        "N": 2,
+        "w": [
+          1,
+          -2,
+          1
+        ],
+        "peak": 1,
+        "trough": -1,
+        "projectionError": 1,
+        "orderDifference": 0,
+        "retainedTrace": 1
+      },
+      {
+        "N": 2,
+        "w": [
+          2,
+          -2,
+          0
+        ],
+        "peak": 0,
+        "trough": -2,
+        "projectionError": 0,
+        "orderDifference": 1,
+        "retainedTrace": 0
+      },
+      {
+        "N": 2,
+        "w": [
+          -2,
+          2,
+          0
+        ],
+        "peak": 2,
+        "trough": 0,
+        "projectionError": 1,
+        "orderDifference": 1,
+        "retainedTrace": 2
+      },
+      {
+        "N": 3,
+        "w": [
+          1,
+          1,
+          -2
+        ],
+        "peak": 0,
+        "trough": -2,
+        "projectionError": 0,
+        "orderDifference": 1,
+        "retainedTrace": 1
+      },
+      {
+        "N": 3,
+        "w": [
+          -2,
+          1,
+          1
+        ],
+        "peak": 2,
+        "trough": 0,
+        "projectionError": 1,
+        "orderDifference": 1,
+        "retainedTrace": 3
+      },
+      {
+        "N": 3,
+        "w": [
+          1,
+          -2,
+          1
+        ],
+        "peak": 1,
+        "trough": -1,
+        "projectionError": 1,
+        "orderDifference": 0,
+        "retainedTrace": 2
+      },
+      {
+        "N": 3,
+        "w": [
+          2,
+          -2,
+          0
+        ],
+        "peak": 0,
+        "trough": -2,
+        "projectionError": 0,
+        "orderDifference": 1,
+        "retainedTrace": 1
+      },
+      {
+        "N": 3,
+        "w": [
+          -2,
+          2,
+          0
+        ],
+        "peak": 2,
+        "trough": 0,
+        "projectionError": 1,
+        "orderDifference": 1,
+        "retainedTrace": 3
+      },
+      {
+        "N": 5,
+        "w": [
+          1,
+          1,
+          -2
+        ],
+        "peak": 0,
+        "trough": -2,
+        "projectionError": 0,
+        "orderDifference": 1,
+        "retainedTrace": 3
+      },
+      {
+        "N": 5,
+        "w": [
+          -2,
+          1,
+          1
+        ],
+        "peak": 2,
+        "trough": 0,
+        "projectionError": 1,
+        "orderDifference": 1,
+        "retainedTrace": 5
+      },
+      {
+        "N": 5,
+        "w": [
+          1,
+          -2,
+          1
+        ],
+        "peak": 1,
+        "trough": -1,
+        "projectionError": 1,
+        "orderDifference": 0,
+        "retainedTrace": 4
+      },
+      {
+        "N": 5,
+        "w": [
+          2,
+          -2,
+          0
+        ],
+        "peak": 0,
+        "trough": -2,
+        "projectionError": 0,
+        "orderDifference": 1,
+        "retainedTrace": 3
+      },
+      {
+        "N": 5,
+        "w": [
+          -2,
+          2,
+          0
+        ],
+        "peak": 2,
+        "trough": 0,
+        "projectionError": 1,
+        "orderDifference": 1,
+        "retainedTrace": 5
+      }
+    ],
+    "nonzeroOrder": 12
+  }
+}

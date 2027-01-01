@@ -1,0 +1,158 @@
+{
+  "source": "Paṭṭhāna Vipākattika, World Tipiṭaka Roman 2005 (Dhamma Society Fund), SuttaCentral 2016 archive, §§1.4.1.1/1.4.7.1 Suddha, lines 119 and 816: https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.4.html . Ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; original collation, no translation reproduction.",
+  "result": {
+    "rows": [
+      {
+        "condition": 1,
+        "dependent": 13,
+        "questions": 7,
+        "delta": -6
+      },
+      {
+        "condition": 2,
+        "dependent": 5,
+        "questions": 9,
+        "delta": 4
+      },
+      {
+        "condition": 3,
+        "dependent": 9,
+        "questions": 10,
+        "delta": 1
+      },
+      {
+        "condition": 4,
+        "dependent": 5,
+        "questions": 7,
+        "delta": 2
+      },
+      {
+        "condition": 5,
+        "dependent": 5,
+        "questions": 7,
+        "delta": 2
+      },
+      {
+        "condition": 6,
+        "dependent": 13,
+        "questions": 11,
+        "delta": -2
+      },
+      {
+        "condition": 7,
+        "dependent": 7,
+        "questions": 7,
+        "delta": 0
+      },
+      {
+        "condition": 8,
+        "dependent": 13,
+        "questions": 13,
+        "delta": 0
+      },
+      {
+        "condition": 9,
+        "dependent": 5,
+        "questions": 9,
+        "delta": 4
+      },
+      {
+        "condition": 10,
+        "dependent": 3,
+        "questions": 3,
+        "delta": 0
+      },
+      {
+        "condition": 11,
+        "dependent": null,
+        "questions": 3,
+        "delta": null
+      },
+      {
+        "condition": 12,
+        "dependent": 2,
+        "questions": 2,
+        "delta": 0
+      },
+      {
+        "condition": 13,
+        "dependent": 13,
+        "questions": 9,
+        "delta": -4
+      },
+      {
+        "condition": 14,
+        "dependent": 9,
+        "questions": 3,
+        "delta": -6
+      },
+      {
+        "condition": 15,
+        "dependent": 13,
+        "questions": 7,
+        "delta": -6
+      },
+      {
+        "condition": 16,
+        "dependent": 13,
+        "questions": 9,
+        "delta": -4
+      },
+      {
+        "condition": 17,
+        "dependent": 13,
+        "questions": 7,
+        "delta": -6
+      },
+      {
+        "condition": 18,
+        "dependent": 13,
+        "questions": 7,
+        "delta": -6
+      },
+      {
+        "condition": 19,
+        "dependent": 5,
+        "questions": 3,
+        "delta": -2
+      },
+      {
+        "condition": 20,
+        "dependent": 13,
+        "questions": 5,
+        "delta": -8
+      },
+      {
+        "condition": 21,
+        "dependent": 13,
+        "questions": 13,
+        "delta": 0
+      },
+      {
+        "condition": 22,
+        "dependent": 5,
+        "questions": 7,
+        "delta": 2
+      },
+      {
+        "condition": 23,
+        "dependent": 5,
+        "questions": 7,
+        "delta": 2
+      },
+      {
+        "condition": 24,
+        "dependent": 13,
+        "questions": 13,
+        "delta": 0
+      }
+    ],
+    "common": 23,
+    "unchanged": 6,
+    "up": 7,
+    "down": 10,
+    "unlisted": [
+      11
+    ]
+  }
+}

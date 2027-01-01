@@ -1,0 +1,48 @@
+{
+  "runtime": "JavaScript V8",
+  "projection": {
+    "typed_examples": 6,
+    "untyped_distinct_pairs": 3,
+    "groups": [
+      {
+        "pair": [
+          "four immaterial aggregates",
+          "four immaterial aggregates"
+        ],
+        "labels": [
+          "sahajāta",
+          "aññamañña",
+          "nissaya"
+        ]
+      },
+      {
+        "pair": [
+          "consciousness and associated mental factors",
+          "mind-produced material phenomena"
+        ],
+        "labels": [
+          "sahajāta",
+          "nissaya"
+        ]
+      },
+      {
+        "pair": [
+          "eye-base",
+          "eye-consciousness element and associated phenomena"
+        ],
+        "labels": [
+          "nissaya"
+        ]
+      }
+    ],
+    "assertion": true
+  },
+  "gauge": {
+    "index_entries": 256,
+    "perturbation_nonzero": 256,
+    "pure_gauge_curvature_nonzero": 0,
+    "base_curvature_nonzero": 48,
+    "changed_curvature_entries": 0,
+    "pass": true
+  }
+}

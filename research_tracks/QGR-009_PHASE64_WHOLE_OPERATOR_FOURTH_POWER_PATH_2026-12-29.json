@@ -1,0 +1,36 @@
+{
+  "source": "KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; David Tong Cambridge QM §2.2 oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html ; QFT §2.2 free scalar mode https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original matrix/path calculation.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "topMissing": 1.5,
+        "expected": 1.5,
+        "maxDifference": 1.5,
+        "refinement": 0
+      },
+      {
+        "n": 3,
+        "topMissing": 3,
+        "expected": 3,
+        "maxDifference": 3,
+        "refinement": 0
+      },
+      {
+        "n": 5,
+        "topMissing": 7.5,
+        "expected": 7.5,
+        "maxDifference": 7.5,
+        "refinement": 0
+      },
+      {
+        "n": 8,
+        "topMissing": 18,
+        "expected": 18,
+        "maxDifference": 18,
+        "refinement": 0
+      }
+    ],
+    "scope": "abstract full oscillator q^4 projected to N; no physical system implementation"
+  }
+}

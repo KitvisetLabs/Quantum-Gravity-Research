@@ -1,0 +1,7 @@
+# QGR008 Phase88 — three negative roots, common tail comparison
+
+Non-coarising, non-mutuality and non-support simple pair grids each 23 entries, 21 common; the sole common count disagreement is later-arising. Add two named negated conditions in the three printed expanded rows: 19 common; disagreement now later-arising plus decisive support. Equal depth and base histogram are not full equivalence; absent labels are not zero. LKL R76 same witness; direct subset check only. Textual enumeration, no physical causal strength or probability. Next other negative roots.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1078–1087](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R76](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/65baa4d8c9be5a1581b1b28240c76b1c971a44c4/RESEARCH_METHOD/LKL_WP05_R76_NEGATIVE_ROOT_SCOPE_COMPARISON.md), [Love Money R14](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f03d320ba1e843b62228d13788de747c1e830ac7/research/integration/CROSS_PROJECT_INTEGRATION_R14.md), original analysis same witness; accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE88_NEGATIVE_ROOT_INTERSECTION_SCOPE_2026-12-29.json), reproduce `node scripts/qgr008_phase88_negative_root_intersection.mjs`; V8 verified, independent review pending.

@@ -1,0 +1,108 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1363–1380](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R88](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/5285d2fae71d403a8db123b9729e472f93d4f08a/RESEARCH_METHOD/LKL_WP05_R88_MIXED_FACULTY_PATH_JHANA.md), [Love Money R20](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/66305efccccf8ad1adffb8942f9cafcbaa4c647b/research/integration/CROSS_PROJECT_INTEGRATION_R20.md), original same-witness method. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1363,
+        "j": 1372,
+        "counts": [
+          8,
+          7
+        ],
+        "shared": true,
+        "onlyA": [
+          "naārammaṇe"
+        ],
+        "onlyB": []
+      },
+      {
+        "i": 1364,
+        "j": 1373,
+        "counts": [
+          5,
+          5
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      },
+      {
+        "i": 1365,
+        "j": 1374,
+        "counts": [
+          2,
+          2
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      },
+      {
+        "i": 1366,
+        "j": 1375,
+        "counts": [
+          2,
+          2
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      },
+      {
+        "i": 1367,
+        "j": 1376,
+        "counts": [
+          2,
+          2
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      },
+      {
+        "i": 1368,
+        "j": 1377,
+        "counts": [
+          2,
+          2
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      },
+      {
+        "i": 1369,
+        "j": 1378,
+        "counts": [
+          2,
+          2
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      },
+      {
+        "i": 1370,
+        "j": 1379,
+        "counts": [
+          2,
+          2
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      },
+      {
+        "i": 1371,
+        "j": 1380,
+        "counts": [
+          2,
+          2
+        ],
+        "shared": true,
+        "onlyA": [],
+        "onlyB": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "locator",
+    "faculty",
+    "jhana",
+    "rebirth",
+    "ellipsis",
+    "sevenQuestions",
+    "fiveQuestions",
+    "lifeFacultyBold"
+  ],
+  "rows": [
+    [
+      "patthana1.7:521.1",
+      4,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:522.0",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:522.1",
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:523.1",
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:524.1",
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:525.1",
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:526.1",
+      0,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    4,
+    9,
+    4,
+    4,
+    1,
+    1,
+    1
+  ]
+}

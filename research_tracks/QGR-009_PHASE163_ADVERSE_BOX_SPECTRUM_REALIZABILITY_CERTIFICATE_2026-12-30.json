@@ -1,0 +1,69 @@
+{
+  "source": "Original exact cubic Newton identities, prior Phases161–162 moment-box adverse witness. David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": [
+    {
+      "id": "A",
+      "brackets": [
+        {
+          "lo": 1.1,
+          "hi": 1.5,
+          "loNum": "-92514281326272000",
+          "hiNum": "3266559898129728000",
+          "opposite": true
+        },
+        {
+          "lo": 8.9,
+          "hi": 9.1,
+          "loNum": "164406554065728000",
+          "hiNum": "-1053919652206272000",
+          "opposite": true
+        },
+        {
+          "lo": 24.9,
+          "hi": 25.1,
+          "loNum": "-2039369307694272000",
+          "hiNum": "1642328806033728000",
+          "opposite": true
+        }
+      ],
+      "adverseNarrow": false,
+      "q": [
+        70.0988,
+        1413.04,
+        32720
+      ]
+    },
+    {
+      "id": "B",
+      "brackets": [
+        {
+          "lo": 1.1,
+          "hi": 1.5,
+          "loNum": "-35251000000000000",
+          "hiNum": "3324389000000000000",
+          "opposite": true
+        },
+        {
+          "lo": 8.9,
+          "hi": 9.1,
+          "loNum": "231041000000000000",
+          "hiNum": "-987091000000000000",
+          "opposite": true
+        },
+        {
+          "lo": 24.9,
+          "hi": 25.1,
+          "loNum": "-1964479000000000000",
+          "hiNum": "1717229000000000000",
+          "opposite": true
+        }
+      ],
+      "adverseNarrow": false,
+      "q": [
+        70.1,
+        1413,
+        32710
+      ]
+    }
+  ]
+}

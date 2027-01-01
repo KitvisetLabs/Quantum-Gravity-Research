@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R86",
+  "base": "ffa4802ad0c972ad2d031f8ca2b11880d357028d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE172_UPADINNATTIKA_REPETITION_KAMMA_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE172_UPADINNATTIKA_REPETITION_KAMMA_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE165_COMMON_SHIFT_REALIZABLE_POSITIVE_CONTROL_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE165_COMMON_SHIFT_REALIZABLE_POSITIVE_CONTROL_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R86_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R86_2026-12-30.json",
+    "scripts/qgr008_phase172.mjs",
+    "scripts/qgr009_phase165.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

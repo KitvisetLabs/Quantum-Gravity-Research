@@ -1,0 +1,7 @@
+# QGR008 Phase89 — same base counts, abbreviated continuation
+
+Negative dissociation/presence direct base grids each 23 labels, 22 common all equal. Expanded rows 1135/1140 have 21 vs three explicit tails; three common, two equal and decisive support differs 5 versus 2. Ellipsis omitted labels remain unknown, not zero. Equal base counts cannot establish equivalent expanded tail. LKL R77 same witness. Textual analysis only, not physical effect. Next mixed enumeration.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers, pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1134–1140](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient text [public domain](https://suttacentral.net/licensing?lang=en). [LKL R77](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/390d28b3539d2118e8143e0e049de05a33cf2656/RESEARCH_METHOD/LKL_WP05_R77_NEGATIVE_NUTRIMENT_FACULTY_PRESENCE_SCOPE.md), [Love Money R14](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f03d320ba1e843b62228d13788de747c1e830ac7/research/integration/CROSS_PROJECT_INTEGRATION_R14.md), project-original same-witness method. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE89_NEGATIVE_ABBREVIATED_TAIL_INTERSECTION_2026-12-29.json), reproduce `node scripts/qgr008_phase89_abbreviated_tail.mjs`; V8 verified, independent review pending.

@@ -1,0 +1,61 @@
+{
+  "runtime": "JavaScript V8",
+  "results": [
+    {
+      "v": [
+        8,
+        4
+      ],
+      "w": [
+        7,
+        -1
+      ],
+      "norm": -48,
+      "class": "timelike",
+      "t_sign_before": 1,
+      "t_sign_after": 1
+    },
+    {
+      "v": [
+        4,
+        4
+      ],
+      "w": [
+        2,
+        2
+      ],
+      "norm": 0,
+      "class": "null",
+      "t_sign_before": 1,
+      "t_sign_after": 1
+    },
+    {
+      "v": [
+        4,
+        8
+      ],
+      "w": [
+        -1,
+        7
+      ],
+      "norm": 48,
+      "class": "spacelike",
+      "t_sign_before": 1,
+      "t_sign_after": -1
+    },
+    {
+      "v": [
+        0,
+        0
+      ],
+      "w": [
+        0,
+        0
+      ],
+      "norm": 0,
+      "class": "zero",
+      "t_sign_before": 0,
+      "t_sign_after": 0
+    }
+  ]
+}

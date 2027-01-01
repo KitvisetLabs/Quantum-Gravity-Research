@@ -1,0 +1,5 @@
+# Phase216 — dissociation body repeats and abbreviated head
+
+Pinned Bilara 1.7:64–68 five rows, twelve literal dissociation tokens, four explicit condition frames/plural outputs, five rebirth tokens, five literal vatthuṁ and three khandhe vippayuttapaccayā, eleven abbreviations. Row68 has an abbreviated condition head but a literal body condition token, so exact head count four differs from five displayed rows. Do not expand or infer absent underlying relations. Lexical evidence only; no physiological, physical or SCM efficacy evidence.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE216_VITAKKATTIKA_DISSOCIATION_BODY_COUNTS_2026-12-31.json), `node scripts/qgr008_phase216.mjs`. V8 checked; specialist review pending. Next dissociation rows69 onward.

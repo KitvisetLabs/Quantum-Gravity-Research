@@ -1,0 +1,34 @@
+{
+  "source": "Original exact algebra from Phases177–181 local cubic; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "identities": [
+      "s=v-u",
+      "p=uv=K*s-s²",
+      "(K-v)(K+u)=(K-s)²",
+      "p*(K-s)=epsilon/6",
+      "s*(K-s)²=epsilon/6"
+    ],
+    "normalized": "s/K=x, epsilon/(6K³)=x(1-x)^2",
+    "derivative": "(K-s)(K-3s)>0 for 0<s<K/3",
+    "fixtures": [
+      {
+        "K": 21,
+        "s": 1,
+        "lhs": 400,
+        "epsilon": 2400
+      },
+      {
+        "K": 21,
+        "s": 2,
+        "lhs": 722,
+        "epsilon": 4332
+      },
+      {
+        "K": 21,
+        "s": 3,
+        "lhs": 972,
+        "epsilon": 5832
+      }
+    ]
+  }
+}

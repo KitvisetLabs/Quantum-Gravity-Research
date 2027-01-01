@@ -1,0 +1,43 @@
+{
+  "source": "KitvisetLabs cross-project integration R01 coverage group, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md ; underlying LM-CROSS-EVIDENCE-R50 stages/denominator https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0cbc069734da5b135722e2ee7a9e49fccf116a85/research/LM-CROSS-EVIDENCE-R50.md ; project-owned records Apache-2.0 where authorized, source-specific rights retained; method transfer only. ; Paṭṭhāna Kusalattika World Tipiṭaka Roman 2005 Dhamma Society Fund/SuttaCentral 2016 archive lines163,850,854 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; Upādinnattika lines113,245 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.5.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en .",
+  "result": {
+    "rows": [
+      {
+        "name": "Kusala Paṭicca",
+        "loc": "1.2 line163",
+        "count": 9,
+        "explicit": true,
+        "depends": null
+      },
+      {
+        "name": "Kusala Sahajāta",
+        "loc": "1.2 line850",
+        "count": 9,
+        "explicit": true,
+        "depends": "Kusala Paṭicca (line854 says same calculation)"
+      },
+      {
+        "name": "Upadinna Paṭicca",
+        "loc": "1.5 line113",
+        "count": 9,
+        "explicit": true,
+        "depends": null
+      },
+      {
+        "name": "Upadinna Sahajāta",
+        "loc": "1.5 line245",
+        "count": null,
+        "explicit": false,
+        "depends": "Upadinna Paṭicca"
+      }
+    ],
+    "directCountRecords": 3,
+    "dependencyFreeDirectRecords": 2,
+    "derivedCandidate": {
+      "name": "Upadinna Sahajāta",
+      "value": 9,
+      "role": "cross-reference candidate only",
+      "independent": false
+    }
+  }
+}

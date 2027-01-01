@@ -1,0 +1,103 @@
+{
+  "tolerance": 130,
+  "feasible": [
+    {
+      "g": 26,
+      "h": 36,
+      "interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "robust": false
+    },
+    {
+      "g": 32,
+      "h": 28,
+      "interval": [
+        [
+          11,
+          12
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "robust": false
+    }
+  ],
+  "controls": [
+    {
+      "p": [
+        1,
+        12
+      ],
+      "minNumerator": 1560,
+      "denominator": 12,
+      "accepted": true
+    },
+    {
+      "p": [
+        1,
+        13
+      ],
+      "minNumerator": 1680,
+      "denominator": 13,
+      "accepted": true
+    },
+    {
+      "p": [
+        1,
+        11
+      ],
+      "minNumerator": 1440,
+      "denominator": 11,
+      "accepted": false
+    },
+    {
+      "p": [
+        11,
+        12
+      ],
+      "minNumerator": 1560,
+      "denominator": 12,
+      "accepted": true
+    },
+    {
+      "p": [
+        12,
+        13
+      ],
+      "minNumerator": 1680,
+      "denominator": 13,
+      "accepted": true
+    },
+    {
+      "p": [
+        10,
+        11
+      ],
+      "minNumerator": 1440,
+      "denominator": 11,
+      "accepted": false
+    },
+    {
+      "p": [
+        1,
+        2
+      ],
+      "minNumerator": 360,
+      "denominator": 2,
+      "accepted": false
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

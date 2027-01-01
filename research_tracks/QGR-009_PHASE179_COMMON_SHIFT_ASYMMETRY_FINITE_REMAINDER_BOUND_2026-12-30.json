@@ -1,0 +1,12 @@
+{
+  "source": "Original exact inequalities from Phases175–178; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "identity": "(v-u)/eps=(v²-vu+u²)/(K eps)",
+    "bounds": "| (v-u)/eps -1/(6K²)| <= 3*(q/11)/(6K²*(K-q/11)) <= q / (22*21²*(21-1/11))",
+    "q": "sqrt(eps), 0<eps<=1",
+    "uniformCoefficient": {
+      "n": 11,
+      "d": 2231460
+    }
+  }
+}

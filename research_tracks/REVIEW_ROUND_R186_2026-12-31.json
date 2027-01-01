@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R186",
+  "base": "de13e3949e9170cc1eb48d639273a21422f6ea38",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE96_SCM2_TOY_STAGE_IDENTITY_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE96_SCM2_TOY_STAGE_IDENTITY_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE272_VITAKKATTIKA_PANHA_CONASCENCE_MUTUALITY_BOUNDARY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE272_VITAKKATTIKA_PANHA_CONASCENCE_MUTUALITY_BOUNDARY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE265_SAMPLE_BINOMIAL_INVERSION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE265_SAMPLE_BINOMIAL_INVERSION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R186_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R186_2026-12-31.json",
+    "scripts/qgr008_phase272.mjs",
+    "scripts/qgr008g_phase96_stage_identity.mjs",
+    "scripts/qgr009_phase265_binomial_inversion.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

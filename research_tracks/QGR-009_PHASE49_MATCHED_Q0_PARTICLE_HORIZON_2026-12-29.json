@@ -1,0 +1,32 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Enrico Pajer Cambridge Cosmology 2025 particle horizon §2 PDF25 https://www.damtp.cam.ac.uk/user/ep551/cosmology_2025_notes.pdf#page=25 ; David Tong Cambridge Cosmology §§1.1–1.2 https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html ; reference only, original substitution.",
+  "result": {
+    "rows": [
+      {
+        "r": 0,
+        "m": 0.6,
+        "v": 0.4,
+        "particleHorizonH0": 2.483341003957772,
+        "refinement": 8.43769498715119e-15,
+        "distanceToZ1H0": 0.6681173925514213
+      },
+      {
+        "r": 0.15,
+        "m": 0.4,
+        "v": 0.44999999999999996,
+        "particleHorizonH0": 1.6656261159430572,
+        "refinement": 2.7755575615628914e-14,
+        "distanceToZ1H0": 0.6518522500323856
+      },
+      {
+        "r": 0.3,
+        "m": 0.2,
+        "v": 0.5,
+        "particleHorizonH0": 1.4784654641939647,
+        "refinement": 1.887379141862766e-14,
+        "distanceToZ1H0": 0.6375313196624084
+      }
+    ],
+    "scope": "ideal flat GR, present Hubble radius =1; c=H0=1"
+  }
+}

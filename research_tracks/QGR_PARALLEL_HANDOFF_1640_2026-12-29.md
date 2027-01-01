@@ -1,0 +1,3 @@
+# 16:40 QGR handoff PR #4
+
+[Phase30](QGR-008_PHASE30_DECISIVE_SUPPORT_SUBTYPE_DIRECTION_2026-12-29.md), [Phase23](QGR-009_PHASE23_COMPLEX_BOGOLIUBOV_PHASE_CONTROL_2026-12-29.md), exact V8 passed. QGR001 canonical/source pinpoint; QGR002 complex mode composition exact; QGR003 distinguish phase and observable; QGR004 subtype reversal counterexample; QGR005 deterministic scripts, independent replay pending; QGR006 no observation increment; QGR007 curved QFT context only; QGR008 all nine support pairs, 23 subtype memberships, direction differs; QGR009 canonical complex phase controls. Other A–F/MATH01–07 QGR008, MATH01–08 QGR009 retain earlier statuses; doctrine/cognition/physics not conflated. Review pending, no merge.

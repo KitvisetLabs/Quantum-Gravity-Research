@@ -1,0 +1,151 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only; no redistribution rights established. Original algebra.",
+  "result": {
+    "rows": [
+      {
+        "N": 2,
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "det": 0,
+        "rank": 0
+      },
+      {
+        "N": 2,
+        "a": 2,
+        "b": 0,
+        "c": 0,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 2,
+        "a": 2,
+        "b": 3,
+        "c": 0,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 2,
+        "a": 2,
+        "b": 0,
+        "c": 4,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 2,
+        "a": 0,
+        "b": 3,
+        "c": 4,
+        "det": 144,
+        "rank": 2
+      },
+      {
+        "N": 2,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "det": 144,
+        "rank": 2
+      },
+      {
+        "N": 3,
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "det": 0,
+        "rank": 0
+      },
+      {
+        "N": 3,
+        "a": 2,
+        "b": 0,
+        "c": 0,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 3,
+        "a": 2,
+        "b": 3,
+        "c": 0,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 3,
+        "a": 2,
+        "b": 0,
+        "c": 4,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 3,
+        "a": 0,
+        "b": 3,
+        "c": 4,
+        "det": 144,
+        "rank": 2
+      },
+      {
+        "N": 3,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "det": 144,
+        "rank": 2
+      },
+      {
+        "N": 5,
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "det": 0,
+        "rank": 0
+      },
+      {
+        "N": 5,
+        "a": 2,
+        "b": 0,
+        "c": 0,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 5,
+        "a": 2,
+        "b": 3,
+        "c": 0,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 5,
+        "a": 2,
+        "b": 0,
+        "c": 4,
+        "det": 0,
+        "rank": 1
+      },
+      {
+        "N": 5,
+        "a": 0,
+        "b": 3,
+        "c": 4,
+        "det": 144,
+        "rank": 2
+      },
+      {
+        "N": 5,
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "det": 144,
+        "rank": 2
+      }
+    ]
+  }
+}

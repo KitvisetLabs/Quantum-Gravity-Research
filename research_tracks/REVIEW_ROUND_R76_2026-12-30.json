@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R76",
+  "base": "0ef269137541c768adcd743e2f13389bd8f43dc4",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE162_UPADINNATTIKA_NEGATIVE_DEPENDENCE_CLAUSE_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE162_UPADINNATTIKA_NEGATIVE_DEPENDENCE_CLAUSE_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE155_SQUARED_ROOT_COEFFICIENT_SEPARATION_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE155_SQUARED_ROOT_COEFFICIENT_SEPARATION_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R76_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R76_2026-12-30.json",
+    "scripts/qgr008_phase162_negative_dependence_clause.mjs",
+    "scripts/qgr009_phase155_squared_root_coefficient_separation.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

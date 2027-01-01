@@ -1,0 +1,16 @@
+{
+  "source": "Original exact local cubic asymptotic algebra, Phases175–177; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only, rights not established.",
+  "result": {
+    "identity": "(v-u)/epsilon = ((v²-vu+u²)/epsilon)/K",
+    "limit": "1/(6*K²)",
+    "Ksquare": {
+      "n": 356399,
+      "d": 800
+    },
+    "limitExact": {
+      "n": 800,
+      "d": 2138394
+    },
+    "limitApprox": 0.0003741125349210669
+  }
+}

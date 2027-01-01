@@ -1,0 +1,58 @@
+{
+  "source": "QGR [R109 held-out joint anchor](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/ab08caedab676acf69279d21f2f54e03d999ca13/research_tracks/QGR-008_G_PHASE19_SCM2_HELDOUT_JOINT_ANCHOR_PREDICTION_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) reference only; synthetic numbers original.",
+  "result": {
+    "cases": [
+      {
+        "priorBound": 9,
+        "fit": false,
+        "lo": -13,
+        "hi": -16
+      },
+      {
+        "priorBound": 10,
+        "fit": true,
+        "lo": -15,
+        "hi": -15,
+        "prediction": [
+          50,
+          50
+        ],
+        "withIndependentGError10": [
+          40,
+          60
+        ]
+      },
+      {
+        "priorBound": 11,
+        "fit": true,
+        "lo": -17,
+        "hi": -14,
+        "prediction": [
+          43,
+          52
+        ],
+        "withIndependentGError10": [
+          33,
+          62
+        ]
+      },
+      {
+        "priorBound": 12,
+        "fit": true,
+        "lo": -19,
+        "hi": -13,
+        "prediction": [
+          36,
+          54
+        ],
+        "withIndependentGError10": [
+          26,
+          64
+        ]
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}

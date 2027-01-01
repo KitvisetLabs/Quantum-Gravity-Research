@@ -1,0 +1,4 @@
+const rows=[["K>K",["O","I","P"]],["K>A",["O","P"]],["K>N",["O","I","P"]],["A>A",["O","I","P"]],["A>K",["P"]],["A>N",["I","P"]],["N>N",["O","I","P"]],["N>K",["O","I","P"]],["N>A",["O","I","P"]]].map(([pair,subtypes])=>({pair,subtypes}));
+const counts=Object.fromEntries(["O","I","P"].map(k=>[k,rows.filter(r=>r.subtypes.includes(k)).length])),result={rows,counts,distinct_pairs:rows.length,subtype_memberships:rows.reduce((s,r)=>s+r.subtypes.length,0),reverse_K_A_same_subtypes:JSON.stringify(rows[1].subtypes)===JSON.stringify(rows[4].subtypes),scope:"Pañhāvāra 1.2.7.1 Upanissaya, O object, I immediate, P natural"};
+if(counts.O!==7||counts.I!==7||counts.P!==9||result.subtype_memberships!==23||result.reverse_K_A_same_subtypes)throw Error("subtype check");
+if(typeof console!=="undefined")console.log(JSON.stringify(result,null,2));

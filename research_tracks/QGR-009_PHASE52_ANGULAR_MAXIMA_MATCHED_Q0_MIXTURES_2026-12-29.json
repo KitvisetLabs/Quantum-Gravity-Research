@@ -1,0 +1,35 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Enrico Pajer Cambridge Cosmology 2025 Eqs2.20/2.29 https://www.damtp.cam.ac.uk/user/ep551/cosmology_2025_notes.pdf#page=28 ; David Tong Cambridge GR §4.6 https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; reference only, original computation.",
+  "result": {
+    "rows": [
+      {
+        "r": 0,
+        "m": 0.6,
+        "v": 0.4,
+        "zMaximum": 1.382836175885954,
+        "dA": 0.34264030283851965,
+        "residual": 6.661338147750939e-16,
+        "refinement": 1.1102230246251565e-15
+      },
+      {
+        "r": 0.15,
+        "m": 0.4,
+        "v": 0.44999999999999996,
+        "zMaximum": 1.2719364757492766,
+        "dA": 0.33081978570463466,
+        "residual": 6.661338147750939e-16,
+        "refinement": 3.1086244689504383e-15
+      },
+      {
+        "r": 0.3,
+        "m": 0.2,
+        "v": 0.5,
+        "zMaximum": 1.2006798746712501,
+        "dA": 0.3216124766097162,
+        "residual": 9.992007221626409e-16,
+        "refinement": 2.886579864025407e-15
+      }
+    ],
+    "scope": "ideal flat GR mixtures matched H0,q0; no observed fit"
+  }
+}

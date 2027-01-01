@@ -1,0 +1,110 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), public-domain ancient Pāli, supported translations CC0 per pin.",
+  "result": {
+    "base": {
+      "hetuyā": 13,
+      "ārammaṇe": 5,
+      "adhipatiyā": 9,
+      "anantare": 5,
+      "samanantare": 5,
+      "sahajāte": 13,
+      "aññamaññe": 7,
+      "nissaye": 13,
+      "upanissaye": 5,
+      "purejāte": 3,
+      "āsevane": 2,
+      "kamme": 13,
+      "vipāke": 9,
+      "āhāre": 13,
+      "indriye": 13,
+      "jhāne": 13,
+      "magge": 13,
+      "sampayutte": 5,
+      "vippayutte": 13,
+      "atthiyā": 13,
+      "natthiyā": 5,
+      "vigate": 5,
+      "avigate": 13
+    },
+    "rep": {
+      "hetuyā": 2,
+      "ārammaṇe": 2,
+      "adhipatiyā": 2,
+      "anantare": 2,
+      "samanantare": 2,
+      "sahajāte": 2,
+      "aññamaññe": 2,
+      "nissaye": 2,
+      "upanissaye": 2,
+      "purejāte": 2,
+      "kamme": 2,
+      "āhāre": 2,
+      "indriye": 2,
+      "jhāne": 2,
+      "magge": 2,
+      "sampayutte": 2,
+      "vippayutte": 2,
+      "atthiyā": 2,
+      "natthiyā": 2,
+      "vigate": 2,
+      "avigate": 2
+    },
+    "res": {
+      "hetuyā": 9,
+      "ārammaṇe": 3,
+      "adhipatiyā": 5,
+      "anantare": 3,
+      "samanantare": 3,
+      "sahajāte": 9,
+      "aññamaññe": 6,
+      "nissaye": 9,
+      "upanissaye": 3,
+      "purejāte": 1,
+      "kamme": 9,
+      "āhāre": 9,
+      "indriye": 9,
+      "jhāne": 9,
+      "magge": 9,
+      "sampayutte": 3,
+      "vippayutte": 9,
+      "atthiyā": 9,
+      "natthiyā": 3,
+      "vigate": 3,
+      "avigate": 9
+    },
+    "repMissing": [
+      "āsevane",
+      "vipāke"
+    ],
+    "resMissing": [
+      "āsevane",
+      "vipāke"
+    ],
+    "negative": [
+      {
+        "i": 50,
+        "rootless": true,
+        "rebirth": true,
+        "abbrev": true
+      },
+      {
+        "i": 51,
+        "rootless": true,
+        "rebirth": true,
+        "abbrev": false
+      },
+      {
+        "i": 52,
+        "rootless": true,
+        "rebirth": true,
+        "abbrev": true
+      },
+      {
+        "i": 53,
+        "rootless": false,
+        "rebirth": false,
+        "abbrev": false
+      }
+    ]
+  }
+}

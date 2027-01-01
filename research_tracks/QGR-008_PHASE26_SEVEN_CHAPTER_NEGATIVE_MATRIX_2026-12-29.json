@@ -1,0 +1,257 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "dep": 2,
+      "co": 2,
+      "cond": 4,
+      "support": 4,
+      "mix": 2,
+      "assoc": 2,
+      "quest": 15
+    },
+    {
+      "id": 2,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 3,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "quest": 15
+    },
+    {
+      "id": 4,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 5,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 6,
+      "dep": null,
+      "co": null,
+      "cond": null,
+      "support": null,
+      "mix": null,
+      "assoc": null,
+      "quest": 11
+    },
+    {
+      "id": 7,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 11
+    },
+    {
+      "id": 8,
+      "dep": null,
+      "co": null,
+      "cond": null,
+      "support": null,
+      "mix": null,
+      "assoc": null,
+      "quest": 11
+    },
+    {
+      "id": 9,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 10,
+      "dep": 7,
+      "co": 7,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "quest": 13
+    },
+    {
+      "id": 11,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "quest": 15
+    },
+    {
+      "id": 12,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "quest": 15
+    },
+    {
+      "id": 13,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "quest": 15
+    },
+    {
+      "id": 14,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "quest": 15
+    },
+    {
+      "id": 15,
+      "dep": 1,
+      "co": 1,
+      "cond": 1,
+      "support": 1,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 16,
+      "dep": 1,
+      "co": 1,
+      "cond": 1,
+      "support": 1,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 17,
+      "dep": 1,
+      "co": 1,
+      "cond": 1,
+      "support": 1,
+      "mix": 1,
+      "assoc": 1,
+      "quest": 15
+    },
+    {
+      "id": 18,
+      "dep": 1,
+      "co": 1,
+      "cond": 1,
+      "support": 1,
+      "mix": 1,
+      "assoc": 1,
+      "quest": 15
+    },
+    {
+      "id": 19,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 11
+    },
+    {
+      "id": 20,
+      "dep": 3,
+      "co": 3,
+      "cond": 3,
+      "support": 3,
+      "mix": 3,
+      "assoc": 3,
+      "quest": 9
+    },
+    {
+      "id": 21,
+      "dep": null,
+      "co": null,
+      "cond": null,
+      "support": null,
+      "mix": null,
+      "assoc": null,
+      "quest": 9
+    },
+    {
+      "id": 22,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 23,
+      "dep": 5,
+      "co": 5,
+      "cond": 5,
+      "support": 5,
+      "mix": null,
+      "assoc": null,
+      "quest": 15
+    },
+    {
+      "id": 24,
+      "dep": null,
+      "co": null,
+      "cond": null,
+      "support": null,
+      "mix": null,
+      "assoc": null,
+      "quest": 9
+    }
+  ],
+  "listed_counts": {
+    "dep": 20,
+    "co": 20,
+    "cond": 20,
+    "support": 20,
+    "mix": 10,
+    "assoc": 10,
+    "quest": 24
+  },
+  "missing_cells": 44,
+  "all_chapters_invariant_fully_listed": [],
+  "scope": "negative Suddha enumeration; null not zero",
+  "source": "Ancient canonical Pāli Paṭṭhāna Kusalattika §§1.2.1.2 through 1.2.7.2, each Suddha negative enumeration; archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; public-domain ancient Pāli https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision unverified."
+}

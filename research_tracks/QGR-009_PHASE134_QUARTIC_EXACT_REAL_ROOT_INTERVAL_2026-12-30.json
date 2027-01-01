@@ -1,0 +1,63 @@
+{
+  "source": "Original exact algebra; prior Phase133 fixed endpoint result 0.01989801; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "exactOpenInterval": [
+      "-9/16",
+      "1"
+    ],
+    "fixedBracketBound": "1989801/100000000",
+    "cases": [
+      {
+        "epsilonNumerator": -10,
+        "denominator": 16,
+        "discriminantPositive": true,
+        "yPositive": false,
+        "fourDistinct": false
+      },
+      {
+        "epsilonNumerator": -9,
+        "denominator": 16,
+        "discriminantPositive": true,
+        "yPositive": false,
+        "fourDistinct": false
+      },
+      {
+        "epsilonNumerator": -8,
+        "denominator": 16,
+        "discriminantPositive": true,
+        "yPositive": true,
+        "fourDistinct": true
+      },
+      {
+        "epsilonNumerator": 0,
+        "denominator": 16,
+        "discriminantPositive": true,
+        "yPositive": true,
+        "fourDistinct": true
+      },
+      {
+        "epsilonNumerator": 15,
+        "denominator": 16,
+        "discriminantPositive": true,
+        "yPositive": true,
+        "fourDistinct": true
+      },
+      {
+        "epsilonNumerator": 16,
+        "denominator": 16,
+        "discriminantPositive": false,
+        "yPositive": true,
+        "fourDistinct": false
+      },
+      {
+        "epsilonNumerator": 17,
+        "denominator": 16,
+        "discriminantPositive": false,
+        "yPositive": true,
+        "fourDistinct": false
+      }
+    ],
+    "lowerEndpoint": "double center",
+    "upperEndpoint": "two repeated pairs"
+  }
+}

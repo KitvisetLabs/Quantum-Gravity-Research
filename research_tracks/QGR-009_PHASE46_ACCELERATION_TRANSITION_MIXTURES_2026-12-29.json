@@ -1,0 +1,35 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; David Tong Cambridge General Relativity §4.4 acceleration/Friedmann equations https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html ; Cambridge Cosmology §1.2 https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html ; reference only, original bisection.",
+  "result": {
+    "rows": [
+      {
+        "r": 0,
+        "m": 0.6,
+        "v": 0.4,
+        "zTransition": 0.10064241629820903,
+        "residual": 0,
+        "derivative": 1.0902723556992837,
+        "analyticDust": 0.10064241629820891
+      },
+      {
+        "r": 0.15,
+        "m": 0.4,
+        "v": 0.44999999999999996,
+        "zTransition": 0.07584729176882388,
+        "residual": -5.551115123125783e-17,
+        "derivative": 1.4416104244223422,
+        "analyticDust": null
+      },
+      {
+        "r": 0.3,
+        "m": 0.2,
+        "v": 0.5,
+        "zTransition": 0.06121827366499055,
+        "residual": -1.1102230246251565e-16,
+        "derivative": 1.7720080013936692,
+        "analyticDust": null
+      }
+    ],
+    "scope": "flat GR ideal mixtures matched H0,q0; synthetic"
+  }
+}

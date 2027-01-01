@@ -1,0 +1,40 @@
+{
+  "source": "Original finite polynomial algebra, prior Phases135/138/140 odd degree critical values, Phase137 midpoint; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "degree": 3,
+        "exactRationalSamples": 19
+      },
+      {
+        "degree": 5,
+        "exactRationalSamples": 38
+      },
+      {
+        "degree": 7,
+        "exactRationalSamples": 57
+      },
+      {
+        "degree": 9,
+        "exactRationalSamples": 76
+      },
+      {
+        "degree": 11,
+        "exactRationalSamples": 95
+      },
+      {
+        "degree": 13,
+        "exactRationalSamples": 114
+      },
+      {
+        "degree": 15,
+        "exactRationalSamples": 133
+      },
+      {
+        "degree": 17,
+        "exactRationalSamples": 152
+      }
+    ],
+    "lemma": "central pair of extrema is strictly smallest for odd integer-spaced monic polynomial; ratio identity gives all real u by algebra, samples verify"
+  }
+}

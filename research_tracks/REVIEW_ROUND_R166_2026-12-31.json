@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R166",
+  "base": "b2e57f03a4e97a4df2fae2f5f3f51490edba870f",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE76_SCM2_TOY_WEIGHTED_UNKNOWN_RANGE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE76_SCM2_TOY_WEIGHTED_UNKNOWN_RANGE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE252_VITAKKATTIKA_SAMSATTHA_ROOT_OPENING_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE252_VITAKKATTIKA_SAMSATTHA_ROOT_OPENING_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE245_MEAN_PERIOD_ERROR_NUMERATOR_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE245_MEAN_PERIOD_ERROR_NUMERATOR_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R166_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R166_2026-12-31.json",
+    "scripts/qgr008_phase252.mjs",
+    "scripts/qgr008g_phase76_weighted_range.mjs",
+    "scripts/qgr009_phase245_period_mean.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

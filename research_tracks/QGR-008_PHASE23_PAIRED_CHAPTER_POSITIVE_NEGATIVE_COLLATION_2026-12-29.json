@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 2,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 3,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 4,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 5,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 6,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 7,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 8,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 9,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 10,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 12,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 13,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 14,
+      "mixed": 1,
+      "associated": 1
+    },
+    {
+      "id": 15,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 16,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 17,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 18,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 19,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 20,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 21,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 22,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 23,
+      "mixed": 3,
+      "associated": 3
+    },
+    {
+      "id": 24,
+      "mixed": 3,
+      "associated": 3
+    }
+  ],
+  "matches": 23,
+  "unlisted": [
+    11
+  ],
+  "mixed_negative_counts": {
+    "1": 2,
+    "3": 3,
+    "10": 3,
+    "11": 3,
+    "12": 3,
+    "13": 3,
+    "14": 3,
+    "17": 1,
+    "18": 1,
+    "20": 3
+  },
+  "associated_negative_counts": {
+    "1": 2,
+    "3": 3,
+    "10": 3,
+    "11": 3,
+    "12": 3,
+    "13": 3,
+    "14": 3,
+    "17": 1,
+    "18": 1,
+    "20": 3
+  },
+  "witness_scope": "Saṃsaṭṭhavāra 1.2.5, Sampayuttavāra 1.2.6 positive & negative Suddha",
+  "independent_witness": false,
+  "source": "Canonical ancient Pāli Paṭṭhāna Kusalattika §§1.2.5.1–2 and 1.2.6.1–2 Saṅkhyāvāra/Suddha, plus closing equivalence statement 1.2.6, archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections. https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29. Exact revision timestamp unverified."
+}

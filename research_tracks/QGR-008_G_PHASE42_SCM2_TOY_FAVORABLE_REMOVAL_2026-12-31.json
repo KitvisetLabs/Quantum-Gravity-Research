@@ -1,0 +1,103 @@
+{
+  "tolerance": 130,
+  "orientations": [
+    [
+      20,
+      10
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "selection": [
+    1,
+    1,
+    8
+  ],
+  "frozen": {
+    "g": 29,
+    "h": 32,
+    "orientationWorst": [
+      180,
+      180,
+      90
+    ],
+    "worst": 180
+  },
+  "controls": [
+    {
+      "w": [
+        1,
+        1,
+        8
+      ],
+      "num": 1080,
+      "den": 10,
+      "expectedAccepted": true,
+      "robustAccepted": false
+    },
+    {
+      "w": [
+        1,
+        1,
+        4
+      ],
+      "num": 720,
+      "den": 6,
+      "expectedAccepted": true,
+      "robustAccepted": false
+    },
+    {
+      "w": [
+        1,
+        1,
+        2
+      ],
+      "num": 540,
+      "den": 4,
+      "expectedAccepted": false,
+      "robustAccepted": false
+    },
+    {
+      "w": [
+        1,
+        1,
+        0
+      ],
+      "num": 360,
+      "den": 2,
+      "expectedAccepted": false,
+      "robustAccepted": false
+    },
+    {
+      "w": [
+        2,
+        2,
+        16
+      ],
+      "num": 2160,
+      "den": 20,
+      "expectedAccepted": true,
+      "robustAccepted": false
+    },
+    {
+      "w": [
+        1,
+        1,
+        16
+      ],
+      "num": 1800,
+      "den": 18,
+      "expectedAccepted": true,
+      "robustAccepted": false
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

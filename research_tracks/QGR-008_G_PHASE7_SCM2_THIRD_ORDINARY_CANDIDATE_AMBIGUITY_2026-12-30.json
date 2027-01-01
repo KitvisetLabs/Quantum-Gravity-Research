@@ -1,0 +1,100 @@
+{
+  "source": "QGR [R96 timestamp/noise](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/a4a32141569b502c54ef373cef571aac1a5dad71/research_tracks/QGR-008_G_PHASE6_SCM2_FINITE_TIMESTAMP_NOISE_OFFSET_AMBIGUITY_2026-12-30.md); Basler [rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter), EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20), CC BY-ND4.0 reference only; NIST [traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only.",
+  "result": {
+    "cases": [
+      {
+        "j": 0,
+        "pairs": [
+          {
+            "a": 100,
+            "b": 4,
+            "dist": 2.3203661214665772e-14,
+            "bound": 0,
+            "overlap": true
+          },
+          {
+            "a": 100,
+            "b": 76,
+            "dist": 2.8754776337791554e-14,
+            "bound": 0,
+            "overlap": true
+          },
+          {
+            "a": 76,
+            "b": 4,
+            "dist": 3.319566843629218e-14,
+            "bound": 0,
+            "overlap": true
+          }
+        ]
+      },
+      {
+        "j": 0.0001,
+        "pairs": [
+          {
+            "a": 100,
+            "b": 4,
+            "dist": 0.05698755306876063,
+            "bound": 0.0593312629199899,
+            "overlap": false
+          },
+          {
+            "a": 100,
+            "b": 76,
+            "dist": 0.014338458909312402,
+            "bound": 0.014832815729997475,
+            "overlap": true
+          },
+          {
+            "a": 76,
+            "b": 4,
+            "dist": 0.04264909415948254,
+            "bound": 0.04449844718999243,
+            "overlap": false
+          }
+        ]
+      },
+      {
+        "j": 0.001,
+        "pairs": [
+          {
+            "a": 100,
+            "b": 4,
+            "dist": 0.5843128593715239,
+            "bound": 0.593312629199899,
+            "overlap": false
+          },
+          {
+            "a": 100,
+            "b": 76,
+            "dist": 0.14579036264665518,
+            "bound": 0.14832815729997476,
+            "overlap": false
+          },
+          {
+            "a": 76,
+            "b": 4,
+            "dist": 0.44032902748090186,
+            "bound": 0.44498447189992424,
+            "overlap": false
+          }
+        ]
+      }
+    ],
+    "commonObserved100and76At100us": [
+      0.2517884717848641,
+      0.971940882591765,
+      0.6975491923502104,
+      -0.9719408825917635,
+      -0.6975491923502023,
+      0.6167578488276039,
+      -0.2517884717848465,
+      0.3551830337641606,
+      0.6975491923502031,
+      0.9719408825917528
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}

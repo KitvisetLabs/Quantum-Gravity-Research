@@ -1,0 +1,27 @@
+{
+  "source": "Original cubic critical-point algebra/Newton identities, Phase168 exact discriminant bound; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "sqrtSquared": {
+      "n": "356399",
+      "d": "800"
+    },
+    "sqrtBounds": [
+      "21106841307",
+      "21106841308"
+    ],
+    "sqrtScale": "1000000000",
+    "criticalTBounds": [
+      4.647719564,
+      4.647719564333333
+    ],
+    "deltaBounds": [
+      1857.45390850129,
+      1857.4539088936851
+    ],
+    "exactDelta": {
+      "lo": "385161642466827505350448167024721920000000000000000",
+      "hi": "385161642548194473894631879198586880000000000000000",
+      "d": "207360000000000000000000000000000000000000000000"
+    }
+  }
+}

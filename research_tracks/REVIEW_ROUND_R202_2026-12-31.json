@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R202",
+  "base": "13dc345b34897a469e64fce9232914726936026d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE112_SCM2_TOY_PATH_NFC_COLLISION_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE112_SCM2_TOY_PATH_NFC_COLLISION_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE288_VITAKKATTIKA_PANHA_KAMMA_BOUNDARY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE288_VITAKKATTIKA_PANHA_KAMMA_BOUNDARY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE281_PARITY_NORMALIZED_ROOT_FACTORS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE281_PARITY_NORMALIZED_ROOT_FACTORS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R202_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R202_2026-12-31.json",
+    "scripts/qgr008_phase288.mjs",
+    "scripts/qgr008g_phase112_nfc_collision.mjs",
+    "scripts/qgr009_phase281_root_factors.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

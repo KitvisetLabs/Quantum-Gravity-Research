@@ -1,0 +1,7 @@
+# SCM2 crosswalk — independent affine time reference toy
+
+Two independent stipulated time anchors t=0,1, each reference error ±10µs imply affine clock slope a in [1−2e−5,1+2e−5] and intercept b±1e−5. Arbitrary candidate reparameterization a=100/f fits the lattice algebra but fails anchors for f76 and4. Under independent phase±.05 and additive error±.02, induced scalar deviation ≤amp(.05+2πf(2e−5 max(t)+1e−5)), and offset-free residual range test excludes76/4 in this stipulated set. Constraints may be justified only by independent measurements in real research, not by tuning to signal; none collected here. No actual camera/sensor/people/entity/communication or source identity. UQ SCM canonical home. Next multi-anchor independent uncertainty.
+
+Source: QGR [R101 calibrated time](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/994720192fb0f052e43a632aead64a443490c2eb/research_tracks/QGR-008_G_PHASE11_SCM2_CALIBRATED_TIME_VS_ARBITRARY_RESCALE_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), Basler [rolling shutter](https://docs.baslerweb.com/electronic-shutter-types#rolling-shutter), EMVA [1288 Linear Release4.0](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=20) CC BY-ND4.0 reference only.
+
+[Structured result](QGR-008_G_PHASE12_SCM2_INDEPENDENT_AFFINE_TIME_REFERENCE_2026-12-30.json), reproduce `node scripts/qgr008g_phase12_affine_reference.mjs`; V8 independently evaluated, independent review pending.

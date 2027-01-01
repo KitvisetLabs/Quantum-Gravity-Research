@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "00:50 ICT",
+  "base": "ea7d8d7cdef4c2a1385633d7f8bbecdad4528035",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE121_SIAM_RATH_MIRROR_KAMMA_COUNT_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE121_SIAM_RATH_MIRROR_KAMMA_COUNT_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE114_TRANSLATED_MOMENT_INTERVAL_CANDIDATES_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE114_TRANSLATED_MOMENT_INTERVAL_CANDIDATES_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_0050_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_0050_2026-12-30.json",
+    "scripts/qgr008_phase121_siam_rath_mirror_kamma_counts.mjs",
+    "scripts/qgr009_phase114_translated_moment_candidates.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

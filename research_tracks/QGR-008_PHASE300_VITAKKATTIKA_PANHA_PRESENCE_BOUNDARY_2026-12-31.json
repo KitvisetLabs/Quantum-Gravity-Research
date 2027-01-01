@@ -1,0 +1,99 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "locator",
+    "dissociation",
+    "presence",
+    "rebirth",
+    "ellipsis",
+    "conascenceBold",
+    "prenascenceBold",
+    "postnascenceBold"
+  ],
+  "rows": [
+    [
+      "patthana1.7:559.1",
+      3,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:560.1",
+      3,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:561.1",
+      4,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:562.1",
+      4,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:563.0",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:563.1",
+      0,
+      2,
+      1,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:564.1",
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    14,
+    4,
+    6,
+    4,
+    4,
+    2,
+    2
+  ]
+}

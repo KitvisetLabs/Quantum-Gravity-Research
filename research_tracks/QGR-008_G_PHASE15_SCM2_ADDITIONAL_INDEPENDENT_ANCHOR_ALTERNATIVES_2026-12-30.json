@@ -1,0 +1,58 @@
+{
+  "source": "QGR [R104 two-outlier ambiguity](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/45fb81ec7c3c43f38dc01125d02a6772049f7da3/research_tracks/QGR-008_G_PHASE14_SCM2_TWO_OUTLIER_ANCHOR_AMBIGUITY_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only; synthetic numbers original.",
+  "result": {
+    "cases": [
+      {
+        "e": 0,
+        "triples": [
+          {
+            "kept": "ABE",
+            "fit": true,
+            "lo": -5,
+            "hi": 5,
+            "d": 0,
+            "offset": [
+              -5,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "e": 100,
+        "triples": [
+          {
+            "kept": "CDE",
+            "fit": true,
+            "lo": -10,
+            "hi": 10,
+            "d": 0,
+            "offset": [
+              95,
+              110
+            ]
+          }
+        ]
+      },
+      {
+        "e": 50,
+        "triples": [
+          {
+            "kept": "ABE",
+            "fit": true,
+            "lo": 8.333333333333334,
+            "hi": 17.5,
+            "d": 12.916666666666668,
+            "offset": [
+              -10,
+              2.083333333333332
+            ]
+          }
+        ]
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}

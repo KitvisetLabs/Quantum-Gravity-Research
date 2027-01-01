@@ -1,0 +1,88 @@
+{
+  "source": "Ancient Paṭṭhāna, Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:933–940](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient text public domain](https://suttacentral.net/licensing?lang=en); same witness [LKL WP05 R70](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/98979e57484f6fe4c9c02a26e4e4544bf0102afa/RESEARCH_METHOD/LKL_WP05_R70_DECISIVE_SUPPORT_ARISING_COMBINATIONS.md), KitvisetLabs original analysis; [R11](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1b876cf6563ef7373cdb8e17abacbac6d6a6944c/research/integration/CROSS_PROJECT_INTEGRATION_R11.md), accessed 2026-12-29. Derived count labels, no independent edition.",
+  "result": {
+    "sizes": [
+      13,
+      8,
+      3
+    ],
+    "decisiveEarlier": [
+      {
+        "k": "ārammaṇe",
+        "left": "satta",
+        "right": "tīṇi",
+        "equal": false
+      },
+      {
+        "k": "adhipatiyā",
+        "left": "satta",
+        "right": "ekaṁ",
+        "equal": false
+      },
+      {
+        "k": "nissaye",
+        "left": "ekaṁ",
+        "right": "tīṇi",
+        "equal": false
+      },
+      {
+        "k": "vippayutte",
+        "left": "ekaṁ",
+        "right": "tīṇi",
+        "equal": false
+      },
+      {
+        "k": "atthiyā",
+        "left": "ekaṁ",
+        "right": "tīṇi",
+        "equal": false
+      },
+      {
+        "k": "avigate",
+        "left": "ekaṁ",
+        "right": "tīṇi",
+        "equal": false
+      }
+    ],
+    "earlierLater": [
+      {
+        "k": "vippayutte",
+        "left": "tīṇi",
+        "right": "tīṇi",
+        "equal": true
+      },
+      {
+        "k": "atthiyā",
+        "left": "tīṇi",
+        "right": "tīṇi",
+        "equal": true
+      },
+      {
+        "k": "avigate",
+        "left": "tīṇi",
+        "right": "tīṇi",
+        "equal": true
+      }
+    ],
+    "decisiveLater": [
+      {
+        "k": "vippayutte",
+        "left": "ekaṁ",
+        "right": "tīṇi",
+        "equal": false
+      },
+      {
+        "k": "atthiyā",
+        "left": "ekaṁ",
+        "right": "tīṇi",
+        "equal": false
+      },
+      {
+        "k": "avigate",
+        "left": "ekaṁ",
+        "right": "tīṇi",
+        "equal": false
+      }
+    ]
+  }
+}

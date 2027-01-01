@@ -1,0 +1,86 @@
+{
+  "expected": {
+    "bytes": [
+      65,
+      null,
+      67
+    ],
+    "mask": [
+      true,
+      false,
+      true
+    ]
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "maskMatch": true,
+      "byteMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "copy",
+      "maskMatch": true,
+      "byteMatch": true,
+      "pass": true,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "zero_fill",
+      "maskMatch": true,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "invented_observation",
+      "maskMatch": false,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "hole",
+      "maskMatch": true,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_known",
+      "maskMatch": true,
+      "byteMatch": false,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_mask",
+      "maskMatch": false,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "omitted_mask",
+      "maskMatch": false,
+      "byteMatch": true,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "knownCount": 2,
+  "totalCount": 3,
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

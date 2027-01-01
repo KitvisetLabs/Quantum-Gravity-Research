@@ -1,0 +1,93 @@
+{
+  "expected": {
+    "origin": "toyFixture1",
+    "config": "toyNorm1|NFKC|trim|lower",
+    "data": "toyA"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "originMatch": true,
+      "configMatch": true,
+      "dataMatch": true,
+      "collision": false,
+      "selfProjection": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "alias",
+      "originMatch": true,
+      "configMatch": true,
+      "dataMatch": true,
+      "collision": false,
+      "selfProjection": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_origin",
+      "originMatch": false,
+      "configMatch": true,
+      "dataMatch": true,
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_config",
+      "originMatch": true,
+      "configMatch": false,
+      "dataMatch": true,
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_data",
+      "originMatch": true,
+      "configMatch": true,
+      "dataMatch": false,
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_receipt",
+      "originMatch": true,
+      "configMatch": true,
+      "dataMatch": true,
+      "collision": false,
+      "selfProjection": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "all_wrong",
+      "originMatch": false,
+      "configMatch": false,
+      "dataMatch": false,
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "collision",
+      "originMatch": true,
+      "configMatch": true,
+      "dataMatch": true,
+      "collision": true,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

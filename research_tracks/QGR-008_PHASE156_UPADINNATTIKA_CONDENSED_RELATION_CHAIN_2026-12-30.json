@@ -1,0 +1,60 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), anchors16–33. Original analysis.",
+  "result": {
+    "adjacencyCoarising": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "mutuality": [
+      22,
+      23,
+      24
+    ],
+    "supportCounts": {
+      "support": 9,
+      "decisiveSupport": 3
+    },
+    "kammaAnalogyCount": 9,
+    "resultantAnchors": [
+      30,
+      31,
+      32
+    ],
+    "relationChain33": [
+      "āhāra",
+      "indriya",
+      "jhāna",
+      "magga",
+      "sampayutta",
+      "vippayutta",
+      "atthi",
+      "natthi",
+      "vigata",
+      "avigata"
+    ],
+    "condensation": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33
+    ],
+    "scope": "visible clauses only"
+  }
+}

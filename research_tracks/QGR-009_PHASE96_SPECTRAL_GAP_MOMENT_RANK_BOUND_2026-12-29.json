@@ -1,0 +1,97 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original polynomial approximation bound.",
+  "result": {
+    "rows": [
+      {
+        "vals": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "k": 2,
+        "delta": 1,
+        "M": 3,
+        "rank": 3,
+        "h": 2.444444444444444,
+        "error": 0.5555555555555558,
+        "bound": 1.3333333333333335
+      },
+      {
+        "vals": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "k": 8,
+        "delta": 1,
+        "M": 3,
+        "rank": 3,
+        "h": 2.960829141899101,
+        "error": 0.03917085810089915,
+        "bound": 0.11705532693187025
+      },
+      {
+        "vals": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "k": 32,
+        "delta": 1,
+        "M": 3,
+        "rank": 3,
+        "h": 2.999997682179977,
+        "error": 0.000002317820023023387,
+        "bound": 0.000006953460067795442
+      },
+      {
+        "vals": [
+          3,
+          2,
+          0.01,
+          0
+        ],
+        "k": 2,
+        "delta": 0.01,
+        "M": 3,
+        "rank": 3,
+        "h": 1.8955444444444445,
+        "error": 1.1044555555555555,
+        "bound": 2.9800333333333335
+      },
+      {
+        "vals": [
+          3,
+          2,
+          0.01,
+          0
+        ],
+        "k": 8,
+        "delta": 0.01,
+        "M": 3,
+        "rank": 3,
+        "h": 2.026205205220385,
+        "error": 0.9737947947796148,
+        "bound": 2.920927136968017
+      },
+      {
+        "vals": [
+          3,
+          2,
+          0.01,
+          0
+        ],
+        "k": 32,
+        "delta": 0.01,
+        "M": 3,
+        "rank": 3,
+        "h": 2.1013349013960365,
+        "error": 0.8986650986039635,
+        "bound": 2.695995295811889
+      }
+    ]
+  }
+}

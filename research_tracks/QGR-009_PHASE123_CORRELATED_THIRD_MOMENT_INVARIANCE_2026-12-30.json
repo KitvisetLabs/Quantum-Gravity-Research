@@ -1,0 +1,20 @@
+{
+  "source": "Original finite theoretical algebra Phase122; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "rows": [
+      {
+        "gap": 1,
+        "matches": 81
+      },
+      {
+        "gap": 0.1,
+        "matches": 81
+      },
+      {
+        "gap": 0.01,
+        "matches": 81
+      }
+    ],
+    "scope": "Exact polynomial identities for correlated raw moment perturbations; no interval narrowing inferred."
+  }
+}

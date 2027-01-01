@@ -1,0 +1,34 @@
+{
+  "source": "Ancient Paṭṭhāna, Mahāsaṅgīti Pāli edition, SuttaCentral Bilara maintainers, pin 995417f177901d74fd036aca3903cb9f1deff02b, [1.2:874.1–875.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient text public domain](https://suttacentral.net/licensing?lang=en), accessed 2026-12-29; selected structural flags only.",
+  "result": {
+    "rows": [
+      {
+        "id": 874,
+        "bold": [
+          "Sahajāto"
+        ],
+        "ellipses": 3,
+        "relationMentions": 17
+      },
+      {
+        "id": 875,
+        "bold": [
+          "Purejātaṁ",
+          "Pacchājātā",
+          "Kabaḷīkāro āhāro",
+          "Rūpajīvitindriyaṁ"
+        ],
+        "ellipses": 27,
+        "relationMentions": 8
+      }
+    ],
+    "firstSegmentOnly": 1,
+    "completeContinuation": 5,
+    "missingIfFirstOnly": [
+      "Purejātaṁ",
+      "Pacchājātā",
+      "Kabaḷīkāro āhāro",
+      "Rūpajīvitindriyaṁ"
+    ]
+  }
+}

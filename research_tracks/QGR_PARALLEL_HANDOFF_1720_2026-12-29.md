@@ -1,0 +1,3 @@
+# 17:20 parallel handoff PR #4
+
+[008 Phase38](QGR-008_PHASE38_PRESENCE_ABSENCE_COMPANION_BOUNDARY_2026-12-29.md), [009 Phase31](QGR-009_PHASE31_SEPARABLE_BOUNDARY_PRODUCT_DECOMPOSITION_2026-12-29.md); 001 canonical/Horodecki references; 002 exact product decomposition; 003 constructive threshold control; 004 coarse overlap/partner conflict; 005 V8 replay scripts, independent checkout pending; 006 no empirical increment; 007 no black-hole increment; 008 presence/absence scope; 009 separable product mixture. Other A–F/MATH01–07 and MATH01–08 retain prior status; no merge; doctrine and physical evidence separate.

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R152",
+  "base": "619b999bfeafbc1bd439e26d051b8f94a7aa4f63",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE62_SCM2_TOY_DECLARED_NORMALIZATION_COLLISION_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE62_SCM2_TOY_DECLARED_NORMALIZATION_COLLISION_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE238_VITAKKATTIKA_NEGATIVE_RESULTANT_TRANSITION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE238_VITAKKATTIKA_NEGATIVE_RESULTANT_TRANSITION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE231_RATIONAL_GRID_EXACT_COUNT_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE231_RATIONAL_GRID_EXACT_COUNT_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R152_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R152_2026-12-31.json",
+    "scripts/qgr008_phase238.mjs",
+    "scripts/qgr008g_phase62_declared_norm.mjs",
+    "scripts/qgr009_phase231_rational_grid.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

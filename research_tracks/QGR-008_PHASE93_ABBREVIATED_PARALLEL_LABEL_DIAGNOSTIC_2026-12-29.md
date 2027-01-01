@@ -1,0 +1,7 @@
+# QGR008 Phase93 — comma item vs explicit label count
+
+LKL R81 notes 1228 has eleven comma-delimited items with abbreviation. Direct term/count extraction finds twelve printed negative labels because a single comma item contains terms on both sides of the abbreviation. All twelve are also in 1227 and match count words; eight base labels not reprinted. Explicit label count is not complete enumeration; omitted values cannot be reconstructed or taken as zero. Same-witness method only. No empirical effect or spiritual ranking. Next mutual/support mixed combinations.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1227–1228](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R81](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7808c7a50bfe631884f4a6305c9171c5f0273716/RESEARCH_METHOD/LKL_WP05_R81_MIXED_IMMEDIATE_COARISING.md), [Love Money R16](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/e846702e863b5313581f3ff59e622e903d918323/research/integration/CROSS_PROJECT_INTEGRATION_R16.md), original same-witness method; accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE93_ABBREVIATED_PARALLEL_LABEL_DIAGNOSTIC_2026-12-29.json), reproduce `node scripts/qgr008_phase93_abbreviated_parallel.mjs`; V8 verified, independent review pending.

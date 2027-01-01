@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "duplicates": [],
+      "conflicts": [],
+      "lastWouldMatch": true,
+      "strictStatus": "synthetic_scope_only",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_last",
+      "duplicates": [
+        "bc"
+      ],
+      "conflicts": [
+        "bc"
+      ],
+      "lastWouldMatch": false,
+      "strictStatus": "hold_scope_mismatch",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "correct_last",
+      "duplicates": [
+        "bc"
+      ],
+      "conflicts": [
+        "bc"
+      ],
+      "lastWouldMatch": true,
+      "strictStatus": "hold_scope_mismatch",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "identical_repeat",
+      "duplicates": [
+        "bc"
+      ],
+      "conflicts": [],
+      "lastWouldMatch": true,
+      "strictStatus": "hold_scope_mismatch",
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_only",
+      "duplicates": [],
+      "conflicts": [],
+      "lastWouldMatch": false,
+      "strictStatus": "hold_scope_mismatch",
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

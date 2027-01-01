@@ -1,0 +1,178 @@
+[
+  {
+    "e": 13,
+    "rows": [
+      {
+        "p": 40,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "-185479877440880000000000000",
+          "accepted": false
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-399319298824820000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 41,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "69755868359080000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-144083531640920000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 42,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "2622113390510500000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "2408273969126560000000000000",
+          "accepted": true
+        }
+      }
+    ]
+  },
+  {
+    "e": 17,
+    "rows": [
+      {
+        "p": 48,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "-1854798866308400000000000000000",
+          "accepted": false
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-3993192866308400000000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 49,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "697558619952400000000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-1440835593887000000000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 50,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "26221133910239200000000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "24082739696399800000000000000000",
+          "accepted": true
+        }
+      }
+    ]
+  },
+  {
+    "e": 21,
+    "rows": [
+      {
+        "p": 56,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "-18547987805672000000000000000000000",
+          "accepted": false
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-39931929944066000000000000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 57,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "6975586220068000000000000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-14408353779932000000000000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 58,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "262211339307832000000000000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "240827397169438000000000000000000000",
+          "accepted": true
+        }
+      }
+    ]
+  },
+  {
+    "e": 25,
+    "rows": [
+      {
+        "p": 64,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "-185479886456120000000000000000000000000",
+          "accepted": false
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-399319286456120000000000000000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 65,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "69755863742440000000000000000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "-144083536257560000000000000000000000000",
+          "accepted": false
+        }
+      },
+      {
+        "p": 66,
+        "direct": {
+          "gridTicks": "1",
+          "margin": "2622113387111980000000000000000000000000",
+          "accepted": true
+        },
+        "paired": {
+          "gridTicks": "2",
+          "margin": "2408273965728040000000000000000000000000",
+          "accepted": true
+        }
+      }
+    ]
+  }
+]

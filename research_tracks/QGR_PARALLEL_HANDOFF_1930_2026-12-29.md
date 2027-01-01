@@ -1,0 +1,3 @@
+# 19:30 ICT handoff
+
+008 [LKL support qualifier graph](QGR-008_PHASE64_LKL_SUPPORT_QUALIFIER_GRAPH_2026-12-29.md), 009 [Ricci-history control](QGR-009_PHASE57_MATCHED_HQJ_RICCI_CONTROL_2026-12-29.md). 001 source,002 math,003 contrast,004 conditional adverse scope,005 replay advance; 006 empirical absent,007 cosmology theory. R02 and LKL R53 source pins independently inspected. Reviewer verify categories and curvature sign; continue source comparison and observational constraints.

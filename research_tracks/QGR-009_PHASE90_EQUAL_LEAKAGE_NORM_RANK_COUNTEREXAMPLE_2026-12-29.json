@@ -1,0 +1,55 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only, no redistribution rights established. Original abstract matrix analysis.",
+  "result": {
+    "rows": [
+      {
+        "N": 2,
+        "a": 1.4142135623730951,
+        "b": 1.4142135623730951,
+        "trace": 4.000000000000001,
+        "traceSquared": 8.000000000000004,
+        "rank": 2
+      },
+      {
+        "N": 2,
+        "a": 2,
+        "b": 0,
+        "trace": 4,
+        "traceSquared": 16,
+        "rank": 1
+      },
+      {
+        "N": 3,
+        "a": 1.4142135623730951,
+        "b": 1.4142135623730951,
+        "trace": 4.000000000000001,
+        "traceSquared": 8.000000000000004,
+        "rank": 2
+      },
+      {
+        "N": 3,
+        "a": 2,
+        "b": 0,
+        "trace": 4,
+        "traceSquared": 16,
+        "rank": 1
+      },
+      {
+        "N": 5,
+        "a": 1.4142135623730951,
+        "b": 1.4142135623730951,
+        "trace": 4.000000000000001,
+        "traceSquared": 8.000000000000004,
+        "rank": 2
+      },
+      {
+        "N": 5,
+        "a": 2,
+        "b": 0,
+        "trace": 4,
+        "traceSquared": 16,
+        "rank": 1
+      }
+    ]
+  }
+}

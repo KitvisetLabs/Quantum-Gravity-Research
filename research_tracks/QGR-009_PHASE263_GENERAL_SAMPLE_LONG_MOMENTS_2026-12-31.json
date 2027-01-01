@@ -1,0 +1,405 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 0,
+      "total": 1,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 1,
+      "total": 7,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 2,
+      "total": 21,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 3,
+      "total": 35,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 4,
+      "total": 35,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 5,
+      "total": 21,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 6,
+      "total": 7,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "q": 7,
+      "total": 1,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 0,
+      "total": 1,
+      "mean": [
+        0,
+        2
+      ],
+      "variance": [
+        0,
+        4
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 1,
+      "total": 2,
+      "mean": [
+        0,
+        2
+      ],
+      "variance": [
+        0,
+        4
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "q": 2,
+      "total": 1,
+      "mean": [
+        0,
+        2
+      ],
+      "variance": [
+        0,
+        4
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "total": 1,
+      "mean": [
+        0,
+        1
+      ],
+      "variance": [
+        0,
+        1
+      ],
+      "formulaDefined": false
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "total": 1,
+      "mean": [
+        0,
+        1
+      ],
+      "variance": [
+        0,
+        1
+      ],
+      "formulaDefined": false
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 0,
+      "total": 1,
+      "mean": [
+        0,
+        4
+      ],
+      "variance": [
+        0,
+        48
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 1,
+      "total": 4,
+      "mean": [
+        3,
+        4
+      ],
+      "variance": [
+        9,
+        48
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 2,
+      "total": 6,
+      "mean": [
+        6,
+        4
+      ],
+      "variance": [
+        12,
+        48
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 3,
+      "total": 4,
+      "mean": [
+        9,
+        4
+      ],
+      "variance": [
+        9,
+        48
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "q": 4,
+      "total": 1,
+      "mean": [
+        12,
+        4
+      ],
+      "variance": [
+        0,
+        48
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "total": 1,
+      "mean": [
+        0,
+        1
+      ],
+      "variance": [
+        0,
+        1
+      ],
+      "formulaDefined": false
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "total": 1,
+      "mean": [
+        0,
+        1
+      ],
+      "variance": [
+        0,
+        1
+      ],
+      "formulaDefined": false
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 0,
+      "total": 1,
+      "mean": [
+        0,
+        2
+      ],
+      "variance": [
+        0,
+        4
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 1,
+      "total": 2,
+      "mean": [
+        1,
+        2
+      ],
+      "variance": [
+        1,
+        4
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "q": 2,
+      "total": 1,
+      "mean": [
+        2,
+        2
+      ],
+      "variance": [
+        0,
+        4
+      ],
+      "formulaDefined": true
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "q": 0,
+      "total": 1,
+      "mean": [
+        0,
+        1
+      ],
+      "variance": [
+        0,
+        1
+      ],
+      "formulaDefined": false
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "q": 1,
+      "total": 1,
+      "mean": [
+        0,
+        1
+      ],
+      "variance": [
+        0,
+        1
+      ],
+      "formulaDefined": false
+    }
+  ],
+  "physicalInference": null
+}

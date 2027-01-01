@@ -1,0 +1,2 @@
+// Let negative root −u and positive root v; v>u. Equal f yields K(v²−u²)=v³+u³.
+const result={identity:"v-u=(v^2-vu+u^2)/K",lower:"epsilon/(144*22)",upper:"epsilon/(121*21)",epsilon:"0<epsilon<=1",derivation:"u,v in (sqrt(eps)/12,sqrt(eps)/11), v>u implies v²-vu+u² >= u²; max over ordered box attained at v=u=upper or u=lower,v=upper (the latter smaller)."};if(!(121*21<144*22))throw Error("bounds");if(typeof console!=="undefined")console.log(JSON.stringify(result));

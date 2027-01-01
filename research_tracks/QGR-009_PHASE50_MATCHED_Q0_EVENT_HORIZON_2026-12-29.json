@@ -1,0 +1,35 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; David Tong Cambridge Cosmology §1.1.4 event horizon eq1.25 https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html and PDF24 https://damtp.cam.ac.uk/user/tong/cosmo/one.pdf#page=24 ; reference only, original calculation.",
+  "result": {
+    "rows": [
+      {
+        "r": 0,
+        "m": 0.6,
+        "v": 0.4,
+        "eventHorizonH0": 1.390192653899173,
+        "lowerBound": 1,
+        "upperBound": 1.5811388300841895,
+        "refinement": 2.6645352591003757e-15
+      },
+      {
+        "r": 0.15,
+        "m": 0.4,
+        "v": 0.44999999999999996,
+        "eventHorizonH0": 1.3425194606832245,
+        "lowerBound": 1,
+        "upperBound": 1.4907119849998598,
+        "refinement": 6.661338147750939e-15
+      },
+      {
+        "r": 0.3,
+        "m": 0.2,
+        "v": 0.5,
+        "eventHorizonH0": 1.3008991730720056,
+        "lowerBound": 1,
+        "upperBound": 1.414213562373095,
+        "refinement": 0
+      }
+    ],
+    "scope": "ideal flat GR positive Lambda, forever same conserved fluid model"
+  }
+}

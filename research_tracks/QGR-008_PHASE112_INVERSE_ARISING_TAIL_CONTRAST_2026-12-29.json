@@ -1,0 +1,70 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1615–1621](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). Direct same-edition collation, accessed 2026-12-29. No external text version asserted.",
+  "result": {
+    "rows": [
+      {
+        "i": 1615,
+        "j": 1619,
+        "sizes": [
+          23,
+          23
+        ],
+        "common": 22,
+        "changed": [
+          {
+            "k": "nissaye",
+            "a": "nava",
+            "b": "terasa"
+          },
+          {
+            "k": "vippayutte",
+            "a": "tīṇi",
+            "b": "pañca"
+          },
+          {
+            "k": "atthiyā",
+            "a": "nava",
+            "b": "terasa"
+          },
+          {
+            "k": "avigate",
+            "a": "nava",
+            "b": "terasa"
+          }
+        ],
+        "onlyA": [
+          "pacchājāte"
+        ],
+        "onlyB": [
+          "purejāte"
+        ]
+      },
+      {
+        "i": 1617,
+        "j": 1621,
+        "sizes": [
+          8,
+          6
+        ],
+        "common": 6,
+        "changed": [
+          {
+            "k": "atthiyā",
+            "a": "pañca",
+            "b": "ekaṁ"
+          },
+          {
+            "k": "avigate",
+            "a": "pañca",
+            "b": "ekaṁ"
+          }
+        ],
+        "onlyA": [
+          "pacchājāte",
+          "vippayutte"
+        ],
+        "onlyB": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), anchors 213–232. Original analysis; source rights as prior phase.",
+  "result": {
+    "positive": {
+      "1": 1,
+      "2": 1,
+      "3": 21
+    },
+    "negative": {
+      "1": 1,
+      "2": 3,
+      "3": 6
+    },
+    "positiveExceptions": [
+      [
+        "āsevane",
+        2
+      ],
+      [
+        "vipāke",
+        1
+      ]
+    ],
+    "negativeExceptions": [
+      [
+        "nakamme",
+        2
+      ],
+      [
+        "navipāke",
+        2
+      ],
+      [
+        "najhāne",
+        1
+      ],
+      [
+        "namagge",
+        2
+      ]
+    ],
+    "preservedSpacing": "na adhipatiyā",
+    "closure": 232,
+    "scope": "visible textual counts only"
+  }
+}

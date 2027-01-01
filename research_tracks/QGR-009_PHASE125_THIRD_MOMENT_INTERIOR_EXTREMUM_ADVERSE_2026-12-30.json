@@ -1,0 +1,35 @@
+{
+  "source": "Original finite theoretical algebra Phase124 monotone box, David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only.",
+  "result": {
+    "points": [
+      {
+        "p": 0,
+        "W": 0,
+        "derivative": -54
+      },
+      {
+        "p": 1,
+        "W": -52,
+        "derivative": -48
+      },
+      {
+        "p": 2,
+        "W": -92,
+        "derivative": -30
+      },
+      {
+        "p": 3,
+        "W": -108,
+        "derivative": 0
+      },
+      {
+        "p": 4,
+        "W": -88,
+        "derivative": 42
+      }
+    ],
+    "cornerMinimum": -88,
+    "interiorMinimum": -108,
+    "scope": "abstract raw-moment rectangular domain; not all triples are feasible moments of a real positive measure"
+  }
+}

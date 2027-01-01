@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R191",
+  "base": "89e8d0aa5485c9ea1db55c02d5f70396e2c32585",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE101_SCM2_TOY_NORMALIZATION_POLICY_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE101_SCM2_TOY_NORMALIZATION_POLICY_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE277_VITAKKATTIKA_PANHA_SUPPORT_ABBREVIATION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE277_VITAKKATTIKA_PANHA_SUPPORT_ABBREVIATION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE270_BALANCED_PARITY_COEFFICIENTS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE270_BALANCED_PARITY_COEFFICIENTS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R191_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R191_2026-12-31.json",
+    "scripts/qgr008_phase277.mjs",
+    "scripts/qgr008g_phase101_normalization_policy.mjs",
+    "scripts/qgr009_phase270_balanced_parity.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

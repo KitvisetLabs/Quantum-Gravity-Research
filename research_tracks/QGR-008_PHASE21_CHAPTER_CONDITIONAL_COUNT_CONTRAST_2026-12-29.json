@@ -1,0 +1,155 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 2,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 3,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 4,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 5,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 6,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 7,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 8,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 9,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 10,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 12,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 13,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 14,
+      "dependent": 1,
+      "conditioned": 1,
+      "difference": 0
+    },
+    {
+      "id": 15,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 16,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 17,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 18,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 19,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 20,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 21,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    },
+    {
+      "id": 22,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 23,
+      "dependent": 3,
+      "conditioned": 7,
+      "difference": 4
+    },
+    {
+      "id": 24,
+      "dependent": 9,
+      "conditioned": 17,
+      "difference": 8
+    }
+  ],
+  "not_listed_both": [
+    11
+  ],
+  "difference_histogram": {
+    "0": 1,
+    "4": 10,
+    "8": 12
+  },
+  "unchanged": [
+    14
+  ],
+  "scope": "Kusalattika positive single conditions, Paṭiccavāra versus Paccayavāra",
+  "source": "Canonical ancient Pāli Paṭṭhāna Kusalattika 1.2.1.1 and 1.2.3.1 Saṅkhyāvāra/Suddha, SuttaCentral archived 2016 VRI/CST with Dhamma Society corrections. https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain, https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision timestamp unverified. Independent keyed numeric transcription."
+}

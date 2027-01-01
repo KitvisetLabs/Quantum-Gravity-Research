@@ -1,0 +1,45 @@
+{
+  "source": "Original finite abstract algebra, Phase110; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "rows": [
+      {
+        "m": 1,
+        "D": 5,
+        "knownMultiplicity": [
+          0.99994399998,
+          1.00005599998
+        ],
+        "unknownMultiplicity": [
+          0.5555244444333334,
+          1.00005599998
+        ]
+      },
+      {
+        "m": 2,
+        "D": 8,
+        "knownMultiplicity": [
+          0.9999674999875,
+          1.0000324999875
+        ],
+        "unknownMultiplicity": [
+          0.8888599999888889,
+          1.60005199998
+        ]
+      },
+      {
+        "m": 3,
+        "D": 9,
+        "knownMultiplicity": [
+          0.9999733333222223,
+          1.0000266666555555
+        ],
+        "unknownMultiplicity": [
+          0.9999733333222223,
+          1.80004799998
+        ]
+      }
+    ],
+    "knownN": 6,
+    "limitation": "Exactly two distinct real values, integer positive multiplicities, p1 positive interval; no actual measurement."
+  }
+}

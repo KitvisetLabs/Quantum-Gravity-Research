@@ -1,0 +1,32 @@
+{
+  "source": "KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; David Tong Cambridge QM §2.2 oscillator ladders https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html and QFT §2.2 https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original nested matrix calculation.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "truncatedMax": 1.4142135623730954,
+        "expected": 1.4142135623730951,
+        "fullProjectedMax": 2.220446049250313e-16
+      },
+      {
+        "n": 3,
+        "truncatedMax": 3,
+        "expected": 3,
+        "fullProjectedMax": 2.220446049250313e-16
+      },
+      {
+        "n": 5,
+        "truncatedMax": 7.071067811865478,
+        "expected": 7.0710678118654755,
+        "fullProjectedMax": 1.9984014443252818e-15
+      },
+      {
+        "n": 8,
+        "truncatedMax": 14.966629547095767,
+        "expected": 14.966629547095765,
+        "fullProjectedMax": 4.6629367034256575e-15
+      }
+    ],
+    "scope": "abstract oscillator D=p/i, nested commutator on whole space projected vs repeated truncated commutator"
+  }
+}

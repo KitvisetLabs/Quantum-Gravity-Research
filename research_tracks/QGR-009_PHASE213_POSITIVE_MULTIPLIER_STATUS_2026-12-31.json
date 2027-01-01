@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "numerator": "-1",
+      "step": "855357600000000000000",
+      "status": "nonpositive_numerator",
+      "max": null
+    },
+    {
+      "numerator": "0",
+      "step": "855357600000000000000",
+      "status": "nonpositive_numerator",
+      "max": null
+    },
+    {
+      "numerator": "1",
+      "step": "855357600000000000000",
+      "status": "positive_domain_no_positive_multiplier",
+      "max": null
+    },
+    {
+      "numerator": "855357599999999999999",
+      "step": "855357600000000000000",
+      "status": "positive_domain_no_positive_multiplier",
+      "max": null
+    },
+    {
+      "numerator": "855357600000000000000",
+      "step": "855357600000000000000",
+      "status": "positive_multiplier_exists",
+      "max": "1"
+    },
+    {
+      "numerator": "855357600000000000001",
+      "step": "855357600000000000000",
+      "status": "positive_multiplier_exists",
+      "max": "1"
+    },
+    {
+      "numerator": "1710715199999999999999",
+      "step": "855357600000000000000",
+      "status": "positive_multiplier_exists",
+      "max": "1"
+    },
+    {
+      "numerator": "1710715200000000000000",
+      "step": "855357600000000000000",
+      "status": "positive_multiplier_exists",
+      "max": "2"
+    },
+    {
+      "numerator": "855357600000000000000",
+      "step": "0",
+      "status": "invalid_step",
+      "max": null
+    },
+    {
+      "numerator": "855357600000000000000",
+      "step": "-855357600000000000000",
+      "status": "invalid_step",
+      "max": null
+    }
+  ],
+  "counts": {
+    "nonpositive_numerator": 2,
+    "positive_domain_no_positive_multiplier": 2,
+    "positive_multiplier_exists": 4,
+    "invalid_step": 2
+  }
+}

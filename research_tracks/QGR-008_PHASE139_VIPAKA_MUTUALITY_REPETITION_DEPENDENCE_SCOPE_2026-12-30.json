@@ -1,0 +1,115 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin.",
+  "result": {
+    "rows": [
+      {
+        "key": "patthana1.4:166.1",
+        "mutuality": true,
+        "repetition": false,
+        "rebirth": false,
+        "analogy": false,
+        "base": false,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:167.1",
+        "mutuality": true,
+        "repetition": false,
+        "rebirth": false,
+        "analogy": false,
+        "base": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:168.1",
+        "mutuality": true,
+        "repetition": false,
+        "rebirth": true,
+        "analogy": false,
+        "base": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:169.1",
+        "mutuality": true,
+        "repetition": false,
+        "rebirth": false,
+        "analogy": false,
+        "base": true,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:170.1",
+        "mutuality": true,
+        "repetition": false,
+        "rebirth": true,
+        "analogy": false,
+        "base": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:171.1",
+        "mutuality": true,
+        "repetition": false,
+        "rebirth": false,
+        "analogy": false,
+        "base": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:172.1",
+        "mutuality": false,
+        "repetition": false,
+        "rebirth": false,
+        "analogy": true,
+        "base": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:173.1",
+        "mutuality": false,
+        "repetition": false,
+        "rebirth": false,
+        "analogy": true,
+        "base": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:174.1",
+        "mutuality": false,
+        "repetition": true,
+        "rebirth": false,
+        "analogy": false,
+        "base": false,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:175.1",
+        "mutuality": false,
+        "repetition": true,
+        "rebirth": false,
+        "analogy": false,
+        "base": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:176.1",
+        "mutuality": false,
+        "repetition": true,
+        "rebirth": false,
+        "analogy": false,
+        "base": true,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:177.1",
+        "mutuality": false,
+        "repetition": true,
+        "rebirth": false,
+        "analogy": false,
+        "base": true,
+        "abbreviated": false
+      }
+    ]
+  }
+}

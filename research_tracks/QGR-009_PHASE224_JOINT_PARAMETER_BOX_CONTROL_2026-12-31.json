@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "id": "safe",
+      "lower4": "0",
+      "upperNum": "427678799999999999999",
+      "status": "uniform_box_accepted"
+    },
+    {
+      "id": "lower",
+      "lower4": "-4",
+      "upperNum": "427678800000000000000",
+      "status": "lower_fails"
+    },
+    {
+      "id": "upper",
+      "lower4": "0",
+      "upperNum": "0",
+      "status": "upper_fails"
+    },
+    {
+      "id": "upper_safe",
+      "lower4": "0",
+      "upperNum": "3421430400000000000000",
+      "status": "uniform_box_accepted"
+    },
+    {
+      "id": "domain",
+      "lower4": "855357600000000000000",
+      "upperNum": "-213839400000000000000",
+      "status": "invalid_box"
+    },
+    {
+      "id": "reversed",
+      "lower4": "855357600000000000004",
+      "upperNum": "641518200000000000000",
+      "status": "invalid_box"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": "Original finite abstract algebra Phase125 adverse derivative; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "points": [
+      {
+        "p": 2.5,
+        "W": 40.25,
+        "D": 11.75,
+        "shiftedHankel": 1
+      },
+      {
+        "p": 3,
+        "W": 36,
+        "D": 9,
+        "shiftedHankel": 3
+      },
+      {
+        "p": 3.5,
+        "W": 40.75,
+        "D": 5.75,
+        "shiftedHankel": 5
+      },
+      {
+        "p": 4,
+        "W": 56,
+        "D": 2,
+        "shiftedHankel": 7
+      }
+    ],
+    "domain": "p∈[2.5,4], q=3,r=4; necessary inequalities D>0, p*r−q²≥0 throughout, q,r nonnegative; no claim finite spectrum existence"
+  }
+}

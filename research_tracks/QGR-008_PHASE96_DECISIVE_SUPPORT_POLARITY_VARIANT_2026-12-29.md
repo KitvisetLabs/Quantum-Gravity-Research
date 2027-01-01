@@ -1,0 +1,7 @@
+# QGR008 Phase96 — decisive support polarity diagnostic
+
+Independently parse 1269: 23 explicit negative tail labels, all count9, matching corrected R84. Direct 1274/1291 matched negative tail words, but positive prefix differs atthi versus natthi next to vigata. Preserve raw difference; no decision on variant correctness without independent edition, no implied equivalence. Textual count, not effect size or spiritual ranking. Next later-arising correction.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1269,1274,1291](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R84 corrected](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/b82d00064f01ea2c7f0d6088001cd2eb12835f54/RESEARCH_METHOD/LKL_WP05_R84_MIXED_DECISIVE_PREARISING.md), [Love Money R18](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/955d44c1e64061cf6d377698c250e68823a4056e/research/integration/CROSS_PROJECT_INTEGRATION_R18.md), project-original same-witness method. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE96_DECISIVE_SUPPORT_POLARITY_VARIANT_2026-12-29.json), reproduce `node scripts/qgr008_phase96_decisive_support_polarity.mjs`; V8 verified, independent review pending.

@@ -1,0 +1,288 @@
+{
+  "tolerance": 130,
+  "rows": [
+    {
+      "mask": [
+        false,
+        false,
+        true
+      ],
+      "coverage": [
+        8,
+        10
+      ],
+      "conditionalMaxCap": 290,
+      "cases": [
+        {
+          "cap": 120,
+          "expectationUpper": 96,
+          "expectationPass": true,
+          "robustUpper": 120,
+          "robustPass": true,
+          "fullEvidence": false
+        },
+        {
+          "cap": 130,
+          "expectationUpper": 98,
+          "expectationPass": true,
+          "robustUpper": 130,
+          "robustPass": true,
+          "fullEvidence": false
+        },
+        {
+          "cap": 240,
+          "expectationUpper": 120,
+          "expectationPass": true,
+          "robustUpper": 240,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 290,
+          "expectationUpper": 130,
+          "expectationPass": true,
+          "robustUpper": 290,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 291,
+          "expectationUpper": 130.2,
+          "expectationPass": false,
+          "robustUpper": 291,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 400,
+          "expectationUpper": 152,
+          "expectationPass": false,
+          "robustUpper": 400,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 401,
+          "expectationUpper": 152.2,
+          "expectationPass": false,
+          "robustUpper": 401,
+          "robustPass": false,
+          "fullEvidence": false
+        }
+      ]
+    },
+    {
+      "mask": [
+        true,
+        false,
+        true
+      ],
+      "coverage": [
+        9,
+        10
+      ],
+      "conditionalMaxCap": 400,
+      "cases": [
+        {
+          "cap": 120,
+          "expectationUpper": 102,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 130,
+          "expectationUpper": 103,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 240,
+          "expectationUpper": 114,
+          "expectationPass": true,
+          "robustUpper": 240,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 290,
+          "expectationUpper": 119,
+          "expectationPass": true,
+          "robustUpper": 290,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 291,
+          "expectationUpper": 119.1,
+          "expectationPass": true,
+          "robustUpper": 291,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 400,
+          "expectationUpper": 130,
+          "expectationPass": true,
+          "robustUpper": 400,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 401,
+          "expectationUpper": 130.1,
+          "expectationPass": false,
+          "robustUpper": 401,
+          "robustPass": false,
+          "fullEvidence": false
+        }
+      ]
+    },
+    {
+      "mask": [
+        true,
+        true,
+        true
+      ],
+      "coverage": [
+        10,
+        10
+      ],
+      "conditionalMaxCap": null,
+      "cases": [
+        {
+          "cap": 120,
+          "expectationUpper": 108,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": true
+        },
+        {
+          "cap": 130,
+          "expectationUpper": 108,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": true
+        },
+        {
+          "cap": 240,
+          "expectationUpper": 108,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": true
+        },
+        {
+          "cap": 290,
+          "expectationUpper": 108,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": true
+        },
+        {
+          "cap": 291,
+          "expectationUpper": 108,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": true
+        },
+        {
+          "cap": 400,
+          "expectationUpper": 108,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": true
+        },
+        {
+          "cap": 401,
+          "expectationUpper": 108,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": true
+        }
+      ]
+    },
+    {
+      "mask": [
+        false,
+        true,
+        true
+      ],
+      "coverage": [
+        9,
+        10
+      ],
+      "conditionalMaxCap": 400,
+      "cases": [
+        {
+          "cap": 120,
+          "expectationUpper": 102,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 130,
+          "expectationUpper": 103,
+          "expectationPass": true,
+          "robustUpper": 180,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 240,
+          "expectationUpper": 114,
+          "expectationPass": true,
+          "robustUpper": 240,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 290,
+          "expectationUpper": 119,
+          "expectationPass": true,
+          "robustUpper": 290,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 291,
+          "expectationUpper": 119.1,
+          "expectationPass": true,
+          "robustUpper": 291,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 400,
+          "expectationUpper": 130,
+          "expectationPass": true,
+          "robustUpper": 400,
+          "robustPass": false,
+          "fullEvidence": false
+        },
+        {
+          "cap": 401,
+          "expectationUpper": 130.1,
+          "expectationPass": false,
+          "robustUpper": 401,
+          "robustPass": false,
+          "fullEvidence": false
+        }
+      ]
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

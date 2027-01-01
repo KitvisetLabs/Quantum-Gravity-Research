@@ -1,0 +1,3 @@
+# 20:00 ICT handoff
+
+008 [immediate local parallel](QGR-008_PHASE70_IMMEDIATE_PARALLEL_BILARA_CONTEXT_2026-12-29.md), 009 [whole operator square control](QGR-009_PHASE63_WHOLE_OPERATOR_PROJECTION_SQUARE_2026-12-29.md). 001 source,002 algebra,003 contrast,004 conditions,005 replay advance; 006 empirical absent,007 theory. R05 and LKL source pin. Reviewer independently normalize segments and matrix boundary; no engineering.

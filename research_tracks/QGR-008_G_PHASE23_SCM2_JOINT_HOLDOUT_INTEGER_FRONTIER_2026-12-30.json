@@ -1,0 +1,110 @@
+{
+  "source": "[Phase22](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/9ee81cd59e7f4d95ed5d87bd94dc6f8fe8b3d36f/research_tracks/QGR-008_G_PHASE22_SCM2_UNEQUAL_HOLDOUT_BOUND_SENSITIVITY_2026-12-30.md); [NIST traceability context](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only; [UQPU SCM](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md).",
+  "result": {
+    "frontier": [
+      {
+        "g": 10,
+        "h": 22,
+        "fit": {
+          "fit": true,
+          "lo": -17,
+          "hi": -17
+        },
+        "oneLess": false
+      },
+      {
+        "g": 11,
+        "h": 21,
+        "fit": {
+          "fit": true,
+          "lo": -16.8,
+          "hi": -16.666666666666668
+        },
+        "oneLess": false
+      },
+      {
+        "g": 12,
+        "h": 20,
+        "fit": {
+          "fit": true,
+          "lo": -16.6,
+          "hi": -16.333333333333332
+        },
+        "oneLess": false
+      },
+      {
+        "g": 13,
+        "h": 18,
+        "fit": {
+          "fit": true,
+          "lo": -16,
+          "hi": -16
+        },
+        "oneLess": false
+      },
+      {
+        "g": 14,
+        "h": 17,
+        "fit": {
+          "fit": true,
+          "lo": -16,
+          "hi": -15.666666666666666
+        },
+        "oneLess": false
+      },
+      {
+        "g": 15,
+        "h": 16,
+        "fit": {
+          "fit": true,
+          "lo": -15.8,
+          "hi": -15.333333333333334
+        },
+        "oneLess": false
+      },
+      {
+        "g": 16,
+        "h": 14,
+        "fit": {
+          "fit": true,
+          "lo": -15,
+          "hi": -15
+        },
+        "oneLess": false
+      },
+      {
+        "g": 17,
+        "h": 13,
+        "fit": {
+          "fit": true,
+          "lo": -15,
+          "hi": -14.666666666666666
+        },
+        "oneLess": false
+      },
+      {
+        "g": 18,
+        "h": 12,
+        "fit": {
+          "fit": true,
+          "lo": -15,
+          "hi": -14.333333333333334
+        },
+        "oneLess": false
+      },
+      {
+        "g": 19,
+        "h": 10,
+        "fit": {
+          "fit": true,
+          "lo": -14,
+          "hi": -14
+        },
+        "oneLess": false
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null
+  }
+}

@@ -1,0 +1,1 @@
+let rows=[];for(let d=1;d<15;d+=2)for(let W=1;W<=64;W++){let count=0;for(let H=0;H<=W;H++)if(15*Math.abs(2*H-W)<=W*d)count++;let delta=15*count-d*(W+1),low=-(15+d),high=15-d;if(!(delta>low&&delta<=high))throw Error("bound");rows.push({d,W,count,delta,lowExclusive:low,highInclusive:high,den:15*(W+1)})}console.log(JSON.stringify({rows,physicalInference:null}));

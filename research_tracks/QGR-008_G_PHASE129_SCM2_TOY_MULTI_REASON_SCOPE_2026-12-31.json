@@ -1,0 +1,80 @@
+{
+  "expected": {
+    "toyPass": false,
+    "reasons": [
+      "scope",
+      "type"
+    ],
+    "actualOutcome": null,
+    "acceptedEvidence": false
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "shape": true,
+      "unique": true,
+      "match": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "shape": true,
+      "unique": true,
+      "match": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate",
+      "shape": true,
+      "unique": false,
+      "match": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "shape": true,
+      "unique": true,
+      "match": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "shape": true,
+      "unique": true,
+      "match": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_type",
+      "shape": false,
+      "unique": false,
+      "match": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "accepted",
+      "shape": true,
+      "unique": true,
+      "match": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

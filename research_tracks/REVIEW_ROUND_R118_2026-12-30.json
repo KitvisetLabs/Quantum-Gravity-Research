@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R118",
+  "base": "740e78fe7ad8f1a00ca296ef7fcd9ca1737dbfd7",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE28_SCM2_TOY_REVERSE_ASYMMETRIC_REGRET_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE28_SCM2_TOY_REVERSE_ASYMMETRIC_REGRET_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE204_SANKILITTHATTIKA_MIXED_POLARITY_COUNTS_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE204_SANKILITTHATTIKA_MIXED_POLARITY_COUNTS_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE197_POINT_ZERO_ZERO_ONE_PERCENT_WIDTH_GRID_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE197_POINT_ZERO_ZERO_ONE_PERCENT_WIDTH_GRID_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R118_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R118_2026-12-30.json",
+    "scripts/qgr008_phase204.mjs",
+    "scripts/qgr008g_phase28_reverse_asymmetric.mjs",
+    "scripts/qgr009_phase197_point_zero_zero_one_width.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

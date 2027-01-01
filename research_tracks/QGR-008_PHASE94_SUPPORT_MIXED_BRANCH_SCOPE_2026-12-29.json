@@ -1,0 +1,70 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1247–1253](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R82](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/644de65655deb599bc4179d92a1d888554567d6e/RESEARCH_METHOD/LKL_WP05_R82_MIXED_MUTUALITY_SUPPORT.md), [Love Money R17](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/7514840e1b29e476065067b68742a345f3e2a35c/research/integration/CROSS_PROJECT_INTEGRATION_R17.md), original same-witness method, accessed 2026-12-29.",
+  "result": {
+    "base": {
+      "common": 21,
+      "changed": 0,
+      "removed": []
+    },
+    "branches": [
+      {
+        "i": 1249,
+        "coarising": "ekaṁ",
+        "mutual": "cattāri",
+        "earlier": "satta",
+        "common": 20,
+        "changed": 19,
+        "removed": [
+          "naadhipatiyā"
+        ]
+      },
+      {
+        "i": 1250,
+        "coarising": "ekaṁ",
+        "mutual": "tīṇi",
+        "earlier": "satta",
+        "common": 20,
+        "changed": 19,
+        "removed": [
+          "naindriye"
+        ]
+      },
+      {
+        "i": 1251,
+        "coarising": "tīṇi",
+        "mutual": "pañca",
+        "earlier": "tīṇi",
+        "common": 20,
+        "changed": 19,
+        "removed": [
+          "navippayutte"
+        ]
+      },
+      {
+        "i": 1252,
+        "coarising": "ekaṁ",
+        "mutual": "cattāri",
+        "earlier": "tīṇi",
+        "common": 19,
+        "changed": 19,
+        "removed": [
+          "naadhipatiyā",
+          "navippayutte"
+        ]
+      },
+      {
+        "i": 1253,
+        "coarising": "ekaṁ",
+        "mutual": "tīṇi",
+        "earlier": "tīṇi",
+        "common": 19,
+        "changed": 19,
+        "removed": [
+          "naindriye",
+          "navippayutte"
+        ]
+      }
+    ],
+    "spacingVariant": "1248 na pacchājāte"
+  }
+}

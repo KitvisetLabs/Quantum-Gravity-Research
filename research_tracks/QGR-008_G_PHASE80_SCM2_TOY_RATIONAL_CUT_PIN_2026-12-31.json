@@ -1,0 +1,106 @@
+{
+  "expected": {
+    "n": 25,
+    "d": 6,
+    "mode": "le"
+  },
+  "interval": {
+    "lo": 10,
+    "hi": 25,
+    "den": 6
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "valid": true,
+      "equiv": true,
+      "mode": true,
+      "pass": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "equivalent",
+      "valid": true,
+      "equiv": true,
+      "mode": true,
+      "pass": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_cut",
+      "valid": true,
+      "equiv": false,
+      "mode": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_direction",
+      "valid": true,
+      "equiv": true,
+      "mode": false,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "zero_den",
+      "valid": false,
+      "equiv": false,
+      "mode": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "negative_den",
+      "valid": false,
+      "equiv": false,
+      "mode": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "noninteger",
+      "valid": false,
+      "equiv": false,
+      "mode": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "missing",
+      "valid": false,
+      "equiv": false,
+      "mode": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

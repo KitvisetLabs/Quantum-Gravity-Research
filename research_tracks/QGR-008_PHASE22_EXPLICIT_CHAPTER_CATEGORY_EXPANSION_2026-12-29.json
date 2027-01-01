@@ -1,0 +1,70 @@
+{
+  "root": {
+    "dependent": [
+      "K>K",
+      "K>N",
+      "K>KN",
+      "A>A",
+      "A>N",
+      "A>AN",
+      "N>N",
+      "KN>N",
+      "AN>N"
+    ],
+    "conditioned": [
+      "K>K",
+      "K>N",
+      "K>KN",
+      "A>A",
+      "A>N",
+      "A>AN",
+      "N>N",
+      "N>K",
+      "N>A",
+      "N>KN",
+      "N>AN",
+      "KN>K",
+      "KN>N",
+      "KN>KN",
+      "AN>A",
+      "AN>N",
+      "AN>AN"
+    ],
+    "added": [
+      "N>K",
+      "N>A",
+      "N>KN",
+      "N>AN",
+      "KN>K",
+      "KN>KN",
+      "AN>A",
+      "AN>AN"
+    ],
+    "removed": []
+  },
+  "object": {
+    "dependent": [
+      "K>K",
+      "A>A",
+      "N>N"
+    ],
+    "conditioned": [
+      "K>K",
+      "A>A",
+      "N>N",
+      "N>K",
+      "N>A",
+      "KN>K",
+      "AN>A"
+    ],
+    "added": [
+      "N>K",
+      "N>A",
+      "KN>K",
+      "AN>A"
+    ],
+    "removed": []
+  },
+  "scope": "Kusalattika 1.2.1.1/1.2.3.1 positive categories",
+  "source": "Canonical ancient Pāli Paṭṭhāna Kusalattika 1.2.1.1 and 1.2.3.1 Vibhaṅgavāra Hetu and Ārammaṇa, SuttaCentral archived 2016 VRI/CST with Dhamma Society corrections. https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision timestamp unverified. Independent category codes."
+}

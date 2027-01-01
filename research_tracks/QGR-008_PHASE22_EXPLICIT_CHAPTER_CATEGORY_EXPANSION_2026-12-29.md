@@ -1,0 +1,7 @@
+# QGR008 Phase22 — explicit answer category expansion
+
+Canonical ancient Pāli Paṭṭhāna Kusalattika 1.2.1.1 and 1.2.3.1 Vibhaṅgavāra Hetu and Ārammaṇa, SuttaCentral archived 2016 VRI/CST with Dhamma Society corrections. https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision timestamp unverified. Independent category codes.
+
+After Phase21 count comparison, independently transcribe actual answers for Hetu (root) and Ārammaṇa (object). K wholesome, A unwholesome, N indeterminate; conjunctions KN, AN. Distinct frames: dependent 1.2.1.1 and conditioned 1.2.3.1. Root 9→17 adds N>K,N>A,N>KN,N>AN,KN>K,KN>KN,AN>A,AN>AN, removes none. Object 3→7 adds N>K,N>A,KN>K,AN>A, removes none. Important example: the conditioned root passage includes indeterminate basis in relation to wholesome or unwholesome aggregates; object examples include basis with aggregates. The category codes are coarse labels, not all detailed conditions. Results match the enumerated counts, not independent manuscript witnesses; no general subset theorem or cross-domain physical inference. Conditional decomposition plus actual category witnesses helps prevent mistaking count difference for a new ontology.
+
+Exact V8 replay passed, node scripts/qgr008_phase22_category_expansion.mjs. Review source wording and categories independently; next test another frame for a failure of subset inclusion.

@@ -1,0 +1,25 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only; no redistribution rights established. Original abstract matrix derivation.",
+  "result": {
+    "rows": [
+      {
+        "N": 3,
+        "net": -1,
+        "wholeNonzero": 1,
+        "spuriousUpper": 1
+      },
+      {
+        "N": 5,
+        "net": -1,
+        "wholeNonzero": 1,
+        "spuriousUpper": 1
+      },
+      {
+        "N": 8,
+        "net": -1,
+        "wholeNonzero": 1,
+        "spuriousUpper": 1
+      }
+    ]
+  }
+}

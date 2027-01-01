@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R171",
+  "base": "df088d79e343bdd420d3d340f4412b1bb435a1b0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE81_SCM2_TOY_RATIONAL_BOUND_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE81_SCM2_TOY_RATIONAL_BOUND_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE257_VITAKKATTIKA_PANHA_ROOT_OBJECT_TRANSITION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE257_VITAKKATTIKA_PANHA_ROOT_OBJECT_TRANSITION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE250_PREFIX_SPAN_ATTAINABILITY_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE250_PREFIX_SPAN_ATTAINABILITY_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R171_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R171_2026-12-31.json",
+    "scripts/qgr008_phase257.mjs",
+    "scripts/qgr008g_phase81_rational_bounds.mjs",
+    "scripts/qgr009_phase250_span_attainment.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

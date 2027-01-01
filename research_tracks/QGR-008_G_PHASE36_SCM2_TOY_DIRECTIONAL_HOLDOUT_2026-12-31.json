@@ -1,0 +1,107 @@
+{
+  "tolerance": 130,
+  "selection": [
+    20,
+    10
+  ],
+  "selected": [
+    {
+      "g": 32,
+      "h": 28,
+      "regrets": [
+        120,
+        120
+      ],
+      "worst": 120
+    }
+  ],
+  "evaluated": [
+    {
+      "pair": [
+        21,
+        10
+      ],
+      "scores": [
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            126,
+            120
+          ],
+          "worst": 126,
+          "accepted": true
+        },
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            189,
+            90
+          ],
+          "worst": 189,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        22,
+        11
+      ],
+      "scores": [
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            132,
+            132
+          ],
+          "worst": 132,
+          "accepted": false
+        },
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            198,
+            99
+          ],
+          "worst": 198,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        10,
+        21
+      ],
+      "scores": [
+        {
+          "g": 32,
+          "h": 28,
+          "regrets": [
+            60,
+            252
+          ],
+          "worst": 252,
+          "accepted": false
+        },
+        {
+          "g": 29,
+          "h": 32,
+          "regrets": [
+            90,
+            189
+          ],
+          "worst": 189,
+          "accepted": false
+        }
+      ]
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

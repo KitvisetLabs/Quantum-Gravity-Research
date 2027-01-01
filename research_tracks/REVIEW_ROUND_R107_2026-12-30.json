@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R107",
+  "base": "3b30befe29b79e2f9bd0cbe96ced22c8a79bb3b0",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE17_SCM2_INDEPENDENT_ANCHOR_ERROR_REFINEMENT_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE17_SCM2_INDEPENDENT_ANCHOR_ERROR_REFINEMENT_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE193_SANKILITTHATTIKA_PREDOMINANCE_SUBTYPE_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE193_SANKILITTHATTIKA_PREDOMINANCE_SUBTYPE_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE186_COMMON_SHIFT_FINITE_COEFFICIENT_ABOVE_LIMIT_CERTIFICATE_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE186_COMMON_SHIFT_FINITE_COEFFICIENT_ABOVE_LIMIT_CERTIFICATE_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R107_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R107_2026-12-30.json",
+    "scripts/qgr008_phase193.mjs",
+    "scripts/qgr008g_phase17_anchor_error_refinement.mjs",
+    "scripts/qgr009_phase186.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

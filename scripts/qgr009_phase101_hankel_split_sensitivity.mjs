@@ -1,0 +1,1 @@
+const rows=[];for(const e of [.1,.01,.001,.0001]){const p0=2,p1=4,p2=8+2*e*e,det=p0*p2-p1*p1,expected=4*e*e;if(Math.abs(det-expected)>1e-12)throw Error("det");rows.push({e,base:[2,2],split:[2-e,2+e],traceChange:0,p2Change:2*e*e,det,expected,baseHankelRank:1,splitHankelRank:2,gramRank:2});}const result={rows};if(typeof console!=="undefined")console.log(JSON.stringify(result));

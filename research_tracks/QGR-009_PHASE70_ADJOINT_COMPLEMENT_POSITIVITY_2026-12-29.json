@@ -1,0 +1,120 @@
+{
+  "source": "KitvisetLabs R08 shared witness/dependence groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1832b45a82234d096e6161c99c8a0fd9a4b3bcc6/research/integration/CROSS_PROJECT_INTEGRATION_R08.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; David Tong Cambridge QM §2.2 harmonic oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html ; QFT free modes §2.2 https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original matrix identity.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "l": -1,
+        "gap": 4,
+        "expected": 4,
+        "err": 0
+      },
+      {
+        "n": 2,
+        "l": 0,
+        "gap": 0.9999999999999999,
+        "expected": 1,
+        "err": 1.1102230246251565e-16
+      },
+      {
+        "n": 2,
+        "l": 0.5,
+        "gap": 0.25,
+        "expected": 0.25,
+        "err": 0
+      },
+      {
+        "n": 2,
+        "l": 1,
+        "gap": 0,
+        "expected": 0,
+        "err": 0
+      },
+      {
+        "n": 3,
+        "l": -1,
+        "gap": 5.999999999999999,
+        "expected": 6,
+        "err": 8.881784197001252e-16
+      },
+      {
+        "n": 3,
+        "l": 0,
+        "gap": 1.5,
+        "expected": 1.5,
+        "err": 0
+      },
+      {
+        "n": 3,
+        "l": 0.5,
+        "gap": 0.375,
+        "expected": 0.375,
+        "err": 0
+      },
+      {
+        "n": 3,
+        "l": 1,
+        "gap": 0,
+        "expected": 0,
+        "err": 0
+      },
+      {
+        "n": 5,
+        "l": -1,
+        "gap": 10.000000000000002,
+        "expected": 10,
+        "err": 1.7763568394002505e-15
+      },
+      {
+        "n": 5,
+        "l": 0,
+        "gap": 2.5000000000000004,
+        "expected": 2.5,
+        "err": 4.440892098500626e-16
+      },
+      {
+        "n": 5,
+        "l": 0.5,
+        "gap": 0.625,
+        "expected": 0.625,
+        "err": 0
+      },
+      {
+        "n": 5,
+        "l": 1,
+        "gap": 0,
+        "expected": 0,
+        "err": 0
+      },
+      {
+        "n": 8,
+        "l": -1,
+        "gap": 16,
+        "expected": 16,
+        "err": 0
+      },
+      {
+        "n": 8,
+        "l": 0,
+        "gap": 4,
+        "expected": 4,
+        "err": 0
+      },
+      {
+        "n": 8,
+        "l": 0.5,
+        "gap": 1,
+        "expected": 1,
+        "err": 0
+      },
+      {
+        "n": 8,
+        "l": 1,
+        "gap": 0,
+        "expected": 0,
+        "err": 0
+      }
+    ],
+    "scope": "abstract A=q+lambda D, real matrix transpose adjoint; complement AA† positive semidefinite"
+  }
+}

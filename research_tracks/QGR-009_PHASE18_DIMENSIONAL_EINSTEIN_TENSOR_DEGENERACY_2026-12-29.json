@@ -1,0 +1,348 @@
+{
+  "rows": [
+    {
+      "d": 2,
+      "K": 0,
+      "scalar": 0,
+      "G": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "traceG": 0
+    },
+    {
+      "d": 2,
+      "K": 1,
+      "scalar": 2,
+      "G": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "traceG": 0
+    },
+    {
+      "d": 2,
+      "K": -1,
+      "scalar": -2,
+      "G": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "traceG": 0
+    },
+    {
+      "d": 3,
+      "K": 0,
+      "scalar": 0,
+      "G": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "traceG": 0
+    },
+    {
+      "d": 3,
+      "K": 1,
+      "scalar": 6,
+      "G": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "traceG": -3
+    },
+    {
+      "d": 3,
+      "K": -1,
+      "scalar": -6,
+      "G": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "traceG": 3
+    },
+    {
+      "d": 4,
+      "K": 0,
+      "scalar": 0,
+      "G": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "traceG": 0
+    },
+    {
+      "d": 4,
+      "K": 1,
+      "scalar": 12,
+      "G": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -3
+        ]
+      ],
+      "traceG": -12
+    },
+    {
+      "d": 4,
+      "K": -1,
+      "scalar": -12,
+      "G": [
+        [
+          -3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "traceG": 12
+    },
+    {
+      "d": 5,
+      "K": 0,
+      "scalar": 0,
+      "G": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "traceG": 0
+    },
+    {
+      "d": 5,
+      "K": 1,
+      "scalar": 20,
+      "G": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -6
+        ]
+      ],
+      "traceG": -30
+    },
+    {
+      "d": 5,
+      "K": -1,
+      "scalar": -20,
+      "G": [
+        [
+          -6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "traceG": 30
+    }
+  ],
+  "status": "constant curvature tensor algebra, geometric identity only",
+  "source": "Sean M. Carroll, Lecture Notes on General Relativity (1997), §3 eq.3.106 and Einstein tensor definition, https://ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll3.html ; Cambridge Part III General Relativity examples sheet 2, exercises 8 and 10, https://www.damtp.cam.ac.uk/user/us248/Lectures/Examples/GR/3R1b.pdf#page=2 (exact author and revision unverified, institutional source; reference only). Independently derived and coded, no copied text."
+}

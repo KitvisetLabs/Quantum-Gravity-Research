@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R58",
+  "base": "f088ff2053dd2508c72b805212875439bbd75a7e",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE144_VIPAKA_CAUSE_OBJECT_CLAUSE_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE144_VIPAKA_CAUSE_OBJECT_CLAUSE_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE137_MIDPOINT_SIGN_BRACKET_GENERAL_BOUND_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE137_MIDPOINT_SIGN_BRACKET_GENERAL_BOUND_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R58_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R58_2026-12-30.json",
+    "scripts/qgr008_phase144_cause_object_scope.mjs",
+    "scripts/qgr009_phase137_midpoint_brackets.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

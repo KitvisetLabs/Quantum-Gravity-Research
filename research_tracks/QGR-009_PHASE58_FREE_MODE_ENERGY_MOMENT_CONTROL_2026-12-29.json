@@ -1,0 +1,44 @@
+{
+  "source": "KitvisetLabs cross-project integration R02 independent-evidence group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4/research/integration/CROSS_PROJECT_INTEGRATION_R02.md ; project-owned records Apache-2.0 where authorized; source-specific rights retained; method only. ; David Tong Cambridge QFT §2.2 free scalar mode oscillator Hamiltonian https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html and Cambridge Cosmology oscillator energy spectrum https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S3.html ; reference only.",
+  "result": {
+    "rows": [
+      {
+        "name": "number eigenstate 1",
+        "p": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "mean": 1.5,
+        "secondMoment": 2.25,
+        "variance": 0
+      },
+      {
+        "name": "mixture 0/2",
+        "p": [
+          0.5,
+          0,
+          0.5,
+          0
+        ],
+        "mean": 1.5,
+        "secondMoment": 3.25,
+        "variance": 1
+      },
+      {
+        "name": "mixture 0/3",
+        "p": [
+          0.6666666666666666,
+          0,
+          0,
+          0.3333333333333333
+        ],
+        "mean": 1.4999999999999998,
+        "secondMoment": 4.25,
+        "variance": 2.0000000000000004
+      }
+    ],
+    "scope": "one ideal free scalar field mode, hbar omega=1, synthetic diagonal number-state mixtures"
+  }
+}

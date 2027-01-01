@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-30",
+  "status": "DIRECTION_ONLY_REVIEW_PENDING",
+  "base": "5e521a333cc713511966f930b53e0d27c8e9a08c",
+  "reviewPR": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/pull/4",
+  "domains": [
+    {
+      "domain": "Pure mathematics",
+      "scope": "QGR-002/009 exact derivations, invariants, proofs and counterexamples; distinguish sufficient conditions from truth"
+    },
+    {
+      "domain": "Physics",
+      "scope": "QGR-009 GR/QFT, observational source audit QGR-006, no new discovery claimed"
+    },
+    {
+      "domain": "Chemistry / biology",
+      "scope": "QGR-008 literature comparison: molecular, living and nonliving systems are distinct empirical domains; no vacuum/consciousness identity"
+    },
+    {
+      "domain": "Society / economics / money",
+      "scope": "QGR-001/004 context of research institutions, incentives and reproducible compute-cost evidence; cross-link Love Money evidence only with matched units"
+    },
+    {
+      "domain": "Psychology",
+      "scope": "QGR-008 source-based constructs, cognitive science and research ethics, no individual diagnosis or mind reading"
+    },
+    {
+      "domain": "Ancient scriptures / occult",
+      "scope": "QGR-008 direct Pāli edition collation and historical belief/interpretation; no supernatural control, causal efficacy or scientific proof"
+    }
+  ],
+  "aiWatch": [
+    {
+      "creator": "NVIDIA",
+      "artifact": "Megatron Core",
+      "version": "core_v0.21.0",
+      "source": "https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0",
+      "date": "2026-12-17",
+      "license": "GitHub NOASSERTION; file-specific terms, inspected LICENSE at c9d54107881150a216deb1bdf54d0f3e1686aa56",
+      "licenseURL": "https://github.com/NVIDIA/Megatron-LM/blob/c9d54107881150a216deb1bdf54d0f3e1686aa56/LICENSE",
+      "status": "reference only; no download/training"
+    },
+    {
+      "creator": "Qwen Team, Alibaba Group",
+      "artifact": "Qwen4-35B-A3B",
+      "version": "2026-12-04 release; MTP 2026-12-07 update per card",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "license": "Apache-2.0 model repository",
+      "licenseURL": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE",
+      "documentationPin": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md",
+      "status": "model revision/hash unresolved, no deployment"
+    },
+    {
+      "creator": "DeepSeek-AI",
+      "artifact": "DeepSeek-V4.1-Flash-1214",
+      "version": "1214 release",
+      "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "license": "MIT repository and weights per model card",
+      "licenseURL": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/main/LICENSE",
+      "status": "model revision/hash unresolved, no deployment"
+    },
+    {
+      "creator": "Wan Team, Alibaba",
+      "artifact": "Wan2.2",
+      "version": "1ea34ff48f87168174e12956e200b1d908b1c5ff source commit",
+      "source": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md",
+      "license": "Apache-2.0 source/model per repository metadata and model notice; exact checkpoint license verify",
+      "licenseURL": "https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/LICENSE.txt",
+      "status": "illustration only, no synthetic evidence"
+    }
+  ],
+  "guardrails": [
+    "separate doctrine/history/interpretation from empirical and mathematical claims",
+    "no weapon or hazardous engineering, technical vehicle design or testing",
+    "no claims supernatural control or personal profiling",
+    "no model execution or redistribution undertaken",
+    "source revision and rights verified before use"
+  ],
+  "handoff": {
+    "evidenceClass": "research direction only",
+    "next": [
+      "1.4:31+ direct text",
+      "Phase120 translated interval gate",
+      "QGR-006 evidence absent"
+    ],
+    "review": "open PR, no merge"
+  }
+}

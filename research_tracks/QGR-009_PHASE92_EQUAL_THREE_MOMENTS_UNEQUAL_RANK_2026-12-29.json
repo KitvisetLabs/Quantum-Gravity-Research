@@ -1,0 +1,45 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only, no redistribution rights established. Original finite arithmetic partition and algebra.",
+  "result": {
+    "rows": [
+      {
+        "vals": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          11,
+          13,
+          14
+        ],
+        "m": [
+          60,
+          620,
+          7200,
+          88388
+        ],
+        "rank": 8
+      },
+      {
+        "vals": [
+          0,
+          3,
+          5,
+          6,
+          9,
+          10,
+          12,
+          15
+        ],
+        "m": [
+          60,
+          620,
+          7200,
+          89924
+        ],
+        "rank": 7
+      }
+    ]
+  }
+}

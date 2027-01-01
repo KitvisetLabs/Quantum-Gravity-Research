@@ -1,0 +1,3 @@
+# 19:45 ICT handoff
+
+008 [higher-order continuation](QGR-008_PHASE67_LKL_HIGHER_ORDER_EXPLICIT_SCOPE_2026-12-29.md), 009 [three matched energy moments](QGR-009_PHASE60_FREE_MODE_THREE_MATCHED_MOMENTS_2026-12-29.md). 001 source,002 math,003 contrast,004 conditions,005 replay advance; 006 empirical absent,007 theory. R03 and LKL method only. Reviewer verify fixed/unlisted IDs and binomial moments. Continue independent primary evidence.

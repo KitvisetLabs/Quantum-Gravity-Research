@@ -1,0 +1,54 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1600–1610](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). Accessed 2026-12-29. Direct own collation; no independent edition claim.",
+  "result": {
+    "rows": [
+      {
+        "i": 1600,
+        "j": 1608,
+        "sizes": [
+          17,
+          16
+        ],
+        "common": 16,
+        "diff": [
+          "vippayutte"
+        ],
+        "removed": [
+          "nissaye"
+        ],
+        "added": []
+      },
+      {
+        "i": 1601,
+        "j": 1609,
+        "sizes": [
+          15,
+          13
+        ],
+        "common": 13,
+        "diff": [
+          "vippayutte",
+          "atthiyā",
+          "avigate"
+        ],
+        "removed": [
+          "nissaye",
+          "purejāte"
+        ],
+        "added": []
+      },
+      {
+        "i": 1602,
+        "j": 1610,
+        "sizes": [
+          8,
+          8
+        ],
+        "common": 8,
+        "diff": [],
+        "removed": [],
+        "added": []
+      }
+    ]
+  }
+}

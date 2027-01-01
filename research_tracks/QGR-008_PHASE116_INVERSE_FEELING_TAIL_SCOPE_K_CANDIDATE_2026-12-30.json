@@ -1,0 +1,150 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.3 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pinned license; [LKL R105](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/bccfbab6eca07d8f8f9ef949ce46cbc22bcecb69/RESEARCH_METHOD/LKL_WP05_R105_VEDANATTIKA_NEGATIVE_AND_K_CANDIDATE.md) and [R106](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/a600c26c9a931b06dd7cf291d1486cdbd7134c79/RESEARCH_METHOD/LKL_WP05_R106_VEDANATTIKA_COUNT_SCOPE.md) same witness; [PTS non-PTS edition inventory](https://palitextsociety.org/non-pts-editions-of-pali-texts/) as cited by R105; [Vol36](https://archive.org/details/tipiakama36banguoft/) and [Vol37](https://archive.org/details/tipiakama37banguoft/) candidates, no page reading claimed.",
+  "result": {
+    "sizes": {
+      "39": 10,
+      "40": 9,
+      "41": 6,
+      "54": 8,
+      "55": 5,
+      "60": 7,
+      "61": 7,
+      "64": 21,
+      "65": 21,
+      "66": 20,
+      "67": 15,
+      "68": 15,
+      "73": 18,
+      "74": 7,
+      "75": 21,
+      "76": 18,
+      "77": 15
+    },
+    "changes": [
+      {
+        "from": 40,
+        "to": 54,
+        "removed": [
+          "namagge"
+        ],
+        "added": [],
+        "changed": []
+      },
+      {
+        "from": 41,
+        "to": 55,
+        "removed": [
+          "namagge"
+        ],
+        "added": [],
+        "changed": []
+      },
+      {
+        "from": 60,
+        "to": 61,
+        "removed": [],
+        "added": [],
+        "changed": []
+      },
+      {
+        "from": 64,
+        "to": 65,
+        "removed": [],
+        "added": [],
+        "changed": []
+      },
+      {
+        "from": 65,
+        "to": 66,
+        "removed": [
+          "purejāte"
+        ],
+        "added": [],
+        "changed": [
+          "ārammaṇe",
+          "anantare",
+          "samanantare",
+          "sahajāte",
+          "aññamaññe",
+          "nissaye",
+          "upanissaye",
+          "āsevane",
+          "kamme",
+          "vipāke",
+          "āhāre",
+          "indriye",
+          "jhāne",
+          "sampayutte",
+          "vippayutte",
+          "atthiyā",
+          "natthiyā",
+          "vigate",
+          "avigate"
+        ]
+      },
+      {
+        "from": 66,
+        "to": 67,
+        "removed": [
+          "āsevane",
+          "kamme",
+          "vipāke",
+          "magge",
+          "vippayutte"
+        ],
+        "added": [],
+        "changed": []
+      },
+      {
+        "from": 67,
+        "to": 68,
+        "removed": [],
+        "added": [],
+        "changed": []
+      },
+      {
+        "from": 75,
+        "to": 76,
+        "removed": [
+          "hetuyā",
+          "adhipatiyā",
+          "vipāke"
+        ],
+        "added": [],
+        "changed": [
+          "ārammaṇe",
+          "anantare",
+          "samanantare",
+          "sahajāte",
+          "aññamaññe",
+          "nissaye",
+          "upanissaye",
+          "āsevane",
+          "kamme",
+          "āhāre",
+          "indriye",
+          "jhāne",
+          "magge",
+          "sampayutte",
+          "atthiyā",
+          "natthiyā",
+          "vigate",
+          "avigate"
+        ]
+      },
+      {
+        "from": 76,
+        "to": 77,
+        "removed": [
+          "āsevane",
+          "kamme",
+          "magge"
+        ],
+        "added": [],
+        "changed": []
+      }
+    ],
+    "sourceLocus": "Vedanāttika 1.3, printed explicit labels only",
+    "candidate": "1893 Rama V Siamese edition vols36–39, target locus not verified; PTS K category not specific copy"
+  }
+}

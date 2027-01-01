@@ -1,0 +1,118 @@
+{
+  "expected": {
+    "class": "toy_hypothetical_bound",
+    "knownFixtureCount": 2,
+    "actualObservationCount": 0,
+    "independentCount": 0
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "matches": {
+        "class": true,
+        "knownFixtureCount": true,
+        "actualObservationCount": true,
+        "independentCount": true
+      },
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    },
+    {
+      "id": "copy",
+      "matches": {
+        "class": true,
+        "knownFixtureCount": true,
+        "actualObservationCount": true,
+        "independentCount": true
+      },
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    },
+    {
+      "id": "relabel_fixture_as_observation",
+      "matches": {
+        "class": true,
+        "knownFixtureCount": true,
+        "actualObservationCount": false,
+        "independentCount": true
+      },
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    },
+    {
+      "id": "claim_independent",
+      "matches": {
+        "class": true,
+        "knownFixtureCount": true,
+        "actualObservationCount": true,
+        "independentCount": false
+      },
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    },
+    {
+      "id": "both_claimed",
+      "matches": {
+        "class": true,
+        "knownFixtureCount": true,
+        "actualObservationCount": false,
+        "independentCount": false
+      },
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    },
+    {
+      "id": "changed_fixture",
+      "matches": {
+        "class": true,
+        "knownFixtureCount": false,
+        "actualObservationCount": true,
+        "independentCount": true
+      },
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    },
+    {
+      "id": "missing_count",
+      "matches": {
+        "class": true,
+        "knownFixtureCount": true,
+        "actualObservationCount": true,
+        "independentCount": false
+      },
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    },
+    {
+      "id": "measured_class",
+      "matches": {
+        "class": false,
+        "knownFixtureCount": true,
+        "actualObservationCount": true,
+        "independentCount": true
+      },
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

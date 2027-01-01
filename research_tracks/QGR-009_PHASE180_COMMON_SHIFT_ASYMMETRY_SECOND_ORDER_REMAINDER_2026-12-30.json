@@ -1,0 +1,10 @@
+{
+  "source": "Original exact algebra from Phases175–179; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "deltaProductBound": "K²-(K-v)(K+u)=K(v-u)+uv < eps/50",
+    "proofNumerator": "260150",
+    "proofDenominator": "307461",
+    "bound": "0 < (v-u)/eps -1/(6K²) < eps*(1/(50*6*21*20*41*21)+1/(2541²*21))",
+    "coefficient": 1.659293804071306e-8
+  }
+}

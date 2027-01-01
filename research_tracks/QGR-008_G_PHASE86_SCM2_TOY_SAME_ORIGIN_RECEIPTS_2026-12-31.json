@@ -1,0 +1,102 @@
+{
+  "expected": {
+    "receipts": [
+      {
+        "id": "a",
+        "origin": "toyRoot"
+      },
+      {
+        "id": "b",
+        "origin": "toyRoot"
+      }
+    ],
+    "actual": 0,
+    "independent": 0
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "unique": true,
+      "scope": true,
+      "counts": true,
+      "distinctDeclaredOrigins": 1,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "reverse",
+      "unique": true,
+      "scope": true,
+      "counts": true,
+      "distinctDeclaredOrigins": 1,
+      "pass": true,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "distinct_origin_claim",
+      "unique": true,
+      "scope": false,
+      "counts": true,
+      "distinctDeclaredOrigins": 2,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "same_origin_inflate",
+      "unique": true,
+      "scope": true,
+      "counts": false,
+      "distinctDeclaredOrigins": 1,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "distinct_origin_inflate",
+      "unique": true,
+      "scope": false,
+      "counts": false,
+      "distinctDeclaredOrigins": 2,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "duplicate",
+      "unique": false,
+      "scope": false,
+      "counts": true,
+      "distinctDeclaredOrigins": 1,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "wrong_actual",
+      "unique": true,
+      "scope": true,
+      "counts": false,
+      "distinctDeclaredOrigins": 1,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    },
+    {
+      "id": "missing_origin",
+      "unique": true,
+      "scope": false,
+      "counts": true,
+      "distinctDeclaredOrigins": 2,
+      "pass": false,
+      "acceptedEvidence": false,
+      "actualOutcome": null
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,7 @@
+# QGR008 Phase94 — support mixed branch scope
+
+1247/1248 21 equivalent listed labels following diagnostic spacing normalization only. Compare each named positive branch 1249–1253 against 1248: co-arising negative count words one,one,three,one,one, and distinct removed labels. This tests conditional scope, not a monotonic universal relation. Raw spacing variant preserved. LKL R82 same witness, not independent. Doctrinal enumeration only, no actual influence or empirical effect. Next support miscellany and cross-edition.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1247–1253](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R82](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/644de65655deb599bc4179d92a1d888554567d6e/RESEARCH_METHOD/LKL_WP05_R82_MIXED_MUTUALITY_SUPPORT.md), [Love Money R17](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/7514840e1b29e476065067b68742a345f3e2a35c/research/integration/CROSS_PROJECT_INTEGRATION_R17.md), original same-witness method, accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE94_SUPPORT_MIXED_BRANCH_SCOPE_2026-12-29.json), reproduce `node scripts/qgr008_phase94_support_mixed_branch.mjs`; V8 verified, independent review pending.

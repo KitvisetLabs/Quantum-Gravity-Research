@@ -1,0 +1,165 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1204–1215](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R80](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d56036fbea71e4e0f2a746be53cd2759b71a4993/RESEARCH_METHOD/LKL_WP05_R80_MIXED_EFFORT_INVESTIGATION.md), [Love Money R16](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/e846702e863b5313581f3ff59e622e903d918323/research/integration/CROSS_PROJECT_INTEGRATION_R16.md), original same witness analysis, accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1204,
+        "j": 1210,
+        "removed": [
+          "nahetuyā"
+        ],
+        "added": [],
+        "sameOrder": true,
+        "transitions": [
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "tīṇi→dve",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "satta→cattāri",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "satta→cattāri",
+          "satta→cattāri"
+        ]
+      },
+      {
+        "i": 1205,
+        "j": 1211,
+        "removed": [
+          "nahetuyā"
+        ],
+        "added": [],
+        "sameOrder": true,
+        "transitions": [
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve"
+        ]
+      },
+      {
+        "i": 1206,
+        "j": 1212,
+        "removed": [
+          "nahetuyā"
+        ],
+        "added": [],
+        "sameOrder": true,
+        "transitions": [
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve",
+          "tīṇi→dve"
+        ]
+      },
+      {
+        "i": 1207,
+        "j": 1213,
+        "removed": [
+          "nahetuyā"
+        ],
+        "added": [],
+        "sameOrder": true,
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      },
+      {
+        "i": 1208,
+        "j": 1214,
+        "removed": [
+          "nahetuyā"
+        ],
+        "added": [],
+        "sameOrder": true,
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      },
+      {
+        "i": 1209,
+        "j": 1215,
+        "removed": [
+          "nahetuyā"
+        ],
+        "added": [],
+        "sameOrder": true,
+        "transitions": [
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ",
+          "ekaṁ→ekaṁ"
+        ]
+      }
+    ],
+    "hist": {
+      "satta→cattāri": 13,
+      "tīṇi→dve": 32,
+      "ekaṁ→ekaṁ": 42
+    }
+  }
+}

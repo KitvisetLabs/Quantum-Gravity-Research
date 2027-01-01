@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R162",
+  "base": "2cccbb151f2588c337c0f5a53802c7d9a0d9df7b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE72_SCM2_TOY_MISSINGNESS_MASK_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE72_SCM2_TOY_MISSINGNESS_MASK_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE248_VITAKKATTIKA_PACCAYA_NEGATIVE_PREDOMINANCE_CLOSURE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE248_VITAKKATTIKA_PACCAYA_NEGATIVE_PREDOMINANCE_CLOSURE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE241_ADMISSIBLE_WEIGHT_ASYMMETRIC_ERROR_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE241_ADMISSIBLE_WEIGHT_ASYMMETRIC_ERROR_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R162_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R162_2026-12-31.json",
+    "scripts/qgr008_phase248.mjs",
+    "scripts/qgr008g_phase72_missingness_mask.mjs",
+    "scripts/qgr009_phase241_asymmetric_error.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

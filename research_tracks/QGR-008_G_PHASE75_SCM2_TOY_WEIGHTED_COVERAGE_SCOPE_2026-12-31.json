@@ -1,0 +1,115 @@
+{
+  "expected": {
+    "weights": [
+      1,
+      3,
+      2
+    ],
+    "mask": [
+      true,
+      false,
+      true
+    ],
+    "den": 6,
+    "num": 3
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "self": true,
+      "exact": true,
+      "apparentCoverage": [
+        3,
+        6
+      ],
+      "pass": true,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "copy",
+      "self": true,
+      "exact": true,
+      "apparentCoverage": [
+        3,
+        6
+      ],
+      "pass": true,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "drop_missing",
+      "self": true,
+      "exact": false,
+      "apparentCoverage": [
+        3,
+        3
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "change_weights",
+      "self": true,
+      "exact": false,
+      "apparentCoverage": [
+        3,
+        3
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_positions",
+      "self": true,
+      "exact": false,
+      "apparentCoverage": [
+        3,
+        6
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "unweighted_claim",
+      "self": false,
+      "exact": false,
+      "apparentCoverage": [
+        2,
+        3
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "wrong_num",
+      "self": false,
+      "exact": false,
+      "apparentCoverage": [
+        6,
+        6
+      ],
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "zero_total",
+      "self": true,
+      "exact": false,
+      "apparentCoverage": null,
+      "pass": false,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

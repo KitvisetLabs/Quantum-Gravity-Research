@@ -1,0 +1,36 @@
+{
+  "runtime": "JavaScript V8",
+  "results": [
+    {
+      "m": 1,
+      "s": 1,
+      "theta": 0.5,
+      "dsdm": 2,
+      "product": 1
+    },
+    {
+      "m": 2,
+      "s": 4,
+      "theta": 0.25,
+      "dsdm": 4,
+      "product": 1
+    },
+    {
+      "m": 4,
+      "s": 16,
+      "theta": 0.125,
+      "dsdm": 8,
+      "product": 1
+    }
+  ],
+  "finite": {
+    "m0": 1,
+    "m1": 2,
+    "delta_m": 1,
+    "delta_s": 3,
+    "start_product": 1.5,
+    "end_product": 0.75,
+    "midpoint_product": 1
+  },
+  "passed": true
+}

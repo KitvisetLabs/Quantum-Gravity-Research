@@ -1,0 +1,78 @@
+{
+  "expected": {
+    "policy": "NFC",
+    "domain": [
+      "é",
+      "r2"
+    ]
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "policyMatch": true,
+      "unique": true,
+      "domainMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "decomposed",
+      "policyMatch": true,
+      "unique": true,
+      "domainMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_policy",
+      "policyMatch": false,
+      "unique": true,
+      "domainMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_policy",
+      "policyMatch": false,
+      "unique": true,
+      "domainMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "collision",
+      "policyMatch": true,
+      "unique": false,
+      "domainMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "case",
+      "policyMatch": true,
+      "unique": true,
+      "domainMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "space",
+      "policyMatch": true,
+      "unique": true,
+      "domainMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

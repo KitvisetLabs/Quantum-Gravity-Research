@@ -1,0 +1,7 @@
+# QGR009 Phase23 — complex phase changes composition number while preserving algebra
+
+Sabine Hossenfelder, Dominik J. Schwarz and Walter Greiner, Particle production in time-dependent gravitational fields: the expanding mass shell, arXiv:gr-qc/0210110v1, 31 October 2002, eqs.2–6, https://arxiv.org/abs/gr-qc/0210110v1 ; DOI https://doi.org/10.1088/0264-9381/20/11/325 . Reference only, exact reuse licence unverified; independent complex pair algebra, not their dynamics.
+
+For ideal single bosonic mode with complex coefficients b=αa+βa† and |α|²−|β|²=1, compose c=α₂b+β₂b†: α_tot=α₂α₁+β₂β₁*, β_tot=α₂β₁+β₂α₁*. Phase22 real cases repeated/inverse are retained controls. First α₁=5/3,β₁=4/3; second α₂=5/3, β₂=4/3,−4/3,4i/3. Same magnitudes, all canonical, composed initial-vacuum number respectively1600/81,0,800/81. Exact Gaussian-integer representation avoids floating-point phase error. The single-step number magnitudes do not determine composed number. No physical timing, energy creation, detector, engineering, field solution or quantum gravity claim; basis algebra only. Source equation6 gives mode-dependent number relation; these examples are not sourced physical processes.
+
+Abhidhamma method: condition on full state/phase not just scalar observable, compare reverse and intermediate phase controls. V8 exact tests passed; node scripts/qgr009_phase23_complex_bogoliubov.mjs. Next independent algebra review and identify physical mode choices before any observations.

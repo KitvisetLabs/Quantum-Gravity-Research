@@ -1,0 +1,12 @@
+{
+  "base": "5e521a333cc713511966f930b53e0d27c8e9a08c",
+  "round": "2026-12-30 owner cross-disciplinary direction",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.json",
+    "research_tracks/CROSS_DISCIPLINARY_RESEARCH_DIRECTIONS_2026-12-30.md",
+    "research_tracks/REVIEW_DIRECTION_2026-12-30.json"
+  ],
+  "expectedCount": 4,
+  "review": "bounded comparison base to commit; open PR, no merge"
+}

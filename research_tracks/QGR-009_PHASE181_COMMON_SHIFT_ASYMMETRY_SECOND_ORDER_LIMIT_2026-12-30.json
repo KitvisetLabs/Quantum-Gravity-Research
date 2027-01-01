@@ -1,0 +1,13 @@
+{
+  "source": "Original exact asymptotic algebra from Phases178–180; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only, rights not established.",
+  "result": {
+    "firstLimit": 0.000374112534921067,
+    "secondLimit": 1.326206861016103e-8,
+    "symbolic": "1/(18*(356399/800)^(5/2))",
+    "terms": [
+      "1/(36 K^5)",
+      "1/(36 K^5)"
+    ],
+    "scope": "asymptotic limit not finite equality"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.4 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pin.",
+  "result": {
+    "rows": [
+      {
+        "key": "patthana1.4:130.1",
+        "base": false,
+        "material": true,
+        "rebirth": false,
+        "mixedInput": false,
+        "cause": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:131.1",
+        "base": true,
+        "material": true,
+        "rebirth": false,
+        "mixedInput": false,
+        "cause": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:132.1",
+        "base": true,
+        "material": false,
+        "rebirth": true,
+        "mixedInput": false,
+        "cause": true,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:133.1",
+        "base": true,
+        "material": false,
+        "rebirth": false,
+        "mixedInput": false,
+        "cause": true,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:134.1",
+        "base": true,
+        "material": true,
+        "rebirth": true,
+        "mixedInput": false,
+        "cause": true,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:135.1",
+        "base": true,
+        "material": true,
+        "rebirth": false,
+        "mixedInput": false,
+        "cause": true,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:136.1",
+        "base": true,
+        "material": false,
+        "rebirth": true,
+        "mixedInput": true,
+        "cause": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:137.1",
+        "base": false,
+        "material": true,
+        "rebirth": true,
+        "mixedInput": true,
+        "cause": true,
+        "abbreviated": false
+      },
+      {
+        "key": "patthana1.4:138.1",
+        "base": true,
+        "material": true,
+        "rebirth": true,
+        "mixedInput": true,
+        "cause": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:139.1",
+        "base": true,
+        "material": false,
+        "rebirth": false,
+        "mixedInput": true,
+        "cause": true,
+        "abbreviated": true
+      },
+      {
+        "key": "patthana1.4:140.1",
+        "base": false,
+        "material": true,
+        "rebirth": false,
+        "mixedInput": true,
+        "cause": true,
+        "abbreviated": false
+      }
+    ]
+  }
+}

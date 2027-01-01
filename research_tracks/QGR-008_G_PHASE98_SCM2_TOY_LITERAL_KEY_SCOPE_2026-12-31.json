@@ -1,0 +1,85 @@
+{
+  "expected": {
+    "domain": [
+      "r1",
+      "r2"
+    ],
+    "codomain": [
+      "x1",
+      "x2"
+    ],
+    "map": {
+      "r1": "x1",
+      "r2": "x2"
+    }
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "domainMatch": true,
+      "codomainMatch": true,
+      "mapMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "domainMatch": true,
+      "codomainMatch": true,
+      "mapMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate_domain",
+      "domainMatch": false,
+      "codomainMatch": true,
+      "mapMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate_codomain",
+      "domainMatch": true,
+      "codomainMatch": false,
+      "mapMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown_domain",
+      "domainMatch": false,
+      "codomainMatch": true,
+      "mapMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown_map_key",
+      "domainMatch": true,
+      "codomainMatch": true,
+      "mapMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unknown_value",
+      "domainMatch": true,
+      "codomainMatch": true,
+      "mapMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

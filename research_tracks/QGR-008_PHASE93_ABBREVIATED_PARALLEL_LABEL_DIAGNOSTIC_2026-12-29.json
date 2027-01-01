@@ -1,0 +1,57 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1227–1228](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R81](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7808c7a50bfe631884f4a6305c9171c5f0273716/RESEARCH_METHOD/LKL_WP05_R81_MIXED_IMMEDIATE_COARISING.md), [Love Money R16](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/e846702e863b5313581f3ff59e622e903d918323/research/integration/CROSS_PROJECT_INTEGRATION_R16.md), original same-witness method; accessed 2026-12-29.",
+  "result": {
+    "base": {
+      "nahetuyā": "nava",
+      "naārammaṇe": "nava",
+      "naadhipatiyā": "nava",
+      "naanantare": "nava",
+      "nasamanantare": "nava",
+      "naaññamaññe": "pañca",
+      "naupanissaye": "nava",
+      "napurejāte": "nava",
+      "napacchājāte": "nava",
+      "naāsevane": "nava",
+      "nakamme": "nava",
+      "navipāke": "nava",
+      "naāhāre": "nava",
+      "naindriye": "nava",
+      "najhāne": "nava",
+      "namagge": "nava",
+      "nasampayutte": "pañca",
+      "navippayutte": "tīṇi",
+      "nonatthiyā": "nava",
+      "novigate": "nava"
+    },
+    "abbreviated": {
+      "nahetuyā": "nava",
+      "naārammaṇe": "nava",
+      "naadhipatiyā": "nava",
+      "naanantare": "nava",
+      "nasamanantare": "nava",
+      "naaññamaññe": "pañca",
+      "naupanissaye": "nava",
+      "namagge": "nava",
+      "nasampayutte": "pañca",
+      "navippayutte": "tīṇi",
+      "nonatthiyā": "nava",
+      "novigate": "nava"
+    },
+    "commaItems": 11,
+    "ellipsis": true,
+    "baseLabels": 20,
+    "explicitLabels": 12,
+    "common": 12,
+    "matching": 12,
+    "notPrinted": [
+      "napurejāte",
+      "napacchājāte",
+      "naāsevane",
+      "nakamme",
+      "navipāke",
+      "naāhāre",
+      "naindriye",
+      "najhāne"
+    ]
+  }
+}

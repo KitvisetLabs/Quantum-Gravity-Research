@@ -1,0 +1,7 @@
+# QGR009 Phase163 — realizability for one adverse witness
+
+For six roots symmetric ±sqrt(t_i), q_k=2 sum(t_i^k). Choose Phase162 adverse endpoint A=(70.0988,1413.04,32720), B=(70.1,1413,32710). Their q1/q2 differences are within the declared tolerances and Δq3=10. The cubic of the three squared values has coefficients e1=p1, e2=(p1²−p2)/2, e3=(p1³−3p1p2+2p3)/6 with p=q/2. Exact integer sign tests find three disjoint positive root brackets [1.1,1.5], [8.9,9.1], [24.9,25.1] for both. Initially tested [.9,1.1] fails sign change; wider shifted bracket succeeds. By continuity and cubic degree each has exactly one real distinct positive root per certified interval; Newton identities recover the prescribed moments. Thus one adverse box witness is mathematically realizable by real symmetric finite roots. This is not a physical spectrum or observed system. Next compare original constant-shift family restrictions (shared lower moments there) rather than allowing arbitrary realizable tuples.
+
+Source: Original exact cubic Newton identities, prior Phases161–162 moment-box adverse witness. David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.
+
+[Structured result](QGR-009_PHASE163_ADVERSE_BOX_SPECTRUM_REALIZABILITY_CERTIFICATE_2026-12-30.json), reproduce `node scripts/qgr009_phase163.mjs`; V8 independently evaluated, independent review pending.

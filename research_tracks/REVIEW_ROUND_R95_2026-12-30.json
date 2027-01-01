@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R95",
+  "base": "082856c6e42d3061208c22bf2b1dc3277e8afcd3",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE5_SCM2_OPTICAL_ALIAS_TIMESTAMP_NULLS_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE5_SCM2_OPTICAL_ALIAS_TIMESTAMP_NULLS_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE181_UPADINNATTIKA_PRESENCE_CLOSURE_ABBREVIATION_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE181_UPADINNATTIKA_PRESENCE_CLOSURE_ABBREVIATION_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE174_COMMON_SHIFT_CONTINUOUS_UPPER_SPLIT_BOUND_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE174_COMMON_SHIFT_CONTINUOUS_UPPER_SPLIT_BOUND_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R95_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R95_2026-12-30.json",
+    "scripts/qgr008_phase181.mjs",
+    "scripts/qgr008g_phase5_optical_alias.mjs",
+    "scripts/qgr009_phase174.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

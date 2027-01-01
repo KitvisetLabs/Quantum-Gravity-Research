@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R161",
+  "base": "c83dfbe558cca1355b88c8bef0c751af1af4e161",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE71_SCM2_TOY_MISSING_VS_ZERO_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE71_SCM2_TOY_MISSING_VS_ZERO_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE247_VITAKKATTIKA_PACCAYA_NEGATIVE_PREDOMINANCE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE247_VITAKKATTIKA_PACCAYA_NEGATIVE_PREDOMINANCE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE240_ADMISSIBLE_WEIGHT_FRACTION_BOUND_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE240_ADMISSIBLE_WEIGHT_FRACTION_BOUND_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R161_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R161_2026-12-31.json",
+    "scripts/qgr008_phase247.mjs",
+    "scripts/qgr008g_phase71_missing_zero.mjs",
+    "scripts/qgr009_phase240_weight_fraction.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

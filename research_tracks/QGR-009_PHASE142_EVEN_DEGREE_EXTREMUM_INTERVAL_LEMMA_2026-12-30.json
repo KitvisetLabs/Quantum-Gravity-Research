@@ -1,0 +1,64 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase141 odd-degree lemma and Phases134/136/139 even cases; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "degree": 4,
+        "ratioTests": 78,
+        "centralNumerator": "1440000",
+        "denominator": "2560000",
+        "centralSign": 1
+      },
+      {
+        "degree": 6,
+        "ratioTests": 117,
+        "centralNumerator": "14400000000",
+        "denominator": "4096000000",
+        "centralSign": -1
+      },
+      {
+        "degree": 8,
+        "ratioTests": 156,
+        "centralNumerator": "282240000000000",
+        "denominator": "6553600000000",
+        "centralSign": 1
+      },
+      {
+        "degree": 10,
+        "ratioTests": 195,
+        "centralNumerator": "9144576000000000000",
+        "denominator": "10485760000000000",
+        "centralSign": -1
+      },
+      {
+        "degree": 12,
+        "ratioTests": 234,
+        "centralNumerator": "442597478400000000000000",
+        "denominator": "16777216000000000000",
+        "centralSign": 1
+      },
+      {
+        "degree": 14,
+        "ratioTests": 273,
+        "centralNumerator": "29919589539840000000000000000",
+        "denominator": "26843545600000000000000",
+        "centralSign": -1
+      },
+      {
+        "degree": 16,
+        "ratioTests": 312,
+        "centralNumerator": "2692763058585600000000000000000000",
+        "denominator": "42949672960000000000000000",
+        "centralSign": 1
+      },
+      {
+        "degree": 18,
+        "ratioTests": 351,
+        "centralNumerator": "311283409572495360000000000000000000000",
+        "denominator": "68719476736000000000000000000",
+        "centralSign": -1
+      }
+    ],
+    "lemma": "central and first side critical magnitude determine exact asymmetric interval"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source": "KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; actual pinned SuttaCentral Bilara Paṭṭhāna1.2:726–735 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; independently verified bold subhead flags, ancient Pāli public domain. Ordinary object labels and LKL R59 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/20f60a4f13617b777938513e65314fe64049252d/RESEARCH_METHOD/LKL_WP05_R59_PREDOMINANCE_SUBMODE_GRID.md .",
+  "result": {
+    "rows": [
+      {
+        "segment": 726,
+        "label": "K>K",
+        "object": true,
+        "coArising": true
+      },
+      {
+        "segment": 727,
+        "label": "K>A",
+        "object": true,
+        "coArising": false
+      },
+      {
+        "segment": 728,
+        "label": "K>U",
+        "object": true,
+        "coArising": true
+      },
+      {
+        "segment": 729,
+        "label": "K>KU",
+        "object": false,
+        "coArising": true
+      },
+      {
+        "segment": 730,
+        "label": "A>A",
+        "object": true,
+        "coArising": true
+      },
+      {
+        "segment": 731,
+        "label": "A>U",
+        "object": false,
+        "coArising": true
+      },
+      {
+        "segment": 732,
+        "label": "A>AU",
+        "object": false,
+        "coArising": true
+      },
+      {
+        "segment": 733,
+        "label": "U>U",
+        "object": true,
+        "coArising": true
+      },
+      {
+        "segment": 734,
+        "label": "U>K",
+        "object": true,
+        "coArising": false
+      },
+      {
+        "segment": 735,
+        "label": "U>A",
+        "object": true,
+        "coArising": false
+      }
+    ],
+    "object": 7,
+    "coArising": 7,
+    "both": 4,
+    "jaccard": 0.4,
+    "ordinaryOverlap": 8,
+    "ordinaryOnly": [
+      "A>K"
+    ],
+    "predominanceOnly": [
+      "K>KU",
+      "A>AU"
+    ]
+  }
+}

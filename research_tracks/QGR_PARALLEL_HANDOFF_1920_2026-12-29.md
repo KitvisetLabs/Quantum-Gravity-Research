@@ -1,0 +1,3 @@
+# 19:20 ICT handoff
+
+008 [R01 textual role gate](QGR-008_PHASE62_R01_TEXTUAL_EVIDENCE_ROLE_GATE_2026-12-29.md) and 009 [jerk distinction](QGR-009_PHASE55_MATCHED_Q0_JERK_CONTROL_2026-12-29.md). Supporting 001 source,002 math,003 comparison,004 conditional alternatives,005 replay advance; 006 empirical absent,007 theory. R01/LM R50 transfer evidence roles only. Reviewer verify source roles and derivatives; continue independent textual reconstruction and physics.

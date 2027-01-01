@@ -1,0 +1,5 @@
+# Phase212 — object frame base variants
+
+Pinned Bilara 1.7:44–48: five object frames, one plural output, eight rebirth-token occurrences, five literal vatthuṁ paṭicca (rows46/47/48), two literal vicāraṁ paṭicca (row48), five abbreviations (rows44/45/46). The explicit dependency phrases do not occur uniformly across rows, and abbreviations prevent inference of absence. Lexical data only; no physiological, physical or SCM efficacy evidence.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE212_VITAKKATTIKA_OBJECT_BASE_VARIANTS_2026-12-31.json), `node scripts/qgr008_phase212.mjs`. V8 checked; specialist review pending. Next object frames49 onward.

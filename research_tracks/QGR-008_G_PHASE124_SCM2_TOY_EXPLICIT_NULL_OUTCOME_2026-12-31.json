@@ -1,0 +1,83 @@
+{
+  "expected": {
+    "context": "case-a",
+    "payload": "1",
+    "actualOutcome": null
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "own": true,
+      "isNull": true,
+      "context": true,
+      "payload": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "own": true,
+      "isNull": true,
+      "context": true,
+      "payload": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "own": false,
+      "isNull": false,
+      "context": true,
+      "payload": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "false",
+      "own": true,
+      "isNull": false,
+      "context": true,
+      "payload": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "zero",
+      "own": true,
+      "isNull": false,
+      "context": true,
+      "payload": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string_null",
+      "own": true,
+      "isNull": false,
+      "context": true,
+      "payload": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_context",
+      "own": true,
+      "isNull": true,
+      "context": false,
+      "payload": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,1 @@
+const controls=[-7,-6,-5,-1,0,1].map(k=>{let pNum=k,pDen=4,C=-2*k,lower4=Math.min(0,C),upper4=12-Math.max(0,C),pass=lower4>=0&&upper4>0,criterion=k>-6&&k<=0;if(pass!==criterion)throw Error("interval");return{pNum,pDen,C,lower4,upper4,pass}});console.log(JSON.stringify({interval:{lower:[-3,2],lowerInclusive:false,upper:[0,1],upperInclusive:true},controls,physicalInference:null}));

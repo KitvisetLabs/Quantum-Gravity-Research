@@ -1,0 +1,46 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json) anchors154–169, [1.4 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json) anchor214. Original analysis.",
+  "result": {
+    "visibleFive": [
+      [
+        "Hetuyā",
+        3,
+        3
+      ],
+      [
+        "adhipatiyā",
+        3,
+        2
+      ],
+      [
+        "āsevane",
+        2,
+        2
+      ],
+      [
+        "vipāke",
+        1,
+        2
+      ],
+      [
+        "avigate",
+        3,
+        3
+      ]
+    ],
+    "positiveAssociation": [
+      154,
+      155,
+      156
+    ],
+    "negativeCause": [
+      160,
+      161
+    ],
+    "spacedNegative162": true,
+    "closure166": true,
+    "associationAnalogy168": true,
+    "closure169": true,
+    "scope": "visible textual counts only"
+  }
+}

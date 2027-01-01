@@ -1,0 +1,63 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.2 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [1.3 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pinned license; [LKL R109 exact report](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7925f5fe2f849d1d6662162231e7868ca2c7e166/RESEARCH_METHOD/LKL_WP05_R109_SIAMESE_PRINT_ROOT_AND_TAIL.md), [Siamese print p225](https://archive.org/download/tipiakama36banguoft/page/n246.jpg), [p226](https://archive.org/download/tipiakama36banguoft/page/n247.jpg), no scan reproduced or modern rights claimed.",
+  "result": {
+    "rows": [
+      {
+        "key": "patthana1.3:97.1",
+        "object": "pleasant",
+        "target": "pleasant",
+        "types": [
+          "object",
+          "co-arising"
+        ]
+      },
+      {
+        "key": "patthana1.3:100.1",
+        "object": "pleasant",
+        "target": "neutral",
+        "types": [
+          "object"
+        ]
+      },
+      {
+        "key": "patthana1.3:102.1",
+        "object": "painful",
+        "target": "painful",
+        "types": [
+          "co-arising"
+        ]
+      },
+      {
+        "key": "patthana1.3:104.1",
+        "object": "neutral",
+        "target": "neutral",
+        "types": [
+          "object",
+          "co-arising"
+        ]
+      },
+      {
+        "key": "patthana1.3:107.1",
+        "object": "neutral",
+        "target": "pleasant",
+        "types": [
+          "object"
+        ]
+      }
+    ],
+    "printComparison": {
+      "root": "atthi-vigata",
+      "tail": [
+        "nonatthiyā tīṇi",
+        "novigate tīṇi"
+      ],
+      "attribution": "LKL R109 visually inspected 1893 Siamese vol36 p225, not independently inspected by QGR",
+      "digitalRoot": "atthi-vigata",
+      "digitalTail": [
+        "noatthiyā tīṇi",
+        "noavigate tīṇi"
+      ],
+      "fullRowAgreement": false
+    }
+  }
+}

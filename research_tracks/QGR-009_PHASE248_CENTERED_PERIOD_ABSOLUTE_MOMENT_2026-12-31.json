@@ -1,0 +1,103 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "g": 1,
+      "m": 15,
+      "absSum": 112,
+      "meanAbsolute": [
+        112,
+        15
+      ],
+      "closed": [
+        224,
+        30
+      ]
+    },
+    {
+      "d": 3,
+      "g": 3,
+      "m": 5,
+      "absSum": 36,
+      "meanAbsolute": [
+        36,
+        5
+      ],
+      "closed": [
+        72,
+        10
+      ]
+    },
+    {
+      "d": 5,
+      "g": 5,
+      "m": 3,
+      "absSum": 20,
+      "meanAbsolute": [
+        20,
+        3
+      ],
+      "closed": [
+        40,
+        6
+      ]
+    },
+    {
+      "d": 7,
+      "g": 1,
+      "m": 15,
+      "absSum": 112,
+      "meanAbsolute": [
+        112,
+        15
+      ],
+      "closed": [
+        224,
+        30
+      ]
+    },
+    {
+      "d": 9,
+      "g": 3,
+      "m": 5,
+      "absSum": 36,
+      "meanAbsolute": [
+        36,
+        5
+      ],
+      "closed": [
+        72,
+        10
+      ]
+    },
+    {
+      "d": 11,
+      "g": 1,
+      "m": 15,
+      "absSum": 112,
+      "meanAbsolute": [
+        112,
+        15
+      ],
+      "closed": [
+        224,
+        30
+      ]
+    },
+    {
+      "d": 13,
+      "g": 1,
+      "m": 15,
+      "absSum": 112,
+      "meanAbsolute": [
+        112,
+        15
+      ],
+      "closed": [
+        224,
+        30
+      ]
+    }
+  ],
+  "physicalInference": null
+}

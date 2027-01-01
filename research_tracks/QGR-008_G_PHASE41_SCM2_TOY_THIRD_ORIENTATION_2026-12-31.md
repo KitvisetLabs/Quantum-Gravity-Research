@@ -1,0 +1,5 @@
+# Phase41 SCM — third-orientation synthetic mixture
+
+Retain two stipulated orientations 20/10 and10/20, add symmetric10/10. Mixture weights 1:1:1,1:1:2,1:1:3,1:1:8 select (29,32) with orientation worst180,180,90. Expectations150/135 reject130;126/108 pass expectation only, robust180 always rejects. Enlarging weight on a favorable stipulated case must not count as actual reliability. Ordinary synthetic decision sensitivity, no measured probabilities, sensing, identity, surveillance or cross-plane communication efficacy.
+
+Original toy [Phase40](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/524d7006ce1a11417a36963aa54688b2d3d237c1/research_tracks/QGR-008_G_PHASE40_SCM2_TOY_EXPECTATION_THRESHOLD_2026-12-31.md), [SCM roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md). [Result](./QGR-008_G_PHASE41_SCM2_TOY_THIRD_ORIENTATION_2026-12-31.json), `node scripts/qgr008g_phase41_third.mjs`; V8 verified. Next adverse removed-favorable case. Review pending.

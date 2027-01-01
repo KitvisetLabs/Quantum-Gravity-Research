@@ -1,0 +1,1 @@
+008 Phase87 paired negative tails direct LKL R75/R13; 009 Phase80 band-two polynomial closure. 001 source,002 algebra,003 contrast,004 adverse,005 replay support both; 006 empirical absent,007 foundational theory only. Separate text/math/empirical. Review pending.

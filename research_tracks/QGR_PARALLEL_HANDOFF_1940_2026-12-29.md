@@ -1,0 +1,3 @@
+# 19:40 ICT handoff
+
+008 [pair→triple scope](QGR-008_PHASE66_LKL_PAIR_TO_TRIPLE_SCOPE_2026-12-29.md), 009 [matched moments](QGR-009_PHASE59_FREE_MODE_MATCHED_FIRST_SECOND_MOMENTS_2026-12-29.md). 001 direct source,002 math,003 contrast,004 adverse controls,005 replay advance; 006 empirical absent,007 theory. R03/LKL exact source. Reviewer check IDs and moment sums; continue independent GR/QFT and textual evidence.

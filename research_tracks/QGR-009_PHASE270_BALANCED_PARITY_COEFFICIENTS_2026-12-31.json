@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "k": 0,
+      "b": 0,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 2,
+      "b": 1,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 2,
+      "b": 1,
+      "q": 1,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 2,
+      "b": 1,
+      "q": 2,
+      "delta": -1,
+      "formula": -1
+    },
+    {
+      "k": 4,
+      "b": 2,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 4,
+      "b": 2,
+      "q": 1,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 4,
+      "b": 2,
+      "q": 2,
+      "delta": -2,
+      "formula": -2
+    },
+    {
+      "k": 4,
+      "b": 2,
+      "q": 3,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 4,
+      "b": 2,
+      "q": 4,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "q": 1,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "q": 2,
+      "delta": -3,
+      "formula": -3
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "q": 3,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "q": 4,
+      "delta": 3,
+      "formula": 3
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "q": 5,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 6,
+      "b": 3,
+      "q": 6,
+      "delta": -1,
+      "formula": -1
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 1,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 2,
+      "delta": -4,
+      "formula": -4
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 3,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 4,
+      "delta": 6,
+      "formula": 6
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 5,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 6,
+      "delta": -4,
+      "formula": -4
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 7,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 8,
+      "b": 4,
+      "q": 8,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 1,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 2,
+      "delta": -5,
+      "formula": -5
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 3,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 4,
+      "delta": 10,
+      "formula": 10
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 5,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 6,
+      "delta": -10,
+      "formula": -10
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 7,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 8,
+      "delta": 5,
+      "formula": 5
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 9,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 10,
+      "b": 5,
+      "q": 10,
+      "delta": -1,
+      "formula": -1
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 1,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 2,
+      "delta": -6,
+      "formula": -6
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 3,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 4,
+      "delta": 15,
+      "formula": 15
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 5,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 6,
+      "delta": -20,
+      "formula": -20
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 7,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 8,
+      "delta": 15,
+      "formula": 15
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 9,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 10,
+      "delta": -6,
+      "formula": -6
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 11,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 12,
+      "b": 6,
+      "q": 12,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 0,
+      "delta": 1,
+      "formula": 1
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 1,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 2,
+      "delta": -7,
+      "formula": -7
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 3,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 4,
+      "delta": 21,
+      "formula": 21
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 5,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 6,
+      "delta": -35,
+      "formula": -35
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 7,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 8,
+      "delta": 35,
+      "formula": 35
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 9,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 10,
+      "delta": -21,
+      "formula": -21
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 11,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 12,
+      "delta": 7,
+      "formula": 7
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 13,
+      "delta": 0,
+      "formula": 0
+    },
+    {
+      "k": 14,
+      "b": 7,
+      "q": 14,
+      "delta": -1,
+      "formula": -1
+    }
+  ],
+  "oddZeros": 28,
+  "physicalInference": null
+}

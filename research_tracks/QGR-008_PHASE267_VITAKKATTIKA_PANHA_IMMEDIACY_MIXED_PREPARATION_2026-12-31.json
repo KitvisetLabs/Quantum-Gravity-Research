@@ -1,0 +1,109 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "columns": [
+    "locator",
+    "immediacyPhrase",
+    "deathMindConjoined",
+    "rebirthMind",
+    "bhavangaConjoined",
+    "preparationConjoined",
+    "standaloneVitakko",
+    "standaloneVicaro",
+    "ellipsisPe"
+  ],
+  "rows": [
+    [
+      "patthana1.7:344.1",
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      "patthana1.7:345.1",
+      4,
+      1,
+      1,
+      1,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      "patthana1.7:346.1",
+      3,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:347.1",
+      6,
+      1,
+      1,
+      0,
+      1,
+      7,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:348.1",
+      6,
+      1,
+      1,
+      0,
+      14,
+      20,
+      0,
+      13
+    ],
+    [
+      "patthana1.7:349.1",
+      6,
+      1,
+      1,
+      0,
+      1,
+      6,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:350.1",
+      4,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    33,
+    4,
+    4,
+    1,
+    16,
+    49,
+    6,
+    13
+  ]
+}

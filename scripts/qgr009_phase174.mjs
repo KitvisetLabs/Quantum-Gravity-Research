@@ -1,0 +1,2 @@
+// For 0<eps<=1, K in (21,22). inner |h|=sqrt(eps)/20, outer=sqrt(eps)/8.
+const result={innerUpper:{n:177,d:3200},outerLower:{n:167,d:512},target:{n:1,d:6},proof:"inner max K+1/8=177/8 divided 400; outer min K-1/8=167/8 divided64",admissibleEpsilon:"0<epsilon<=1",offsetBrackets:"(-sqrt(epsilon)/8,-sqrt(epsilon)/20) and (sqrt(epsilon)/20,sqrt(epsilon)/8)"};if(!(177*6<3200&&167*6>512))throw Error("bound");if(typeof console!=="undefined")console.log(JSON.stringify(result));

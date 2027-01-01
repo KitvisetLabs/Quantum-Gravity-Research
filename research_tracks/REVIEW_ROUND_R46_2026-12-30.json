@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R46",
+  "base": "076a888584fbe662210998a129859fbcd736830d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE132_VIPAKA_NEGATIVE_FOOD_FACULTY_CONTEXT_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE132_VIPAKA_NEGATIVE_FOOD_FACULTY_CONTEXT_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE125_THIRD_MOMENT_INTERIOR_EXTREMUM_ADVERSE_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE125_THIRD_MOMENT_INTERIOR_EXTREMUM_ADVERSE_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R46_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R46_2026-12-30.json",
+    "scripts/qgr008_phase132_negative_food_faculty.mjs",
+    "scripts/qgr009_phase125_interior_extremum.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

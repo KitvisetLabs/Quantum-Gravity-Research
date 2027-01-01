@@ -1,0 +1,55 @@
+{
+  "tested": [
+    {
+      "id": "r1",
+      "origin": "sourceA",
+      "mismatch": [],
+      "status": "scope_match_synthetic"
+    },
+    {
+      "id": "r2",
+      "origin": "sourceA",
+      "mismatch": [],
+      "status": "scope_match_synthetic"
+    },
+    {
+      "id": "r3",
+      "origin": "sourceB",
+      "mismatch": [],
+      "status": "scope_match_synthetic"
+    },
+    {
+      "id": "r4",
+      "origin": "sourceB",
+      "mismatch": [
+        "independentMeasurement"
+      ],
+      "status": "scope_mismatch"
+    },
+    {
+      "id": "r5",
+      "origin": null,
+      "mismatch": [],
+      "status": "origin_missing"
+    },
+    {
+      "id": "r6",
+      "origin": "sourceC",
+      "mismatch": [
+        "cap"
+      ],
+      "status": "scope_mismatch"
+    }
+  ],
+  "matchedRows": 3,
+  "distinctDeclaredOrigins": [
+    "sourceA",
+    "sourceB"
+  ],
+  "syntheticOriginCount": 2,
+  "independentMeasurementCount": 0,
+  "acceptedEvidence": false,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

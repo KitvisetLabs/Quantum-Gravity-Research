@@ -1,0 +1,136 @@
+{
+  "source": "Ancient Paṭṭhāna, Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers exact pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1057–1069](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient text [public domain](https://suttacentral.net/licensing?lang=en). [LKL R75](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/32c88a81e452ca4366e845ee11a0cfa85725ca33/RESEARCH_METHOD/LKL_WP05_R75_NEGATIVE_COMBINATION_REDUCTION_SCOPE.md), [Love Money R13](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/996b42e16351f8894c1975df631aea8ad3210d43/research/integration/CROSS_PROJECT_INTEGRATION_R13.md), KitvisetLabs original same-witness method. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1057,
+        "p": [
+          "nava",
+          "nava",
+          "pannarasa",
+          "pannarasa"
+        ]
+      },
+      {
+        "i": 1058,
+        "p": [
+          "nava",
+          "nava",
+          "pannarasa",
+          "pannarasa"
+        ]
+      },
+      {
+        "i": 1059,
+        "p": [
+          "nava",
+          "nava",
+          "pannarasa",
+          "pannarasa"
+        ]
+      },
+      {
+        "i": 1060,
+        "p": [
+          "nava",
+          "nava",
+          "ekādasa",
+          "ekādasa"
+        ]
+      },
+      {
+        "i": 1061,
+        "p": [
+          "nava",
+          "nava",
+          "ekādasa",
+          "ekādasa"
+        ]
+      },
+      {
+        "i": 1062,
+        "p": [
+          "nava",
+          "nava",
+          "ekādasa",
+          "ekādasa"
+        ]
+      },
+      {
+        "i": 1063,
+        "p": [
+          "dve",
+          "dve",
+          "pañca",
+          "pañca"
+        ]
+      },
+      {
+        "i": 1064,
+        "p": [
+          "dve",
+          "dve",
+          "pañca",
+          "pañca"
+        ]
+      },
+      {
+        "i": 1065,
+        "p": [
+          "dve",
+          "dve",
+          "tīṇi",
+          "tīṇi"
+        ]
+      },
+      {
+        "i": 1066,
+        "p": [
+          null,
+          null,
+          "ekaṁ",
+          "ekaṁ"
+        ]
+      },
+      {
+        "i": 1067,
+        "p": [
+          null,
+          null,
+          "ekaṁ",
+          "ekaṁ"
+        ]
+      },
+      {
+        "i": 1068,
+        "p": [
+          null,
+          null,
+          null,
+          "ekaṁ"
+        ]
+      },
+      {
+        "i": 1069,
+        "p": [
+          null,
+          null,
+          "ekaṁ",
+          "ekaṁ"
+        ]
+      }
+    ],
+    "presence": {
+      "both": 9,
+      "equal": 9,
+      "unilateral": []
+    },
+    "absence": {
+      "both": 12,
+      "equal": 12,
+      "unilateral": [
+        1068
+      ]
+    }
+  }
+}

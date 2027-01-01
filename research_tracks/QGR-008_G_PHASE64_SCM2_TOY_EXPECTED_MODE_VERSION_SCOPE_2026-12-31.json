@@ -1,0 +1,69 @@
+{
+  "expected": {
+    "mode": "normalized",
+    "version": "toyNorm1",
+    "root": "toyA"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "match": true,
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "alias",
+      "match": true,
+      "collision": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "old_version",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "future_version",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_mode",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_version",
+      "match": false,
+      "collision": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "collision",
+      "match": true,
+      "collision": true,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R187",
+  "base": "ba7ba2a57b7a1b9a0f0e1ee079d37b6b9e236aae",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE97_SCM2_TOY_STAGE_LOCAL_BINDING_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE97_SCM2_TOY_STAGE_LOCAL_BINDING_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE273_VITAKKATTIKA_PANHA_MUTUALITY_BASE_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE273_VITAKKATTIKA_PANHA_MUTUALITY_BASE_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE266_SAMPLE_COMPLEMENT_POLYNOMIAL_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE266_SAMPLE_COMPLEMENT_POLYNOMIAL_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R187_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R187_2026-12-31.json",
+    "scripts/qgr008_phase273.mjs",
+    "scripts/qgr008g_phase97_stage_binding.mjs",
+    "scripts/qgr009_phase266_complement_polynomial.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

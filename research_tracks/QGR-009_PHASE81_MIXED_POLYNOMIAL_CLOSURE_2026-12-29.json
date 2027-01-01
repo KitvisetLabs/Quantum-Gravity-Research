@@ -1,0 +1,352 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only; no redistribution rights established. Original abstract derivation.",
+  "result": {
+    "rows": [
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 2,
+        "gap": 576,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 3,
+        "gap": 0,
+        "expectedZero": true
+      },
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 4,
+        "gap": 1,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 5,
+        "gap": 0,
+        "expectedZero": true
+      },
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 6,
+        "gap": 585,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 7,
+        "gap": 14464,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 8,
+        "gap": 129825,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 2,
+        "gap": 36,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 3,
+        "gap": 4,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 4,
+        "gap": 0,
+        "expectedZero": true
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 5,
+        "gap": 13,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 6,
+        "gap": 100,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 7,
+        "gap": 369,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 8,
+        "gap": 976,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 2,
+        "gap": 4,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 3,
+        "gap": 0,
+        "expectedZero": true
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 4,
+        "gap": 8,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 5,
+        "gap": 72,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 6,
+        "gap": 288,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 7,
+        "gap": 800,
+        "expectedZero": false
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 8,
+        "gap": 1800,
+        "expectedZero": false
+      }
+    ],
+    "zeros": [
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 3,
+        "gap": 0,
+        "expectedZero": true
+      },
+      {
+        "r1": [
+          2,
+          4
+        ],
+        "r2": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "N": 5,
+        "gap": 0,
+        "expectedZero": true
+      },
+      {
+        "r1": [
+          1,
+          3
+        ],
+        "r2": [
+          2,
+          3
+        ],
+        "N": 4,
+        "gap": 0,
+        "expectedZero": true
+      },
+      {
+        "r1": [
+          1,
+          2
+        ],
+        "r2": [
+          1,
+          2
+        ],
+        "N": 3,
+        "gap": 0,
+        "expectedZero": true
+      }
+    ]
+  }
+}

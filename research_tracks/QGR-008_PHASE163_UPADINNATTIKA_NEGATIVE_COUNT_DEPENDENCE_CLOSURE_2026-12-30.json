@@ -1,0 +1,64 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), anchors75,138–153. Original analysis.",
+  "result": {
+    "negativeResultant": [
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+    ],
+    "increase": [
+      [
+        "naadhipatiyā",
+        6,
+        8
+      ],
+      [
+        "napacchājāte",
+        9,
+        11
+      ],
+      [
+        "naāsevane",
+        9,
+        11
+      ],
+      [
+        "nakamme",
+        2,
+        6
+      ],
+      [
+        "navipāke",
+        6,
+        10
+      ]
+    ],
+    "same": [
+      "Nahetuyā",
+      "naārammaṇe",
+      "naanantare",
+      "nasamanantare",
+      "naaññamaññe",
+      "naupanissaye",
+      "napurejāte",
+      "naāhāre",
+      "naindriye",
+      "najhāne",
+      "namagge",
+      "nasampayutte",
+      "navippayutte",
+      "nonatthiyā",
+      "novigate"
+    ],
+    "sourceSpacing": "na sampayutte",
+    "dependenceClosure": 150,
+    "supportAnalogy": 152,
+    "supportClosure": 153,
+    "scope": "visible textual counts only"
+  }
+}

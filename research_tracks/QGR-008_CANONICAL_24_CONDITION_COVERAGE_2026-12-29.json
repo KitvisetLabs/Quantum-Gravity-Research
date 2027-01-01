@@ -1,0 +1,258 @@
+{
+  "base": "b91818af28cf9ee7a7f654c8486a1307b20a07de",
+  "corpus_examples": 33,
+  "conditions": 24,
+  "coverage": [
+    {
+      "condition": 1,
+      "types": [
+        "hetu"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 2,
+      "types": [
+        "ārammaṇa"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE10_THREE_PATTHANA_TYPED_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 3,
+      "types": [
+        "adhipati"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 4,
+      "types": [
+        "anantara"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE10_THREE_PATTHANA_TYPED_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 5,
+      "types": [
+        "samanantara"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE10_THREE_PATTHANA_TYPED_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 6,
+      "types": [
+        "sahajāta"
+      ],
+      "examples": 2,
+      "files": [
+        "research_tracks/QGR-008_PHASE11_MUTUAL_AND_DIRECTIONAL_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 7,
+      "types": [
+        "aññamañña"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE11_MUTUAL_AND_DIRECTIONAL_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 8,
+      "types": [
+        "nissaya"
+      ],
+      "examples": 3,
+      "files": [
+        "research_tracks/QGR-008_PHASE11_MUTUAL_AND_DIRECTIONAL_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 9,
+      "types": [
+        "upanissaya"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 10,
+      "types": [
+        "purejāta"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE13_TEMPORAL_REPETITION_AND_RESULT_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 11,
+      "types": [
+        "pacchājāta"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE13_TEMPORAL_REPETITION_AND_RESULT_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 12,
+      "types": [
+        "āsevana"
+      ],
+      "examples": 3,
+      "files": [
+        "research_tracks/QGR-008_PHASE13_TEMPORAL_REPETITION_AND_RESULT_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 13,
+      "types": [
+        "kamma"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE13_TEMPORAL_REPETITION_AND_RESULT_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 14,
+      "types": [
+        "vipāka"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE13_TEMPORAL_REPETITION_AND_RESULT_RELATIONS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 15,
+      "types": [
+        "āhāra"
+      ],
+      "examples": 2,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 16,
+      "types": [
+        "indriya"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 17,
+      "types": [
+        "jhāna"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 18,
+      "types": [
+        "magga"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 19,
+      "types": [
+        "sampayutta"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 20,
+      "types": [
+        "vippayutta"
+      ],
+      "examples": 2,
+      "files": [
+        "research_tracks/QGR-008_PHASE14_REMAINING_RELATION_EXAMPLES_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 21,
+      "types": [
+        "atthi"
+      ],
+      "examples": 2,
+      "files": [
+        "research_tracks/QGR-008_PHASE12_PRESENCE_ABSENCE_AND_RELATION_LOSS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 22,
+      "types": [
+        "natthi"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE12_PRESENCE_ABSENCE_AND_RELATION_LOSS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 23,
+      "types": [
+        "vigata"
+      ],
+      "examples": 1,
+      "files": [
+        "research_tracks/QGR-008_PHASE12_PRESENCE_ABSENCE_AND_RELATION_LOSS_2026-12-29.json"
+      ]
+    },
+    {
+      "condition": 24,
+      "types": [
+        "avigata"
+      ],
+      "examples": 2,
+      "files": [
+        "research_tracks/QGR-008_PHASE12_PRESENCE_ABSENCE_AND_RELATION_LOSS_2026-12-29.json"
+      ]
+    }
+  ],
+  "validation": {
+    "new_types": true,
+    "new_examples": true,
+    "all24": true,
+    "corpus_examples": true,
+    "nutriments_distinct": true,
+    "both_directions": true,
+    "source_points": true
+  },
+  "reproduction": "Parse records at prior head plus current phase; group by condition or legacy P-type ID; verify all 1–24, unique label per condition.",
+  "status": "bounded examples only; specialist review pending"
+}

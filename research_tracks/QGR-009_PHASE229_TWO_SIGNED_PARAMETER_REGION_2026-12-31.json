@@ -1,0 +1,82 @@
+{
+  "domain": {
+    "sum": "0<=a+b<3",
+    "b": "0<=b<3/2"
+  },
+  "denominator": 2,
+  "controls": [
+    {
+      "a2": 0,
+      "b2": 0,
+      "r2": 0,
+      "C2": 0,
+      "lower8": 0,
+      "upper8": 24,
+      "pass": true
+    },
+    {
+      "a2": -2,
+      "b2": 2,
+      "r2": 0,
+      "C2": 16,
+      "lower8": 0,
+      "upper8": 8,
+      "pass": true
+    },
+    {
+      "a2": -3,
+      "b2": 2,
+      "r2": -1,
+      "C2": 20,
+      "lower8": -4,
+      "upper8": 8,
+      "pass": false
+    },
+    {
+      "a2": 2,
+      "b2": -1,
+      "r2": 1,
+      "C2": -12,
+      "lower8": -8,
+      "upper8": 20,
+      "pass": false
+    },
+    {
+      "a2": 6,
+      "b2": 0,
+      "r2": 6,
+      "C2": -24,
+      "lower8": 0,
+      "upper8": 0,
+      "pass": false
+    },
+    {
+      "a2": 0,
+      "b2": 3,
+      "r2": 3,
+      "C2": 12,
+      "lower8": 12,
+      "upper8": 0,
+      "pass": false
+    },
+    {
+      "a2": 0,
+      "b2": 2,
+      "r2": 2,
+      "C2": 8,
+      "lower8": 8,
+      "upper8": 8,
+      "pass": true
+    },
+    {
+      "a2": 4,
+      "b2": 1,
+      "r2": 5,
+      "C2": -12,
+      "lower8": 8,
+      "upper8": 4,
+      "pass": true
+    }
+  ],
+  "physicalInference": null
+}

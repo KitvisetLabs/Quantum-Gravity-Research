@@ -1,0 +1,46 @@
+{
+  "source": "Anonymous ancient Paṭṭhāna, Kusalattika Pañhāvāra 1.2.7.1, SuttaCentral archive 2016, VRI/CST lineage with Dhamma Society corrections, https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html lines 2317–2343,2426; ancient Pāli public domain, https://suttacentral.net/licensing?lang=en; accessed 2026-12-29.",
+  "result": {
+    "nutriment_pairs": [
+      "K>K",
+      "K>N",
+      "K>KN",
+      "A>A",
+      "A>N",
+      "A>AN",
+      "N>N"
+    ],
+    "faculty_pairs": [
+      "K>K",
+      "K>N",
+      "K>KN",
+      "A>A",
+      "A>N",
+      "A>AN",
+      "N>N"
+    ],
+    "common": [
+      "K>K",
+      "K>N",
+      "K>KN",
+      "A>A",
+      "A>N",
+      "A>AN",
+      "N>N"
+    ],
+    "working_selected_witness_descriptions": {
+      "nutriment": [
+        "mental_nutriment_aggregate",
+        "mental_nutriment_material",
+        "physical_food_body"
+      ],
+      "faculty": [
+        "mental_faculty_aggregate",
+        "mental_faculty_material",
+        "sensory_faculty_consciousness",
+        "material_life_faculty_material"
+      ]
+    }
+  },
+  "evidence_class": "textual collation or ideal mathematical control"
+}

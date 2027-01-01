@@ -1,0 +1,78 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "own": true,
+      "shape": true,
+      "type": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "own": true,
+      "shape": true,
+      "type": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inherited",
+      "own": false,
+      "shape": true,
+      "type": true,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "numeric_own",
+      "own": true,
+      "shape": true,
+      "type": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "array_own",
+      "own": true,
+      "shape": false,
+      "type": true,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null_own",
+      "own": true,
+      "shape": true,
+      "type": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_context",
+      "own": true,
+      "shape": true,
+      "type": true,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

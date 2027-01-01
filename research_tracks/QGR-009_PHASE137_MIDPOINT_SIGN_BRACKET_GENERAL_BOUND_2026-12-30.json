@@ -1,0 +1,49 @@
+{
+  "source": "Original finite polynomial algebra; prior Phase133 narrow fixed brackets and Phases134–136 exact admissibility; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 4,
+        "boundNumerator": "9",
+        "denominator": "16",
+        "bound": 0.5625,
+        "endpointFailure": true
+      },
+      {
+        "n": 5,
+        "boundNumerator": "45",
+        "denominator": "32",
+        "bound": 1.40625,
+        "endpointFailure": true
+      },
+      {
+        "n": 6,
+        "boundNumerator": "225",
+        "denominator": "64",
+        "bound": 3.515625,
+        "endpointFailure": true
+      },
+      {
+        "n": 7,
+        "boundNumerator": "1575",
+        "denominator": "128",
+        "bound": 12.3046875,
+        "endpointFailure": true
+      },
+      {
+        "n": 8,
+        "boundNumerator": "11025",
+        "denominator": "256",
+        "bound": 43.06640625,
+        "endpointFailure": true
+      },
+      {
+        "n": 9,
+        "boundNumerator": "99225",
+        "denominator": "512",
+        "bound": 193.798828125,
+        "endpointFailure": true
+      }
+    ]
+  }
+}

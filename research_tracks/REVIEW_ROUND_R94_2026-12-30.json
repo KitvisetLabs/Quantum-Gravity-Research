@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R94",
+  "base": "466d1ce89a2322103ea1bc15110074a01795a735",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE4_SYNTHETIC_CALIBRATION_SHIFT_CONTROL_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE4_SYNTHETIC_CALIBRATION_SHIFT_CONTROL_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE180_UPADINNATTIKA_PRESENCE_MIXED_INPUT_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE180_UPADINNATTIKA_PRESENCE_MIXED_INPUT_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE173_COMMON_SHIFT_UPPER_DOUBLE_ROOT_SENSITIVITY_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE173_COMMON_SHIFT_UPPER_DOUBLE_ROOT_SENSITIVITY_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R94_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R94_2026-12-30.json",
+    "scripts/qgr008_phase180.mjs",
+    "scripts/qgr008g_phase4_calibration_shift.mjs",
+    "scripts/qgr009_phase173.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

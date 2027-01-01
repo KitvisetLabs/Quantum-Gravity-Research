@@ -1,0 +1,41 @@
+{
+  "runtime": "JavaScript V8",
+  "operators": [
+    {
+      "name": "EH",
+      "dim_coefficient": 2,
+      "dim_operator": 2
+    },
+    {
+      "name": "R^2",
+      "dim_coefficient": 0,
+      "dim_operator": 4
+    },
+    {
+      "name": "R^3",
+      "dim_coefficient": -2,
+      "dim_operator": 6
+    }
+  ],
+  "sample": [
+    {
+      "denominator": 2,
+      "q_over_Eplanck": 0.5,
+      "epsilon": 0.25,
+      "epsilon_squared": 0.0625
+    },
+    {
+      "denominator": 10,
+      "q_over_Eplanck": 0.1,
+      "epsilon": 0.01,
+      "epsilon_squared": 0.0001
+    },
+    {
+      "denominator": 100,
+      "q_over_Eplanck": 0.01,
+      "epsilon": 0.0001,
+      "epsilon_squared": 1e-8
+    }
+  ],
+  "all_pass": true
+}

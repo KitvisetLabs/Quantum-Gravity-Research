@@ -1,0 +1,53 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "rows": [
+    {
+      "locator": "229.1",
+      "type": "editorial",
+      "completeQuestions": 7
+    },
+    {
+      "locator": "230.1",
+      "type": "displayed",
+      "conjoinedVatthu": 1,
+      "rebirth": 1,
+      "ellipsis": 2
+    },
+    {
+      "locator": "231.1",
+      "type": "displayed",
+      "conjoinedVatthu": 2,
+      "bodyAdhipati": 2,
+      "vipakam": 2,
+      "ellipsis": 3
+    },
+    {
+      "locator": "232.1",
+      "type": "editorial",
+      "rebirthQuestions": 5,
+      "negativePredominanceQuestions": 37,
+      "vipakamInstruction": true
+    },
+    {
+      "locator": "233.1",
+      "type": "editorial",
+      "groupedNegativeConditions": [
+        "immediacy",
+        "contiguity",
+        "mutuality",
+        "decisive support"
+      ],
+      "groupedQuestions": 7,
+      "literalRupaOnly": true,
+      "negativePrenascence": 37,
+      "negativePostnascence": 37,
+      "negativeRepetitionAnalogy": true
+    }
+  ],
+  "empiricalInference": null
+}

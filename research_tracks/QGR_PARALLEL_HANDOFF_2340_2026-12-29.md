@@ -1,0 +1,1 @@
+008 Phase113 integrates R102 actual reported print apparatus, direct images inaccessible in QGR web attempt; no visual claim by QGR beyond LKL report. 009 Phase106 recurrence interval. 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 theory only. Review pending; no physical doctrine equivalence.

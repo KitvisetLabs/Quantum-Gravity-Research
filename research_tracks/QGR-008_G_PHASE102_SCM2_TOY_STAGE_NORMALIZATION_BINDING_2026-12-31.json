@@ -1,0 +1,164 @@
+{
+  "expected": [
+    {
+      "policy": "NFC",
+      "keys": [
+        "é",
+        "x"
+      ]
+    },
+    {
+      "policy": "literal",
+      "keys": [
+        "é",
+        "y"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "stages": [
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "first_decomposed",
+      "stages": [
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "second_decomposed",
+      "stages": [
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": false,
+          "pass": false
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "policies_swapped",
+      "stages": [
+        {
+          "policyMatch": false,
+          "unique": true,
+          "keyMatch": true,
+          "pass": false
+        },
+        {
+          "policyMatch": false,
+          "unique": true,
+          "keyMatch": true,
+          "pass": false
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "both_nfc",
+      "stages": [
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": false,
+          "unique": true,
+          "keyMatch": true,
+          "pass": false
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "first_collision",
+      "stages": [
+        {
+          "policyMatch": true,
+          "unique": false,
+          "keyMatch": false,
+          "pass": false
+        },
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_second_policy",
+      "stages": [
+        {
+          "policyMatch": true,
+          "unique": true,
+          "keyMatch": true,
+          "pass": true
+        },
+        {
+          "policyMatch": false,
+          "unique": true,
+          "keyMatch": true,
+          "pass": false
+        }
+      ],
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

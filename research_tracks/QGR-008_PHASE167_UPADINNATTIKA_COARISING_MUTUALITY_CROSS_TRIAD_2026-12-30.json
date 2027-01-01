@@ -1,0 +1,62 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json) anchors196–207, [1.4 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json) anchors267–280. Original analysis.",
+  "result": {
+    "upadinnattika": {
+      "coarising": [
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204
+      ],
+      "mutuality": [
+        205,
+        206,
+        207
+      ],
+      "rebirthCoarising": [
+        196
+      ],
+      "rebirthMutuality": [
+        205
+      ]
+    },
+    "vipakattika": {
+      "coarising": [
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273
+      ],
+      "mutuality": [
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "rebirthCoarising": [
+        270,
+        271,
+        272
+      ],
+      "rebirthMutuality": [
+        274,
+        275,
+        276,
+        279,
+        280
+      ]
+    },
+    "scope": "visible textual anchors only"
+  }
+}

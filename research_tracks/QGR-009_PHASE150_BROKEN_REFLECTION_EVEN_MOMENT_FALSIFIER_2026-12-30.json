@@ -1,0 +1,64 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase149 reflection and Phase148 all-order identity; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "roots": [
+          "-3",
+          "1",
+          "2"
+        ],
+        "p3": "-18",
+        "evenIndex": 6,
+        "oppositeShiftEvenMomentDifference": "-72"
+      },
+      {
+        "n": 5,
+        "roots": [
+          "-5",
+          "-1",
+          "0",
+          "2",
+          "4"
+        ],
+        "p3": "-54",
+        "evenIndex": 8,
+        "oppositeShiftEvenMomentDifference": "-288"
+      },
+      {
+        "n": 7,
+        "roots": [
+          "-7",
+          "-3",
+          "-2",
+          "0",
+          "2",
+          "4",
+          "6"
+        ],
+        "p3": "-90",
+        "evenIndex": 10,
+        "oppositeShiftEvenMomentDifference": "-600"
+      },
+      {
+        "n": 9,
+        "roots": [
+          "-9",
+          "-5",
+          "-4",
+          "-2",
+          "0",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "p3": "-126",
+        "evenIndex": 12,
+        "oppositeShiftEvenMomentDifference": "-1008"
+      }
+    ],
+    "scope": "centered finite asymmetric roots"
+  }
+}

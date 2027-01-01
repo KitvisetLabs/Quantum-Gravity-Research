@@ -1,0 +1,79 @@
+{
+  "expected": {
+    "path": [
+      "payload",
+      "1",
+      "label"
+    ],
+    "value": "red"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "typed": true,
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "typed": true,
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "numeric_token",
+      "typed": false,
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null_token",
+      "typed": false,
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "empty_token",
+      "typed": true,
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_array",
+      "typed": false,
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_value",
+      "typed": true,
+      "pathMatch": true,
+      "valueMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

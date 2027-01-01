@@ -1,0 +1,7 @@
+# QGR009 Phase18 — 2D Einstein tensor degeneracy with nonzero curvature
+
+Sean M. Carroll, Lecture Notes on General Relativity (1997), §3 eq.3.106 and Einstein tensor definition, https://ned.ipac.caltech.edu/level5/March01/Carroll3/Carroll3.html ; Cambridge Part III General Relativity examples sheet 2, exercises 8 and 10, https://www.damtp.cam.ac.uk/user/us248/Lectures/Examples/GR/3R1b.pdf#page=2 (exact author and revision unverified, institutional source; reference only). Independently derived and coded, no copied text.
+
+In a d-dimensional local Lorentzian orthonormal frame for constant sectional curvature K, R_abcd=K(g_ac g_bd−g_ad g_bc). Independent contraction gives Ric=(d−1)Kg, R=d(d−1)K, G=(1−d/2)(d−1)Kg, tr(G)=(1−d/2)R. Test all d=2,3,4,5 and K=0,±1 via component loops (12 cases). At d=2, K=±1 gives scalar ±2 but G exactly zero; in higher d nonzero K gives nonzero G. General two-dimensional Riemann identity (Cambridge exercise 10) implies G=0 even for variable curvature. Thus zero Einstein tensor alone does not imply flatness in d=2; this follows from geometry, not quantum dynamics. No physical source solution or experiment proposed. No equivalence asserted between different dimensional gravitational theories.
+
+Abhidhamma working method: isolate dimension/curvature as distinct context; negative and flat controls constrain claims, doctrine not physics proof. V8 exact loops passed; node scripts/qgr009_phase18_einstein_tensor_dimension.mjs. Next independent review of low-dimensional curvature identities and action boundary assumptions.

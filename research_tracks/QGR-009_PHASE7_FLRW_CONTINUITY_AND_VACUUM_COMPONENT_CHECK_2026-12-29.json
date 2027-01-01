@@ -1,0 +1,105 @@
+{
+  "runtime": "JavaScript V8",
+  "tolerance": 1e-12,
+  "results": [
+    {
+      "name": "dust",
+      "a": 1,
+      "w": 0,
+      "rho": 1,
+      "volume": 1,
+      "energy": 1,
+      "p": 0,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "dust",
+      "a": 2,
+      "w": 0,
+      "rho": 0.125,
+      "volume": 8,
+      "energy": 1,
+      "p": 0,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "dust",
+      "a": 4,
+      "w": 0,
+      "rho": 0.015625,
+      "volume": 64,
+      "energy": 1,
+      "p": 0,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "radiation",
+      "a": 1,
+      "w": 0.3333333333333333,
+      "rho": 1,
+      "volume": 1,
+      "energy": 1,
+      "p": 0.3333333333333333,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "radiation",
+      "a": 2,
+      "w": 0.3333333333333333,
+      "rho": 0.0625,
+      "volume": 8,
+      "energy": 0.5,
+      "p": 0.020833333333333332,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "radiation",
+      "a": 4,
+      "w": 0.3333333333333333,
+      "rho": 0.00390625,
+      "volume": 64,
+      "energy": 0.25,
+      "p": 0.0013020833333333333,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "constant-vacuum component",
+      "a": 1,
+      "w": -1,
+      "rho": 1,
+      "volume": 1,
+      "energy": 1,
+      "p": -1,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "constant-vacuum component",
+      "a": 2,
+      "w": -1,
+      "rho": 1,
+      "volume": 8,
+      "energy": 8,
+      "p": -1,
+      "continuity_residual": 0,
+      "work_residual": 0
+    },
+    {
+      "name": "constant-vacuum component",
+      "a": 4,
+      "w": -1,
+      "rho": 1,
+      "volume": 64,
+      "energy": 64,
+      "p": -1,
+      "continuity_residual": 0,
+      "work_residual": 0
+    }
+  ]
+}

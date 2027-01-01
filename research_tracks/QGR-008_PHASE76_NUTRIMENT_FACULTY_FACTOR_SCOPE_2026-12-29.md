@@ -1,0 +1,7 @@
+# Phase 76 — Factor relation local parallel and exception
+
+Independently inspect actual Bilara four seven-header grids. Normalize only relation stem, named factor and associated feminine/neuter adjective suffix; trim outer whitespace. First six rows against nutriment: 17 exact, 18 after em-dash whitespace normalization (844 variant). U→U differs all three from nutriment; jhāna/path match each other. This is formulaic wording, not identical mechanism, nutrition, medicine or physical law. R08/LKL source method.
+
+Source: KitvisetLabs R08 shared witness/dependence groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1832b45a82234d096e6161c99c8a0fd9a4b3bcc6/research/integration/CROSS_PROJECT_INTEGRATION_R08.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; independently read SuttaCentral Bilara Paṭṭhāna1.2:832–859 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain; LKL R65 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/284cfd5fb17c166a2cffa6d5d55e2f4548f67ce1/RESEARCH_METHOD/LKL_WP05_R65_NUTRIMENT_FACULTY_FACTOR_SCOPE.md .
+
+[Structured result](QGR-008_PHASE76_NUTRIMENT_FACULTY_FACTOR_SCOPE_2026-12-29.json). Reproduce: `node scripts/qgr008_phase76_factor_scope.mjs`; V8 checked, independent review pending.

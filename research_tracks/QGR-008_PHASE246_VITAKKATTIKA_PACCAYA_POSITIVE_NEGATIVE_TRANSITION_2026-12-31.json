@@ -1,0 +1,36 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "rows": [
+    {
+      "locator": "217.1",
+      "type": "root closure"
+    },
+    {
+      "locator": "218.1",
+      "type": "editorial differences",
+      "predominance": 37,
+      "prenascence": 21,
+      "repetition": 21,
+      "grouped21": true
+    },
+    {
+      "locator": "219.1",
+      "type": "negative opening",
+      "negativeRootQuestions": 33,
+      "places": 7,
+      "moha": 7,
+      "negativeObjectCittasamutthana": 7
+    },
+    {
+      "locator": "220.1",
+      "type": "negative predominance instruction",
+      "questions": 7
+    }
+  ],
+  "empiricalInference": null
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R97",
+  "base": "a4a32141569b502c54ef373cef571aac1a5dad71",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE7_SCM2_THIRD_ORDINARY_CANDIDATE_AMBIGUITY_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE7_SCM2_THIRD_ORDINARY_CANDIDATE_AMBIGUITY_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE183_UPADINNATTIKA_CONDITIONAL_COUNT_ABBREVIATION_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE183_UPADINNATTIKA_CONDITIONAL_COUNT_ABBREVIATION_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE176_COMMON_SHIFT_UPPER_SPLIT_ASYMMETRY_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE176_COMMON_SHIFT_UPPER_SPLIT_ASYMMETRY_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R97_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R97_2026-12-30.json",
+    "scripts/qgr008_phase183.mjs",
+    "scripts/qgr008g_phase7_third_candidate.mjs",
+    "scripts/qgr009_phase176.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

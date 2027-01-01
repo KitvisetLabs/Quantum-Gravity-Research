@@ -1,0 +1,30 @@
+{
+  "immediate": [
+    "K>K",
+    "K>N",
+    "A>A",
+    "A>N",
+    "N>N",
+    "N>K",
+    "N>A"
+  ],
+  "repetition": [
+    "K>K",
+    "A>A",
+    "N>N"
+  ],
+  "coarse_subset": true,
+  "joint_count_reported": 3,
+  "subtypeN": {
+    "immediate": [
+      "resultant",
+      "functional"
+    ],
+    "repetition": [
+      "functional"
+    ]
+  },
+  "identical_N_N_witness_domain": false,
+  "scope": "Pañhāvāra 1.2.7.1 Anantara and Āsevana",
+  "source": "Ancient canonical Pāli Paṭṭhāna Kusalattika 1.2.7.1 Vibhaṅgavāra Anantara, Āsevana and Suddha count, Anantarasabhāga pair count, archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; public-domain ancient Pāli https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision unverified."
+}

@@ -1,0 +1,38 @@
+{
+  "source": "Original finite polynomial algebra; prior Phase150 broken reflection and Phase148 formal coefficients, reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "roots": [
+      "-9",
+      "-5",
+      "-1",
+      "7",
+      "8"
+    ],
+    "p1": "0",
+    "p3": "0",
+    "p5": "-12600",
+    "evenMomentDifferences": [
+      {
+        "k": 2,
+        "diff": "0"
+      },
+      {
+        "k": 4,
+        "diff": "0"
+      },
+      {
+        "k": 6,
+        "diff": "0"
+      },
+      {
+        "k": 8,
+        "diff": "0"
+      },
+      {
+        "k": 10,
+        "diff": "-50400"
+      }
+    ],
+    "firstEvenDistinction": 10
+  }
+}

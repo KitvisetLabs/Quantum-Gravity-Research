@@ -1,0 +1,29 @@
+{
+  "source": "Original numeric bisection check against Phase181 symbolic limit; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "limit": 1.326206861016103e-8,
+    "cases": [
+      {
+        "e": 1,
+        "u": 0.08867523994128906,
+        "v": 0.08904936573910152,
+        "coef": 1.3262891391044307e-8,
+        "relativeError": 0.00006204016186779995
+      },
+      {
+        "e": 0.1,
+        "u": 0.028081741636168556,
+        "v": 0.02811915302228217,
+        "coef": 1.3262150769531618e-8,
+        "relativeError": 0.000006195064510835463
+      },
+      {
+        "e": 0.01,
+        "u": 0.008884262260003509,
+        "v": 0.008888003386678927,
+        "coef": 1.326207563669276e-8,
+        "relativeError": 5.298216994598894e-7
+      }
+    ]
+  }
+}

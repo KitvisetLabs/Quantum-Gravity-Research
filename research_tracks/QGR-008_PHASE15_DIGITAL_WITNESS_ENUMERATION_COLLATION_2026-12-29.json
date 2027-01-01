@@ -1,0 +1,246 @@
+{
+  "base": "46fdd4f901e35a606d5d07bd5640f528f6ef14f0",
+  "sources": [
+    {
+      "creator": "Traditional Paṭṭhāna; VRI Chaṭṭha Saṅgāyana via SuttaCentral, Walshe/Sujato",
+      "version": "2016-08-13",
+      "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+      "rights": "Ancient source public domain https://suttacentral.net/licensing?lang=en",
+      "accessed": "2026-12-29"
+    },
+    {
+      "creator": "Traditional Paṭṭhāna, CST VRI via OpenTipitaka",
+      "version": "digital display accessed 2026-12-29; exact version unknown",
+      "url": "https://www.opentipitaka.org/texts/abh03m7_mul?ui=en",
+      "rights": "OpenTipitaka-created content CC BY-NC-SA 4.0, third-party roots separate https://www.opentipitaka.org/about; only ancient names compared",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "sc": "Hetupaccayo",
+      "ot": "Hetupaccayo",
+      "normalized_sc": "hetu",
+      "normalized_ot": "hetu",
+      "corpus": "hetu",
+      "same": true
+    },
+    {
+      "id": 2,
+      "sc": "āramma­ṇa­pac­cayo",
+      "ot": "ārammaṇapaccayo",
+      "normalized_sc": "ārammaṇa",
+      "normalized_ot": "ārammaṇa",
+      "corpus": "ārammaṇa",
+      "same": true
+    },
+    {
+      "id": 3,
+      "sc": "adhipa­ti­pac­cayo",
+      "ot": "adhipatipaccayo",
+      "normalized_sc": "adhipati",
+      "normalized_ot": "adhipati",
+      "corpus": "adhipati",
+      "same": true
+    },
+    {
+      "id": 4,
+      "sc": "ananta­ra­pac­cayo",
+      "ot": "anantarapaccayo",
+      "normalized_sc": "anantara",
+      "normalized_ot": "anantara",
+      "corpus": "anantara",
+      "same": true
+    },
+    {
+      "id": 5,
+      "sc": "samananta­ra­pac­cayo",
+      "ot": "samanantarapaccayo",
+      "normalized_sc": "samanantara",
+      "normalized_ot": "samanantara",
+      "corpus": "samanantara",
+      "same": true
+    },
+    {
+      "id": 6,
+      "sc": "sahajā­ta­pac­cayo",
+      "ot": "sahajātapaccayo",
+      "normalized_sc": "sahajāta",
+      "normalized_ot": "sahajāta",
+      "corpus": "sahajāta",
+      "same": true
+    },
+    {
+      "id": 7,
+      "sc": "añña­mañña­pac­cayo",
+      "ot": "aññamaññapaccayo",
+      "normalized_sc": "aññamañña",
+      "normalized_ot": "aññamañña",
+      "corpus": "aññamañña",
+      "same": true
+    },
+    {
+      "id": 8,
+      "sc": "nissayapaccayo",
+      "ot": "nissayapaccayo",
+      "normalized_sc": "nissaya",
+      "normalized_ot": "nissaya",
+      "corpus": "nissaya",
+      "same": true
+    },
+    {
+      "id": 9,
+      "sc": "upa­nissa­ya­pac­cayo",
+      "ot": "upanissayapaccayo",
+      "normalized_sc": "upanissaya",
+      "normalized_ot": "upanissaya",
+      "corpus": "upanissaya",
+      "same": true
+    },
+    {
+      "id": 10,
+      "sc": "pure­jāta­pac­cayo",
+      "ot": "purejātapaccayo",
+      "normalized_sc": "purejāta",
+      "normalized_ot": "purejāta",
+      "corpus": "purejāta",
+      "same": true
+    },
+    {
+      "id": 11,
+      "sc": "pacchā­jāta­pac­cayo",
+      "ot": "pacchājātapaccayo",
+      "normalized_sc": "pacchājāta",
+      "normalized_ot": "pacchājāta",
+      "corpus": "pacchājāta",
+      "same": true
+    },
+    {
+      "id": 12,
+      "sc": "āsevanapaccayo",
+      "ot": "āsevanapaccayo",
+      "normalized_sc": "āsevana",
+      "normalized_ot": "āsevana",
+      "corpus": "āsevana",
+      "same": true
+    },
+    {
+      "id": 13,
+      "sc": "kammapaccayo",
+      "ot": "kammapaccayo",
+      "normalized_sc": "kamma",
+      "normalized_ot": "kamma",
+      "corpus": "kamma",
+      "same": true
+    },
+    {
+      "id": 14,
+      "sc": "vipākapaccayo",
+      "ot": "vipākapaccayo",
+      "normalized_sc": "vipāka",
+      "normalized_ot": "vipāka",
+      "corpus": "vipāka",
+      "same": true
+    },
+    {
+      "id": 15,
+      "sc": "āhārapaccayo",
+      "ot": "āhārapaccayo",
+      "normalized_sc": "āhāra",
+      "normalized_ot": "āhāra",
+      "corpus": "āhāra",
+      "same": true
+    },
+    {
+      "id": 16,
+      "sc": "indriyapaccayo",
+      "ot": "indriyapaccayo",
+      "normalized_sc": "indriya",
+      "normalized_ot": "indriya",
+      "corpus": "indriya",
+      "same": true
+    },
+    {
+      "id": 17,
+      "sc": "jhānapaccayo",
+      "ot": "jhānapaccayo",
+      "normalized_sc": "jhāna",
+      "normalized_ot": "jhāna",
+      "corpus": "jhāna",
+      "same": true
+    },
+    {
+      "id": 18,
+      "sc": "maggapaccayo",
+      "ot": "maggapaccayo",
+      "normalized_sc": "magga",
+      "normalized_ot": "magga",
+      "corpus": "magga",
+      "same": true
+    },
+    {
+      "id": 19,
+      "sc": "sam­payut­ta­pac­cayo",
+      "ot": "sampayuttapaccayo",
+      "normalized_sc": "sampayutta",
+      "normalized_ot": "sampayutta",
+      "corpus": "sampayutta",
+      "same": true
+    },
+    {
+      "id": 20,
+      "sc": "vippa­yutta­pac­cayo",
+      "ot": "vippayuttapaccayo",
+      "normalized_sc": "vippayutta",
+      "normalized_ot": "vippayutta",
+      "corpus": "vippayutta",
+      "same": true
+    },
+    {
+      "id": 21,
+      "sc": "atthipaccayo",
+      "ot": "atthipaccayo",
+      "normalized_sc": "atthi",
+      "normalized_ot": "atthi",
+      "corpus": "atthi",
+      "same": true
+    },
+    {
+      "id": 22,
+      "sc": "natthipaccayo",
+      "ot": "natthipaccayo",
+      "normalized_sc": "natthi",
+      "normalized_ot": "natthi",
+      "corpus": "natthi",
+      "same": true
+    },
+    {
+      "id": 23,
+      "sc": "vigatapaccayo",
+      "ot": "vigatapaccayo",
+      "normalized_sc": "vigata",
+      "normalized_ot": "vigata",
+      "corpus": "vigata",
+      "same": true
+    },
+    {
+      "id": 24,
+      "sc": "aviga­tapacca­yoti",
+      "ot": "avigatapaccayoti",
+      "normalized_sc": "avigata",
+      "normalized_ot": "avigata",
+      "corpus": "avigata",
+      "same": true
+    }
+  ],
+  "checks": {
+    "all_24": true,
+    "unique": true,
+    "all_agree": true,
+    "manifest_examples": true
+  },
+  "runtime": "JavaScript V8",
+  "normalization": "NFC, remove U+00AD, lowercase, strip paccayo/paccayoti terminal suffix",
+  "independence": "shared CST/VRI lineage; not independent manuscript witnesses"
+}

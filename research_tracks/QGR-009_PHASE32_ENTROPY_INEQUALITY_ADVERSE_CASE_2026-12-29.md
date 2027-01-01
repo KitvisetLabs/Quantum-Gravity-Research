@@ -1,0 +1,7 @@
+# Purity inequality can fail to detect nonseparability
+
+Recalculate source Eq.41 singlet/projector mixture p|ψ−><ψ−|+(1−p)|00><00|. Seven rational p values demonstrate partial transpose principal minor −p²/4, negative for any p>0. Global purity=(1−p)²+p² and local purity=(1−p/2)²+(p/2)²; global ≤ local for p≤2/3 by independent algebra. The article highlights p≤1/3 as a range where order-two entropy inequality holds, and our exact calculation independently confirms that range while finding the larger bound for this explicit family (no claim source said iff). Initial attempted test for ≤1/3 failed at p=1/2; corrected using purity directly. This demonstrates conditional falsification and no transfer of white-mixture entanglement threshold. No hardware or field claim.
+
+Source: Michał Horodecki, Paweł Horodecki, Ryszard Horodecki, Separability of Mixed States: Necessary and Sufficient Conditions, arXiv:quant-ph/9605038v2 26 June 1996, Eq.41, Eq.50 and 2-entropy discussion, https://arxiv.org/abs/quant-ph/9605038 ; DOI 10.1016/S0375-9601(96)00706-2. Rights unverified, original independent rational arithmetic of stated example; no source passage copied. Accessed 2026-12-29.
+
+[Structured result](QGR-009_PHASE32_ENTROPY_INEQUALITY_ADVERSE_CASE_2026-12-29.json). Reproduce: `node scripts/qgr009_phase32_entropy_adverse_case.mjs`; V8 checked, independent review pending. No device or empirical claim.

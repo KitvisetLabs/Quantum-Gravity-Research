@@ -1,0 +1,153 @@
+{
+  "graph": {
+    "A": [],
+    "B": [],
+    "C": [],
+    "a": [
+      "A"
+    ],
+    "ab": [
+      "A",
+      "B"
+    ],
+    "bc": [
+      "B",
+      "C"
+    ],
+    "c": [
+      "C"
+    ],
+    "mixed": [
+      "A",
+      "missing"
+    ],
+    "loop": [
+      "loop"
+    ]
+  },
+  "cases": [
+    {
+      "a": "a",
+      "b": "ab",
+      "x": {
+        "status": "resolved",
+        "roots": [
+          "A"
+        ]
+      },
+      "y": {
+        "status": "resolved",
+        "roots": [
+          "A",
+          "B"
+        ]
+      },
+      "overlap": [
+        "A"
+      ],
+      "syntheticDisjoint": false,
+      "independentMeasurement": false
+    },
+    {
+      "a": "ab",
+      "b": "bc",
+      "x": {
+        "status": "resolved",
+        "roots": [
+          "A",
+          "B"
+        ]
+      },
+      "y": {
+        "status": "resolved",
+        "roots": [
+          "B",
+          "C"
+        ]
+      },
+      "overlap": [
+        "B"
+      ],
+      "syntheticDisjoint": false,
+      "independentMeasurement": false
+    },
+    {
+      "a": "a",
+      "b": "c",
+      "x": {
+        "status": "resolved",
+        "roots": [
+          "A"
+        ]
+      },
+      "y": {
+        "status": "resolved",
+        "roots": [
+          "C"
+        ]
+      },
+      "overlap": [],
+      "syntheticDisjoint": true,
+      "independentMeasurement": false
+    },
+    {
+      "a": "mixed",
+      "b": "c",
+      "x": {
+        "status": "incomplete_parent",
+        "roots": []
+      },
+      "y": {
+        "status": "resolved",
+        "roots": [
+          "C"
+        ]
+      },
+      "overlap": null,
+      "syntheticDisjoint": null,
+      "independentMeasurement": false
+    },
+    {
+      "a": "loop",
+      "b": "a",
+      "x": {
+        "status": "incomplete_parent",
+        "roots": []
+      },
+      "y": {
+        "status": "resolved",
+        "roots": [
+          "A"
+        ]
+      },
+      "overlap": null,
+      "syntheticDisjoint": null,
+      "independentMeasurement": false
+    },
+    {
+      "a": "ab",
+      "b": "c",
+      "x": {
+        "status": "resolved",
+        "roots": [
+          "A",
+          "B"
+        ]
+      },
+      "y": {
+        "status": "resolved",
+        "roots": [
+          "C"
+        ]
+      },
+      "overlap": [],
+      "syntheticDisjoint": true,
+      "independentMeasurement": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "acceptedEvidence": false,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

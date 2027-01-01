@@ -1,0 +1,3 @@
+# 17:10 parallel handoff PR #4
+
+[008 Phase36](QGR-008_PHASE36_NUTRIMENT_FACULTY_WITNESS_BOUNDARY_2026-12-29.md), [009 Phase29](QGR-009_PHASE29_PARTIAL_TRANSPOSE_NEGATIVE_WITNESS_2026-12-29.md); 001 canonical and Peres references; 002 partial transpose; 003 same marginal state distinction; 004 condition witness boundary; 005 V8 replay scripts, independent review pending; 006 no empirical increment; 007 no black-hole increment; 008 nutriment/faculty witness difference; 009 positivity control. Other A–F/MATH01–07 and MATH01–08 remain previous status; no merge; doctrine distinct from physical evidence.

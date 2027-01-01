@@ -1,0 +1,7 @@
+# QGR008 Phase95 — miscellany tail differences
+
+Direct 1254→1255 removes object and no shared counts change; 1255→1256 removes predominance/decisive support and all 16 shared counts change. 1254→1257 removes faculty and all 18 remaining change. 1256 vs1257 shared counts equal but different label sets. LKL R83 same witness; equal count words cannot establish same condition context. Doctrinal enumeration only, no empirical power or spiritual ranking.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1254–1257](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient text [public domain](https://suttacentral.net/licensing?lang=en). [LKL R83](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/57801bf9307abf853debb251335ced0ab6446ee1/RESEARCH_METHOD/LKL_WP05_R83_MIXED_SUPPORT_MISCELLANY.md), [Love Money R17](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/7514840e1b29e476065067b68742a345f3e2a35c/research/integration/CROSS_PROJECT_INTEGRATION_R17.md), same witness; accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE95_SUPPORT_MISCELLANY_TAIL_DIFFERENCE_2026-12-29.json), reproduce `node scripts/qgr008_phase95_support_miscellany.mjs`; V8 verified, independent review pending.

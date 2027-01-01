@@ -1,0 +1,80 @@
+{
+  "source": "Anonymous ancient Paṭṭhāna, Kusalattika Pañhāvāra 1.2.7.1, archive SuttaCentral 2016, VRI/CST lineage with Dhamma Society corrections, https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html lines 2120–2160,2385–2426,2750–2783; public-domain ancient Pāli, https://suttacentral.net/licensing?lang=en; accessed 2026-12-29.",
+  "result": {
+    "presence": [
+      "K>K",
+      "K>N",
+      "K>KN",
+      "A>A",
+      "A>N",
+      "A>AN",
+      "N>N",
+      "N>K",
+      "N>A",
+      "KN>K",
+      "KN>N",
+      "AN>A",
+      "AN>N"
+    ],
+    "absence": [
+      "K>K",
+      "K>N",
+      "A>A",
+      "A>N",
+      "N>N",
+      "N>K",
+      "N>A"
+    ],
+    "commonPairs": [
+      "K>K",
+      "K>N",
+      "A>A",
+      "A>N",
+      "N>N",
+      "N>K",
+      "N>A"
+    ],
+    "p": {
+      "hetu": 7,
+      "arammana": 3,
+      "adhipati": 8,
+      "sahajata": 9,
+      "annamanna": 3,
+      "nissaya": 13,
+      "upanissaya": 1,
+      "purejata": 3,
+      "pacchajata": 3,
+      "kamma": 7,
+      "vipaka": 1,
+      "ahara": 7,
+      "indriya": 7,
+      "jhana": 7,
+      "magga": 7,
+      "sampayutta": 3,
+      "vippayutta": 5,
+      "avigata": 13
+    },
+    "n": {
+      "anantara": 7,
+      "samanantara": 7,
+      "upanissaya": 7,
+      "asevana": 3,
+      "kamma": 1,
+      "vigata": 7
+    },
+    "commonPartners": [
+      [
+        "upanissaya",
+        1,
+        7
+      ],
+      [
+        "kamma",
+        7,
+        1
+      ]
+    ],
+    "explicit_joint_presence_absence": null
+  },
+  "evidence_class": "textual collation or ideal mathematical control"
+}

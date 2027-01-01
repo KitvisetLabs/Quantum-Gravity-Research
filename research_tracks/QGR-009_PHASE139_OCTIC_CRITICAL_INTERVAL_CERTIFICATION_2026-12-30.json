@@ -1,0 +1,46 @@
+{
+  "source": "Original finite polynomial algebra, prior Phase137 midpoint and Phase138 critical certification; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "lower": "-11025/256",
+    "upper": [
+      56.13731670587032,
+      56.13734932147664
+    ],
+    "criticalBounds": [
+      {
+        "lo": "4442360",
+        "hi": "4442361",
+        "magnitudeLower": "14371153076702801974016520840",
+        "magnitudeUpper": "14371161426298019325579584000",
+        "den": "256000000000000000000000000",
+        "epsilonMagnitude": [
+          56.13731670587032,
+          56.13734932147664
+        ]
+      },
+      {
+        "lo": "17860263",
+        "hi": "17860264",
+        "magnitudeLower": "33212994836399283820074882624",
+        "magnitudeUpper": "33213006273263329296426882624",
+        "den": "256000000000000000000000000",
+        "epsilonMagnitude": [
+          129.7382610796847,
+          129.73830575493488
+        ]
+      },
+      {
+        "lo": "40697375",
+        "hi": "40697376",
+        "magnitudeLower": "163993823551281849395187500000",
+        "magnitudeUpper": "163993863055380761427750912000",
+        "den": "256000000000000000000000000",
+        "epsilonMagnitude": [
+          640.6008732471947,
+          640.6010275600811
+        ]
+      }
+    ],
+    "scope": "finite polynomial only"
+  }
+}

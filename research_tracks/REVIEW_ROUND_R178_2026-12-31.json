@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R178",
+  "base": "3da773c845f94fa9645c3298aeb8bfe22096b15d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE88_SCM2_TOY_GROUP_SIZE_PARTITION_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE88_SCM2_TOY_GROUP_SIZE_PARTITION_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE264_VITAKKATTIKA_PANHA_IMMEDIACY_TRANSITION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE264_VITAKKATTIKA_PANHA_IMMEDIACY_TRANSITION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE257_SIGN_RUN_LENGTH_COLLISION_FRACTION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE257_SIGN_RUN_LENGTH_COLLISION_FRACTION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R178_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R178_2026-12-31.json",
+    "scripts/qgr008_phase264.mjs",
+    "scripts/qgr008g_phase88_group_size_partition.mjs",
+    "scripts/qgr009_phase257_run_collision.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

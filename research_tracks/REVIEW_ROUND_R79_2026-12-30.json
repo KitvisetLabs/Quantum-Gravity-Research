@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R79",
+  "base": "9ba964709da23c7d26b7f2c8fab87e25dc026cce",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE165_UPADINNATTIKA_QUESTION_CAUSE_OBJECT_CROSS_TRIAD_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE165_UPADINNATTIKA_QUESTION_CAUSE_OBJECT_CROSS_TRIAD_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE158_GENERAL_SHARED_LOWER_MOMENT_CANCELLATION_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE158_GENERAL_SHARED_LOWER_MOMENT_CANCELLATION_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R79_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R79_2026-12-30.json",
+    "scripts/qgr008_phase165_question_cause_object_cross_triad.mjs",
+    "scripts/qgr009_phase158_general_shared_moment_cancellation.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,322 @@
+{
+  "rows": [
+    {
+      "r": "213839400000000000000",
+      "C": "855357600000000000000",
+      "quarterLowerMargin": "0",
+      "guaranteedUniform": true,
+      "sample": [
+        {
+          "t": [
+            "0",
+            "4"
+          ],
+          "lowerMargin": "3421430400000000000000",
+          "upperMargin": "10264291200000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "4"
+          ],
+          "lowerMargin": "855357600000000000000",
+          "upperMargin": "13685721600000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "2",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "15396436800000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "3",
+            "4"
+          ],
+          "lowerMargin": "855357600000000000000",
+          "upperMargin": "15396436800000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "4",
+            "4"
+          ],
+          "lowerMargin": "3421430400000000000000",
+          "upperMargin": "13685721600000000000000",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "213839400000000000000",
+      "C": "855357600000000000001",
+      "quarterLowerMargin": "-1",
+      "guaranteedUniform": false,
+      "sample": [
+        {
+          "t": [
+            "0",
+            "4"
+          ],
+          "lowerMargin": "3421430400000000000000",
+          "upperMargin": "10264291200000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "4"
+          ],
+          "lowerMargin": "855357599999999999997",
+          "upperMargin": "13685721600000000000003",
+          "pass": true
+        },
+        {
+          "t": [
+            "2",
+            "4"
+          ],
+          "lowerMargin": "-4",
+          "upperMargin": "15396436800000000000004",
+          "pass": false
+        },
+        {
+          "t": [
+            "3",
+            "4"
+          ],
+          "lowerMargin": "855357599999999999997",
+          "upperMargin": "15396436800000000000003",
+          "pass": true
+        },
+        {
+          "t": [
+            "4",
+            "4"
+          ],
+          "lowerMargin": "3421430400000000000000",
+          "upperMargin": "13685721600000000000000",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "213839400000000000000",
+      "C": "855357599999999999999",
+      "quarterLowerMargin": "1",
+      "guaranteedUniform": true,
+      "sample": [
+        {
+          "t": [
+            "0",
+            "4"
+          ],
+          "lowerMargin": "3421430400000000000000",
+          "upperMargin": "10264291200000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "4"
+          ],
+          "lowerMargin": "855357600000000000003",
+          "upperMargin": "13685721599999999999997",
+          "pass": true
+        },
+        {
+          "t": [
+            "2",
+            "4"
+          ],
+          "lowerMargin": "4",
+          "upperMargin": "15396436799999999999996",
+          "pass": true
+        },
+        {
+          "t": [
+            "3",
+            "4"
+          ],
+          "lowerMargin": "855357600000000000003",
+          "upperMargin": "15396436799999999999997",
+          "pass": true
+        },
+        {
+          "t": [
+            "4",
+            "4"
+          ],
+          "lowerMargin": "3421430400000000000000",
+          "upperMargin": "13685721600000000000000",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "0",
+      "C": "0",
+      "quarterLowerMargin": "0",
+      "guaranteedUniform": true,
+      "sample": [
+        {
+          "t": [
+            "0",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "13685721600000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "14541079200000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "2",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "15396436800000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "3",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "16251794400000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "4",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "17107152000000000000000",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "0",
+      "C": "1",
+      "quarterLowerMargin": "-1",
+      "guaranteedUniform": false,
+      "sample": [
+        {
+          "t": [
+            "0",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "13685721600000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "1",
+            "4"
+          ],
+          "lowerMargin": "-3",
+          "upperMargin": "14541079200000000000003",
+          "pass": false
+        },
+        {
+          "t": [
+            "2",
+            "4"
+          ],
+          "lowerMargin": "-4",
+          "upperMargin": "15396436800000000000004",
+          "pass": false
+        },
+        {
+          "t": [
+            "3",
+            "4"
+          ],
+          "lowerMargin": "-3",
+          "upperMargin": "16251794400000000000003",
+          "pass": false
+        },
+        {
+          "t": [
+            "4",
+            "4"
+          ],
+          "lowerMargin": "0",
+          "upperMargin": "17107152000000000000000",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "r": "855357600000000000000",
+      "C": "0",
+      "quarterLowerMargin": "3421430400000000000000",
+      "guaranteedUniform": false,
+      "sample": [
+        {
+          "t": [
+            "0",
+            "4"
+          ],
+          "lowerMargin": "13685721600000000000000",
+          "upperMargin": "0",
+          "pass": false
+        },
+        {
+          "t": [
+            "1",
+            "4"
+          ],
+          "lowerMargin": "13685721600000000000000",
+          "upperMargin": "855357600000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "2",
+            "4"
+          ],
+          "lowerMargin": "13685721600000000000000",
+          "upperMargin": "1710715200000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "3",
+            "4"
+          ],
+          "lowerMargin": "13685721600000000000000",
+          "upperMargin": "2566072800000000000000",
+          "pass": true
+        },
+        {
+          "t": [
+            "4",
+            "4"
+          ],
+          "lowerMargin": "13685721600000000000000",
+          "upperMargin": "3421430400000000000000",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

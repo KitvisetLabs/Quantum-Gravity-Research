@@ -1,0 +1,32 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; David Tong Cambridge Cosmology §1.2 matter/vacuum equality and acceleration https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html ; Enrico Pajer Cosmology PartIII acceleration eq https://www.damtp.cam.ac.uk/user/ep551/cosmology_my_lecture_notes_2.pdf#page=17 ; reference only, original derivation.",
+  "result": {
+    "rows": [
+      {
+        "r": 0,
+        "m": 0.6,
+        "v": 0.4,
+        "zMatterLambdaEq": -0.1264195352637011,
+        "qAtEq": -0.25,
+        "residual": 0
+      },
+      {
+        "r": 0.15,
+        "m": 0.4,
+        "v": 0.44999999999999996,
+        "zMatterLambdaEq": 0.040041911525952045,
+        "qAtEq": -0.046018225906900384,
+        "residual": 5.551115123125783e-17
+      },
+      {
+        "r": 0.3,
+        "m": 0.2,
+        "v": 0.5,
+        "zMatterLambdaEq": 0.35720880829745316,
+        "qAtEq": 0.380546158010939,
+        "residual": -1.6653345369377348e-16
+      }
+    ],
+    "scope": "synthetic flat GR dust radiation vacuum; negative redshift future"
+  }
+}

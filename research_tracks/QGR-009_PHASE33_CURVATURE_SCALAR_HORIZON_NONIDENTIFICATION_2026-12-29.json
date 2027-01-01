@@ -1,0 +1,46 @@
+{
+  "source": "Ulrich Sperhake, Part II General Relativity Lecture Notes (short), Cambridge, 10 Dec 2016, §F.1 p.70, https://www.damtp.cam.ac.uk/user/us248/Lectures/Notes/short.pdf#page=70 ; corroborated David Tong, General Relativity §6 eq6.258 https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S6.html indexed formula. Reference only, redistribution rights unverified; original arithmetic, no excerpt. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "M": 1,
+        "r": 2,
+        "K": 0.75,
+        "horizon_ratio": 1,
+        "region": "horizon"
+      },
+      {
+        "M": 8,
+        "r": 4,
+        "K": 0.75,
+        "horizon_ratio": 0.25,
+        "region": "inside"
+      },
+      {
+        "M": 0.125,
+        "r": 1,
+        "K": 0.75,
+        "horizon_ratio": 4,
+        "region": "outside"
+      }
+    ],
+    "horizons": [
+      {
+        "M": 0.5,
+        "K": 12,
+        "expected": 12
+      },
+      {
+        "M": 1,
+        "K": 0.75,
+        "expected": 0.75
+      },
+      {
+        "M": 2,
+        "K": 0.046875,
+        "expected": 0.046875
+      }
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected public aggregate facts"
+}

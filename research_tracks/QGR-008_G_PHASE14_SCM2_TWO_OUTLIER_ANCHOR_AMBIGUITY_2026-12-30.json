@@ -1,0 +1,91 @@
+{
+  "source": "QGR [R103 redundant anchors](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/fa796605e7c0e7153b1433a50d72b268ea6bbfb8/research_tracks/QGR-008_G_PHASE13_SCM2_REDUNDANT_AFFINE_ANCHOR_OUTLIER_2026-12-30.md); NIST [measurement traceability](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems), reference only; synthetic numbers original.",
+  "result": {
+    "all": {
+      "fit": false,
+      "lo": 75,
+      "hi": 20
+    },
+    "leaveOne": [
+      {
+        "omit": "A",
+        "fit": false,
+        "lo": 75,
+        "hi": 20
+      },
+      {
+        "omit": "B",
+        "fit": false,
+        "lo": 40,
+        "hi": 20
+      },
+      {
+        "omit": "C",
+        "fit": false,
+        "lo": 40,
+        "hi": 20
+      },
+      {
+        "omit": "D",
+        "fit": false,
+        "lo": 75,
+        "hi": 20
+      }
+    ],
+    "pairs": [
+      {
+        "kept": "AB",
+        "fit": true,
+        "lo": -15,
+        "hi": 20,
+        "d": 2.5,
+        "offset": [
+          -7.5,
+          10
+        ]
+      },
+      {
+        "kept": "AC",
+        "fit": false,
+        "lo": 40,
+        "hi": 20
+      },
+      {
+        "kept": "AD",
+        "fit": false,
+        "lo": 28.333333333333332,
+        "hi": 20
+      },
+      {
+        "kept": "BC",
+        "fit": false,
+        "lo": 75,
+        "hi": 20
+      },
+      {
+        "kept": "BD",
+        "fit": false,
+        "lo": 40,
+        "hi": 20
+      },
+      {
+        "kept": "CD",
+        "fit": true,
+        "lo": -15,
+        "hi": 20,
+        "d": 2.5,
+        "offset": [
+          87.5,
+          105
+        ]
+      }
+    ],
+    "feasiblePairs": [
+      "AB",
+      "CD"
+    ],
+    "entityEvidence": null,
+    "sourceIdentity": null,
+    "communicationEvidence": null
+  }
+}

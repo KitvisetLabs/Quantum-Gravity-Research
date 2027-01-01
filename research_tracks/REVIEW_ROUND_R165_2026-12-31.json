@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R165",
+  "base": "788601a667daec974a4d55d4eab6a23fd217918e",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE75_SCM2_TOY_WEIGHTED_COVERAGE_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE75_SCM2_TOY_WEIGHTED_COVERAGE_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE251_VITAKKATTIKA_PACCAYA_MIXED_ENUMERATION_CLOSURE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE251_VITAKKATTIKA_PACCAYA_MIXED_ENUMERATION_CLOSURE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE244_MINIMAL_WEIGHT_PERIOD_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE244_MINIMAL_WEIGHT_PERIOD_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R165_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R165_2026-12-31.json",
+    "scripts/qgr008_phase251.mjs",
+    "scripts/qgr008g_phase75_weighted_coverage.mjs",
+    "scripts/qgr009_phase244_minimal_period.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

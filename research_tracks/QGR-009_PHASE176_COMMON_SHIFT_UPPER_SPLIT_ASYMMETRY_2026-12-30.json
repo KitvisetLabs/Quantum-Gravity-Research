@@ -1,0 +1,26 @@
+{
+  "source": "Original exact local cubic difference, Phase175; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) reference only; rights not established.",
+  "result": {
+    "symbolic": "f(h)-f(-h)=2h^3",
+    "fixedK": "21<K<22",
+    "epsilon": "0<epsilon<=1",
+    "rootMagnitudeOrder": "positive root offset exceeds absolute negative root offset",
+    "fixtures": [
+      {
+        "h": 0.01,
+        "diffNumerator": "2",
+        "denominator": "1000000"
+      },
+      {
+        "h": 0.02,
+        "diffNumerator": "16",
+        "denominator": "1000000"
+      },
+      {
+        "h": 0.03,
+        "diffNumerator": "54",
+        "denominator": "1000000"
+      }
+    ]
+  }
+}

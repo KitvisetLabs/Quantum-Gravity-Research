@@ -1,0 +1,93 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1210–1215,1399–1410,1420–1425](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R90](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/6e5e7c2aa02b03038d2eb36a984891f5f94d24cd/RESEARCH_METHOD/LKL_WP05_R90_MIXED_FACULTY_ROOT_CLOSURE.md), [Love Money R21](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/db3b722fb30b071eb4809e75dd85fc770bc1c1c6/research/integration/CROSS_PROJECT_INTEGRATION_R21.md), same witness. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1399,
+        "j": 1405,
+        "equal": true,
+        "abbreviated": true,
+        "labels": 7
+      },
+      {
+        "i": 1400,
+        "j": 1406,
+        "equal": true,
+        "abbreviated": true,
+        "labels": 2
+      },
+      {
+        "i": 1401,
+        "j": 1407,
+        "equal": true,
+        "abbreviated": true,
+        "labels": 2
+      },
+      {
+        "i": 1402,
+        "j": 1408,
+        "equal": true,
+        "abbreviated": true,
+        "labels": 2
+      },
+      {
+        "i": 1403,
+        "j": 1409,
+        "equal": true,
+        "abbreviated": true,
+        "labels": 2
+      },
+      {
+        "i": 1404,
+        "j": 1410,
+        "equal": true,
+        "abbreviated": true,
+        "labels": 2
+      },
+      {
+        "i": 1210,
+        "j": 1420,
+        "equal": true,
+        "abbreviated": false,
+        "labels": 16
+      },
+      {
+        "i": 1211,
+        "j": 1421,
+        "equal": true,
+        "abbreviated": false,
+        "labels": 14
+      },
+      {
+        "i": 1212,
+        "j": 1422,
+        "equal": true,
+        "abbreviated": false,
+        "labels": 15
+      },
+      {
+        "i": 1213,
+        "j": 1423,
+        "equal": true,
+        "abbreviated": false,
+        "labels": 15
+      },
+      {
+        "i": 1214,
+        "j": 1424,
+        "equal": true,
+        "abbreviated": false,
+        "labels": 13
+      },
+      {
+        "i": 1215,
+        "j": 1425,
+        "equal": true,
+        "abbreviated": false,
+        "labels": 14
+      }
+    ],
+    "full": 6,
+    "abbreviated": 6
+  }
+}

@@ -1,0 +1,3 @@
+# 17:00 parallel handoff PR #4
+
+[008 Phase34](QGR-008_PHASE34_ASSOCIATION_DISSOCIATION_COARSE_OVERLAP_2026-12-29.md) and [009 Phase27](QGR-009_PHASE27_SAME_MARGINALS_DIFFERENT_COHERENCE_2026-12-29.md), original exact V8 checks. QGR001 primary text and formal reference; 002 partial trace; 003 same marginals distinct global state; 004 coarse noncomplement negative; 005 scripts replay, independent checkout pending; 006 no observations; 007 no black-hole increment; 008 association/dissociation coarse overlap; 009 global coherence counterexample. A–F/MATH01–07 and MATH01–08 retain other prior statuses; doctrine/empirical evidence distinct. Next verify finer textual witnesses and independent mathematical reproduction. No merge or new physical claim.

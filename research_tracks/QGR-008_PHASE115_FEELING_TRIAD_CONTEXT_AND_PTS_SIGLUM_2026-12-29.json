@@ -1,0 +1,133 @@
+{
+  "source": "Ancient Mahāsaṅgīti Pāli/Bilara contributors [1.3 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.3_root-pli-ms.json), [1.2 exact pin](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), ancient Pāli public domain, supported translations CC0 per pinned license. PTS C.A.F. Rhys Davids (1921) [Foreword p.xiii](https://archive.org/download/tikapatthanaofab01budduoft/page/n17.jpg), [p1](https://archive.org/download/tikapatthanaofab01budduoft/page/n21.jpg), visually checked by LKL [R103](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/7806ebcddaa3083ec0d2d955c15b1d1c9f8f6db9/RESEARCH_METHOD/LKL_WP05_R103_PTS_SIGLUM_AND_INVERSE.md); QGR did not independently inspect scans. [LKL R104](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/819b4b1b96f2b908253734e0ba6c15f624f0a9f4/RESEARCH_METHOD/LKL_WP05_R104_KUSALATTIKA_CLOSURE_VEDANATTIKA.md), same direct Bilara source, not independent witness.",
+  "result": {
+    "count": 385,
+    "closure": "Kusalattikaṁ niṭṭhitaṁ. ",
+    "rows": [
+      {
+        "i": 1,
+        "rebirth": true,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      },
+      {
+        "i": 2,
+        "rebirth": false,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      },
+      {
+        "i": 3,
+        "rebirth": true,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      },
+      {
+        "i": 5,
+        "rebirth": true,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      },
+      {
+        "i": 6,
+        "rebirth": false,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": true
+      },
+      {
+        "i": 7,
+        "rebirth": true,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      },
+      {
+        "i": 8,
+        "rebirth": true,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      },
+      {
+        "i": 9,
+        "rebirth": false,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      },
+      {
+        "i": 10,
+        "rebirth": true,
+        "oneToTwo": true,
+        "twoToOne": true,
+        "bodyConsciousness": false
+      }
+    ],
+    "numbered": [
+      {
+        "i": 14,
+        "abbrev": true,
+        "printedTwo": [
+          "vipāke"
+        ]
+      },
+      {
+        "i": 15,
+        "abbrev": true,
+        "printedTwo": []
+      },
+      {
+        "i": 16,
+        "abbrev": true,
+        "printedTwo": [
+          "hetuyā",
+          "adhipatiyā",
+          "jhāne",
+          "magge"
+        ]
+      },
+      {
+        "i": 17,
+        "abbrev": true,
+        "printedTwo": [
+          "vipāke"
+        ]
+      },
+      {
+        "i": 18,
+        "abbrev": true,
+        "printedTwo": [
+          "vipāke"
+        ]
+      },
+      {
+        "i": 19,
+        "abbrev": true,
+        "printedTwo": []
+      }
+    ],
+    "expansionInstruction": true,
+    "PTS": {
+      "siglum": "K = Siamese printed edition (editor's Foreword, LKL R103 visually verified; direct witness not consulted)",
+      "p210K": [
+        21,
+        23
+      ],
+      "p211K": [
+        21,
+        24
+      ],
+      "conditionNumbers": {
+        "21": "atthi",
+        "22": "natthi",
+        "23": "vigata",
+        "24": "avigata"
+      }
+    }
+  }
+}

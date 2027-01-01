@@ -1,0 +1,7 @@
+# QGR008 Phase108 — presence resultant counterpart changes
+
+Five direct pair rows nonresultant1563–1567/affirmative resultant1568–1572. Every pair removes precisely negative resultant navipāke; all remaining resultant count words one. Shared equal-count labels vary from none to every remaining term depending prior nonresultant row. Local affirmative root condition scope not global causal reduction; same text witness LKL R96. Next inverse enumeration boundary.
+
+Source: Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1563–1572](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R96](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/3593d4cc8b4f7202fd19278aef6472c08e80bbb1/RESEARCH_METHOD/LKL_WP05_R96_PRESENCE_COARISING_CLOSURE.md), [Love Money R24](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0f87435b79d669040543d8cd96e1145583ed1a3e/research/integration/CROSS_PROJECT_INTEGRATION_R24.md), same witness. Accessed 2026-12-29.
+
+[Structured result](QGR-008_PHASE108_PRESENCE_RESULTANT_PAIR_TRANSITIONS_2026-12-29.json), reproduce `node scripts/qgr008_phase108_presence_resultant.mjs`; V8 verified, independent review pending.

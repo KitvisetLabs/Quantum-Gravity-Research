@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R207",
+  "base": "98550f66f3782d403e0d3ab902ae3b0c541987a9",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE117_SCM2_TOY_CONTEXT_PAYLOAD_BINDING_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE117_SCM2_TOY_CONTEXT_PAYLOAD_BINDING_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE293_VITAKKATTIKA_PANHA_INDRIYA_DECLARATION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE293_VITAKKATTIKA_PANHA_INDRIYA_DECLARATION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE286_PARITY_ORBIT_SIZE_COUNTS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE286_PARITY_ORBIT_SIZE_COUNTS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R207_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R207_2026-12-31.json",
+    "scripts/qgr008_phase293.mjs",
+    "scripts/qgr008g_phase117_context_payload.mjs",
+    "scripts/qgr009_phase286_orbit_sizes.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

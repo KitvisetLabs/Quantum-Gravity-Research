@@ -1,0 +1,150 @@
+{
+  "rows": [
+    {
+      "k": 0,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 1,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 2,
+      "forced": 1,
+      "zeros": 1,
+      "bFixed": 1,
+      "qFixed": 1,
+      "both": 1,
+      "additional": 0
+    },
+    {
+      "k": 3,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 4,
+      "forced": 4,
+      "zeros": 4,
+      "bFixed": 2,
+      "qFixed": 2,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 5,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 6,
+      "forced": 5,
+      "zeros": 5,
+      "bFixed": 3,
+      "qFixed": 3,
+      "both": 1,
+      "additional": 0
+    },
+    {
+      "k": 7,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 8,
+      "forced": 8,
+      "zeros": 8,
+      "bFixed": 4,
+      "qFixed": 4,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 9,
+      "forced": 0,
+      "zeros": 8,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 8
+    },
+    {
+      "k": 10,
+      "forced": 9,
+      "zeros": 9,
+      "bFixed": 5,
+      "qFixed": 5,
+      "both": 1,
+      "additional": 0
+    },
+    {
+      "k": 11,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 12,
+      "forced": 12,
+      "zeros": 12,
+      "bFixed": 6,
+      "qFixed": 6,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 13,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    },
+    {
+      "k": 14,
+      "forced": 13,
+      "zeros": 13,
+      "bFixed": 7,
+      "qFixed": 7,
+      "both": 1,
+      "additional": 0
+    },
+    {
+      "k": 15,
+      "forced": 0,
+      "zeros": 0,
+      "bFixed": 0,
+      "qFixed": 0,
+      "both": 0,
+      "additional": 0
+    }
+  ],
+  "identityChecks": 1496,
+  "physicalInference": null
+}

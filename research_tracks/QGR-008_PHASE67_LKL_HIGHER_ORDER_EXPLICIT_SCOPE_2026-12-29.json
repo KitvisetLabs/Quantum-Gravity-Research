@@ -1,0 +1,139 @@
+{
+  "source": "KitvisetLabs R03 matched-conditions group https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2973cf100f65356aa91fa7a0c800a04bc883f63b/research/integration/CROSS_PROJECT_INTEGRATION_R03.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. Methods only. ; independently fetched SuttaCentral Bilara Mahāsaṅgīti Pāli 1.2 segments58.1/59.1 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json ; ancient Pāli public domain, original join ; LKL R55 https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dbcc38dde7e58b4891fb6eaa4954319bd1dc6f42/RESEARCH_METHOD/LKL_WP05_R55_PAIR_COUNT_MODE_EXCEPTIONS.md .",
+  "result": {
+    "rows": [
+      {
+        "id": 3,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 4,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 5,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 6,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 7,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 8,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 9,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 10,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 12,
+        "triple": 3,
+        "higher": null,
+        "role": "now fixed"
+      },
+      {
+        "id": 13,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 14,
+        "triple": 1,
+        "higher": null,
+        "role": "not explicitly listed"
+      },
+      {
+        "id": 15,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 16,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 17,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 18,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 19,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 20,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 21,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 22,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 23,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      },
+      {
+        "id": 24,
+        "triple": 3,
+        "higher": 3,
+        "role": "explicit continuation"
+      }
+    ],
+    "common": 11,
+    "unchanged": 11,
+    "fixedAmongTriple": 9,
+    "unlistedAmongTriple": [
+      14
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "expected": {
+    "origin": "toyFixture1",
+    "revision": "r2",
+    "payload": "p2",
+    "data": "toyA"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "fields": {
+        "origin": true,
+        "revision": true,
+        "payload": true,
+        "data": true
+      },
+      "collision": false,
+      "selfProjection": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "alias",
+      "fields": {
+        "origin": true,
+        "revision": true,
+        "payload": true,
+        "data": true
+      },
+      "collision": false,
+      "selfProjection": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "stale_revision",
+      "fields": {
+        "origin": true,
+        "revision": false,
+        "payload": true,
+        "data": true
+      },
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_payload",
+      "fields": {
+        "origin": true,
+        "revision": true,
+        "payload": false,
+        "data": true
+      },
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_origin",
+      "fields": {
+        "origin": false,
+        "revision": true,
+        "payload": true,
+        "data": true
+      },
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_data",
+      "fields": {
+        "origin": true,
+        "revision": true,
+        "payload": true,
+        "data": false
+      },
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "combined_wrong",
+      "fields": {
+        "origin": false,
+        "revision": false,
+        "payload": false,
+        "data": true
+      },
+      "collision": false,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "collision",
+      "fields": {
+        "origin": true,
+        "revision": true,
+        "payload": true,
+        "data": true
+      },
+      "collision": true,
+      "selfProjection": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

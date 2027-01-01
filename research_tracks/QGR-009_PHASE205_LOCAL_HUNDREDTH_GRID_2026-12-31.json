@@ -1,0 +1,474 @@
+[
+  {
+    "e": 13,
+    "p": 38,
+    "directFirst": 755,
+    "pairedFirst": 1509,
+    "rows": [
+      {
+        "k": 750,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 751,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 752,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 753,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 754,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 755,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 756,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 757,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 758,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 759,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 760,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1500,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1501,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1502,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1503,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1504,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1505,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1506,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1507,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1508,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1509,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 1510,
+        "direct": true,
+        "paired": true
+      }
+    ]
+  },
+  {
+    "e": 17,
+    "p": 46,
+    "directFirst": 755,
+    "pairedFirst": 1509,
+    "rows": [
+      {
+        "k": 750,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 751,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 752,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 753,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 754,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 755,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 756,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 757,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 758,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 759,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 760,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1500,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1501,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1502,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1503,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1504,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1505,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1506,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1507,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1508,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1509,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 1510,
+        "direct": true,
+        "paired": true
+      }
+    ]
+  },
+  {
+    "e": 21,
+    "p": 54,
+    "directFirst": 755,
+    "pairedFirst": 1509,
+    "rows": [
+      {
+        "k": 750,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 751,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 752,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 753,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 754,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 755,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 756,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 757,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 758,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 759,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 760,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1500,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1501,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1502,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1503,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1504,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1505,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1506,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1507,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1508,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1509,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 1510,
+        "direct": true,
+        "paired": true
+      }
+    ]
+  },
+  {
+    "e": 25,
+    "p": 62,
+    "directFirst": 755,
+    "pairedFirst": 1509,
+    "rows": [
+      {
+        "k": 750,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 751,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 752,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 753,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 754,
+        "direct": false,
+        "paired": false
+      },
+      {
+        "k": 755,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 756,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 757,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 758,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 759,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 760,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1500,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1501,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1502,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1503,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1504,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1505,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1506,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1507,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1508,
+        "direct": true,
+        "paired": false
+      },
+      {
+        "k": 1509,
+        "direct": true,
+        "paired": true
+      },
+      {
+        "k": 1510,
+        "direct": true,
+        "paired": true
+      }
+    ]
+  }
+]

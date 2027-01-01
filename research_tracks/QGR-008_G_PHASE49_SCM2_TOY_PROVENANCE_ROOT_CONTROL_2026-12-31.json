@@ -1,0 +1,60 @@
+{
+  "graph": {
+    "rootA": null,
+    "rootB": null,
+    "a1": "rootA",
+    "a2": "rootA",
+    "a3": "a1",
+    "b1": "rootB",
+    "cycle1": "cycle2",
+    "cycle2": "cycle1",
+    "orphan": "missing"
+  },
+  "rows": [
+    {
+      "id": "a1",
+      "status": "resolved_synthetic",
+      "root": "rootA"
+    },
+    {
+      "id": "a2",
+      "status": "resolved_synthetic",
+      "root": "rootA"
+    },
+    {
+      "id": "a3",
+      "status": "resolved_synthetic",
+      "root": "rootA"
+    },
+    {
+      "id": "b1",
+      "status": "resolved_synthetic",
+      "root": "rootB"
+    },
+    {
+      "id": "cycle1",
+      "status": "cycle",
+      "root": null
+    },
+    {
+      "id": "orphan",
+      "status": "missing_parent",
+      "root": null
+    },
+    {
+      "id": "unknown",
+      "status": "missing_parent",
+      "root": null
+    }
+  ],
+  "distinctResolvedRoots": [
+    "rootA",
+    "rootB"
+  ],
+  "syntheticRootCount": 2,
+  "independentMeasurementCount": 0,
+  "acceptedEvidence": false,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

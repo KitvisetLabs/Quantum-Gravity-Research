@@ -1,0 +1,1374 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 2,
+      "state": "both_listed",
+      "sum": 11
+    },
+    {
+      "id": 1,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 2,
+      "state": "both_listed",
+      "sum": 11
+    },
+    {
+      "id": 1,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 4,
+      "state": "both_listed",
+      "sum": 21
+    },
+    {
+      "id": 1,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 4,
+      "state": "both_listed",
+      "sum": 21
+    },
+    {
+      "id": 1,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 2,
+      "state": "both_listed",
+      "sum": 5
+    },
+    {
+      "id": 1,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 2,
+      "state": "both_listed",
+      "sum": 5
+    },
+    {
+      "id": 1,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 2,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 2,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 2,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 2,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 2,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 2,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 2,
+      "chapter": "question",
+      "positive": 9,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 24
+    },
+    {
+      "id": 3,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 3,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 3,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 17,
+      "state": "both_listed",
+      "sum": 34
+    },
+    {
+      "id": 3,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 17,
+      "state": "both_listed",
+      "sum": 34
+    },
+    {
+      "id": 3,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 3,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 3,
+      "chapter": "question",
+      "positive": 10,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 25
+    },
+    {
+      "id": 4,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 4,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 4,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 4,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 4,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 4,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 4,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 5,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 5,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 5,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 5,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 5,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 5,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 5,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 6,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 6,
+      "chapter": "co",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 6,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 6,
+      "chapter": "support",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 6,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 6,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 6,
+      "chapter": "question",
+      "positive": 9,
+      "negative": 11,
+      "state": "both_listed",
+      "sum": 20
+    },
+    {
+      "id": 7,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 7,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 7,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 7,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 7,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 7,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 7,
+      "chapter": "question",
+      "positive": 3,
+      "negative": 11,
+      "state": "both_listed",
+      "sum": 14
+    },
+    {
+      "id": 8,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 8,
+      "chapter": "co",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 8,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 8,
+      "chapter": "support",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 8,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 8,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 8,
+      "chapter": "question",
+      "positive": 13,
+      "negative": 11,
+      "state": "both_listed",
+      "sum": 24
+    },
+    {
+      "id": 9,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 9,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 9,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 9,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 9,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 9,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 9,
+      "chapter": "question",
+      "positive": 9,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 24
+    },
+    {
+      "id": 10,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 7,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 10,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 7,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 10,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 7,
+      "state": "both_listed",
+      "sum": 14
+    },
+    {
+      "id": 10,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 7,
+      "state": "both_listed",
+      "sum": 14
+    },
+    {
+      "id": 10,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 10,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 10,
+      "chapter": "question",
+      "positive": 3,
+      "negative": 13,
+      "state": "both_listed",
+      "sum": 16
+    },
+    {
+      "id": 11,
+      "chapter": "dep",
+      "positive": null,
+      "negative": 9,
+      "state": "negative_only",
+      "sum": null
+    },
+    {
+      "id": 11,
+      "chapter": "co",
+      "positive": null,
+      "negative": 9,
+      "state": "negative_only",
+      "sum": null
+    },
+    {
+      "id": 11,
+      "chapter": "cond",
+      "positive": null,
+      "negative": 17,
+      "state": "negative_only",
+      "sum": null
+    },
+    {
+      "id": 11,
+      "chapter": "support",
+      "positive": null,
+      "negative": 17,
+      "state": "negative_only",
+      "sum": null
+    },
+    {
+      "id": 11,
+      "chapter": "mix",
+      "positive": null,
+      "negative": 3,
+      "state": "negative_only",
+      "sum": null
+    },
+    {
+      "id": 11,
+      "chapter": "assoc",
+      "positive": null,
+      "negative": 3,
+      "state": "negative_only",
+      "sum": null
+    },
+    {
+      "id": 11,
+      "chapter": "question",
+      "positive": 3,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 12,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 12,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 12,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 17,
+      "state": "both_listed",
+      "sum": 24
+    },
+    {
+      "id": 12,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 17,
+      "state": "both_listed",
+      "sum": 24
+    },
+    {
+      "id": 12,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 12,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 12,
+      "chapter": "question",
+      "positive": 3,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 13,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 13,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 13,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 7,
+      "state": "both_listed",
+      "sum": 24
+    },
+    {
+      "id": 13,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 7,
+      "state": "both_listed",
+      "sum": 24
+    },
+    {
+      "id": 13,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 13,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 13,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 14,
+      "chapter": "dep",
+      "positive": 1,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 14,
+      "chapter": "co",
+      "positive": 1,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 14,
+      "chapter": "cond",
+      "positive": 1,
+      "negative": 17,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 14,
+      "chapter": "support",
+      "positive": 1,
+      "negative": 17,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 14,
+      "chapter": "mix",
+      "positive": 1,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 4
+    },
+    {
+      "id": 14,
+      "chapter": "assoc",
+      "positive": 1,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 4
+    },
+    {
+      "id": 14,
+      "chapter": "question",
+      "positive": 1,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 16
+    },
+    {
+      "id": 15,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 15,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 15,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 15,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 15,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 15,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 15,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 16,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 16,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 16,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 16,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 16,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 16,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 16,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 17,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 17,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 17,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 17,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 17,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 4
+    },
+    {
+      "id": 17,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 4
+    },
+    {
+      "id": 17,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 18,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 18,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 10
+    },
+    {
+      "id": 18,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 18,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 18
+    },
+    {
+      "id": 18,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 4
+    },
+    {
+      "id": 18,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 1,
+      "state": "both_listed",
+      "sum": 4
+    },
+    {
+      "id": 18,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 19,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 19,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 19,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 19,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 19,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 19,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 19,
+      "chapter": "question",
+      "positive": 3,
+      "negative": 11,
+      "state": "both_listed",
+      "sum": 14
+    },
+    {
+      "id": 20,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 20,
+      "chapter": "co",
+      "positive": 9,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 20,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 20
+    },
+    {
+      "id": 20,
+      "chapter": "support",
+      "positive": 17,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 20
+    },
+    {
+      "id": 20,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 20,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": 3,
+      "state": "both_listed",
+      "sum": 6
+    },
+    {
+      "id": 20,
+      "chapter": "question",
+      "positive": 5,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 14
+    },
+    {
+      "id": 21,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 21,
+      "chapter": "co",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 21,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 21,
+      "chapter": "support",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 21,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 21,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 21,
+      "chapter": "question",
+      "positive": 13,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 22,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 22,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 22,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 22,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 22,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 22,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 22,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 23,
+      "chapter": "dep",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 23,
+      "chapter": "co",
+      "positive": 3,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 8
+    },
+    {
+      "id": 23,
+      "chapter": "cond",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 23,
+      "chapter": "support",
+      "positive": 7,
+      "negative": 5,
+      "state": "both_listed",
+      "sum": 12
+    },
+    {
+      "id": 23,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 23,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 23,
+      "chapter": "question",
+      "positive": 7,
+      "negative": 15,
+      "state": "both_listed",
+      "sum": 22
+    },
+    {
+      "id": 24,
+      "chapter": "dep",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 24,
+      "chapter": "co",
+      "positive": 9,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 24,
+      "chapter": "cond",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 24,
+      "chapter": "support",
+      "positive": 17,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 24,
+      "chapter": "mix",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 24,
+      "chapter": "assoc",
+      "positive": 3,
+      "negative": null,
+      "state": "positive_only",
+      "sum": null
+    },
+    {
+      "id": 24,
+      "chapter": "question",
+      "positive": 13,
+      "negative": 9,
+      "state": "both_listed",
+      "sum": 22
+    }
+  ],
+  "hist": {
+    "both_unlisted": 0,
+    "negative_only": 6,
+    "positive_only": 44,
+    "both_listed": 118
+  },
+  "observed_sum_values": [
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    16,
+    18,
+    20,
+    21,
+    22,
+    24,
+    25,
+    34
+  ],
+  "scope": "numeric enumeration only, sums not cardinalities of unions",
+  "source": "Ancient canonical Pāli Paṭṭhāna Kusalattika §§1.2.1–1.2.7 Suddha positive and negative enumerations, archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29. Inputs from repo Phase25/26 at exact review commit 5cf86d5a1880ad82dfe983c1877c633190d9a10c."
+}

@@ -1,0 +1,168 @@
+{
+  "source": "Ancient Paṭṭhāna Mahāsaṅgīti Pāli, SuttaCentral Bilara maintainers pin 995417f177901d74fd036aca3903cb9f1deff02b [1.2:1186–1188,1192–1203](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.2_root-pli-ms.json), [ancient public domain](https://suttacentral.net/licensing?lang=en). [LKL R79](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d31ab0535039fbfa9ea6f21136ec86818ddf9251/RESEARCH_METHOD/LKL_WP05_R79_MIXED_OBJECT_PREDOMINANCE_SCOPE.md), [Love Money R15](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2d58989f14d146b269c92aa0fd2829e4db747ac7/research/integration/CROSS_PROJECT_INTEGRATION_R15.md), KitvisetLabs same witness; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "i": 1186,
+        "j": 1187,
+        "omitted": [
+          "nanissaye"
+        ],
+        "diff": [
+          {
+            "k": "navippayutte",
+            "a": "cattāri",
+            "b": "tīṇi"
+          }
+        ],
+        "same": 19
+      },
+      {
+        "i": 1187,
+        "j": 1188,
+        "omitted": [
+          "navippayutte"
+        ],
+        "diff": [
+          {
+            "k": "nahetuyā",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "naārammaṇe",
+            "a": "satta",
+            "b": "tīṇi"
+          },
+          {
+            "k": "naanantare",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "nasamanantare",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "naupanissaye",
+            "a": "satta",
+            "b": "tīṇi"
+          },
+          {
+            "k": "napurejāte",
+            "a": "satta",
+            "b": "tīṇi"
+          },
+          {
+            "k": "napacchājāte",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "naāsevane",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "nakamme",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "navipāke",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "naāhāre",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "naindriye",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "najhāne",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "namagge",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "nonatthiyā",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          },
+          {
+            "k": "novigate",
+            "a": "aṭṭha",
+            "b": "cattāri"
+          }
+        ],
+        "same": 3
+      }
+    ],
+    "pairs": [
+      {
+        "i": 1192,
+        "j": 1198,
+        "omitted": [
+          "naindriye",
+          "naāhāre"
+        ],
+        "same": true
+      },
+      {
+        "i": 1193,
+        "j": 1199,
+        "omitted": [
+          "naindriye",
+          "naāhāre"
+        ],
+        "same": true
+      },
+      {
+        "i": 1194,
+        "j": 1200,
+        "omitted": [
+          "naindriye",
+          "naāhāre"
+        ],
+        "same": true
+      },
+      {
+        "i": 1195,
+        "j": 1201,
+        "omitted": [
+          "naindriye",
+          "naāhāre"
+        ],
+        "same": true
+      },
+      {
+        "i": 1196,
+        "j": 1202,
+        "omitted": [
+          "naindriye",
+          "naāhāre"
+        ],
+        "same": true
+      },
+      {
+        "i": 1197,
+        "j": 1203,
+        "omitted": [
+          "naindriye",
+          "naāhāre"
+        ],
+        "same": true
+      }
+    ]
+  }
+}

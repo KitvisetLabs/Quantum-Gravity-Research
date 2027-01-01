@@ -1,0 +1,3 @@
+# R193 — Kanutsanan Pongpanna
+
+PR #4 unmerged. Original A: [008 textual](./QGR-008_PHASE279_VITAKKATTIKA_PANHA_DECISIVE_SUPPORT_BOUNDARY_2026-12-31.md), [009 math](./QGR-009_PHASE272_DIFFERENCE_TWO_PARITY_COEFFICIENTS_2026-12-31.md). Separate B: [SCM ordinary synthetic](./QGR-008_G_PHASE103_SCM2_TOY_POLICY_VERSION_BINDING_2026-12-31.md). Owner charter and R192. No empirical result.

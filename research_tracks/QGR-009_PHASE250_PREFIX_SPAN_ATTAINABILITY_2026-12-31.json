@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "g": 1,
+      "m": 15,
+      "start": 13,
+      "end": 6,
+      "len": 8,
+      "sum": 32,
+      "span": 32,
+      "mass": 56,
+      "equalMass": false
+    },
+    {
+      "d": 3,
+      "g": 3,
+      "m": 5,
+      "start": 3,
+      "end": 0,
+      "len": 2,
+      "sum": 12,
+      "span": 12,
+      "mass": 18,
+      "equalMass": false
+    },
+    {
+      "d": 5,
+      "g": 5,
+      "m": 3,
+      "start": 1,
+      "end": 0,
+      "len": 2,
+      "sum": 10,
+      "span": 10,
+      "mass": 10,
+      "equalMass": true
+    },
+    {
+      "d": 7,
+      "g": 1,
+      "m": 15,
+      "start": 9,
+      "end": 0,
+      "len": 6,
+      "sum": 24,
+      "span": 24,
+      "mass": 56,
+      "equalMass": false
+    },
+    {
+      "d": 9,
+      "g": 3,
+      "m": 5,
+      "start": 2,
+      "end": 0,
+      "len": 3,
+      "sum": 18,
+      "span": 18,
+      "mass": 18,
+      "equalMass": true
+    },
+    {
+      "d": 11,
+      "g": 1,
+      "m": 15,
+      "start": 11,
+      "end": 0,
+      "len": 4,
+      "sum": 32,
+      "span": 32,
+      "mass": 56,
+      "equalMass": false
+    },
+    {
+      "d": 13,
+      "g": 1,
+      "m": 15,
+      "start": 7,
+      "end": 0,
+      "len": 8,
+      "sum": 56,
+      "span": 56,
+      "mass": 56,
+      "equalMass": true
+    }
+  ],
+  "physicalInference": null
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R175",
+  "base": "b9e2e9fd384f6fd33b7f0f2b10cd7965598c4690",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE85_SCM2_TOY_RECEIPT_COUNT_INDEPENDENCE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE85_SCM2_TOY_RECEIPT_COUNT_INDEPENDENCE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE261_VITAKKATTIKA_PANHA_PREDOMINANCE_OPENING_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE261_VITAKKATTIKA_PANHA_PREDOMINANCE_OPENING_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE254_CENTERED_PERIOD_SIGN_RUN_LENGTHS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE254_CENTERED_PERIOD_SIGN_RUN_LENGTHS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R175_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R175_2026-12-31.json",
+    "scripts/qgr008_phase261.mjs",
+    "scripts/qgr008g_phase85_receipt_count.mjs",
+    "scripts/qgr009_phase254_run_lengths.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

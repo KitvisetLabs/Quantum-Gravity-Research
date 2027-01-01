@@ -1,0 +1,163 @@
+{
+  "rows": [
+    {
+      "k": 2,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 3,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 4,
+      "actual": [
+        1,
+        3
+      ],
+      "square": true
+    },
+    {
+      "k": 5,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 6,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 7,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 8,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 9,
+      "actual": [
+        3,
+        6
+      ],
+      "square": true
+    },
+    {
+      "k": 10,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 11,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 12,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 13,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 14,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 15,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 16,
+      "actual": [
+        6,
+        10
+      ],
+      "square": true
+    },
+    {
+      "k": 17,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 18,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 19,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 20,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 21,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 22,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 23,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 24,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 25,
+      "actual": [
+        10,
+        15
+      ],
+      "square": true
+    },
+    {
+      "k": 26,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 27,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 28,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 29,
+      "actual": [],
+      "square": false
+    },
+    {
+      "k": 30,
+      "actual": [],
+      "square": false
+    }
+  ],
+  "identityChecks": 493,
+  "physicalInference": null
+}

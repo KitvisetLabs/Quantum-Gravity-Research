@@ -1,0 +1,1 @@
+008 Phase103 direct jhāna/faculty abbreviated pairs; 009 Phase96 rank spectral gap bound. 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 theory only. Separate domains, review pending.

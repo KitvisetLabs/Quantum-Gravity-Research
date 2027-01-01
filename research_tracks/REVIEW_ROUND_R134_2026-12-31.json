@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R134",
+  "base": "eebe0f5bcc2a3cf0f93d37018d1d1450f04df4ee",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE44_SCM2_TOY_CENSORING_INTERVAL_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE44_SCM2_TOY_CENSORING_INTERVAL_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE220_VITAKKATTIKA_DISSOCIATION_ABBREVIATED_BODY_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE220_VITAKKATTIKA_DISSOCIATION_ABBREVIATED_BODY_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE213_POSITIVE_MULTIPLIER_STATUS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE213_POSITIVE_MULTIPLIER_STATUS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R134_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R134_2026-12-31.json",
+    "scripts/qgr008_phase220.mjs",
+    "scripts/qgr008g_phase44_interval.mjs",
+    "scripts/qgr009_phase213_status.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

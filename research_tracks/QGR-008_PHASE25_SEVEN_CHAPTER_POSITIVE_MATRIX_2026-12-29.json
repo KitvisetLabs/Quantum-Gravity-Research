@@ -1,0 +1,267 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 2,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 9
+    },
+    {
+      "id": 3,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 10
+    },
+    {
+      "id": 4,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 5,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 6,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 9
+    },
+    {
+      "id": 7,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 3
+    },
+    {
+      "id": 8,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 13
+    },
+    {
+      "id": 9,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 9
+    },
+    {
+      "id": 10,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 3
+    },
+    {
+      "id": 11,
+      "dep": null,
+      "co": null,
+      "cond": null,
+      "support": null,
+      "mix": null,
+      "assoc": null,
+      "question": 3
+    },
+    {
+      "id": 12,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 3
+    },
+    {
+      "id": 13,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 14,
+      "dep": 1,
+      "co": 1,
+      "cond": 1,
+      "support": 1,
+      "mix": 1,
+      "assoc": 1,
+      "question": 1
+    },
+    {
+      "id": 15,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 16,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 17,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 18,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 19,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 3
+    },
+    {
+      "id": 20,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 5
+    },
+    {
+      "id": 21,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 13
+    },
+    {
+      "id": 22,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 23,
+      "dep": 3,
+      "co": 3,
+      "cond": 7,
+      "support": 7,
+      "mix": 3,
+      "assoc": 3,
+      "question": 7
+    },
+    {
+      "id": 24,
+      "dep": 9,
+      "co": 9,
+      "cond": 17,
+      "support": 17,
+      "mix": 3,
+      "assoc": 3,
+      "question": 13
+    }
+  ],
+  "identical_count_profiles": [
+    [
+      "dep",
+      "co"
+    ],
+    [
+      "cond",
+      "support"
+    ],
+    [
+      "mix",
+      "assoc"
+    ],
+    [
+      "question"
+    ]
+  ],
+  "fully_listed_invariant_conditions": [
+    14
+  ],
+  "unlisted_count": 6,
+  "scope": "seven Kusalattika chapters, positive Suddha only",
+  "source": "Ancient canonical Pāli Paṭṭhāna Kusalattika, 1.2.1.1 through 1.2.7.1 each Suddha positive enumeration; chapter closure 1.2.2, 1.2.4, 1.2.6. Digital archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient text public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision unverified."
+}

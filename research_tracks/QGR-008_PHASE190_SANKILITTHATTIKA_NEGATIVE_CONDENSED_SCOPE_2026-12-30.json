@@ -1,0 +1,70 @@
+{
+  "source": "Mahāsaṅgīti Pāli Tipiṭaka, SuttaCentral Bilara root ancient Pāli public-domain text; [pinned 1.6](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.6_root-pli-ms.json), §§10–19, [license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE). Lexical flags only.",
+  "result": {
+    "columns": [
+      "locatorNumber",
+      "ellipsis",
+      "compressed",
+      "negativeCauseFormula",
+      "rootlessRebirthToken",
+      "doubtToken"
+    ],
+    "rows": [
+      [
+        10,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        13,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        15,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        17,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "sums": [
+      5,
+      5,
+      2,
+      1,
+      1
+    ]
+  }
+}

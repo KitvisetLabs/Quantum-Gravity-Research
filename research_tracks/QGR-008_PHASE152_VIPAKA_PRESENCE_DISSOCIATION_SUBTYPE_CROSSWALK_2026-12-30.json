@@ -1,0 +1,83 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), anchors342–363. Original analysis.",
+  "result": {
+    "pairs": [
+      {
+        "dissociation": 342,
+        "presence": [
+          348
+        ],
+        "dissociationTags": [
+          "Sahajātā",
+          "Pacchājātā"
+        ],
+        "presenceTags": [
+          "Sahajātā",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "dissociation": 343,
+        "presence": [
+          351
+        ],
+        "dissociationTags": [
+          "Sahajātā",
+          "Pacchājātā"
+        ],
+        "presenceTags": [
+          "Sahajātā",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "dissociation": 344,
+        "presence": [
+          353,
+          354,
+          355
+        ],
+        "dissociationTags": [
+          "Sahajātā",
+          "Purejātaṁ",
+          "Pacchājātā"
+        ],
+        "presenceTags": [
+          "Sahajāto",
+          "Purejātaṁ",
+          "Pacchājātā",
+          "Kabaḷīkāro āhāro",
+          "Rūpajīvitindriyaṁ"
+        ]
+      },
+      {
+        "dissociation": 345,
+        "presence": [
+          356
+        ],
+        "dissociationTags": [
+          "Sahajātaṁ",
+          "Purejātaṁ"
+        ],
+        "presenceTags": [
+          "Sahajātaṁ",
+          "Purejātaṁ"
+        ]
+      },
+      {
+        "dissociation": 346,
+        "presence": [
+          357
+        ],
+        "dissociationTags": [
+          "Purejātaṁ"
+        ],
+        "presenceTags": [
+          "Purejātaṁ"
+        ]
+      }
+    ],
+    "analogyAnchor": 363,
+    "scope": "visible markup, matched textual headings only"
+  }
+}

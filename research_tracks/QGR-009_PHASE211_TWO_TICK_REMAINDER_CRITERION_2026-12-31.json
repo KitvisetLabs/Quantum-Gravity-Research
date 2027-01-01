@@ -1,0 +1,482 @@
+[
+  {
+    "e": 14,
+    "k": 7541,
+    "direct": {
+      "upperMax": "3333641",
+      "lowerMax": "3333641",
+      "split": false,
+      "criterion": false,
+      "remainder": "581883800000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "581883800000000000000",
+      "lowerAtUpperMargin": "154205000000000000000"
+    },
+    "paired": {
+      "upperMax": "2500231",
+      "lowerMax": "2500230",
+      "split": true,
+      "criterion": true,
+      "remainder": "154205000000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "154205000000000000000",
+      "lowerAtUpperMargin": "-273473800000000000000"
+    }
+  },
+  {
+    "e": 14,
+    "k": 15081,
+    "direct": {
+      "upperMax": "6666841",
+      "lowerMax": "6666840",
+      "split": true,
+      "criterion": true,
+      "remainder": "396919800000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "396919800000000000000",
+      "lowerAtUpperMargin": "-30759000000000000000"
+    },
+    "paired": {
+      "upperMax": "5000131",
+      "lowerMax": "5000130",
+      "split": true,
+      "criterion": true,
+      "remainder": "183080400000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "183080400000000000000",
+      "lowerAtUpperMargin": "-244598400000000000000"
+    }
+  },
+  {
+    "e": 14,
+    "k": 15082,
+    "direct": {
+      "upperMax": "6667283",
+      "lowerMax": "6667283",
+      "split": false,
+      "criterion": false,
+      "remainder": "522249400000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "522249400000000000000",
+      "lowerAtUpperMargin": "94570600000000000000"
+    },
+    "paired": {
+      "upperMax": "5000462",
+      "lowerMax": "5000462",
+      "split": false,
+      "criterion": false,
+      "remainder": "736088800000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "736088800000000000000",
+      "lowerAtUpperMargin": "308410000000000000000"
+    }
+  },
+  {
+    "e": 14,
+    "k": 22621,
+    "direct": {
+      "upperMax": "10000041",
+      "lowerMax": "10000040",
+      "split": true,
+      "criterion": true,
+      "remainder": "425795200000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "425795200000000000000",
+      "lowerAtUpperMargin": "-1883600000000000000"
+    },
+    "paired": {
+      "upperMax": "7500030",
+      "lowerMax": "7500030",
+      "split": false,
+      "criterion": false,
+      "remainder": "853474000000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "853474000000000000000",
+      "lowerAtUpperMargin": "425795200000000000000"
+    }
+  },
+  {
+    "e": 14,
+    "k": 22622,
+    "direct": {
+      "upperMax": "10000483",
+      "lowerMax": "10000483",
+      "split": false,
+      "criterion": false,
+      "remainder": "551124800000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "551124800000000000000",
+      "lowerAtUpperMargin": "123446000000000000000"
+    },
+    "paired": {
+      "upperMax": "7500362",
+      "lowerMax": "7500362",
+      "split": false,
+      "criterion": false,
+      "remainder": "551124800000000000000",
+      "quantum": "427678800000000000000",
+      "upperMargin": "551124800000000000000",
+      "lowerAtUpperMargin": "123446000000000000000"
+    }
+  },
+  {
+    "e": 18,
+    "k": 7541,
+    "direct": {
+      "upperMax": "3333641",
+      "lowerMax": "3333641",
+      "split": false,
+      "criterion": false,
+      "remainder": "4817654000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "4817654000000000000000000",
+      "lowerAtUpperMargin": "540866000000000000000000"
+    },
+    "paired": {
+      "upperMax": "2500231",
+      "lowerMax": "2500230",
+      "split": true,
+      "criterion": true,
+      "remainder": "2679260000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "2679260000000000000000000",
+      "lowerAtUpperMargin": "-1597528000000000000000000"
+    }
+  },
+  {
+    "e": 18,
+    "k": 15081,
+    "direct": {
+      "upperMax": "6666841",
+      "lowerMax": "6666841",
+      "split": false,
+      "criterion": false,
+      "remainder": "5525754000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "5525754000000000000000000",
+      "lowerAtUpperMargin": "1248966000000000000000000"
+    },
+    "paired": {
+      "upperMax": "5000131",
+      "lowerMax": "5000130",
+      "split": true,
+      "criterion": true,
+      "remainder": "1248966000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "1248966000000000000000000",
+      "lowerAtUpperMargin": "-3027822000000000000000000"
+    }
+  },
+  {
+    "e": 18,
+    "k": 15082,
+    "direct": {
+      "upperMax": "6667283",
+      "lowerMax": "6667283",
+      "split": false,
+      "criterion": false,
+      "remainder": "5358520000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "5358520000000000000000000",
+      "lowerAtUpperMargin": "1081732000000000000000000"
+    },
+    "paired": {
+      "upperMax": "5000462",
+      "lowerMax": "5000462",
+      "split": false,
+      "criterion": false,
+      "remainder": "7496914000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "7496914000000000000000000",
+      "lowerAtUpperMargin": "3220126000000000000000000"
+    }
+  },
+  {
+    "e": 18,
+    "k": 22621,
+    "direct": {
+      "upperMax": "10000041",
+      "lowerMax": "10000040",
+      "split": true,
+      "criterion": true,
+      "remainder": "4095460000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "4095460000000000000000000",
+      "lowerAtUpperMargin": "-181328000000000000000000"
+    },
+    "paired": {
+      "upperMax": "7500031",
+      "lowerMax": "7500030",
+      "split": true,
+      "criterion": true,
+      "remainder": "1957066000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "1957066000000000000000000",
+      "lowerAtUpperMargin": "-2319722000000000000000000"
+    }
+  },
+  {
+    "e": 18,
+    "k": 22622,
+    "direct": {
+      "upperMax": "10000483",
+      "lowerMax": "10000482",
+      "split": true,
+      "criterion": true,
+      "remainder": "3928226000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "3928226000000000000000000",
+      "lowerAtUpperMargin": "-348562000000000000000000"
+    },
+    "paired": {
+      "upperMax": "7500362",
+      "lowerMax": "7500362",
+      "split": false,
+      "criterion": false,
+      "remainder": "6066620000000000000000000",
+      "quantum": "4276788000000000000000000",
+      "upperMargin": "6066620000000000000000000",
+      "lowerAtUpperMargin": "1789832000000000000000000"
+    }
+  },
+  {
+    "e": 22,
+    "k": 7541,
+    "direct": {
+      "upperMax": "3333641",
+      "lowerMax": "3333641",
+      "split": false,
+      "criterion": false,
+      "remainder": "49383620000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "49383620000000000000000000000",
+      "lowerAtUpperMargin": "6615740000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "2500231",
+      "lowerMax": "2500230",
+      "split": true,
+      "criterion": true,
+      "remainder": "27999680000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "27999680000000000000000000000",
+      "lowerAtUpperMargin": "-14768200000000000000000000000"
+    }
+  },
+  {
+    "e": 22,
+    "k": 15081,
+    "direct": {
+      "upperMax": "6666841",
+      "lowerMax": "6666840",
+      "split": true,
+      "criterion": true,
+      "remainder": "35774340000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "35774340000000000000000000000",
+      "lowerAtUpperMargin": "-6993540000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "5000131",
+      "lowerMax": "5000130",
+      "split": true,
+      "criterion": true,
+      "remainder": "14390400000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "14390400000000000000000000000",
+      "lowerAtUpperMargin": "-28377480000000000000000000000"
+    }
+  },
+  {
+    "e": 22,
+    "k": 15082,
+    "direct": {
+      "upperMax": "6667283",
+      "lowerMax": "6667283",
+      "split": false,
+      "criterion": false,
+      "remainder": "55999360000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "55999360000000000000000000000",
+      "lowerAtUpperMargin": "13231480000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "5000462",
+      "lowerMax": "5000462",
+      "split": false,
+      "criterion": false,
+      "remainder": "55999360000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "55999360000000000000000000000",
+      "lowerAtUpperMargin": "13231480000000000000000000000"
+    }
+  },
+  {
+    "e": 22,
+    "k": 22621,
+    "direct": {
+      "upperMax": "10000041",
+      "lowerMax": "10000041",
+      "split": false,
+      "criterion": false,
+      "remainder": "43549000000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "43549000000000000000000000000",
+      "lowerAtUpperMargin": "781120000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "7500031",
+      "lowerMax": "7500030",
+      "split": true,
+      "criterion": true,
+      "remainder": "781120000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "781120000000000000000000000",
+      "lowerAtUpperMargin": "-41986760000000000000000000000"
+    }
+  },
+  {
+    "e": 22,
+    "k": 22622,
+    "direct": {
+      "upperMax": "10000483",
+      "lowerMax": "10000482",
+      "split": true,
+      "criterion": true,
+      "remainder": "42390080000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "42390080000000000000000000000",
+      "lowerAtUpperMargin": "-377800000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "7500362",
+      "lowerMax": "7500361",
+      "split": true,
+      "criterion": true,
+      "remainder": "42390080000000000000000000000",
+      "quantum": "42767880000000000000000000000",
+      "upperMargin": "42390080000000000000000000000",
+      "lowerAtUpperMargin": "-377800000000000000000000000"
+    }
+  },
+  {
+    "e": 26,
+    "k": 7541,
+    "direct": {
+      "upperMax": "3333641",
+      "lowerMax": "3333641",
+      "split": false,
+      "criterion": false,
+      "remainder": "596414600000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "596414600000000000000000000000000",
+      "lowerAtUpperMargin": "168735800000000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "2500231",
+      "lowerMax": "2500230",
+      "split": true,
+      "criterion": true,
+      "remainder": "168735800000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "168735800000000000000000000000000",
+      "lowerAtUpperMargin": "-258943000000000000000000000000000"
+    }
+  },
+  {
+    "e": 26,
+    "k": 15081,
+    "direct": {
+      "upperMax": "6666841",
+      "lowerMax": "6666841",
+      "split": false,
+      "criterion": false,
+      "remainder": "542356200000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "542356200000000000000000000000000",
+      "lowerAtUpperMargin": "114677400000000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "5000131",
+      "lowerMax": "5000130",
+      "split": true,
+      "criterion": true,
+      "remainder": "114677400000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "114677400000000000000000000000000",
+      "lowerAtUpperMargin": "-313001400000000000000000000000000"
+    }
+  },
+  {
+    "e": 26,
+    "k": 15082,
+    "direct": {
+      "upperMax": "6667283",
+      "lowerMax": "6667283",
+      "split": false,
+      "criterion": false,
+      "remainder": "551311000000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "551311000000000000000000000000000",
+      "lowerAtUpperMargin": "123632200000000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "5000462",
+      "lowerMax": "5000462",
+      "split": false,
+      "criterion": false,
+      "remainder": "551311000000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "551311000000000000000000000000000",
+      "lowerAtUpperMargin": "123632200000000000000000000000000"
+    }
+  },
+  {
+    "e": 26,
+    "k": 22621,
+    "direct": {
+      "upperMax": "10000041",
+      "lowerMax": "10000041",
+      "split": false,
+      "criterion": false,
+      "remainder": "488297800000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "488297800000000000000000000000000",
+      "lowerAtUpperMargin": "60619000000000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "7500031",
+      "lowerMax": "7500030",
+      "split": true,
+      "criterion": true,
+      "remainder": "60619000000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "60619000000000000000000000000000",
+      "lowerAtUpperMargin": "-367059800000000000000000000000000"
+    }
+  },
+  {
+    "e": 26,
+    "k": 22622,
+    "direct": {
+      "upperMax": "10000483",
+      "lowerMax": "10000483",
+      "split": false,
+      "criterion": false,
+      "remainder": "497252600000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "497252600000000000000000000000000",
+      "lowerAtUpperMargin": "69573800000000000000000000000000"
+    },
+    "paired": {
+      "upperMax": "7500362",
+      "lowerMax": "7500362",
+      "split": false,
+      "criterion": false,
+      "remainder": "497252600000000000000000000000000",
+      "quantum": "427678800000000000000000000000000",
+      "upperMargin": "497252600000000000000000000000000",
+      "lowerAtUpperMargin": "69573800000000000000000000000000"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "source": "Original exact cross-comparisons of Phase183/184 two-root interval and Phase188 direct asymmetry cubic interval; rights: repository terms.",
+  "result": [
+    {
+      "epsilon": "1/100",
+      "directContained": true,
+      "directWidthNumerator": "21383940000",
+      "directWidthDen": "213839400000000000000000000000000000000000000000000000000",
+      "twoRootWidthNumerator": "42767880000",
+      "twoRootWidthDen": "2138394000000000000000000000000000000",
+      "widthRatioApprox": 199999999999999970000
+    },
+    {
+      "epsilon": "1/1000000",
+      "directContained": true,
+      "directWidthNumerator": "2138394000000000000",
+      "directWidthDen": "213839400000000000000000000000000000000000000000000000000",
+      "twoRootWidthNumerator": "4276788000000000000",
+      "twoRootWidthDen": "2138394000000000000000000000000000000",
+      "widthRatioApprox": 200000000000000000000
+    },
+    {
+      "epsilon": "1/1000000000000",
+      "directContained": true,
+      "directWidthNumerator": "2138394000000000000000000000000",
+      "directWidthDen": "213839400000000000000000000000000000000000000000000000000",
+      "twoRootWidthNumerator": "4276788000000000000000000000000",
+      "twoRootWidthDen": "213839400000000000000000000000000000000000000000000000000",
+      "widthRatioApprox": 2
+    }
+  ]
+}

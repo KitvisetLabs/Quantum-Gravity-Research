@@ -1,0 +1,172 @@
+{
+  "source": "Ancient anonymous Paṭṭhāna, SuttaCentral archive 2016 (Dhamma Society Fund World Tipiṭaka 2005; VRI/CST lineage; Blake Walshe/Bhikkhu Sujato), Upādinnattika Pañhāvāra Suddha 1.5.7.1 line717 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.5.html ; Saṃkiliṭṭhattika 1.6.7.1 line239 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.6.html ; Kusalattika 1.2.7.1 line2426 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "condition": 1,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 2,
+        "k": 9,
+        "u": 6,
+        "s": 6
+      },
+      {
+        "condition": 3,
+        "k": 10,
+        "u": 5,
+        "s": 8
+      },
+      {
+        "condition": 4,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 5,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 6,
+        "k": 9,
+        "u": 9,
+        "s": 9
+      },
+      {
+        "condition": 7,
+        "k": 3,
+        "u": 3,
+        "s": 3
+      },
+      {
+        "condition": 8,
+        "k": 13,
+        "u": 11,
+        "s": 13
+      },
+      {
+        "condition": 9,
+        "k": 9,
+        "u": 9,
+        "s": 8
+      },
+      {
+        "condition": 10,
+        "k": 3,
+        "u": 7,
+        "s": 3
+      },
+      {
+        "condition": 11,
+        "k": 3,
+        "u": 9,
+        "s": 3
+      },
+      {
+        "condition": 12,
+        "k": 3,
+        "u": 2,
+        "s": 3
+      },
+      {
+        "condition": 13,
+        "k": 7,
+        "u": 8,
+        "s": 7
+      },
+      {
+        "condition": 14,
+        "k": 1,
+        "u": 6,
+        "s": 4
+      },
+      {
+        "condition": 15,
+        "k": 7,
+        "u": 12,
+        "s": 7
+      },
+      {
+        "condition": 16,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 17,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 18,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 19,
+        "k": 3,
+        "u": 3,
+        "s": 3
+      },
+      {
+        "condition": 20,
+        "k": 5,
+        "u": 10,
+        "s": 5
+      },
+      {
+        "condition": 21,
+        "k": 13,
+        "u": 23,
+        "s": 13
+      },
+      {
+        "condition": 22,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 23,
+        "k": 7,
+        "u": 7,
+        "s": 7
+      },
+      {
+        "condition": 24,
+        "k": 13,
+        "u": 23,
+        "s": 13
+      }
+    ],
+    "ku": [
+      2,
+      3,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      20,
+      21,
+      24
+    ],
+    "ks": [
+      2,
+      3,
+      9,
+      14
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected public aggregate facts"
+}

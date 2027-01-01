@@ -1,0 +1,7 @@
+# Phase 70 — Immediate and contiguity condition local parallel source
+
+Fetched nine paired segments; independently normalized markup, whitespace, case and substituted only the relation-name stem samanantar→anantar. All nine normalized strings match exactly; derived equality flags/lengths retained, no source text copied. This supports local wording parallel, not universal identity, independent witness, metaphysical mechanism or physical time dynamics. R05 context/state separation and LKL next task. Reverify using source JSON and the specified transforms.
+
+Source: KitvisetLabs R05 context-and-state/cost-service groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/CROSS_PROJECT_INTEGRATION_R05.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; actual independent fetch of pinned SuttaCentral Bilara Paṭṭhāna1.1 segments9–17 and18–26 https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json ; ancient Pāli public domain. LKL R59 next direction https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/20f60a4f13617b777938513e65314fe64049252d/RESEARCH_METHOD/LKL_WP05_R59_PREDOMINANCE_SUBMODE_GRID.md .
+
+[Structured result](QGR-008_PHASE70_IMMEDIATE_PARALLEL_BILARA_CONTEXT_2026-12-29.json). Reproduce: `node scripts/qgr008_phase70_parallel_context.mjs`; V8 checked, independent review pending.

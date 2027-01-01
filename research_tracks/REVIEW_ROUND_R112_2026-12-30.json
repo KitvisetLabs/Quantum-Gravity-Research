@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R112",
+  "base": "016f2eb00a036680f6d5c8dc1fd861346d860b99",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE22_SCM2_UNEQUAL_HOLDOUT_BOUND_SENSITIVITY_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE22_SCM2_UNEQUAL_HOLDOUT_BOUND_SENSITIVITY_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE198_SANKILITTHATTIKA_RESULTANT_FOOD_FACULTY_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE198_SANKILITTHATTIKA_RESULTANT_FOOD_FACULTY_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE191_MATCHED_GRID_COEFFICIENT_SIGN_RESOLUTION_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE191_MATCHED_GRID_COEFFICIENT_SIGN_RESOLUTION_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R112_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R112_2026-12-30.json",
+    "scripts/qgr008_phase198.mjs",
+    "scripts/qgr008g_phase22_unequal_bound.mjs",
+    "scripts/qgr009_phase191_sign_resolution.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

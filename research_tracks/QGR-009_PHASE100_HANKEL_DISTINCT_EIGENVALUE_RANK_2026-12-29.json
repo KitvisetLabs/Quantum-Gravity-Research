@@ -1,0 +1,48 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original algebraic moment-matrix factorization.",
+  "result": {
+    "rows": [
+      {
+        "vals": [
+          3,
+          3,
+          0
+        ],
+        "hankelRank": 2,
+        "distinct": 2,
+        "gramRank": 2
+      },
+      {
+        "vals": [
+          4,
+          1,
+          1
+        ],
+        "hankelRank": 2,
+        "distinct": 2,
+        "gramRank": 3
+      },
+      {
+        "vals": [
+          2,
+          2,
+          2
+        ],
+        "hankelRank": 1,
+        "distinct": 1,
+        "gramRank": 3
+      },
+      {
+        "vals": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "hankelRank": 4,
+        "distinct": 4,
+        "gramRank": 3
+      }
+    ]
+  }
+}

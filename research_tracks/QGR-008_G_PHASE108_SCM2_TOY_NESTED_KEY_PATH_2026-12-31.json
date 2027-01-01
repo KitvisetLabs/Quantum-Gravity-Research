@@ -1,0 +1,72 @@
+{
+  "expected": {
+    "path": [
+      "payload",
+      "value",
+      "label"
+    ],
+    "value": "red"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "pathMatch": true,
+      "valueMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "swapped_path",
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_path",
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_path",
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_value",
+      "pathMatch": true,
+      "valueMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string_path",
+      "pathMatch": false,
+      "valueMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

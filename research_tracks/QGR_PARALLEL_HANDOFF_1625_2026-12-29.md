@@ -1,0 +1,3 @@
+# 16:25 parallel handoff PR #4
+
+[Phase27](QGR-008_PHASE27_POLARITY_MATRIX_JOIN_AND_MISSINGNESS_2026-12-29.md), [Phase20](QGR-009_PHASE20_RICCI_WEYL_DECOMPOSITION_CONTROLS_2026-12-29.md), exact V8 tests passed. QGR001 canonical/references pinned; QGR002 independent tensor contractions; QGR003 non-flat despite scalar/Ricci zero; QGR004 source dependency/missingness joined without imputation; QGR005 exact predecessor inputs and replay; QGR006 no observational increment; QGR007 no black-hole-specific increment; QGR008 168 aligned polarity rows and 50 single-polarity omissions; QGR009 three Weyl controls. Other QGR008 A–F/MATH01–07, QGR009 MATH01–08 retain prior status; cognition or vacuum connections unverified. Independent review pending; no merge.

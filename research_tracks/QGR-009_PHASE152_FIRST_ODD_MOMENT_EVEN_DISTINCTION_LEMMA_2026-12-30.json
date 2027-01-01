@@ -1,0 +1,60 @@
+{
+  "source": "Original finite polynomial algebra, prior Phases148/149/150/151 formal coefficient, reflection and adverse cases; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "roots": [
+          -3,
+          1,
+          2
+        ],
+        "n": 3,
+        "firstOddMoment": 3,
+        "firstEvenDifference": 6,
+        "evenDifference": "-72"
+      },
+      {
+        "roots": [
+          -9,
+          -5,
+          -1,
+          7,
+          8
+        ],
+        "n": 5,
+        "firstOddMoment": 5,
+        "firstEvenDifference": 10,
+        "evenDifference": "-50400"
+      },
+      {
+        "roots": [
+          -7,
+          -3,
+          -2,
+          0,
+          2,
+          4,
+          6
+        ],
+        "n": 7,
+        "firstOddMoment": 3,
+        "firstEvenDifference": 10,
+        "evenDifference": "-600"
+      },
+      {
+        "roots": [
+          -4,
+          -2,
+          0,
+          2,
+          4
+        ],
+        "n": 5,
+        "firstOddMoment": null,
+        "firstEvenDifference": null,
+        "evenDifference": null
+      }
+    ],
+    "scope": "exact finite moment structure"
+  }
+}

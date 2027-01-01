@@ -1,0 +1,74 @@
+{
+  "source": "Original finite polynomial algebra, preceding Phase158 exact shared moments and Phase156 interval adverse; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "rho": 0,
+        "exactGapBounds": [
+          "60000",
+          "100000"
+        ],
+        "denominator": "20000",
+        "gapBounds": [
+          3,
+          5
+        ],
+        "guaranteedPositive": true
+      },
+      {
+        "rho": 0.1,
+        "exactGapBounds": [
+          "19900",
+          "140100"
+        ],
+        "denominator": "20000",
+        "gapBounds": [
+          0.995,
+          7.005
+        ],
+        "guaranteedPositive": true
+      },
+      {
+        "rho": 0.14,
+        "exactGapBounds": [
+          "3916",
+          "156084"
+        ],
+        "denominator": "20000",
+        "gapBounds": [
+          0.1958,
+          7.8042
+        ],
+        "guaranteedPositive": true
+      },
+      {
+        "rho": 0.15,
+        "exactGapBounds": [
+          "-75",
+          "160075"
+        ],
+        "denominator": "20000",
+        "gapBounds": [
+          -0.00375,
+          8.00375
+        ],
+        "guaranteedPositive": false
+      },
+      {
+        "rho": 0.2,
+        "exactGapBounds": [
+          "-20000",
+          "180000"
+        ],
+        "denominator": "20000",
+        "gapBounds": [
+          -1,
+          9
+        ],
+        "guaranteedPositive": false
+      }
+    ],
+    "witnessAtRhoPoint15": "q1A=20.10 q1B=19.95, q2A=167 q2B=161 => e2B−e2A = -0.00375",
+    "scope": "partial shared moment bound, synthetic"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "records": [
+    {
+      "example_id": "P6-1",
+      "condition": 6,
+      "type": "sahajāta",
+      "from": "four immaterial aggregates",
+      "to": "four immaterial aggregates",
+      "direction": "mutual within group",
+      "temporal_scope": "co-arising",
+      "layer": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Chaṭṭha Saṅgāyana VRI edition with Dhamma Society corrections; SuttaCentral preparation Blake Walshe and Bhikkhu Sujato",
+        "version": "2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli root text public domain: https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (6)"
+      },
+      "status": "working interpretation; specialist review pending"
+    },
+    {
+      "example_id": "P7-2",
+      "condition": 7,
+      "type": "aññamañña",
+      "from": "four immaterial aggregates",
+      "to": "four immaterial aggregates",
+      "direction": "mutual within group",
+      "temporal_scope": "not independently specified by this row",
+      "layer": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Chaṭṭha Saṅgāyana VRI edition with Dhamma Society corrections; SuttaCentral preparation Blake Walshe and Bhikkhu Sujato",
+        "version": "2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli root text public domain: https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (7)"
+      },
+      "status": "working interpretation; specialist review pending"
+    },
+    {
+      "example_id": "P8-3",
+      "condition": 8,
+      "type": "nissaya",
+      "from": "four immaterial aggregates",
+      "to": "four immaterial aggregates",
+      "direction": "mutual within group",
+      "temporal_scope": "not independently specified by this row",
+      "layer": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Chaṭṭha Saṅgāyana VRI edition with Dhamma Society corrections; SuttaCentral preparation Blake Walshe and Bhikkhu Sujato",
+        "version": "2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli root text public domain: https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (8)"
+      },
+      "status": "working interpretation; specialist review pending"
+    },
+    {
+      "example_id": "P6-4",
+      "condition": 6,
+      "type": "sahajāta",
+      "from": "consciousness and associated mental factors",
+      "to": "mind-produced material phenomena",
+      "direction": "directional assertion; reverse not supplied in this example",
+      "temporal_scope": "co-arising",
+      "layer": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Chaṭṭha Saṅgāyana VRI edition with Dhamma Society corrections; SuttaCentral preparation Blake Walshe and Bhikkhu Sujato",
+        "version": "2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli root text public domain: https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (6)"
+      },
+      "status": "working interpretation; specialist review pending"
+    },
+    {
+      "example_id": "P8-5",
+      "condition": 8,
+      "type": "nissaya",
+      "from": "consciousness and associated mental factors",
+      "to": "mind-produced material phenomena",
+      "direction": "directional assertion; reverse not supplied in this example",
+      "temporal_scope": "not independently specified by this row",
+      "layer": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Chaṭṭha Saṅgāyana VRI edition with Dhamma Society corrections; SuttaCentral preparation Blake Walshe and Bhikkhu Sujato",
+        "version": "2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli root text public domain: https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (8)"
+      },
+      "status": "working interpretation; specialist review pending"
+    },
+    {
+      "example_id": "P8-6",
+      "condition": 8,
+      "type": "nissaya",
+      "from": "eye-base",
+      "to": "eye-consciousness element and associated phenomena",
+      "direction": "directional assertion; reverse not supplied in this example",
+      "temporal_scope": "not independently specified by this row",
+      "layer": "TEXTUAL_DOCTRINAL / MATHEMATICAL_REPRESENTATION",
+      "reference": {
+        "creator": "Traditional anonymous Paṭṭhāna; Chaṭṭha Saṅgāyana VRI edition with Dhamma Society corrections; SuttaCentral preparation Blake Walshe and Bhikkhu Sujato",
+        "version": "2016-08-13",
+        "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+        "rights": "Ancient Pāli root text public domain: https://suttacentral.net/licensing?lang=en",
+        "accessed": "2026-12-29",
+        "locus": "Paccayaniddesa (8)"
+      },
+      "status": "working interpretation; specialist review pending"
+    }
+  ],
+  "validation": {
+    "six_examples": true,
+    "unique": true,
+    "three_types_same_group": true,
+    "directional_no_inferred_reverse": true,
+    "temporality_not_inferred": true,
+    "all_sourced": true
+  },
+  "runtime": "JavaScript V8"
+}

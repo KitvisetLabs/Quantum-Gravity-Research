@@ -1,0 +1,41 @@
+{
+  "source": "Owner corpus LM-028 A01bสมการเหตุการณ์.pdf p1, undated, variable classes; https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights, method reference only. ; Enrico Pajer, Cambridge Cosmology 2025 Eq2.20 https://www.damtp.cam.ac.uk/user/ep551/cosmology_2025_notes.pdf#page=25 ; reference only, original derivation.",
+  "result": {
+    "rows": [
+      {
+        "e": -0.05,
+        "positiveBound": 0.375,
+        "chiHalf": 0.500000000000001,
+        "chi1": 1.0000000000000038,
+        "chiQuarter": 0.24985351562500105,
+        "chiQuarterExact": 0.249853515625,
+        "H1": 1.0256410256410258,
+        "H0": 1,
+        "q0": -1
+      },
+      {
+        "e": 0,
+        "positiveBound": 1,
+        "chiHalf": 0.5,
+        "chi1": 1,
+        "chiQuarter": 0.25,
+        "chiQuarterExact": 0.25,
+        "H1": 1,
+        "H0": 1,
+        "q0": -1
+      },
+      {
+        "e": 0.05,
+        "positiveBound": 0.375,
+        "chiHalf": 0.49999999999999917,
+        "chi1": 0.9999999999999963,
+        "chiQuarter": 0.250146484374999,
+        "chiQuarterExact": 0.250146484375,
+        "H1": 0.9756097560975611,
+        "H0": 1,
+        "q0": -1
+      }
+    ],
+    "scope": "finite exact distance samples only; no empirical fit"
+  }
+}

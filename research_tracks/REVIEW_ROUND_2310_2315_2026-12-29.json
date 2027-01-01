@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "round": "23:10–23:15 ICT",
+  "base": "bec2aa4dd9b770e88296b51b531e70c6829a705b",
+  "firstHead": "37de5c8c2bbe1f0ef25ecbbef6a311aa25df9670",
+  "firstCompare": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/compare/bec2aa4dd9b770e88296b51b531e70c6829a705b...37de5c8c2bbe1f0ef25ecbbef6a311aa25df9670",
+  "roundHead": "Git commit containing manifest; pin exact SHA in review",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE108_PRESENCE_RESULTANT_PAIR_TRANSITIONS_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE108_PRESENCE_RESULTANT_PAIR_TRANSITIONS_2026-12-29.md",
+    "research_tracks/QGR-008_PHASE109_INVERSE_THREE_TERM_SCOPE_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE109_INVERSE_THREE_TERM_SCOPE_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE101_HANKEL_RANK_SPLIT_SENSITIVITY_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE101_HANKEL_RANK_SPLIT_SENSITIVITY_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE102_HANKEL_SPLIT_NOISE_CERTIFICATE_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE102_HANKEL_SPLIT_NOISE_CERTIFICATE_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2310_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2315_2026-12-29.md",
+    "research_tracks/REVIEW_ROUND_2310_2315_2026-12-29.json",
+    "scripts/qgr008_phase108_presence_resultant.mjs",
+    "scripts/qgr008_phase109_inverse_three_terms.mjs",
+    "scripts/qgr009_phase101_hankel_split_sensitivity.mjs",
+    "scripts/qgr009_phase102_hankel_noise_certificate.mjs"
+  ],
+  "expectedCount": 16,
+  "review": "Two non-force commits existing open PR; no merge. Bounded compare base to manifest commit."
+}

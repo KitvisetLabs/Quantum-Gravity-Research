@@ -1,0 +1,43 @@
+{
+  "direct": [
+    "K>K",
+    "K>N",
+    "A>A",
+    "A>N",
+    "N>N",
+    "N>K",
+    "N>A"
+  ],
+  "two_step_path_count": 17,
+  "two_step_unique": [
+    "A>A",
+    "A>K",
+    "A>N",
+    "K>A",
+    "K>K",
+    "K>N",
+    "N>A",
+    "N>K",
+    "N>N"
+  ],
+  "new_coarse_pairs": [
+    "A>K",
+    "K>A"
+  ],
+  "witnesses": [
+    {
+      "start": "K",
+      "via": "N",
+      "end": "A",
+      "pair": "K>A"
+    },
+    {
+      "start": "A",
+      "via": "N",
+      "end": "K",
+      "pair": "A>K"
+    }
+  ],
+  "scope": "coarse graph composition is not canonical immediate relation or actual mental sequence",
+  "source": "Ancient canonical Pāli Paṭṭhāna Kusalattika 1.2.7.1 Vibhaṅgavāra Anantara and Samanantara, Natthi and Vigata abbreviations, Suddha and Anantarasabhāga; archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; public-domain ancient Pāli https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, revision unverified."
+}

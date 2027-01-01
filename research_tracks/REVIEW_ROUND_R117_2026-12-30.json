@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R117",
+  "base": "042c3680bd4d886799f92cb087d676864c52187d",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE27_SCM2_TOY_ASYMMETRIC_WEIGHT_REGRET_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE27_SCM2_TOY_ASYMMETRIC_WEIGHT_REGRET_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE203_SANKILITTHATTIKA_NEGATIVE_COUNT_OPENING_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE203_SANKILITTHATTIKA_NEGATIVE_COUNT_OPENING_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE196_POINT_ZERO_ONE_PERCENT_WIDTH_GRID_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE196_POINT_ZERO_ONE_PERCENT_WIDTH_GRID_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R117_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R117_2026-12-30.json",
+    "scripts/qgr008_phase203.mjs",
+    "scripts/qgr008g_phase27_asymmetric_regret.mjs",
+    "scripts/qgr009_phase196_point_zero_one_width.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "round": "23:00–23:05 ICT",
+  "base": "25dfceb8987ce1670afcc6ee6e4bfdaff108c95a",
+  "firstHead": "72b23560c0518c9deab8036f3742978d062aac04",
+  "firstCompare": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/compare/25dfceb8987ce1670afcc6ee6e4bfdaff108c95a...72b23560c0518c9deab8036f3742978d062aac04",
+  "roundHead": "Git commit containing this manifest; pin exact SHA when reviewing",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE106_ASSOCIATION_DISASSOCIATION_ROOT_SCOPE_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE106_ASSOCIATION_DISASSOCIATION_ROOT_SCOPE_2026-12-29.md",
+    "research_tracks/QGR-008_PHASE107_PRESENCE_PUNCTUATION_COUNTERPART_2026-12-29.json",
+    "research_tracks/QGR-008_PHASE107_PRESENCE_PUNCTUATION_COUNTERPART_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE100_HANKEL_DISTINCT_EIGENVALUE_RANK_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE100_HANKEL_DISTINCT_EIGENVALUE_RANK_2026-12-29.md",
+    "research_tracks/QGR-009_PHASE99_MOMENT_RANK_INEQUALITY_2026-12-29.json",
+    "research_tracks/QGR-009_PHASE99_MOMENT_RANK_INEQUALITY_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2300_2026-12-29.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_2305_2026-12-29.md",
+    "research_tracks/REVIEW_ROUND_2300_2305_2026-12-29.json",
+    "scripts/qgr008_phase106_assoc_dissoc_root.mjs",
+    "scripts/qgr008_phase107_presence_punctuation.mjs",
+    "scripts/qgr009_phase100_hankel_rank.mjs",
+    "scripts/qgr009_phase99_moment_rank_inequality.mjs"
+  ],
+  "expectedCount": 16,
+  "review": "Two non-force commits existing open PR; no merge. Bounded compare base to manifest commit."
+}

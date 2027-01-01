@@ -1,0 +1,35 @@
+{
+  "source": "Original exact cubic factorization, Phases169–170; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only; rights not established.",
+  "result": {
+    "lower": {
+      "zero": 0,
+      "small": [
+        10.733507159499998,
+        10.733507159999998
+      ],
+      "big": [
+        24.31649284,
+        24.316492840499997
+      ],
+      "sqrtNumerators": [
+        "13582985680",
+        "13582985681"
+      ]
+    },
+    "upper": {
+      "double": [
+        4.647719563999999,
+        4.647719564333332
+      ],
+      "other": [
+        25.754560871333332,
+        25.754560872
+      ],
+      "sqrtNumerators": [
+        "21106841307",
+        "21106841308"
+      ]
+    },
+    "sqrtScale": "1000000000"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "source": "EMVA [1288 General Release 4.0](https://www.emva.org/wp-content/uploads/EMVA1288General_4.0Release.pdf#page=8), 2021-06-16, reference only; UQ SCM [evidence roadmap](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md), original synthetic score fixtures.",
+  "result": {
+    "bins": [
+      {
+        "score": 0,
+        "null": 45,
+        "known": 5
+      },
+      {
+        "score": 1,
+        "null": 35,
+        "known": 15
+      },
+      {
+        "score": 2,
+        "null": 15,
+        "known": 35
+      },
+      {
+        "score": 3,
+        "null": 5,
+        "known": 45
+      }
+    ],
+    "thresholds": [
+      {
+        "threshold": 1,
+        "falsePositive": 0.55,
+        "sensitivity": 0.95,
+        "fp": 55,
+        "tp": 95
+      },
+      {
+        "threshold": 2,
+        "falsePositive": 0.2,
+        "sensitivity": 0.8,
+        "fp": 20,
+        "tp": 80
+      },
+      {
+        "threshold": 3,
+        "falsePositive": 0.05,
+        "sensitivity": 0.45,
+        "fp": 5,
+        "tp": 45
+      },
+      {
+        "threshold": 4,
+        "falsePositive": 0,
+        "sensitivity": 0,
+        "fp": 0,
+        "tp": 0
+      }
+    ],
+    "spiritDetectionEvidence": null,
+    "communicationEvidence": null
+  }
+}

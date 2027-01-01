@@ -1,0 +1,208 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Paṭṭhāna Parittārammaṇattika World Tipiṭaka Roman 2005 Dhamma Society Fund/SuttaCentral 2016 archive Suddha lines51,99,215,241 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.14.html ; ancient Pāli public domain https://suttacentral.net/licensing?lang=en .",
+  "result": {
+    "rows": [
+      {
+        "id": 1,
+        "pa": 3,
+        "pq": 3,
+        "na": 3,
+        "nq": 9,
+        "interaction": 6
+      },
+      {
+        "id": 2,
+        "pa": 3,
+        "pq": 7,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 3,
+        "pa": 3,
+        "pq": 7,
+        "na": 3,
+        "nq": 9,
+        "interaction": 2
+      },
+      {
+        "id": 4,
+        "pa": null,
+        "pq": 9,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 5,
+        "pa": null,
+        "pq": 9,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 6,
+        "pa": null,
+        "pq": 3,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 7,
+        "pa": null,
+        "pq": 3,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 8,
+        "pa": null,
+        "pq": 3,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 9,
+        "pa": null,
+        "pq": 9,
+        "na": null,
+        "nq": 7,
+        "interaction": null
+      },
+      {
+        "id": 10,
+        "pa": null,
+        "pq": null,
+        "na": 3,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 11,
+        "pa": null,
+        "pq": null,
+        "na": 3,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 12,
+        "pa": null,
+        "pq": 5,
+        "na": 3,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 13,
+        "pa": null,
+        "pq": 5,
+        "na": 3,
+        "nq": null,
+        "interaction": null
+      },
+      {
+        "id": 14,
+        "pa": null,
+        "pq": 3,
+        "na": 3,
+        "nq": null,
+        "interaction": null
+      },
+      {
+        "id": 15,
+        "pa": null,
+        "pq": 3,
+        "na": null,
+        "nq": null,
+        "interaction": null
+      },
+      {
+        "id": 16,
+        "pa": null,
+        "pq": 3,
+        "na": null,
+        "nq": null,
+        "interaction": null
+      },
+      {
+        "id": 17,
+        "pa": null,
+        "pq": 3,
+        "na": 1,
+        "nq": null,
+        "interaction": null
+      },
+      {
+        "id": 18,
+        "pa": null,
+        "pq": 3,
+        "na": 3,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 19,
+        "pa": null,
+        "pq": 3,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 20,
+        "pa": null,
+        "pq": null,
+        "na": 3,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 21,
+        "pa": null,
+        "pq": 3,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 22,
+        "pa": null,
+        "pq": 9,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 23,
+        "pa": null,
+        "pq": 9,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      },
+      {
+        "id": 24,
+        "pa": 3,
+        "pq": 3,
+        "na": null,
+        "nq": 9,
+        "interaction": null
+      }
+    ],
+    "complete": 2,
+    "ids": [
+      1,
+      3
+    ],
+    "values": [
+      6,
+      2
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; Enrico Pajer, Cambridge Cosmology 2025 Eq2.29 PDF28 https://www.damtp.cam.ac.uk/user/ep551/cosmology_2025_notes.pdf#page=28 and Eq2.20 PDF25; reference only, original analytic maxima.",
+  "result": {
+    "rows": [
+      {
+        "name": "dust",
+        "zMaximum": 1.2499999999999996,
+        "analytic": 1.25,
+        "dA": 0.2962962962962963,
+        "residual": 4.386066270124077e-17,
+        "derivativeBefore": 0.00994765135996122,
+        "derivativeAfter": -0.00778918620908527
+      },
+      {
+        "name": "radiation",
+        "zMaximum": 1,
+        "analytic": 1,
+        "dA": 0.25,
+        "residual": 0,
+        "derivativeBefore": 0.014579384749963537,
+        "derivativeAfter": -0.010797969981643462
+      }
+    ],
+    "deS": [
+      {
+        "z": 0,
+        "dA": 0,
+        "derivative": 1
+      },
+      {
+        "z": 1,
+        "dA": 0.5,
+        "derivative": 0.25
+      },
+      {
+        "z": 2,
+        "dA": 0.6666666666666666,
+        "derivative": 0.1111111111111111
+      },
+      {
+        "z": 10,
+        "dA": 0.9090909090909091,
+        "derivative": 0.008264462809917356
+      }
+    ],
+    "scope": "ideal flat FLRW single-component H0=c=1; de Sitter no finite maximum"
+  }
+}

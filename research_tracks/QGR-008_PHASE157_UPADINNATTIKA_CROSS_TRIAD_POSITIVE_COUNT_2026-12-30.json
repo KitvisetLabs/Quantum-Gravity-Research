@@ -1,0 +1,49 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [1.5 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json) anchors34–49, [1.4 file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json) anchor44. Original analysis.",
+  "result": {
+    "labels": 23,
+    "same": [
+      "purejāte",
+      "āsevane",
+      "vipāke"
+    ],
+    "decrease": [
+      "Hetuyā",
+      "ārammaṇe",
+      "adhipatiyā",
+      "anantare",
+      "samanantare",
+      "sahajāte",
+      "aññamaññe",
+      "nissaye",
+      "upanissaye",
+      "kamme",
+      "āhāre",
+      "indriye",
+      "jhāne",
+      "magge",
+      "sampayutte",
+      "vippayutte",
+      "atthiyā",
+      "natthiyā",
+      "vigate",
+      "avigate"
+    ],
+    "negativeCause": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "negativeObject": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "scope": "visible textual counts only"
+  }
+}

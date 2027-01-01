@@ -1,0 +1,64 @@
+{
+  "expected": {
+    "root": "toyA",
+    "prior": "r1",
+    "current": "r2",
+    "scope": "fixture1"
+  },
+  "representation": "toy ordered key/value pair list, not a general JSON object parser",
+  "checks": [
+    {
+      "id": "exact",
+      "dup": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reorder",
+      "dup": false,
+      "projected": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate_wrong_first",
+      "dup": true,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate_wrong_last",
+      "dup": true,
+      "projected": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "duplicate_identical",
+      "dup": true,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_type",
+      "dup": false,
+      "projected": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "dup": false,
+      "projected": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

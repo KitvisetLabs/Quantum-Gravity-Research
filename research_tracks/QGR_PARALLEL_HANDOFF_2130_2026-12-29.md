@@ -1,0 +1,1 @@
+008 Phase88 direct negative root intersection R76/R14; 009 Phase81 mixed polynomial complement block. 001 source,002 algebra,003 contrast,004 adverse,005 replay support both; 006 empirical absent,007 theory only. Text/math/measurement separate, review pending.

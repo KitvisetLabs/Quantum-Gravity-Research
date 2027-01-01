@@ -1,0 +1,25 @@
+{
+  "source": "Original finite theoretical algebra, Phase120 exact grid tolerance; David Tong [QM §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), reference only.",
+  "result": {
+    "rows": [
+      {
+        "gap": 1,
+        "raw": 0.304134,
+        "shifted": 0.304134,
+        "adverse": 0.075418
+      },
+      {
+        "gap": 0.1,
+        "raw": 0.004254,
+        "shifted": 0.004254,
+        "adverse": 0.000706
+      },
+      {
+        "gap": 0.01,
+        "raw": 0.000044,
+        "shifted": 0.000044,
+        "adverse": 0.000007
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "source": "Original finite formal polynomial algebra, prior Phase146 quadratic and Phase145 admissible roots; reference-only D. Tong [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), no redistribution license claimed.",
+  "result": {
+    "rows": [
+      {
+        "n": 3,
+        "h_n": "0",
+        "h_2n": "64",
+        "deltaMinusOne3n": "579",
+        "deltaPlusOne3n": "-579",
+        "twiceMeanShift3n": "0"
+      },
+      {
+        "n": 4,
+        "h_n": "91",
+        "h_2n": "7381",
+        "deltaMinusOne3n": "90268",
+        "deltaPlusOne3n": "-86884",
+        "twiceMeanShift3n": "3384"
+      },
+      {
+        "n": 5,
+        "h_n": "0",
+        "h_2n": "1397760",
+        "deltaMinusOne3n": "20966405",
+        "deltaPlusOne3n": "-20966405",
+        "twiceMeanShift3n": "0"
+      },
+      {
+        "n": 6,
+        "h_n": "24970",
+        "h_2n": "397027996",
+        "deltaMinusOne3n": "7147561974",
+        "deltaPlusOne3n": "-7145445894",
+        "twiceMeanShift3n": "2116080"
+      },
+      {
+        "n": 7,
+        "h_n": "0",
+        "h_2n": "158401101824",
+        "deltaMinusOne3n": "3326423138311",
+        "deltaPlusOne3n": "-3326423138311",
+        "twiceMeanShift3n": "0"
+      },
+      {
+        "n": 8,
+        "h_n": "14057043",
+        "h_2n": "84589852475205",
+        "deltaMinusOne3n": "2030157659054456",
+        "deltaPlusOne3n": "-2030155259755400",
+        "twiceMeanShift3n": "2399299056"
+      },
+      {
+        "n": 9,
+        "h_n": "0",
+        "h_2n": "58296698129612800",
+        "deltaMinusOne3n": "1574010849499545609",
+        "deltaPlusOne3n": "-1574010849499545609",
+        "twiceMeanShift3n": "0"
+      }
+    ],
+    "scope": "formal power series coefficient comparison"
+  }
+}

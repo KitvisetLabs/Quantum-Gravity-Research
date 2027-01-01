@@ -1,0 +1,90 @@
+{
+  "source": "Mahāsaṅgīti Pāli Tipiṭaka, SuttaCentral Bilara root, ancient Pāli public-domain text; [pinned 1.5](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.5_root-pli-ms.json), §§270–283, [license](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE). Lexical flags only.",
+  "result": {
+    "columns": [
+      "associated",
+      "mindOrigin",
+      "rebirth",
+      "kammaProduced"
+    ],
+    "pairs": [
+      {
+        "faculty": "patthana1.5:270.1",
+        "jhana": "patthana1.5:277.1",
+        "same": true,
+        "flags": [
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "faculty": "patthana1.5:271.1",
+        "jhana": "patthana1.5:278.1",
+        "same": true,
+        "flags": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "faculty": "patthana1.5:272.1",
+        "jhana": "patthana1.5:279.1",
+        "same": true,
+        "flags": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "faculty": "patthana1.5:273.1",
+        "jhana": "patthana1.5:280.1",
+        "same": true,
+        "flags": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "faculty": "patthana1.5:274.1",
+        "jhana": "patthana1.5:281.1",
+        "same": true,
+        "flags": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "faculty": "patthana1.5:275.1",
+        "jhana": "patthana1.5:282.1",
+        "same": true,
+        "flags": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "faculty": "patthana1.5:276.1",
+        "jhana": "patthana1.5:283.1",
+        "same": true,
+        "flags": [
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

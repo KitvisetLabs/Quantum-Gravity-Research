@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R66",
+  "base": "63c9e4b851cdc6f087ea150f33d51ada34786dc5",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE152_VIPAKA_PRESENCE_DISSOCIATION_SUBTYPE_CROSSWALK_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE152_VIPAKA_PRESENCE_DISSOCIATION_SUBTYPE_CROSSWALK_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE145_CENTRAL_HIGHER_MOMENT_SIGN_AMBIGUITY_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE145_CENTRAL_HIGHER_MOMENT_SIGN_AMBIGUITY_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R66_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R66_2026-12-30.json",
+    "scripts/qgr008_phase152_presence_dissociation.mjs",
+    "scripts/qgr009_phase145_central_moment_sign_ambiguity.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "round": "R104",
+  "base": "fa796605e7c0e7153b1433a50d72b268ea6bbfb8",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE14_SCM2_TWO_OUTLIER_ANCHOR_AMBIGUITY_2026-12-30.json",
+    "research_tracks/QGR-008_G_PHASE14_SCM2_TWO_OUTLIER_ANCHOR_AMBIGUITY_2026-12-30.md",
+    "research_tracks/QGR-008_PHASE190_SANKILITTHATTIKA_NEGATIVE_CONDENSED_SCOPE_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE190_SANKILITTHATTIKA_NEGATIVE_CONDENSED_SCOPE_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE183_COMMON_SHIFT_SECOND_ORDER_RATIONAL_ENCLOSURE_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE183_COMMON_SHIFT_SECOND_ORDER_RATIONAL_ENCLOSURE_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R104_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R104_2026-12-30.json",
+    "scripts/qgr008_phase190.mjs",
+    "scripts/qgr008g_phase14_two_outliers.mjs",
+    "scripts/qgr009_phase183.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

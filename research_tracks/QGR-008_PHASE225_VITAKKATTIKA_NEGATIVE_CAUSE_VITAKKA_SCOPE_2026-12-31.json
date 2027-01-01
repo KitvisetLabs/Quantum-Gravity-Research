@@ -1,0 +1,66 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "columns": [
+    "locator",
+    "negativeCause",
+    "plural",
+    "rootlessRebirthToken",
+    "vitakkaDependency",
+    "abbreviationCount"
+  ],
+  "rows": [
+    [
+      "patthana1.7:107.1",
+      1,
+      1,
+      1,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:108.1",
+      1,
+      1,
+      1,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:109.1",
+      1,
+      0,
+      1,
+      3,
+      0
+    ],
+    [
+      "patthana1.7:110.1",
+      1,
+      0,
+      1,
+      2,
+      0
+    ],
+    [
+      "patthana1.7:111.1",
+      1,
+      1,
+      1,
+      2,
+      0
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    5,
+    3,
+    5,
+    7,
+    4
+  ]
+}

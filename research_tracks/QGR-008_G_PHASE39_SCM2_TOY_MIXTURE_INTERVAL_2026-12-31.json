@@ -1,0 +1,134 @@
+{
+  "tolerance": 130,
+  "intervals": [
+    {
+      "interval": [
+        90,
+        98
+      ],
+      "worstExpectedNumerator": 13200,
+      "denominator": 100,
+      "optimal": [
+        {
+          "g": 32,
+          "h": 28,
+          "orientationWorst": [
+            120,
+            240
+          ],
+          "worst": 240,
+          "averageGate": false,
+          "robustGate": false
+        }
+      ]
+    },
+    {
+      "interval": [
+        92,
+        98
+      ],
+      "worstExpectedNumerator": 12960,
+      "denominator": 100,
+      "optimal": [
+        {
+          "g": 32,
+          "h": 28,
+          "orientationWorst": [
+            120,
+            240
+          ],
+          "worst": 240,
+          "averageGate": true,
+          "robustGate": false
+        }
+      ]
+    },
+    {
+      "interval": [
+        95,
+        95
+      ],
+      "worstExpectedNumerator": 12600,
+      "denominator": 100,
+      "optimal": [
+        {
+          "g": 32,
+          "h": 28,
+          "orientationWorst": [
+            120,
+            240
+          ],
+          "worst": 240,
+          "averageGate": true,
+          "robustGate": false
+        }
+      ]
+    },
+    {
+      "interval": [
+        2,
+        8
+      ],
+      "worstExpectedNumerator": 12960,
+      "denominator": 100,
+      "optimal": [
+        {
+          "g": 26,
+          "h": 36,
+          "orientationWorst": [
+            240,
+            120
+          ],
+          "worst": 240,
+          "averageGate": true,
+          "robustGate": false
+        }
+      ]
+    },
+    {
+      "interval": [
+        2,
+        10
+      ],
+      "worstExpectedNumerator": 13200,
+      "denominator": 100,
+      "optimal": [
+        {
+          "g": 26,
+          "h": 36,
+          "orientationWorst": [
+            240,
+            120
+          ],
+          "worst": 240,
+          "averageGate": false,
+          "robustGate": false
+        }
+      ]
+    },
+    {
+      "interval": [
+        45,
+        55
+      ],
+      "worstExpectedNumerator": 18000,
+      "denominator": 100,
+      "optimal": [
+        {
+          "g": 29,
+          "h": 32,
+          "orientationWorst": [
+            180,
+            180
+          ],
+          "worst": 180,
+          "averageGate": false,
+          "robustGate": false
+        }
+      ]
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

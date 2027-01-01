@@ -1,0 +1,7 @@
+# QGR008 Phase26 — seven chapter negative enumeration matrix
+
+Ancient canonical Pāli Paṭṭhāna Kusalattika §§1.2.1.2 through 1.2.7.2, each Suddha negative enumeration; archived SuttaCentral 2016 VRI/CST with Dhamma Society corrections https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html ; public-domain ancient Pāli https://suttacentral.net/licensing?lang=en ; accessed 2026-12-29, exact revision unverified.
+
+Companion to Phase25 positive count matrix: independently transcribe all seven negative Suddha rows, keyed by condition number, with omissions null. Listed entries by chapter: 20,20,20,20,10,10,24, therefore 124 numerical entries out of 168 cells. 44 omitted cells not zero-filled. No fully listed invariant count across all seven negative frames (contrast positive vipāka count1 invariant). Pañhāvāra negative enumeration contains all 24, including conditions 6,7,8,19 count11 and 20,21,24 count9. Positive and negative counts are different scoped answers; no Boolean complement or global impossible-state inference. Paired chapter profiles reflect canonical repeated source structure, not independent witnesses.
+
+Abhidhamma method: keep polarity/conditioning frame/source dependency, preserve unknowns, compare positive and negative without collapsing them. V8 replay tested; node scripts/qgr008_phase26_negative_matrix.mjs. Next join positive and negative by condition and frame, independently review actual answer category semantics and edition.

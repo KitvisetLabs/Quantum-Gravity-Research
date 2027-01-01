@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R184",
+  "base": "592c6b4f35c6bfae1c3acdf03a2e572df0239763",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE94_SCM2_TOY_COMPOSITION_CHAIN_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE94_SCM2_TOY_COMPOSITION_CHAIN_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE270_VITAKKATTIKA_PANHA_CONASCENCE_BASE_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE270_VITAKKATTIKA_PANHA_CONASCENCE_BASE_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE263_GENERAL_SAMPLE_LONG_MOMENTS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE263_GENERAL_SAMPLE_LONG_MOMENTS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R184_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R184_2026-12-31.json",
+    "scripts/qgr008_phase270.mjs",
+    "scripts/qgr008g_phase94_composition_chain.mjs",
+    "scripts/qgr009_phase263_sample_moments.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

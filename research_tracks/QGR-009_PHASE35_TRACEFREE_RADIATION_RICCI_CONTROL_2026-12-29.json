@@ -1,0 +1,41 @@
+{
+  "source": "Enrico Pajer, Field theory in Cosmology, undated §1.21 p.13 https://www.damtp.cam.ac.uk/user/ep551/field_theory_in_Cosmology.pdf#page=13 ; Pajer Cosmology Part III Eq1.42 https://www.damtp.cam.ac.uk/user/ep551/cosmology_my_lecture_notes_2.pdf#page=15 ; Ulrich Sperhake, Part II GR Lecture Notes, 10 Dec 2016 §F.1 https://www.damtp.cam.ac.uk/user/us248/Lectures/Notes/short.pdf#page=70 for Schwarzschild K. Reference only, rights unverified, original derivation; accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "t": 0.5,
+        "R": 0,
+        "K": 24,
+        "Ricci_square": 12,
+        "ratio": 0.5,
+        "rho8pi": 3,
+        "schwarzM2": 0.5,
+        "schwarzK": 24,
+        "schwarz_Ricci_square": 0
+      },
+      {
+        "t": 1,
+        "R": 0,
+        "K": 1.5,
+        "Ricci_square": 0.75,
+        "ratio": 0.5,
+        "rho8pi": 0.75,
+        "schwarzM2": 0.03125,
+        "schwarzK": 1.5,
+        "schwarz_Ricci_square": 0
+      },
+      {
+        "t": 2,
+        "R": 0,
+        "K": 0.09375,
+        "Ricci_square": 0.046875,
+        "ratio": 0.5,
+        "rho8pi": 0.1875,
+        "schwarzM2": 0.001953125,
+        "schwarzK": 0.09375,
+        "schwarz_Ricci_square": 0
+      }
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected aggregate facts"
+}

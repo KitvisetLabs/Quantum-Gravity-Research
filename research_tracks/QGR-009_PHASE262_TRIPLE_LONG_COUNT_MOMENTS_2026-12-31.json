@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "d": 1,
+      "k": 7,
+      "b": 0,
+      "total": 35,
+      "mean": [
+        0,
+        7
+      ],
+      "variance": [
+        0,
+        294
+      ]
+    },
+    {
+      "d": 3,
+      "k": 2,
+      "b": 0,
+      "total": 0,
+      "mean": null,
+      "variance": null
+    },
+    {
+      "d": 5,
+      "k": 1,
+      "b": 0,
+      "total": 0,
+      "mean": null,
+      "variance": null
+    },
+    {
+      "d": 7,
+      "k": 4,
+      "b": 3,
+      "total": 4,
+      "mean": [
+        9,
+        4
+      ],
+      "variance": [
+        9,
+        48
+      ]
+    },
+    {
+      "d": 9,
+      "k": 1,
+      "b": 0,
+      "total": 0,
+      "mean": null,
+      "variance": null
+    },
+    {
+      "d": 11,
+      "k": 2,
+      "b": 1,
+      "total": 0,
+      "mean": null,
+      "variance": null
+    },
+    {
+      "d": 13,
+      "k": 1,
+      "b": 0,
+      "total": 0,
+      "mean": null,
+      "variance": null
+    }
+  ],
+  "physicalInference": null
+}

@@ -1,0 +1,81 @@
+{
+  "source": "Common corpus LM028 event-equation p1, owner source undated, variable classification only https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl ; source-specific rights; no scientific validation. ; pinned same-repository input results at 6af1726d07860c73bcdc06070126eccef1dbe0f0: [Vipaka](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE51_VIPAKA_ALL_LABEL_INTERACTION_2026-12-29.json); [Kusala](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE52_KUSALA_INTERACTION_REPLICATION_2026-12-29.json); [Vedana](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE53_VEDANA_ABBREVIATION_INTERACTION_2026-12-29.json); [Upadinna](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE54_UPADINNA_INTERACTION_REPLICATION_2026-12-29.json); [Sankilittha](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE55_SANKILITTHA_PARTIAL_INTERACTION_2026-12-29.json); [Vitakka](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE56_VITAKKA_INTERACTION_REPLICATION_2026-12-29.json); [Piti](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE57_PITI_ZERO_INTERACTION_2026-12-29.json); [Paritta](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE59_PARITTA_INTERACTION_SCOPE_2026-12-29.json); [Parittarammana](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/6af1726d07860c73bcdc06070126eccef1dbe0f0/research_tracks/QGR-008_PHASE60_PARITTARAMMANA_INTERACTION_2026-12-29.json) ; primary textual sources retained in each JSON.",
+  "result": {
+    "cases": [
+      {
+        "name": "Vipaka",
+        "coverage": 19,
+        "positive": 19,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "name": "Kusala",
+        "coverage": 19,
+        "positive": 19,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "name": "Vedana",
+        "coverage": 1,
+        "positive": 1,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "name": "Upadinna",
+        "coverage": 19,
+        "positive": 19,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "name": "Sankilittha",
+        "coverage": 13,
+        "positive": 13,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "name": "Vitakka",
+        "coverage": 19,
+        "positive": 17,
+        "negative": 2,
+        "zero": 0
+      },
+      {
+        "name": "Piti",
+        "coverage": 7,
+        "positive": 5,
+        "negative": 0,
+        "zero": 2
+      },
+      {
+        "name": "Paritta",
+        "coverage": 14,
+        "positive": 14,
+        "negative": 0,
+        "zero": 0
+      },
+      {
+        "name": "Parittarammana",
+        "coverage": 2,
+        "positive": 2,
+        "negative": 0,
+        "zero": 0
+      }
+    ],
+    "coverage": 113,
+    "possible": 216,
+    "positive": 109,
+    "negative": 2,
+    "zero": 2,
+    "positiveCompleteFraction": 0.9646017699115044,
+    "positiveMacroTripletFraction": 0.9565580618212197,
+    "possiblePositiveBounds": [
+      0.5046296296296297,
+      0.9814814814814815
+    ]
+  }
+}

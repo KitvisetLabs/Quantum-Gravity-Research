@@ -1,0 +1,5 @@
+# Phase211 — cause to object frame transition
+
+Pinned Bilara 1.7:38–43: one cause frame, one object heading (39.0, no condition body), five literal object frames. Two plural outputs, six rebirth-token occurrences, three compound vitakka-vatthu and one vitakka-mahābhūta in cause row38; object rows contain eight abbreviations total, thus literal omissions are not absence of underlying relations. Token counts only, no physiological/physical evidence or theological equivalence.
+
+Primary [SuttaCentral Bilara Pāli MS](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.7_root-pli-ms.json), blob 1869cac069183d5d4e0a10880bea9798701f4bc7, accessed 2026-12-31; ancient root text public domain, [upstream rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE), derived metadata only. [Result](./QGR-008_PHASE211_VITAKKATTIKA_CAUSE_OBJECT_TRANSITION_2026-12-31.json), `node scripts/qgr008_phase211.mjs`. V8 checked; specialist review pending. Next object frames44 onward.

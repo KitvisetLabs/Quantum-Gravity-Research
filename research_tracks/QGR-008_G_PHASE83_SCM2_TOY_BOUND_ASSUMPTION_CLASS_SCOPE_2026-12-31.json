@@ -1,0 +1,112 @@
+{
+  "expected": {
+    "lo": [
+      10,
+      6
+    ],
+    "hi": [
+      25,
+      6
+    ],
+    "cut": [
+      25,
+      6
+    ],
+    "mode": "le",
+    "assumption": "toy_hypothetical_bound"
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "numericMatch": true,
+      "modeMatch": true,
+      "classMatch": true,
+      "pass": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "equivalent",
+      "numericMatch": true,
+      "modeMatch": true,
+      "classMatch": true,
+      "pass": true,
+      "status": "conditional_pass",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "claimed_measured",
+      "numericMatch": true,
+      "modeMatch": true,
+      "classMatch": false,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "claimed_calibrated",
+      "numericMatch": true,
+      "modeMatch": true,
+      "classMatch": false,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "missing_class",
+      "numericMatch": true,
+      "modeMatch": true,
+      "classMatch": false,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "changed_bound",
+      "numericMatch": false,
+      "modeMatch": true,
+      "classMatch": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "changed_cut",
+      "numericMatch": false,
+      "modeMatch": true,
+      "classMatch": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    },
+    {
+      "id": "changed_mode",
+      "numericMatch": true,
+      "modeMatch": false,
+      "classMatch": true,
+      "pass": false,
+      "status": "hold_scope",
+      "actualOutcome": null,
+      "acceptedEvidence": false,
+      "fullObservation": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,369 @@
+{
+  "source": "[Phase24](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/beb3d58515fbf885db7ab43de1415a78eaaa06ee/research_tracks/QGR-008_G_PHASE24_SCM2_HALF_STEP_JOINT_FRONTIER_2026-12-30.md), [NIST traceability context](https://www.nist.gov/publications/traceability-considerations-characterization-and-use-measuring-systems) reference only; [UQPU SCM](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_RESEARCH_PROGRAM_AND_EVIDENCE_ROADMAP_2026-09-27.md).",
+  "result": {
+    "scale": 2,
+    "slopeScale": 120,
+    "frontier": [
+      {
+        "g": 20,
+        "h": 44,
+        "yes": {
+          "fit": true,
+          "lo": -2040,
+          "hi": -2040
+        },
+        "no": {
+          "fit": false,
+          "lo": -1980,
+          "hi": -2040
+        }
+      },
+      {
+        "g": 21,
+        "h": 43,
+        "yes": {
+          "fit": true,
+          "lo": -2028,
+          "hi": -2020
+        },
+        "no": {
+          "fit": false,
+          "lo": -1980,
+          "hi": -2020
+        }
+      },
+      {
+        "g": 22,
+        "h": 42,
+        "yes": {
+          "fit": true,
+          "lo": -2016,
+          "hi": -2000
+        },
+        "no": {
+          "fit": false,
+          "lo": -1980,
+          "hi": -2000
+        }
+      },
+      {
+        "g": 23,
+        "h": 40,
+        "yes": {
+          "fit": true,
+          "lo": -1980,
+          "hi": -1980
+        },
+        "no": {
+          "fit": false,
+          "lo": -1920,
+          "hi": -1980
+        }
+      },
+      {
+        "g": 24,
+        "h": 39,
+        "yes": {
+          "fit": true,
+          "lo": -1980,
+          "hi": -1960
+        },
+        "no": {
+          "fit": false,
+          "lo": -1920,
+          "hi": -1960
+        }
+      },
+      {
+        "g": 25,
+        "h": 38,
+        "yes": {
+          "fit": true,
+          "lo": -1968,
+          "hi": -1940
+        },
+        "no": {
+          "fit": false,
+          "lo": -1920,
+          "hi": -1940
+        }
+      },
+      {
+        "g": 26,
+        "h": 36,
+        "yes": {
+          "fit": true,
+          "lo": -1920,
+          "hi": -1920
+        },
+        "no": {
+          "fit": false,
+          "lo": -1860,
+          "hi": -1920
+        }
+      },
+      {
+        "g": 27,
+        "h": 35,
+        "yes": {
+          "fit": true,
+          "lo": -1920,
+          "hi": -1900
+        },
+        "no": {
+          "fit": false,
+          "lo": -1860,
+          "hi": -1900
+        }
+      },
+      {
+        "g": 28,
+        "h": 34,
+        "yes": {
+          "fit": true,
+          "lo": -1920,
+          "hi": -1880
+        },
+        "no": {
+          "fit": false,
+          "lo": -1860,
+          "hi": -1880
+        }
+      },
+      {
+        "g": 29,
+        "h": 32,
+        "yes": {
+          "fit": true,
+          "lo": -1860,
+          "hi": -1860
+        },
+        "no": {
+          "fit": false,
+          "lo": -1800,
+          "hi": -1860
+        }
+      },
+      {
+        "g": 30,
+        "h": 31,
+        "yes": {
+          "fit": true,
+          "lo": -1860,
+          "hi": -1840
+        },
+        "no": {
+          "fit": false,
+          "lo": -1800,
+          "hi": -1840
+        }
+      },
+      {
+        "g": 31,
+        "h": 30,
+        "yes": {
+          "fit": true,
+          "lo": -1860,
+          "hi": -1820
+        },
+        "no": {
+          "fit": false,
+          "lo": -1800,
+          "hi": -1820
+        }
+      },
+      {
+        "g": 32,
+        "h": 28,
+        "yes": {
+          "fit": true,
+          "lo": -1800,
+          "hi": -1800
+        },
+        "no": {
+          "fit": false,
+          "lo": -1740,
+          "hi": -1800
+        }
+      },
+      {
+        "g": 33,
+        "h": 27,
+        "yes": {
+          "fit": true,
+          "lo": -1800,
+          "hi": -1780
+        },
+        "no": {
+          "fit": false,
+          "lo": -1740,
+          "hi": -1780
+        }
+      },
+      {
+        "g": 34,
+        "h": 26,
+        "yes": {
+          "fit": true,
+          "lo": -1800,
+          "hi": -1760
+        },
+        "no": {
+          "fit": false,
+          "lo": -1740,
+          "hi": -1760
+        }
+      },
+      {
+        "g": 35,
+        "h": 24,
+        "yes": {
+          "fit": true,
+          "lo": -1740,
+          "hi": -1740
+        },
+        "no": {
+          "fit": false,
+          "lo": -1680,
+          "hi": -1740
+        }
+      },
+      {
+        "g": 36,
+        "h": 23,
+        "yes": {
+          "fit": true,
+          "lo": -1740,
+          "hi": -1720
+        },
+        "no": {
+          "fit": false,
+          "lo": -1680,
+          "hi": -1720
+        }
+      },
+      {
+        "g": 37,
+        "h": 22,
+        "yes": {
+          "fit": true,
+          "lo": -1740,
+          "hi": -1700
+        },
+        "no": {
+          "fit": false,
+          "lo": -1680,
+          "hi": -1700
+        }
+      },
+      {
+        "g": 38,
+        "h": 20,
+        "yes": {
+          "fit": true,
+          "lo": -1680,
+          "hi": -1680
+        },
+        "no": {
+          "fit": false,
+          "lo": -1620,
+          "hi": -1680
+        }
+      }
+    ],
+    "sourceIdentity": null,
+    "entityEvidence": null,
+    "communicationEvidence": null,
+    "objectives": [
+      {
+        "weights": [
+          1,
+          1
+        ],
+        "minScaled": 58,
+        "pairs": [
+          [
+            38,
+            20
+          ]
+        ]
+      },
+      {
+        "weights": [
+          2,
+          1
+        ],
+        "minScaled": 84,
+        "pairs": [
+          [
+            20,
+            44
+          ]
+        ]
+      },
+      {
+        "weights": [
+          1,
+          2
+        ],
+        "minScaled": 78,
+        "pairs": [
+          [
+            38,
+            20
+          ]
+        ]
+      },
+      {
+        "weights": [
+          3,
+          2
+        ],
+        "minScaled": 148,
+        "pairs": [
+          [
+            20,
+            44
+          ]
+        ]
+      },
+      {
+        "weights": [
+          4,
+          3
+        ],
+        "minScaled": 212,
+        "pairs": [
+          [
+            20,
+            44
+          ],
+          [
+            23,
+            40
+          ],
+          [
+            26,
+            36
+          ],
+          [
+            29,
+            32
+          ],
+          [
+            32,
+            28
+          ],
+          [
+            35,
+            24
+          ],
+          [
+            38,
+            20
+          ]
+        ]
+      }
+    ]
+  }
+}

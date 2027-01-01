@@ -1,0 +1,113 @@
+{
+  "source": "KitvisetLabs R07 directed-context/resource-yield groups https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/CROSS_PROJECT_INTEGRATION_R07.md ; project-owned Apache-2.0 where authorized; source-specific rights retained. ; David Tong Cambridge QM §2.2 oscillator https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html and free mode QFT §2.2 https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html ; reference only, original matrix code.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "w": "qDqD",
+        "pad": 2,
+        "insufficient": 1.5,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "w": "qqDD",
+        "pad": 2,
+        "insufficient": 1.4999999999999996,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "w": "DqqD",
+        "pad": 2,
+        "insufficient": 1.4999999999999996,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "w": "qDqDq",
+        "pad": 2,
+        "insufficient": 1.0606601717798212,
+        "sufficient": 0
+      },
+      {
+        "n": 2,
+        "w": "DqDqqD",
+        "pad": 3,
+        "insufficient": 3,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "w": "qDqD",
+        "pad": 2,
+        "insufficient": 3,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "w": "qqDD",
+        "pad": 2,
+        "insufficient": 3.0000000000000004,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "w": "DqqD",
+        "pad": 2,
+        "insufficient": 3,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "w": "qDqDq",
+        "pad": 2,
+        "insufficient": 3,
+        "sufficient": 0
+      },
+      {
+        "n": 3,
+        "w": "DqDqqD",
+        "pad": 3,
+        "insufficient": 7.5,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "w": "qDqD",
+        "pad": 2,
+        "insufficient": 7.5,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "w": "qqDD",
+        "pad": 2,
+        "insufficient": 7.5,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "w": "DqqD",
+        "pad": 2,
+        "insufficient": 7.5,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "w": "qDqDq",
+        "pad": 2,
+        "insufficient": 10.606601717798213,
+        "sufficient": 0
+      },
+      {
+        "n": 5,
+        "w": "DqDqqD",
+        "pad": 3,
+        "insufficient": 26.25,
+        "sufficient": 0
+      }
+    ],
+    "scope": "abstract mixed oscillator ladder words D=p/i; multiply by i^Dcount for physical p"
+  }
+}

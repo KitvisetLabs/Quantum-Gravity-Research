@@ -1,0 +1,48 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "access": "2026-12-31",
+    "rights": "ancient Pāli public domain; derived metadata only"
+  },
+  "locator": "268.1",
+  "printed": [
+    [
+      "ārammaṇe",
+      6
+    ],
+    [
+      "purejāte",
+      6
+    ],
+    [
+      "āsevane",
+      5
+    ],
+    [
+      "kamme",
+      6
+    ],
+    [
+      "jhāne",
+      6
+    ],
+    [
+      "magge",
+      3
+    ],
+    [
+      "sampayutte",
+      6
+    ],
+    [
+      "avigate",
+      6
+    ]
+  ],
+  "ellipsisCount": 3,
+  "editorial270": "Sampayuttavāra to expand",
+  "nextHeading271": "Pañhāvāra positive opening",
+  "empiricalInference": null,
+  "printedSum": 44
+}

@@ -1,0 +1,54 @@
+{
+  "source": "KitvisetLabs cross-project integration R01 coverage group, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md ; underlying LM-CROSS-EVIDENCE-R50 stages/denominator https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0cbc069734da5b135722e2ee7a9e49fccf116a85/research/LM-CROSS-EVIDENCE-R50.md ; project-owned records Apache-2.0 where authorized, source-specific rights retained; method transfer only. ; Paṭṭhāna Parittārammaṇattika pp lines51/118 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.14.html ; Parittattika line619 https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.13.html ; World Tipiṭaka Roman 2005 Dhamma Society Fund/SuttaCentral 2016, ancient Pāli public domain https://suttacentral.net/licensing?lang=en .",
+  "result": [
+    {
+      "name": "direct root",
+      "loc": "1.14 line51",
+      "role": "explicit-single",
+      "value": 3,
+      "want": true,
+      "accepted": true
+    },
+    {
+      "name": "interior ellipsis",
+      "loc": "1.14 line51",
+      "role": "omitted",
+      "value": null,
+      "want": false,
+      "accepted": false
+    },
+    {
+      "name": "later chapter described similar",
+      "loc": "1.14 line118",
+      "role": "cross-reference",
+      "value": null,
+      "want": false,
+      "accepted": false
+    },
+    {
+      "name": "explicit grouped negative",
+      "loc": "1.13 line619 IDs3-5",
+      "role": "explicit-group",
+      "value": 15,
+      "want": true,
+      "accepted": true
+    },
+    {
+      "name": "negative omitted interior",
+      "loc": "1.13 line619 ID14",
+      "role": "omitted",
+      "value": null,
+      "want": false,
+      "accepted": false
+    },
+    {
+      "name": "same count synthetic wrong scope",
+      "loc": "synthetic",
+      "role": "explicit-single",
+      "value": 3,
+      "scopeMatches": false,
+      "want": false,
+      "accepted": false
+    }
+  ]
+}

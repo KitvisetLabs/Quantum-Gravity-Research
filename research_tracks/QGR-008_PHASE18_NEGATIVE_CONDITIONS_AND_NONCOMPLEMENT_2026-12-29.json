@@ -1,0 +1,432 @@
+{
+  "source": {
+    "creator": "traditional Paṭṭhāna",
+    "version": "SuttaCentral sc2016 archive",
+    "url": "https://mail.dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.2.html",
+    "locus": "1.2.1.2 negative classification and Suddha enumeration",
+    "rights": "ancient Pāli public domain https://suttacentral.net/licensing?lang=en",
+    "accessed": "2026-12-29"
+  },
+  "prior_ref": "293896bf6e882dab209412e595cbe469392e3bf4",
+  "records": [
+    {
+      "from": "K",
+      "to": "K",
+      "root": true,
+      "not_root": false,
+      "object": true,
+      "not_object": false
+    },
+    {
+      "from": "K",
+      "to": "A",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "K",
+      "to": "N",
+      "root": true,
+      "not_root": false,
+      "object": false,
+      "not_object": true
+    },
+    {
+      "from": "K",
+      "to": "KN",
+      "root": true,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "K",
+      "to": "AN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "K",
+      "to": "KA",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "K",
+      "to": "KAN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "A",
+      "to": "K",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "A",
+      "to": "A",
+      "root": true,
+      "not_root": true,
+      "object": true,
+      "not_object": false
+    },
+    {
+      "from": "A",
+      "to": "N",
+      "root": true,
+      "not_root": false,
+      "object": false,
+      "not_object": true
+    },
+    {
+      "from": "A",
+      "to": "KN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "A",
+      "to": "AN",
+      "root": true,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "A",
+      "to": "KA",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "A",
+      "to": "KAN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "N",
+      "to": "K",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "N",
+      "to": "A",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "N",
+      "to": "N",
+      "root": true,
+      "not_root": true,
+      "object": true,
+      "not_object": true
+    },
+    {
+      "from": "N",
+      "to": "KN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "N",
+      "to": "AN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "N",
+      "to": "KA",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "N",
+      "to": "KAN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KN",
+      "to": "K",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KN",
+      "to": "A",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KN",
+      "to": "N",
+      "root": true,
+      "not_root": false,
+      "object": false,
+      "not_object": true
+    },
+    {
+      "from": "KN",
+      "to": "KN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KN",
+      "to": "AN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KN",
+      "to": "KA",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KN",
+      "to": "KAN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "AN",
+      "to": "K",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "AN",
+      "to": "A",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "AN",
+      "to": "N",
+      "root": true,
+      "not_root": false,
+      "object": false,
+      "not_object": true
+    },
+    {
+      "from": "AN",
+      "to": "KN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "AN",
+      "to": "AN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "AN",
+      "to": "KA",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "AN",
+      "to": "KAN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KA",
+      "to": "K",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KA",
+      "to": "A",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KA",
+      "to": "N",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KA",
+      "to": "KN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KA",
+      "to": "AN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KA",
+      "to": "KA",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KA",
+      "to": "KAN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KAN",
+      "to": "K",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KAN",
+      "to": "A",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KAN",
+      "to": "N",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KAN",
+      "to": "KN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KAN",
+      "to": "AN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KAN",
+      "to": "KA",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    },
+    {
+      "from": "KAN",
+      "to": "KAN",
+      "root": false,
+      "not_root": false,
+      "object": false,
+      "not_object": false
+    }
+  ],
+  "summary": {
+    "root": {
+      "positive": 9,
+      "negative": 2,
+      "both": [
+        "A>A",
+        "N>N"
+      ],
+      "neither": 40
+    },
+    "object": {
+      "positive": 3,
+      "negative": 5,
+      "both": [
+        "N>N"
+      ],
+      "neither": 42
+    }
+  },
+  "checks": {
+    "count49": true,
+    "root_counts": true,
+    "object_counts": true,
+    "overlap": true,
+    "noncomplement": true
+  },
+  "runtime": "JavaScript V8"
+}

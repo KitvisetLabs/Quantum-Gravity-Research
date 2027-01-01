@@ -1,0 +1,62 @@
+{
+  "frozen": {
+    "root": "toyA",
+    "prior": "r1",
+    "current": "r2",
+    "scope": "fixture1"
+  },
+  "keys": [
+    "current",
+    "prior",
+    "root",
+    "scope"
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "projectionMatch": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reordered",
+      "projectionMatch": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_decl",
+      "projectionMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_both",
+      "projectionMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_both",
+      "projectionMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_receipt",
+      "projectionMatch": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_type",
+      "projectionMatch": true,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

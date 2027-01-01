@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "00:10 ICT",
+  "base": "5c1faa3f1508b3e5f13616cb3826f10dde924c17",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE117_OBJECT_FEELING_NINE_PAIR_GRID_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE117_OBJECT_FEELING_NINE_PAIR_GRID_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE110_TWO_UNIT_MULTIPLICITY_GAP_CERTIFICATE_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE110_TWO_UNIT_MULTIPLICITY_GAP_CERTIFICATE_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_0010_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_0010_2026-12-30.json",
+    "scripts/qgr008_phase117_object_feeling_grid.mjs",
+    "scripts/qgr009_phase110_unit_multiplicity_gap.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

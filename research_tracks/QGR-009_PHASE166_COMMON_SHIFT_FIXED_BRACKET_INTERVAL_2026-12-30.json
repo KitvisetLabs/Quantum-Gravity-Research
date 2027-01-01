@@ -1,0 +1,35 @@
+{
+  "source": "Original exact Newton polynomial identities from Phase165; David Tong [QM sec2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html) conceptual reference only, rights not established.",
+  "result": {
+    "lower": {
+      "endpoint": 1.1,
+      "n": "-35251000000000000",
+      "d": "8000000000000000",
+      "value": -4.406375
+    },
+    "upper": {
+      "endpoint": 8.9,
+      "n": "231041000000000000",
+      "d": "8000000000000000",
+      "value": 28.880125
+    },
+    "tests": [
+      {
+        "delta": -5,
+        "pass": false
+      },
+      {
+        "delta": -4,
+        "pass": true
+      },
+      {
+        "delta": 28,
+        "pass": true
+      },
+      {
+        "delta": 29,
+        "pass": false
+      }
+    ]
+  }
+}

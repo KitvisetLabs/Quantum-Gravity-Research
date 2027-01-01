@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "duplicateIds": [],
+      "duplicates": [],
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "status": "synthetic_scope_only"
+    },
+    {
+      "id": "reorderedRows",
+      "duplicateIds": [],
+      "duplicates": [],
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "status": "synthetic_scope_only"
+    },
+    {
+      "id": "reorderedRoots",
+      "duplicateIds": [],
+      "duplicates": [],
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "status": "synthetic_scope_only"
+    },
+    {
+      "id": "duplicateRoots",
+      "duplicateIds": [],
+      "duplicates": [
+        "bc"
+      ],
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "status": "hold_scope_mismatch"
+    },
+    {
+      "id": "changedSet",
+      "duplicateIds": [],
+      "duplicates": [],
+      "missing": [],
+      "extra": [],
+      "changed": [
+        "bc"
+      ],
+      "status": "hold_scope_mismatch"
+    },
+    {
+      "id": "duplicateRow",
+      "duplicateIds": [
+        "a"
+      ],
+      "duplicates": [],
+      "missing": [],
+      "extra": [],
+      "changed": [],
+      "status": "hold_scope_mismatch"
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "acceptedEvidence": false,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,85 @@
+{
+  "expected": [
+    65,
+    0,
+    67
+  ],
+  "checks": [
+    {
+      "id": "exact",
+      "own": true,
+      "dense": true,
+      "valid": true,
+      "naive": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "copy",
+      "own": true,
+      "dense": true,
+      "valid": true,
+      "naive": true,
+      "pass": true,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "hole",
+      "own": false,
+      "dense": false,
+      "valid": false,
+      "naive": true,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "undefined",
+      "own": true,
+      "dense": true,
+      "valid": false,
+      "naive": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null",
+      "own": true,
+      "dense": true,
+      "valid": false,
+      "naive": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string_zero",
+      "own": true,
+      "dense": true,
+      "valid": false,
+      "naive": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "omitted",
+      "own": false,
+      "dense": false,
+      "valid": false,
+      "naive": false,
+      "pass": false,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nonzero",
+      "own": true,
+      "dense": true,
+      "valid": true,
+      "naive": false,
+      "pass": false,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

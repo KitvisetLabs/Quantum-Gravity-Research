@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R182",
+  "base": "f9c843a8bbee76f0306b50cd306f85aa83776d31",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE92_SCM2_TOY_EXPECTED_MAPPING_INJECTIVITY_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE92_SCM2_TOY_EXPECTED_MAPPING_INJECTIVITY_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE268_VITAKKATTIKA_PANHA_CONASCENCE_TRANSITION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE268_VITAKKATTIKA_PANHA_CONASCENCE_TRANSITION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE261_RUN_TRIPLE_LONG_COUNT_DISTRIBUTION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE261_RUN_TRIPLE_LONG_COUNT_DISTRIBUTION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R182_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R182_2026-12-31.json",
+    "scripts/qgr008_phase268.mjs",
+    "scripts/qgr008g_phase92_mapping_injectivity.mjs",
+    "scripts/qgr009_phase261_triple_distribution.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}

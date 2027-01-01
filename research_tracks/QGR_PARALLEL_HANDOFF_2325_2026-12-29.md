@@ -1,0 +1,1 @@
+008 Phase111 directly checked GRETIL competing electronic root label, CST via LKL R100 not independently reread this packet. 009 Phase104 recurrence gap denominator. 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 theory only. Review pending. Bounded manifest.

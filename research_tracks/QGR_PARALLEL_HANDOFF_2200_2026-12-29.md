@@ -1,0 +1,1 @@
+008 Phase94 direct R82/R17 support branch scope; 009 Phase87 nullspace projection intersections. 001 source,002 algebra,003 contrast,004 adverse,005 replay; 006 empirical absent,007 foundational theory. Review pending, doctrine/math/measurement separate.

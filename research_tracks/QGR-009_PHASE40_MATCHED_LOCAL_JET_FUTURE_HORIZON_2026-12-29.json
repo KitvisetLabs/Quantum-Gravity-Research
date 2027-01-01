@@ -1,0 +1,45 @@
+{
+  "source": "David Tong, Cosmology, §1.1.4 Eqs1.24–1.25, https://www.damtp.cam.ac.uk/user/tong/cosmo/cosmohtml/S1.html ; indexed author lecture source, PDF https://damtp.cam.ac.uk/user/tong/cosmo/one.pdf#page=25 , undated online edition, redistribution rights unverified, original constructed kinematic example and quadrature. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "T": 4,
+        "coarse": 0.8186760517901749,
+        "fine": 0.81867605179017,
+        "tailBound": 0.027057972476730675,
+        "dustIntegral": 1.7622031559045988
+      },
+      {
+        "T": 8,
+        "coarse": 0.8226131496406605,
+        "fine": 0.8226131496405243,
+        "tailBound": 0.0021306818181818185,
+        "dustIntegral": 3
+      },
+      {
+        "T": 16,
+        "coarse": 0.8228027354572824,
+        "fine": 0.8228027354545099,
+        "tailBound": 0.00016778067958472215,
+        "dustIntegral": 4.559526299369239
+      },
+      {
+        "T": 32,
+        "coarse": 0.8228146652826641,
+        "fine": 0.8228146652320282,
+        "tailBound": 0.000013211900623403655,
+        "dustIntegral": 6.524406311809198
+      }
+    ],
+    "past": "a=t^(2/3)",
+    "future": "a=t^(2/3)*(1+(t-1)^4)",
+    "match_first_derivative_orders": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "bound": "analytic tail only; numerical finite interval error not rigorously bounded"
+  },
+  "evidence": "textual or ideal mathematical controls; civilian official model facts and synthetic weights"
+}

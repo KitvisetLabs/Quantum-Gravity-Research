@@ -1,0 +1,81 @@
+{
+  "source": "David Tong, University of Cambridge [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, citation only. Original finite polynomial error analysis.",
+  "result": {
+    "rows": [
+      {
+        "k": 2,
+        "bias": 3.5555555555555562,
+        "rawNoise": 0.000007777777777777777,
+        "normalizedNoise": 0.000030000000000000004,
+        "rawBound": 3.555563333333334,
+        "normalizedBound": 3.5555855555555564,
+        "certRaw": false,
+        "certNormalized": false
+      },
+      {
+        "k": 4,
+        "bias": 1.5802469135802477,
+        "rawNoise": 0.000021604938271604934,
+        "normalizedNoise": 0.00015000000000000001,
+        "rawBound": 1.5802685185185192,
+        "normalizedBound": 1.5803969135802478,
+        "certRaw": false,
+        "certNormalized": false
+      },
+      {
+        "k": 8,
+        "bias": 0.31214753848498733,
+        "rawNoise": 0.00008988721231519581,
+        "normalizedNoise": 0.00255,
+        "rawBound": 0.3122374256973025,
+        "normalizedBound": 0.3146975384849873,
+        "certRaw": true,
+        "certNormalized": true
+      },
+      {
+        "k": 12,
+        "bias": 0.0616587730340716,
+        "rawNoise": 0.000305692917934446,
+        "normalizedNoise": 0.04095,
+        "rawBound": 0.06196446595200605,
+        "normalizedBound": 0.1026087730340716,
+        "certRaw": true,
+        "certNormalized": true
+      },
+      {
+        "k": 16,
+        "bias": 0.01217951072277958,
+        "rawNoise": 0.0009877455184101006,
+        "normalizedNoise": 0.6553500000000001,
+        "rawBound": 0.013167256241189682,
+        "normalizedBound": 0.6675295107227797,
+        "certRaw": true,
+        "certNormalized": false
+      },
+      {
+        "k": 24,
+        "bias": 0.00047522553650839437,
+        "rawNoise": 0.009956201843396482,
+        "normalizedNoise": 167.77215,
+        "rawBound": 0.010431427379904877,
+        "normalizedBound": 167.77262522553653,
+        "certRaw": true,
+        "certNormalized": false
+      },
+      {
+        "k": 32,
+        "bias": 0.000018542560180787847,
+        "rawNoise": 0.09953961195074405,
+        "normalizedNoise": 42949.67295,
+        "rawBound": 0.09955815451092484,
+        "normalizedBound": 42949.67296854256,
+        "certRaw": true,
+        "certNormalized": false
+      }
+    ],
+    "eps": 0.00001,
+    "n": 8,
+    "delta": 1,
+    "M": 3
+  }
+}

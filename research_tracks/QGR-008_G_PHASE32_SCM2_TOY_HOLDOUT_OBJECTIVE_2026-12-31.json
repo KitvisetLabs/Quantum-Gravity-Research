@@ -1,0 +1,51 @@
+{
+  "heldWeights": [
+    [
+      388,
+      300
+    ],
+    [
+      412,
+      300
+    ]
+  ],
+  "fixed": [
+    {
+      "g": 32,
+      "h": 28,
+      "regrets": [
+        72,
+        144
+      ],
+      "worst": 144
+    },
+    {
+      "g": 38,
+      "h": 20,
+      "regrets": [
+        0,
+        216
+      ],
+      "worst": 216
+    },
+    {
+      "g": 20,
+      "h": 44,
+      "regrets": [
+        216,
+        0
+      ],
+      "worst": 216
+    }
+  ],
+  "refit": [
+    {
+      "g": 29,
+      "h": 32,
+      "worst": 108
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "round": "R78",
+  "base": "b4e0bd3a44362aa28cc8cc600f834878f59d829a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_PHASE164_UPADINNATTIKA_ASSOCIATION_PARTIAL_COUNT_CROSSWALK_2026-12-30.json",
+    "research_tracks/QGR-008_PHASE164_UPADINNATTIKA_ASSOCIATION_PARTIAL_COUNT_CROSSWALK_2026-12-30.md",
+    "research_tracks/QGR-009_PHASE157_SHARED_UNKNOWN_MOMENT_JOINT_SEPARATION_2026-12-30.json",
+    "research_tracks/QGR-009_PHASE157_SHARED_UNKNOWN_MOMENT_JOINT_SEPARATION_2026-12-30.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R78_2026-12-30.md",
+    "research_tracks/REVIEW_ROUND_R78_2026-12-30.json",
+    "scripts/qgr008_phase164_association_partial_count.mjs",
+    "scripts/qgr009_phase157_shared_unknown_moment.mjs"
+  ],
+  "expectedCount": 9,
+  "review": "One non-force commit existing open PR; no merge. Bounded compare base to manifest commit."
+}

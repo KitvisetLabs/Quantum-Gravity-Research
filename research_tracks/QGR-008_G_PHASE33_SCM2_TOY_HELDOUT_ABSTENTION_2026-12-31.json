@@ -1,0 +1,60 @@
+{
+  "selectionWeights": [
+    [
+      388,
+      300
+    ],
+    [
+      412,
+      300
+    ]
+  ],
+  "evaluationWeights": [
+    [
+      385,
+      300
+    ],
+    [
+      415,
+      300
+    ]
+  ],
+  "tolerance": 130,
+  "selected": [
+    {
+      "g": 29,
+      "h": 32,
+      "regrets": [
+        108,
+        108
+      ],
+      "worst": 108
+    }
+  ],
+  "evaluated": [
+    {
+      "g": 29,
+      "h": 32,
+      "regrets": [
+        135,
+        135
+      ],
+      "worst": 135,
+      "accepted": false
+    },
+    {
+      "g": 32,
+      "h": 28,
+      "regrets": [
+        90,
+        180
+      ],
+      "worst": 180,
+      "accepted": false
+    }
+  ],
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null,
+  "rule": "no refitting after heldout evaluation; held weights are stipulated not independent experimental observations"
+}

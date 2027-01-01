@@ -1,0 +1,3 @@
+# 16:20 parallel handoff PR #4
+
+[Phase26](QGR-008_PHASE26_SEVEN_CHAPTER_NEGATIVE_MATRIX_2026-12-29.md), [Phase19](QGR-009_PHASE19_ALGEBRAIC_CURVATURE_COMPONENT_COUNTS_2026-12-29.md), exact V8 checks passed; independent Pāli/physics review pending. QGR001 Carroll/Tong source locations; QGR002 algebraic curvature count check; QGR003 distinguish Weyl algebraic from propagation; QGR004 missingness and polarity retained; QGR005 two deterministic replay scripts, checkout reviewer pending; QGR006 no observational increment; QGR007 no specific black-hole increment; QGR008 168 negative matrix cells with 44 nulls; QGR009 d=2–6 count controls. Remaining QGR008 A–F/MATH01–07 and QGR009 MATH01–08 other lanes unchanged; doctrinal/physical links unverified. No merges.

@@ -1,0 +1,75 @@
+{
+  "source": "Mahāsaṅgīti Pāli root (ancient public-domain text), SuttaCentral Bilara pinned 995417f177901d74fd036aca3903cb9f1deff02b, [file](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.4_root-pli-ms.json), anchors331–346. Original analysis.",
+  "result": {
+    "groups": {
+      "nutrition": [
+        331,
+        332,
+        333
+      ],
+      "faculty": [
+        334,
+        335,
+        336,
+        337
+      ],
+      "jhana": [
+        338,
+        339
+      ],
+      "path": [
+        340
+      ],
+      "association": [
+        341
+      ],
+      "dissociation": [
+        342,
+        343,
+        344,
+        345,
+        346
+      ]
+    },
+    "dissociationExplicitSubtypes": [
+      {
+        "i": 342,
+        "t": [
+          "Sahajātā",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "i": 343,
+        "t": [
+          "Sahajātā",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "i": 344,
+        "t": [
+          "Sahajātā",
+          "Purejātaṁ",
+          "Pacchājātā"
+        ]
+      },
+      {
+        "i": 345,
+        "t": [
+          "Sahajātaṁ",
+          "Purejātaṁ"
+        ]
+      },
+      {
+        "i": 346,
+        "t": [
+          "Purejātaṁ"
+        ]
+      }
+    ],
+    "nutritionSpecificTag": 333,
+    "facultySpecificTag": 335,
+    "scope": "visible textual clauses only"
+  }
+}

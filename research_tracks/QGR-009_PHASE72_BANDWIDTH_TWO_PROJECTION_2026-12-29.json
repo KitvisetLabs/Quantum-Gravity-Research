@@ -1,0 +1,113 @@
+{
+  "source": "David Tong, University of Cambridge, [Quantum Mechanics §2.2](https://www.damtp.cam.ac.uk/user/tong/qm/qmhtml/S2.html), [QFT §2.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S2.html), accessed 2026-12-29, reference-only; no redistribution license established. Original abstract derivation.",
+  "result": {
+    "rows": [
+      {
+        "n": 2,
+        "k": 2,
+        "pad": 2,
+        "error": 0,
+        "oneLessError": 1.4999999999999998
+      },
+      {
+        "n": 2,
+        "k": 3,
+        "pad": 2,
+        "error": 0,
+        "oneLessError": 0
+      },
+      {
+        "n": 2,
+        "k": 4,
+        "pad": 4,
+        "error": 0,
+        "oneLessError": 7.500000000000001
+      },
+      {
+        "n": 2,
+        "k": 5,
+        "pad": 4,
+        "error": 0,
+        "oneLessError": 0
+      },
+      {
+        "n": 2,
+        "k": 6,
+        "pad": 6,
+        "error": 0,
+        "oneLessError": 78.75
+      },
+      {
+        "n": 3,
+        "k": 2,
+        "pad": 2,
+        "error": 0,
+        "oneLessError": 2.9999999999999996
+      },
+      {
+        "n": 3,
+        "k": 3,
+        "pad": 2,
+        "error": 0,
+        "oneLessError": 2.121320343559643
+      },
+      {
+        "n": 3,
+        "k": 4,
+        "pad": 4,
+        "error": 0,
+        "oneLessError": 22.5
+      },
+      {
+        "n": 3,
+        "k": 5,
+        "pad": 4,
+        "error": 0,
+        "oneLessError": 15.909902576697323
+      },
+      {
+        "n": 3,
+        "k": 6,
+        "pad": 6,
+        "error": 0,
+        "oneLessError": 314.9999999999999
+      },
+      {
+        "n": 5,
+        "k": 2,
+        "pad": 2,
+        "error": 0,
+        "oneLessError": 7.5
+      },
+      {
+        "n": 5,
+        "k": 3,
+        "pad": 2,
+        "error": 0,
+        "oneLessError": 12.99038105676658
+      },
+      {
+        "n": 5,
+        "k": 4,
+        "pad": 4,
+        "error": 0,
+        "oneLessError": 105.00000000000003
+      },
+      {
+        "n": 5,
+        "k": 5,
+        "pad": 4,
+        "error": 0,
+        "oneLessError": 181.8653347947322
+      },
+      {
+        "n": 5,
+        "k": 6,
+        "pad": 6,
+        "error": 0,
+        "oneLessError": 2362.500000000001
+      }
+    ],
+    "nonzeroShort": 13
+  }
+}

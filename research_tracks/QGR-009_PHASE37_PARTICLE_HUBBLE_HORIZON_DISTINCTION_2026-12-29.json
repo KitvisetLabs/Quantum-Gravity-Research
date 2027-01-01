@@ -1,0 +1,105 @@
+{
+  "source": "Enrico Pajer, Cosmology Part III, undated lecture notes, §2.3 particle horizon p.24 https://www.damtp.cam.ac.uk/user/ep551/cosmology_my_lecture_notes_2.pdf#page=24 and Field Theory in Cosmology Eq1.21 p.13 https://www.damtp.cam.ac.uk/user/ep551/field_theory_in_Cosmology.pdf#page=13 ; source theory citations only, rights unverified, original analytic and numerical checks. Accessed 2026-12-29.",
+  "result": {
+    "rows": [
+      {
+        "n": 0.3333333333333333,
+        "ph": 1.4999999999999998,
+        "h": 3,
+        "ratio": 0.49999999999999994,
+        "bounded": [
+          {
+            "e": 0.1,
+            "integral": 1.1768347964952173,
+            "error": 0.3231652035047825
+          },
+          {
+            "e": 0.01,
+            "integral": 1.4303761674958082,
+            "error": 0.06962383250419157
+          },
+          {
+            "e": 0.001,
+            "integral": 1.4849999999999999,
+            "error": 0.014999999999999902
+          }
+        ]
+      },
+      {
+        "n": 0.5,
+        "ph": 2,
+        "h": 2,
+        "ratio": 1,
+        "bounded": [
+          {
+            "e": 0.1,
+            "integral": 1.367544467966324,
+            "error": 0.632455532033676
+          },
+          {
+            "e": 0.01,
+            "integral": 1.8,
+            "error": 0.19999999999999996
+          },
+          {
+            "e": 0.001,
+            "integral": 1.9367544467966324,
+            "error": 0.06324555320336755
+          }
+        ]
+      },
+      {
+        "n": 0.6666666666666666,
+        "ph": 2.9999999999999996,
+        "h": 1.5,
+        "ratio": 1.9999999999999998,
+        "bounded": [
+          {
+            "e": 0.1,
+            "integral": 1.6075233499161663,
+            "error": 1.3924766500838333
+          },
+          {
+            "e": 0.01,
+            "integral": 2.3536695929904345,
+            "error": 0.646330407009565
+          },
+          {
+            "e": 0.001,
+            "integral": 2.6999999999999997,
+            "error": 0.2999999999999998
+          }
+        ]
+      },
+      {
+        "n": 0.9,
+        "ph": 10.000000000000002,
+        "h": 1.1111111111111112,
+        "ratio": 9.000000000000002,
+        "bounded": [
+          {
+            "e": 0.1,
+            "integral": 2.0567176527571847,
+            "error": 7.943282347242818
+          },
+          {
+            "e": 0.01,
+            "integral": 3.690426555198067,
+            "error": 6.309573444801934
+          },
+          {
+            "e": 0.001,
+            "integral": 4.988127663727277,
+            "error": 5.011872336272725
+          }
+        ]
+      }
+    ],
+    "n1_finite_cutoff_log_integrals": [
+      2.3025850929940455,
+      4.605170185988091,
+      6.907755278982137
+    ]
+  },
+  "evidence": "textual or ideal mathematical controls; civilian survey selected public aggregate facts"
+}
