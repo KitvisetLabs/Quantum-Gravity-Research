@@ -1,0 +1,47 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "groups": [
+    {
+      "id": "26.1",
+      "labels": [
+        "aññamañña"
+      ]
+    },
+    {
+      "id": "27.1",
+      "labels": [
+        "nissaya",
+        "upanissaya",
+        "purejāta",
+        "āsevana",
+        "kamma"
+      ]
+    },
+    {
+      "id": "28.1",
+      "labels": [
+        "vipāka"
+      ]
+    },
+    {
+      "id": "29.1",
+      "labels": [
+        "āhāra",
+        "indriya",
+        "jhāna",
+        "magga",
+        "sampayutta",
+        "vippayutta",
+        "atthi",
+        "natthi",
+        "vigata",
+        "avigate"
+      ]
+    }
+  ],
+  "empiricalInference": null
+}
