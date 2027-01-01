@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "id": "positive",
+      "raw": "0",
+      "plainPreserved": true,
+      "taggedPreserved": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "negative",
+      "raw": "0",
+      "plainPreserved": false,
+      "taggedPreserved": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh",
+      "raw": "0",
+      "plainPreserved": true,
+      "taggedPreserved": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "one",
+      "raw": "1",
+      "plainPreserved": true,
+      "taggedPreserved": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "negativeOne",
+      "raw": "-1",
+      "plainPreserved": true,
+      "taggedPreserved": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

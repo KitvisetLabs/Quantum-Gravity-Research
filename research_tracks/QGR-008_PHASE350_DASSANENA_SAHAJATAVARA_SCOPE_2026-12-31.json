@@ -1,0 +1,41 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "68.1",
+      "vara": "sahajāta",
+      "condition": "hetu",
+      "root": "dassana",
+      "target": "dassana",
+      "ellipsis": true
+    },
+    {
+      "id": "69.1",
+      "vara": "sahajāta",
+      "comparison": "paṭicca"
+    },
+    {
+      "id": "70.1",
+      "vara": "paccaya",
+      "root": "dassana",
+      "declared": 3
+    },
+    {
+      "id": "71.1",
+      "vara": "paccaya",
+      "root": "bhāvanā",
+      "declared": 3
+    },
+    {
+      "id": "72.1",
+      "vara": "paccaya",
+      "root": "neither",
+      "ellipsis": true
+    }
+  ],
+  "empiricalInference": null
+}
