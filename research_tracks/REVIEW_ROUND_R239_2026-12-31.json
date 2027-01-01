@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R239",
+  "base": "9b5c03af0f3971c134ca509afc7b345e2af5b83c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE149_SCM2_TOY_CONTEXT_EQUIVALENCE_CLASS_SIZES_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE149_SCM2_TOY_CONTEXT_EQUIVALENCE_CLASS_SIZES_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE325_PITITTIKA_ANANTARA_COMPLETION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE325_PITITTIKA_ANANTARA_COMPLETION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE318_PARITY_EXACT_PARTIAL_PREFIX_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE318_PARITY_EXACT_PARTIAL_PREFIX_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R239_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R239_2026-12-31.json",
+    "scripts/qgr008_phase325.mjs",
+    "scripts/qgr008g_phase149_context_equivalence_class_sizes.mjs",
+    "scripts/qgr009_phase318_exact_partial_prefix.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

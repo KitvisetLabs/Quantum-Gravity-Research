@@ -1,0 +1,3 @@
+# R239 — Kanutsanan Pongpanna
+
+**[Ethical methodology: noncoercion and dignity](./ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md)**. A [text](./QGR-008_PHASE325_PITITTIKA_ANANTARA_COMPLETION_2026-12-31.md), [math](./QGR-009_PHASE318_PARITY_EXACT_PARTIAL_PREFIX_2026-12-31.md); B separate [synthetic SCM](./QGR-008_G_PHASE149_SCM2_TOY_CONTEXT_EQUIVALENCE_CLASS_SIZES_2026-12-31.md). PR4 held, prior CI absent, no rebase.

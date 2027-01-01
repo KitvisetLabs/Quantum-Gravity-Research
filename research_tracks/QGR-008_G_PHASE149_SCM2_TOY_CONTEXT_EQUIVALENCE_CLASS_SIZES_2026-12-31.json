@@ -1,0 +1,153 @@
+{
+  "expected": [
+    [
+      0,
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "checks": [
+    {
+      "id": "ab_c",
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "sizePolicy": true,
+      "membershipPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "ac_b",
+      "groups": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "sizePolicy": true,
+      "membershipPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "a_bc",
+      "groups": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "sizePolicy": true,
+      "membershipPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh_ab_c",
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "sizePolicy": true,
+      "membershipPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "abc",
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "sizes": [
+        3
+      ],
+      "sizePolicy": false,
+      "membershipPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "a_b_c",
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "sizes": [
+        1,
+        1,
+        1
+      ],
+      "sizePolicy": false,
+      "membershipPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongShape",
+      "groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "sizes": [
+        2
+      ],
+      "sizePolicy": false,
+      "membershipPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

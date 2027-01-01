@@ -1,0 +1,55 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "78.1",
+      "root": "upekkhā",
+      "targets": [
+        "upekkhā"
+      ]
+    },
+    {
+      "id": "79.1",
+      "root": "upekkhā",
+      "targets": [
+        "pīti"
+      ]
+    },
+    {
+      "id": "80.1",
+      "root": "upekkhā",
+      "targets": [
+        "sukha",
+        "pīti+sukha"
+      ]
+    },
+    {
+      "id": "81.1",
+      "scopeInstruction": true,
+      "targets": []
+    },
+    {
+      "id": "82.1",
+      "root": "pīti+sukha",
+      "targets": [
+        "pīti",
+        "sukha",
+        "upekkhā"
+      ]
+    },
+    {
+      "id": "83.1",
+      "root": "pīti+sukha",
+      "targets": [
+        "pīti+sukha"
+      ]
+    }
+  ],
+  "pairs": 8,
+  "combinedPriorPairs": 16,
+  "empiricalInference": null
+}
