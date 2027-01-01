@@ -1,0 +1,43 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "segment": "127.1",
+  "classes": {
+    "1": [
+      "naāhāra",
+      "naindriya",
+      "najhāna",
+      "namagga"
+    ],
+    "3": [
+      "navippayutta"
+    ],
+    "5": [
+      "naārammaṇa",
+      "naanantara",
+      "nasamanantara",
+      "naaññamañña",
+      "naupanissaya",
+      "nasampayutta",
+      "nonatthi",
+      "novigate"
+    ],
+    "7": [
+      "nahetu",
+      "napurejāta",
+      "nakamma"
+    ],
+    "17": [
+      "naadhipati",
+      "napacchājāta",
+      "naāsevana",
+      "navipāka"
+    ]
+  },
+  "n": 20,
+  "sum": 136,
+  "empiricalInference": null
+}
