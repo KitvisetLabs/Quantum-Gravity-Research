@@ -1,0 +1,55 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    [
+      "73.1",
+      "neither",
+      "dassana"
+    ],
+    [
+      "74.1",
+      "neither",
+      "bhāvanā"
+    ],
+    [
+      "75.1",
+      "neither",
+      "dassana+neither"
+    ],
+    [
+      "76.1",
+      "neither",
+      "bhāvanā+neither"
+    ],
+    [
+      "77.1",
+      "dassana+neither",
+      "dassana"
+    ],
+    [
+      "78.1",
+      "dassana+neither",
+      "neither"
+    ],
+    [
+      "79.1",
+      "dassana+neither",
+      "dassana+neither"
+    ],
+    [
+      "80.1",
+      "bhāvanā+neither",
+      "bhāvanā"
+    ],
+    [
+      "81.1",
+      "bhāvanā+neither",
+      "neither"
+    ]
+  ],
+  "empiricalInference": null
+}
