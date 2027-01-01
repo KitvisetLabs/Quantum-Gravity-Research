@@ -1,0 +1,82 @@
+{
+  "expected": {
+    "context": {
+      "id": "1"
+    },
+    "reasons": [
+      "scope",
+      "type"
+    ],
+    "actualOutcome": null,
+    "acceptedEvidence": false
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "shape": true,
+      "context": true,
+      "scope": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "shape": true,
+      "context": true,
+      "scope": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "numeric",
+      "shape": true,
+      "context": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "shape": false,
+      "context": true,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing",
+      "shape": false,
+      "context": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "array",
+      "shape": false,
+      "context": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null",
+      "shape": false,
+      "context": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
