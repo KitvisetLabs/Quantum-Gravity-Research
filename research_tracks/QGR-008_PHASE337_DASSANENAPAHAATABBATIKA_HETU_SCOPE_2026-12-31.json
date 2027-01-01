@@ -1,0 +1,46 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "chapter": "1.9 Dassanenapahātabbattika",
+  "rows": [
+    [
+      "1.1",
+      "dassana",
+      "dassana"
+    ],
+    [
+      "2.1",
+      "dassana",
+      "neither"
+    ],
+    [
+      "3.1",
+      "dassana",
+      "dassana+neither"
+    ],
+    [
+      "4.1",
+      "bhāvanā",
+      "bhāvanā"
+    ],
+    [
+      "5.1",
+      "bhāvanā",
+      "neither"
+    ],
+    [
+      "6.1",
+      "bhāvanā",
+      "bhāvanā+neither"
+    ],
+    [
+      "7.1",
+      "neither",
+      "neither"
+    ]
+  ],
+  "empiricalInference": null
+}
