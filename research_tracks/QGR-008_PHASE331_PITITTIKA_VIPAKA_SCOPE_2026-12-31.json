@@ -1,0 +1,41 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "119.1",
+      "condition": "vipāka",
+      "explicitPair": "pīti→pīti",
+      "ellipsis": true
+    },
+    {
+      "id": "120.1",
+      "comparison": "paṭicca-hetu",
+      "declaredCount": 10
+    },
+    {
+      "id": "121.1",
+      "labels": [
+        "āhāra",
+        "indriya",
+        "jhāna",
+        "magga",
+        "sampayutta",
+        "atthi",
+        "natthi",
+        "vigata",
+        "avigata"
+      ],
+      "declaredCount": 10,
+      "comparisonLabels": [
+        "natthi",
+        "vigata"
+      ],
+      "comparison": "anantara"
+    }
+  ],
+  "empiricalInference": null
+}
