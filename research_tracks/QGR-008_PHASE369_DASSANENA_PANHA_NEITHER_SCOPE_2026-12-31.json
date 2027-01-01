@@ -1,0 +1,34 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "class direction",
+    "uppajjati count",
+    "cetopariya lexical count",
+    "review count",
+    "literal abbreviation count"
+  ],
+  "rows": [
+    [
+      163,
+      "neither→neither",
+      0,
+      2,
+      6,
+      4
+    ],
+    [
+      164,
+      "neither→dassana",
+      6,
+      0,
+      0,
+      8
+    ]
+  ],
+  "empiricalInference": null
+}
