@@ -1,0 +1,66 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "mixedA": {
+    "3": [
+      "navippayutta"
+    ],
+    "5": [
+      "naārammaṇa",
+      "naanantara",
+      "nasamanantara",
+      "naaññamañña",
+      "naupanissaya",
+      "nasampayutta",
+      "nonatthi",
+      "novigata"
+    ],
+    "7": [
+      "napurejāta",
+      "nakamma"
+    ],
+    "17": [
+      "naadhipati",
+      "napacchājāta",
+      "naāsevana",
+      "navipāka"
+    ]
+  },
+  "mixedB": {
+    "1": [
+      "vipāka"
+    ],
+    "6": [
+      "magga"
+    ],
+    "7": [
+      "ārammaṇa",
+      "anantara",
+      "samanantara",
+      "sahajāta",
+      "aññamañña",
+      "nissaya",
+      "upanissaya",
+      "purejāta",
+      "āsevana",
+      "kamma",
+      "āhāra",
+      "indriya",
+      "jhāna",
+      "sampayutta",
+      "vippayutta",
+      "atthi",
+      "natthi",
+      "vigata",
+      "avigate"
+    ]
+  },
+  "sums": [
+    125,
+    140
+  ],
+  "empiricalInference": null
+}
