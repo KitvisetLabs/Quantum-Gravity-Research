@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "outer": true,
+      "inner": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "outer": true,
+      "inner": true,
+      "value": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inherited_value",
+      "outer": true,
+      "inner": false,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inherited_inner",
+      "outer": false,
+      "inner": true,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "own_wrong_value",
+      "outer": true,
+      "inner": true,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "outer": true,
+      "inner": false,
+      "value": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null",
+      "outer": true,
+      "inner": false,
+      "value": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
