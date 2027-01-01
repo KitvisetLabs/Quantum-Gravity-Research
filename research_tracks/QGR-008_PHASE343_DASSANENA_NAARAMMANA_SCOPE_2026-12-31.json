@@ -1,0 +1,35 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    [
+      "35.1",
+      "dassana",
+      "neither"
+    ],
+    [
+      "36.1",
+      "bhāvanā",
+      "neither"
+    ],
+    [
+      "37.1",
+      "neither",
+      "neither"
+    ],
+    [
+      "38.1",
+      "dassana+neither",
+      "neither"
+    ],
+    [
+      "39.1",
+      "bhāvanā+neither",
+      "neither"
+    ]
+  ],
+  "empiricalInference": null
+}
