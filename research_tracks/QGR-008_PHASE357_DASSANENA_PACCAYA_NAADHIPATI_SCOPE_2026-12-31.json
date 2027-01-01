@@ -1,0 +1,52 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "labels": [
+    "naadhipati",
+    "naanantara",
+    "nasamanantara",
+    "naaññamañña",
+    "naupanissaya"
+  ],
+  "rows": [
+    [
+      "111.1",
+      "dassana",
+      "dassana"
+    ],
+    [
+      "112.1",
+      "dassana",
+      "neither"
+    ],
+    [
+      "113.1",
+      "bhāvanā",
+      "bhāvanā"
+    ],
+    [
+      "114.1",
+      "bhāvanā",
+      "neither"
+    ],
+    [
+      "115.1",
+      "neither",
+      "neither"
+    ],
+    [
+      "116.1",
+      "dassana+neither",
+      "neither"
+    ],
+    [
+      "117.1",
+      "bhāvanā+neither",
+      "neither"
+    ]
+  ],
+  "empiricalInference": null
+}
