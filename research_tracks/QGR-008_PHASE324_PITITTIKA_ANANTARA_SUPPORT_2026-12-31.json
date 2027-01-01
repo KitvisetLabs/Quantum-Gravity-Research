@@ -1,0 +1,74 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "patthana1.8:70.1",
+      "root": "pīti",
+      "target": "pīti",
+      "ellipsis": false,
+      "cuti": false,
+      "kaya": false
+    },
+    {
+      "id": "patthana1.8:71.1",
+      "root": "pīti",
+      "target": "sukha",
+      "ellipsis": false,
+      "cuti": false,
+      "kaya": false
+    },
+    {
+      "id": "patthana1.8:72.1",
+      "root": "pīti",
+      "target": "upekkhā",
+      "ellipsis": false,
+      "cuti": true,
+      "kaya": false
+    },
+    {
+      "id": "patthana1.8:73.1",
+      "root": "pīti",
+      "target": "pīti+sukha",
+      "ellipsis": true,
+      "cuti": false,
+      "kaya": false
+    },
+    {
+      "id": "patthana1.8:74.1",
+      "root": "sukha",
+      "target": "sukha",
+      "ellipsis": true,
+      "cuti": false,
+      "kaya": false
+    },
+    {
+      "id": "patthana1.8:75.1",
+      "root": "sukha",
+      "target": "pīti",
+      "ellipsis": true,
+      "cuti": false,
+      "kaya": false
+    },
+    {
+      "id": "patthana1.8:76.1",
+      "root": "sukha",
+      "target": "upekkhā",
+      "ellipsis": false,
+      "cuti": true,
+      "kaya": true
+    },
+    {
+      "id": "patthana1.8:77.1",
+      "root": "sukha",
+      "target": "pīti+sukha",
+      "ellipsis": true,
+      "cuti": false,
+      "kaya": false
+    }
+  ],
+  "empiricalInference": null
+}

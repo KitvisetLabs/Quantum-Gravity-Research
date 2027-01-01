@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R238",
+  "base": "6551ca6389198a80b555276cb70bb93650d26aee",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE148_SCM2_TOY_CONTEXT_NON_EQUIVALENCE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE148_SCM2_TOY_CONTEXT_NON_EQUIVALENCE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE324_PITITTIKA_ANANTARA_SUPPORT_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE324_PITITTIKA_ANANTARA_SUPPORT_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE317_PARITY_PARTIAL_CYCLE_DEVIATION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE317_PARITY_PARTIAL_CYCLE_DEVIATION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R238_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R238_2026-12-31.json",
+    "scripts/qgr008_phase324.mjs",
+    "scripts/qgr008g_phase148_context_non_equivalence.mjs",
+    "scripts/qgr009_phase317_partial_cycle_deviation.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}

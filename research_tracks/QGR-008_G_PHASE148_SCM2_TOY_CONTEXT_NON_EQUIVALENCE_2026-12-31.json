@@ -1,0 +1,78 @@
+{
+  "checks": [
+    {
+      "id": "partition",
+      "shape": true,
+      "reflexive": true,
+      "symmetric": true,
+      "transitive": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "identity",
+      "shape": true,
+      "reflexive": true,
+      "symmetric": true,
+      "transitive": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nonreflexive",
+      "shape": true,
+      "reflexive": false,
+      "symmetric": true,
+      "transitive": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "asymmetric",
+      "shape": true,
+      "reflexive": true,
+      "symmetric": false,
+      "transitive": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nontransitive",
+      "shape": true,
+      "reflexive": true,
+      "symmetric": true,
+      "transitive": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongType",
+      "shape": false,
+      "reflexive": false,
+      "symmetric": false,
+      "transitive": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongShape",
+      "shape": false,
+      "reflexive": false,
+      "symmetric": false,
+      "transitive": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

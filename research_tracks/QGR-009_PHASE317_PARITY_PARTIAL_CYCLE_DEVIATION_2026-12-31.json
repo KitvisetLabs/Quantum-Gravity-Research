@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "K": 3,
+      "M": 2,
+      "j": 0,
+      "T": 1,
+      "errorBound": 16720,
+      "maxError": 88
+    },
+    {
+      "K": 48,
+      "M": 11,
+      "j": 0,
+      "T": 46,
+      "errorBound": 16720,
+      "maxError": 272
+    },
+    {
+      "K": 49,
+      "M": 12,
+      "j": 0,
+      "T": 47,
+      "errorBound": 16720,
+      "maxError": 280
+    },
+    {
+      "K": 100,
+      "M": 17,
+      "j": 0,
+      "T": 98,
+      "errorBound": 16720,
+      "maxError": 368
+    },
+    {
+      "K": 1000,
+      "M": 54,
+      "j": 3,
+      "T": 998,
+      "errorBound": 42640,
+      "maxError": 1072
+    },
+    {
+      "K": 10000,
+      "M": 173,
+      "j": 13,
+      "T": 9998,
+      "errorBound": 129040,
+      "maxError": 3536
+    },
+    {
+      "K": 100000,
+      "M": 547,
+      "j": 44,
+      "T": 99998,
+      "errorBound": 396880,
+      "maxError": 13744
+    }
+  ],
+  "checks": 599988,
+  "physicalInference": null
+}
