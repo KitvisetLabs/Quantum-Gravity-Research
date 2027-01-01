@@ -1,0 +1,104 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "segment": "138.1",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    [
+      "Hetuyā",
+      3
+    ],
+    [
+      "ārammaṇe",
+      3
+    ],
+    [
+      "adhipatiyā",
+      3
+    ],
+    [
+      "anantare",
+      3
+    ],
+    [
+      "samanantare",
+      3
+    ],
+    [
+      "sahajāte",
+      3
+    ],
+    [
+      "aññamaññe",
+      3
+    ],
+    [
+      "nissaye",
+      3
+    ],
+    [
+      "upanissaye",
+      3
+    ],
+    [
+      "purejāte",
+      3
+    ],
+    [
+      "āsevane",
+      3
+    ],
+    [
+      "kamme",
+      3
+    ],
+    [
+      "vipāke",
+      1
+    ],
+    [
+      "āhāre",
+      3
+    ],
+    [
+      "indriye",
+      3
+    ],
+    [
+      "jhāne",
+      3
+    ],
+    [
+      "magge",
+      3
+    ],
+    [
+      "sampayutte",
+      3
+    ],
+    [
+      "vippayutte",
+      3
+    ],
+    [
+      "atthiyā",
+      3
+    ],
+    [
+      "natthiyā",
+      3
+    ],
+    [
+      "vigate",
+      3
+    ],
+    [
+      "avigate",
+      3
+    ]
+  ],
+  "sum": 67,
+  "empiricalInference": null
+}
