@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "k": 9,
+      "b": 2,
+      "q": 3,
+      "terms": [
+        35,
+        -42,
+        7
+      ],
+      "sum": 0
+    },
+    {
+      "k": 9,
+      "b": 3,
+      "q": 2,
+      "terms": [
+        15,
+        -18,
+        3,
+        0
+      ],
+      "sum": 0
+    }
+  ],
+  "identityChecks": 2,
+  "physicalInference": null
+}

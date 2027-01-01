@@ -1,0 +1,1 @@
+function C(n,j){if(j<0||j>n)return 0;let v=1;for(let i=1;i<=j;i++)v=v*(n-i+1)/i;return v}let rows=[];for(let [b,q] of [[2,3],[3,2]]){let terms=Array.from({length:b+1},(_,x)=>(-1)**x*C(b,x)*C(9-b,q-x)),sum=terms.reduce((a,v)=>a+v,0);if(sum!==0)throw Error("zero");rows.push({k:9,b,q,terms,sum})}console.log(JSON.stringify({rows,identityChecks:2,physicalInference:null}));

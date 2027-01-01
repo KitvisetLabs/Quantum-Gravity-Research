@@ -1,0 +1,99 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "locator",
+    "jhana",
+    "path",
+    "rebirth",
+    "ellipsis",
+    "sevenQuestions",
+    "fiveQuestions",
+    "pathFactors"
+  ],
+  "rows": [
+    [
+      "patthana1.7:534.1",
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:535.0",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:535.1",
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:536.1",
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      "patthana1.7:537.1",
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:538.1",
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:539.1",
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    2,
+    6,
+    4,
+    4,
+    1,
+    1,
+    3
+  ]
+}
