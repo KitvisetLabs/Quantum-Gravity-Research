@@ -1,0 +1,30 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "labels": [
+    "naadhipatipaccayā",
+    "napurejātapaccayā",
+    "napacchājātapaccayā",
+    "naāsevanapaccayā"
+  ],
+  "nakamma": [
+    {
+      "id": "25.1",
+      "input": "pīti",
+      "output": "pīti",
+      "cetanā": true
+    },
+    {
+      "id": "26.1",
+      "input": "pīti",
+      "output": "sukha",
+      "cetanā": true
+    }
+  ],
+  "declaredExpansion": 10,
+  "printedExamples": 2,
+  "empiricalInference": null
+}

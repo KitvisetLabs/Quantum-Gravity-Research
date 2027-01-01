@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "visible": 1,
+      "all": 1,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nullPrototype",
+      "visible": 1,
+      "all": 1,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "hidden",
+      "visible": 0,
+      "all": 1,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extraHidden",
+      "visible": 1,
+      "all": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "symbolExtra",
+      "visible": 1,
+      "all": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extraEnumerable",
+      "visible": 2,
+      "all": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inherited",
+      "visible": 0,
+      "all": 0,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
