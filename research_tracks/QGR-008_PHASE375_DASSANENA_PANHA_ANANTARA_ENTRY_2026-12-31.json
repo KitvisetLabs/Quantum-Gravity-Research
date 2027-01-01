@@ -1,0 +1,34 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "object-predominance heading",
+    "arising lexical count",
+    "prior reiterated",
+    "subsequent reiterated"
+  ],
+  "rows": [
+    [
+      175,
+      "neither→bhāvanā",
+      true,
+      2,
+      false,
+      false
+    ],
+    [
+      176,
+      "dassana→dassana",
+      false,
+      0,
+      true,
+      true
+    ]
+  ],
+  "empiricalInference": null
+}
