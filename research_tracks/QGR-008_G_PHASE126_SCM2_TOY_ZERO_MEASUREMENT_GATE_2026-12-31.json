@@ -1,0 +1,76 @@
+{
+  "expected": {
+    "actualOutcome": null,
+    "acceptedEvidence": false,
+    "independentMeasurementCount": 0
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "count": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "count": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "positive_count",
+      "count": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string_zero",
+      "count": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_count",
+      "count": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null_count",
+      "count": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "accepted",
+      "count": true,
+      "notAccepted": false,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

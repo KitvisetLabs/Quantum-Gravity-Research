@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R216",
+  "base": "b9d2c72c286724c39025f150ed78e34c8ccd5c9b",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE126_SCM2_TOY_ZERO_MEASUREMENT_GATE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE126_SCM2_TOY_ZERO_MEASUREMENT_GATE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE302_VITAKKATTIKA_PANHA_PRESENCE_TEMPORAL_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE302_VITAKKATTIKA_PANHA_PRESENCE_TEMPORAL_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE295_PARITY_GAP_EQUALITY_CLASSIFICATION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE295_PARITY_GAP_EQUALITY_CLASSIFICATION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R216_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R216_2026-12-31.json",
+    "scripts/qgr008_phase302.mjs",
+    "scripts/qgr008g_phase126_zero_measurement.mjs",
+    "scripts/qgr009_phase295_equality_class.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
