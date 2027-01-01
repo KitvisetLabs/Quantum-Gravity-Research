@@ -1,0 +1,34 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "coarising heading",
+    "object heading",
+    "associated aggregates",
+    "mind-origin matter"
+  ],
+  "rows": [
+    [
+      167,
+      "dassana→neither",
+      true,
+      false,
+      false,
+      true
+    ],
+    [
+      168,
+      "dassana→mixed",
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "empiricalInference": null
+}
