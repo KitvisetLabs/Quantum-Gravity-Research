@@ -1,0 +1,108 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "locator",
+    "object",
+    "co",
+    "decisive",
+    "pre",
+    "post",
+    "nutriment",
+    "faculty",
+    "bareEllipsis"
+  ],
+  "rows": [
+    [
+      "patthana1.7:617.1",
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      "patthana1.7:618.1",
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      6
+    ],
+    [
+      "patthana1.7:619.1",
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:620.1",
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:621.1",
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:622.1",
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:623.1",
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      3
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    6,
+    5,
+    7,
+    3,
+    2,
+    1,
+    1,
+    18
+  ]
+}
