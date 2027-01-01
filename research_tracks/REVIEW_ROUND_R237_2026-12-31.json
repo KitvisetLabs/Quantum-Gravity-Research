@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R237",
+  "base": "5df7f0fdfb073fc4b1174097088263648cc5a52a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE147_SCM2_TOY_CONTEXT_ALIAS_MATRIX_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE147_SCM2_TOY_CONTEXT_ALIAS_MATRIX_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE323_PITITTIKA_ADHIPATI_COMPLETION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE323_PITITTIKA_ADHIPATI_COMPLETION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE316_PARITY_LIMIT_FREQUENCIES_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE316_PARITY_LIMIT_FREQUENCIES_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R237_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R237_2026-12-31.json",
+    "scripts/qgr008_phase323.mjs",
+    "scripts/qgr008g_phase147_context_alias_matrix.mjs",
+    "scripts/qgr009_phase316_limit_frequencies.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
