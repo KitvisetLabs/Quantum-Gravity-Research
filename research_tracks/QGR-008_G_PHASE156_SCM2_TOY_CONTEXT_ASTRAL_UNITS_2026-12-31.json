@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "utf8": 5,
+      "utf16": 3,
+      "codePoints": 2,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh",
+      "utf8": 5,
+      "utf16": 3,
+      "codePoints": 2,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "unitsAsBytes",
+      "utf8": 5,
+      "utf16": 3,
+      "codePoints": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "pointsAsUnits",
+      "utf8": 5,
+      "utf16": 3,
+      "codePoints": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "bytesAsPoints",
+      "utf8": 5,
+      "utf16": 3,
+      "codePoints": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongEncoding",
+      "utf8": 5,
+      "utf16": 3,
+      "codePoints": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongPayload",
+      "utf8": 5,
+      "utf16": 3,
+      "codePoints": 2,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
