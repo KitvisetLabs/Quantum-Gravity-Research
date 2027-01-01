@@ -1,0 +1,1 @@
+let rows=[];for(let j=1n;j<=10000n;j++){let T=46n+96n*j+48n*j*j,n=-j*(6696n*j+1886n),d=6912n*T,gn=31n*d+1536n*n,gd=1536n*d;if(gn<=0n)throw Error("scope");if([1n,10n,100n,1000n,10000n].includes(j))rows.push({j:String(j),scaledResidual:[String(n),String(d)],gap:[String(gn),String(gd)]})}console.log(JSON.stringify({rows,checks:10000,limit:[-31,1536],physicalInference:null}));

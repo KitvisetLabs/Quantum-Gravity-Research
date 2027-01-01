@@ -1,0 +1,73 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "patthana1.8:137.1",
+      "labels": [
+        "ārammaṇa",
+        "sahajāta",
+        "upanissaya",
+        "kamma"
+      ]
+    },
+    {
+      "id": "patthana1.8:138.1",
+      "labels": [
+        "ārammaṇa",
+        "sahajāta",
+        "upanissaya",
+        "kamma"
+      ]
+    },
+    {
+      "id": "patthana1.8:139.1",
+      "labels": [
+        "ārammaṇa",
+        "upanissaya",
+        "kamma"
+      ]
+    },
+    {
+      "id": "patthana1.8:140.1",
+      "labels": [
+        "ārammaṇa",
+        "sahajāta",
+        "upanissaya",
+        "kamma"
+      ]
+    }
+  ],
+  "n": 15,
+  "negativeLabels": [
+    "nahetuyā",
+    "naārammaṇe",
+    "naadhipatiyā",
+    "naanantare",
+    "nasamanantare",
+    "nasahajāte",
+    "naaññamaññe",
+    "nanissaye",
+    "naupanissaye",
+    "napurejāte",
+    "napacchājāte",
+    "naāsevane",
+    "nakamme",
+    "navipāke",
+    "naāhāre",
+    "naindriye",
+    "najhāne",
+    "namagge",
+    "nasampayutte",
+    "navippayutte",
+    "noatthiyā",
+    "nonatthiyā",
+    "novigate",
+    "noavigate"
+  ],
+  "negativeSum": 384,
+  "empiricalInference": null
+}
