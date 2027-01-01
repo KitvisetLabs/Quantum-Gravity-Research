@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "round": "R227",
+  "base": "5d65ce841eab1920f763e112b448e45818fa0f3c",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+    "research_tracks/QGR-008_G_PHASE137_SCM2_TOY_CONTEXT_NULL_TYPES_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE137_SCM2_TOY_CONTEXT_NULL_TYPES_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE313_PITITTIKA_HETU_SUPPORT_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE313_PITITTIKA_HETU_SUPPORT_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE306_PARITY_K_BOUND_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE306_PARITY_K_BOUND_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R227_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R227_2026-12-31.json",
+    "scripts/qgr008_phase313.mjs",
+    "scripts/qgr008g_phase137_context_null_types.mjs",
+    "scripts/qgr009_phase306_k_bound.mjs"
+  ],
+  "expectedCount": 13,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
