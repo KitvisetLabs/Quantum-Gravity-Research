@@ -1,5 +1,7 @@
 # AI-Assisted Quantum Gravity Research
 
+**Ethical methodology:** [Non-harm, restraint, dignity and peace](research_tracks/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md).
+
 **Canonical repository:** https://github.com/KitvisetLabs/Quantum-Gravity-Research  
 **Status:** Research program established; source audit and mathematical reproduction are pending. No new physical discovery is claimed.
 
@@ -642,3 +644,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R223 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R223_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R223_2026-12-31.json) — independent review pending.
 
 - [R224 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R224_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R224_2026-12-31.json) — independent review pending.
+
+- [R225 research handoff](research_tracks/QGR_PARALLEL_HANDOFF_R225_2026-12-31.md) · [bounded review](research_tracks/REVIEW_ROUND_R225_2026-12-31.json) — independent review pending.

@@ -1,0 +1,91 @@
+{
+  "expected": {
+    "context": {
+      "case": {
+        "id": "1"
+      }
+    },
+    "reasons": [
+      "scope",
+      "type"
+    ],
+    "actualOutcome": null,
+    "acceptedEvidence": false
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "outer": true,
+      "inner": true,
+      "value": true,
+      "scope": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "outer": true,
+      "inner": true,
+      "value": true,
+      "scope": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_outer",
+      "outer": false,
+      "inner": false,
+      "value": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_inner",
+      "outer": true,
+      "inner": false,
+      "value": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra_inner",
+      "outer": true,
+      "inner": false,
+      "value": true,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_type",
+      "outer": true,
+      "inner": true,
+      "value": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null_inner",
+      "outer": true,
+      "inner": false,
+      "value": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

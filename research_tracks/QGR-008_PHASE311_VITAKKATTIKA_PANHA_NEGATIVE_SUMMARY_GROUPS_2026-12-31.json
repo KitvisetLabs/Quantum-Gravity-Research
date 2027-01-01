@@ -1,0 +1,123 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "locator": "patthana1.7:630.1",
+  "groups": [
+    {
+      "labels": [
+        "Nahetuyā"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "naārammaṇe"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "naadhipatiyā"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "naanantare"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "nasamanantare"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "nasahajāte"
+      ],
+      "declared": 29
+    },
+    {
+      "labels": [
+        "naaññamaññe"
+      ],
+      "declared": 29
+    },
+    {
+      "labels": [
+        "nanissaye"
+      ],
+      "declared": 29
+    },
+    {
+      "labels": [
+        "naupanissaye"
+      ],
+      "declared": 34
+    },
+    {
+      "labels": [
+        "napurejāte"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "napacchājāte",
+        "naāsevane",
+        "nakamme",
+        "navipāke",
+        "naāhāre",
+        "naindriye",
+        "najhāne",
+        "namagge"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "nasampayutte"
+      ],
+      "declared": 29
+    },
+    {
+      "labels": [
+        "navippayutte"
+      ],
+      "declared": 27
+    },
+    {
+      "labels": [
+        "noatthiyā"
+      ],
+      "declared": 27
+    },
+    {
+      "labels": [
+        "nonatthiyā"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "novigate"
+      ],
+      "declared": 35
+    },
+    {
+      "labels": [
+        "noavigate"
+      ],
+      "declared": 27
+    }
+  ],
+  "empiricalInference": null,
+  "labelCount": 24,
+  "groupCount": 17,
+  "expandedArithmeticSum": 791
+}

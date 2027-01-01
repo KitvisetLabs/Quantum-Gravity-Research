@@ -1,0 +1,3 @@
+# R225 — Kanutsanan Pongpanna
+
+**[Ethical methodology](./ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md)**. PR #4 unmerged. Original A: [008 textual](./QGR-008_PHASE311_VITAKKATTIKA_PANHA_NEGATIVE_SUMMARY_GROUPS_2026-12-31.md), [009 math](./QGR-009_PHASE304_PARITY_THREE_MARKED_PARAMETER_PARITY_2026-12-31.md). Separate B: [SCM theory-first ordinary synthetic](./QGR-008_G_PHASE135_SCM2_TOY_NESTED_CONTEXT_SCOPE_2026-12-31.md). No empirical result.
