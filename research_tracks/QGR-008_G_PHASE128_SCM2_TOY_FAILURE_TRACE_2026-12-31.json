@@ -1,0 +1,84 @@
+{
+  "expected": {
+    "toyPass": false,
+    "reason": "wrong-scope",
+    "actualOutcome": null,
+    "acceptedEvidence": false
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "fail": true,
+      "reason": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "fail": true,
+      "reason": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "true_toy",
+      "fail": false,
+      "reason": true,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_reason",
+      "fail": true,
+      "reason": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_reason",
+      "fail": true,
+      "reason": false,
+      "notAccepted": true,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "accepted",
+      "fail": true,
+      "reason": true,
+      "notAccepted": false,
+      "nullOutcome": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "outcome",
+      "fail": true,
+      "reason": true,
+      "notAccepted": true,
+      "nullOutcome": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
