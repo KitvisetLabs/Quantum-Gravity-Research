@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "round": "R226",
+  "base": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/ETHICAL_METHODOLOGY_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+    "research_tracks/QGR-008_G_PHASE136_SCM2_TOY_CONTEXT_OWN_KEYS_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE136_SCM2_TOY_CONTEXT_OWN_KEYS_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE312_VITAKKATTIKA_PANHA_MIXED_SUMMARY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE312_VITAKKATTIKA_PANHA_MIXED_SUMMARY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE305_PARITY_PARAMETER_CLASS_COUNTS_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE305_PARITY_PARAMETER_CLASS_COUNTS_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R226_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R226_2026-12-31.json",
+    "scripts/qgr008_phase312.mjs",
+    "scripts/qgr008g_phase136_context_own_keys.mjs",
+    "scripts/qgr009_phase305_parameter_counts.mjs"
+  ],
+  "expectedCount": 13,
+  "review": "One non-force commit existing open PR; no merge."
+}
