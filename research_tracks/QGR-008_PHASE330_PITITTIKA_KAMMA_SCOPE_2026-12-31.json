@@ -1,0 +1,83 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "patthana1.8:109.1",
+      "coarising": true,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.8:110.1",
+      "coarising": true,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.8:111.1",
+      "coarising": false,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.8:112.1",
+      "coarising": true,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:113.1",
+      "coarising": false,
+      "differentMoment": false,
+      "declaredFour": true,
+      "ellipsis": false
+    },
+    {
+      "id": "patthana1.8:114.1",
+      "coarising": true,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:115.1",
+      "coarising": false,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:116.1",
+      "coarising": false,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:117.1",
+      "coarising": false,
+      "differentMoment": true,
+      "declaredFour": false,
+      "ellipsis": true
+    },
+    {
+      "id": "patthana1.8:118.1",
+      "coarising": false,
+      "differentMoment": false,
+      "declaredFour": true,
+      "ellipsis": false
+    }
+  ],
+  "dual": 4,
+  "differentOnly": 4,
+  "expansion": 2,
+  "empiricalInference": null
+}

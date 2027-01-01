@@ -1,0 +1,79 @@
+{
+  "algorithm": "toy-sum8-v1 ASCII fixture, not cryptographic",
+  "checks": [
+    {
+      "id": "exact",
+      "algorithmMatch": true,
+      "encodingMatch": true,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh",
+      "algorithmMatch": true,
+      "encodingMatch": true,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "ascii",
+      "algorithmMatch": true,
+      "encodingMatch": false,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "utf16",
+      "algorithmMatch": true,
+      "encodingMatch": false,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missingEncoding",
+      "algorithmMatch": true,
+      "encodingMatch": false,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongAlgorithm",
+      "algorithmMatch": false,
+      "encodingMatch": true,
+      "digestMatch": true,
+      "bytesMatch": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongBytes",
+      "algorithmMatch": true,
+      "encodingMatch": true,
+      "digestMatch": true,
+      "bytesMatch": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

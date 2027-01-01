@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R244",
+  "base": "614f3c6cc2d6f9694d8c1254d981eb8ab8fc26e6",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE154_SCM2_TOY_CONTEXT_ENCODING_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE154_SCM2_TOY_CONTEXT_ENCODING_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE330_PITITTIKA_KAMMA_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE330_PITITTIKA_KAMMA_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE323_PARITY_FINITE_ASYMPTOTIC_GAP_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE323_PARITY_FINITE_ASYMPTOTIC_GAP_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R244_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R244_2026-12-31.json",
+    "scripts/qgr008_phase330.mjs",
+    "scripts/qgr008g_phase154_context_encoding_scope.mjs",
+    "scripts/qgr009_phase323_finite_asymptotic_gap.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
