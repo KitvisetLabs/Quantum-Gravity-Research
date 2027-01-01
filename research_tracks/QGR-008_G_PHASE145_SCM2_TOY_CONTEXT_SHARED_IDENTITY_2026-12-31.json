@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "id": "distinct",
+      "shared": false,
+      "valuePolicy": true,
+      "distinctPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "shared",
+      "shared": true,
+      "valuePolicy": true,
+      "distinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "distinctMutable",
+      "shared": false,
+      "valuePolicy": false,
+      "distinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "sharedMutable",
+      "shared": true,
+      "valuePolicy": false,
+      "distinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "different",
+      "shared": false,
+      "valuePolicy": false,
+      "distinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "extra",
+      "shared": false,
+      "valuePolicy": false,
+      "distinctPolicy": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "distinctFresh",
+      "shared": false,
+      "valuePolicy": true,
+      "distinctPolicy": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

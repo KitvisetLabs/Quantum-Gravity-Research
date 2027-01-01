@@ -1,0 +1,104 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "patthana1.8:45.1",
+      "root": "pīti",
+      "targets": [
+        "pīti"
+      ],
+      "ellipsis": false,
+      "cetopariya": false
+    },
+    {
+      "id": "patthana1.8:46.1",
+      "root": "pīti",
+      "targets": [
+        "sukha"
+      ],
+      "ellipsis": false,
+      "cetopariya": false
+    },
+    {
+      "id": "patthana1.8:47.1",
+      "root": "pīti",
+      "targets": [
+        "upekkhā"
+      ],
+      "ellipsis": false,
+      "cetopariya": true
+    },
+    {
+      "id": "patthana1.8:48.1",
+      "root": "pīti",
+      "targets": [
+        "pīti+sukha"
+      ],
+      "ellipsis": false,
+      "cetopariya": false
+    },
+    {
+      "id": "patthana1.8:49.1",
+      "root": "sukha",
+      "targets": [
+        "sukha",
+        "pīti",
+        "upekkhā",
+        "pīti+sukha"
+      ],
+      "ellipsis": true,
+      "cetopariya": false
+    },
+    {
+      "id": "patthana1.8:50.1",
+      "root": "upekkhā",
+      "targets": [
+        "upekkhā"
+      ],
+      "ellipsis": true,
+      "cetopariya": true
+    },
+    {
+      "id": "patthana1.8:51.1",
+      "root": "upekkhā",
+      "targets": [
+        "pīti",
+        "sukha",
+        "pīti+sukha"
+      ],
+      "ellipsis": true,
+      "cetopariya": false
+    },
+    {
+      "id": "patthana1.8:52.1",
+      "root": "pīti+sukha",
+      "targets": [
+        "pīti",
+        "sukha",
+        "upekkhā"
+      ],
+      "ellipsis": true,
+      "cetopariya": true
+    },
+    {
+      "id": "patthana1.8:53.1",
+      "root": "pīti+sukha",
+      "targets": [
+        "pīti+sukha"
+      ],
+      "ellipsis": false,
+      "cetopariya": false
+    }
+  ],
+  "pairs": 16,
+  "knowledgeRows": [
+    "patthana1.8:47.1",
+    "patthana1.8:50.1",
+    "patthana1.8:52.1"
+  ],
+  "empiricalInference": null
+}

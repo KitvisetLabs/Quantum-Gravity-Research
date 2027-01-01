@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R235",
+  "base": "de2cc0045dd14f30f28994a7eeaf0945a8571794",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE145_SCM2_TOY_CONTEXT_SHARED_IDENTITY_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE145_SCM2_TOY_CONTEXT_SHARED_IDENTITY_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE321_PITITTIKA_ARAMMANA_SUPPORT_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE321_PITITTIKA_ARAMMANA_SUPPORT_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE314_PARITY_M_BLOCK_FREQUENCIES_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE314_PARITY_M_BLOCK_FREQUENCIES_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R235_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R235_2026-12-31.json",
+    "scripts/qgr008_phase321.mjs",
+    "scripts/qgr008g_phase145_context_shared_identity.mjs",
+    "scripts/qgr009_phase314_m_block_frequencies.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
