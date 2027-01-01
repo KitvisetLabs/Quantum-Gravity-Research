@@ -1,0 +1,63 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "segments": [
+      "140.1",
+      "141.1",
+      "142.1",
+      "143.1",
+      "144.1"
+    ],
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "negativeHetuScopes": [
+    "dassana",
+    "bhāvanā",
+    "neither"
+  ],
+  "rows": [
+    [
+      "Nahetuyā",
+      3
+    ],
+    [
+      "naadhipatiyā",
+      3
+    ],
+    [
+      "napurejāte",
+      3
+    ],
+    [
+      "napacchājāte",
+      3
+    ],
+    [
+      "naāsevane",
+      3
+    ],
+    [
+      "nakamme",
+      3
+    ],
+    [
+      "navipāke",
+      3
+    ],
+    [
+      "najhāne",
+      1
+    ],
+    [
+      "namagge",
+      1
+    ],
+    [
+      "navippayutte",
+      3
+    ]
+  ],
+  "sum": 26,
+  "empiricalInference": null
+}
