@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "id": "exact",
+      "contained": true,
+      "contains": true,
+      "exact": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inside",
+      "contained": true,
+      "contains": false,
+      "exact": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "encloses",
+      "contained": false,
+      "contains": true,
+      "exact": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "leftOverlap",
+      "contained": false,
+      "contains": false,
+      "exact": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "rightOverlap",
+      "contained": false,
+      "contains": false,
+      "exact": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "touch",
+      "contained": false,
+      "contains": false,
+      "exact": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "empty",
+      "contained": false,
+      "contains": false,
+      "exact": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
