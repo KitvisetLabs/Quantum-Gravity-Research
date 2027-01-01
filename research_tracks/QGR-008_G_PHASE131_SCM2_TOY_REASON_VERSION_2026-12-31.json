@@ -1,0 +1,81 @@
+{
+  "expected": {
+    "policy": "ordered",
+    "version": "toy-v1",
+    "reasons": [
+      "scope",
+      "type"
+    ],
+    "actualOutcome": null,
+    "acceptedEvidence": false
+  },
+  "checks": [
+    {
+      "id": "exact",
+      "policy": true,
+      "version": true,
+      "scope": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "field_order",
+      "policy": true,
+      "version": true,
+      "scope": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrong_version",
+      "policy": true,
+      "version": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "numeric_version",
+      "policy": true,
+      "version": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missing_version",
+      "policy": true,
+      "version": false,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "reversed",
+      "policy": true,
+      "version": true,
+      "scope": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "accepted",
+      "policy": true,
+      "version": true,
+      "scope": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
