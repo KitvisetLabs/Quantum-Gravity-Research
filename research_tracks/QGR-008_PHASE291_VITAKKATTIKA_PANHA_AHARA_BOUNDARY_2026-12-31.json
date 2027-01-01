@@ -1,0 +1,81 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "1869cac069183d5d4e0a10880bea9798701f4bc7",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "locator",
+    "resultant",
+    "rebirth",
+    "ellipsis",
+    "standaloneVitakko",
+    "standaloneVicaro"
+  ],
+  "rows": [
+    [
+      "patthana1.7:502.1",
+      2,
+      1,
+      3,
+      0,
+      1
+    ],
+    [
+      "patthana1.7:503.1",
+      3,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:504.1",
+      3,
+      1,
+      1,
+      0,
+      2
+    ],
+    [
+      "patthana1.7:505.1",
+      2,
+      1,
+      3,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:506.1",
+      2,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:507.1",
+      2,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      "patthana1.7:508.0",
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "empiricalInference": null,
+  "sums": [
+    14,
+    6,
+    9,
+    3,
+    5
+  ]
+}

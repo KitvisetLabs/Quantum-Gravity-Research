@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R205",
+  "base": "9abd65dc750a3aad742b43191cfb83c2de17439a",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE115_SCM2_TOY_DUPLICATE_POLICY_VERSION_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE115_SCM2_TOY_DUPLICATE_POLICY_VERSION_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE291_VITAKKATTIKA_PANHA_AHARA_BOUNDARY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE291_VITAKKATTIKA_PANHA_AHARA_BOUNDARY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE284_PARITY_COMBINED_SYMMETRY_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE284_PARITY_COMBINED_SYMMETRY_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R205_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R205_2026-12-31.json",
+    "scripts/qgr008_phase291.mjs",
+    "scripts/qgr008g_phase115_duplicate_policy_version.mjs",
+    "scripts/qgr009_phase284_combined_symmetry.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "One non-force commit existing open PR; no merge."
+}
