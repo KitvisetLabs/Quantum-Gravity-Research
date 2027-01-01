@@ -1,0 +1,73 @@
+{
+  "checks": [
+    {
+      "id": "object",
+      "keys": [
+        "0"
+      ],
+      "array": false,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "nullPrototype",
+      "keys": [
+        "0"
+      ],
+      "array": false,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "array",
+      "keys": [
+        "0"
+      ],
+      "array": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "arrayEmpty",
+      "keys": [],
+      "array": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "objectExtra",
+      "keys": [
+        "0",
+        "length"
+      ],
+      "array": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inherited",
+      "keys": [],
+      "array": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "arraySparse",
+      "keys": [],
+      "array": true,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}

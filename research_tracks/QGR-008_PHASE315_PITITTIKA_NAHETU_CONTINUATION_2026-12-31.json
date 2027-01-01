@@ -1,0 +1,60 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "a335a969897b9f3a9fb4021697326207872c2141",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    {
+      "id": "patthana1.8:18.1",
+      "input": "sukha",
+      "output": "pīti",
+      "ellipsis": true,
+      "moho": false,
+      "paṭisandhi": false
+    },
+    {
+      "id": "patthana1.8:19.1",
+      "input": "sukha",
+      "output": "pīti+sukha",
+      "ellipsis": false,
+      "moho": false,
+      "paṭisandhi": false
+    },
+    {
+      "id": "patthana1.8:20.1",
+      "input": "upekkhā",
+      "output": "upekkhā",
+      "ellipsis": false,
+      "moho": true,
+      "paṭisandhi": true
+    },
+    {
+      "id": "patthana1.8:21.1",
+      "input": "pīti+sukha",
+      "output": "pīti",
+      "ellipsis": true,
+      "moho": false,
+      "paṭisandhi": false
+    },
+    {
+      "id": "patthana1.8:22.1",
+      "input": "pīti+sukha",
+      "output": "sukha",
+      "ellipsis": false,
+      "moho": false,
+      "paṭisandhi": false
+    },
+    {
+      "id": "patthana1.8:23.1",
+      "input": "pīti+sukha",
+      "output": "pīti+sukha",
+      "ellipsis": false,
+      "moho": false,
+      "paṭisandhi": false
+    }
+  ],
+  "ellipsisCount": 2,
+  "mohoCount": 1,
+  "empiricalInference": null
+}

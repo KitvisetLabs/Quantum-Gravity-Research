@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R229",
+  "base": "023241d0d103e6d9c5e86b6dbe1946e26ece3be7",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE139_SCM2_TOY_CONTEXT_ARRAY_OBJECT_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE139_SCM2_TOY_CONTEXT_ARRAY_OBJECT_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE315_PITITTIKA_NAHETU_CONTINUATION_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE315_PITITTIKA_NAHETU_CONTINUATION_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE308_PARITY_Q_CLASS_MOD4_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE308_PARITY_Q_CLASS_MOD4_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R229_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R229_2026-12-31.json",
+    "scripts/qgr008_phase315.mjs",
+    "scripts/qgr008g_phase139_context_array_object.mjs",
+    "scripts/qgr009_phase308_q_class_mod4.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge, no rebase."
+}
