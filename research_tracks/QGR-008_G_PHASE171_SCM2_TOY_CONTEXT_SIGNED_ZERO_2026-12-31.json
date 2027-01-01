@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "id": "positive",
+      "loose": true,
+      "strict": true,
+      "signedExact": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "fresh",
+      "loose": true,
+      "strict": true,
+      "signedExact": true,
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "negative",
+      "loose": true,
+      "strict": true,
+      "signedExact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "string",
+      "loose": true,
+      "strict": false,
+      "signedExact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "negativeString",
+      "loose": true,
+      "strict": false,
+      "signedExact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "bool",
+      "loose": true,
+      "strict": false,
+      "signedExact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "null",
+      "loose": false,
+      "strict": false,
+      "signedExact": false,
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
