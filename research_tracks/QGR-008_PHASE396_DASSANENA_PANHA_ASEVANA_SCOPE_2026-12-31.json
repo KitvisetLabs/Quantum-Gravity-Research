@@ -1,0 +1,40 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "repetition lexical count",
+    "prior reiterated",
+    "subsequent reiterated",
+    "abbreviations",
+    "change-of-lineage term",
+    "ellipsis separators"
+  ],
+  "rows": [
+    [
+      216,
+      "bhāvanā→bhāvanā",
+      2,
+      true,
+      true,
+      1,
+      false,
+      0
+    ],
+    [
+      217,
+      "neither→neither",
+      3,
+      true,
+      true,
+      1,
+      true,
+      3
+    ]
+  ],
+  "empiricalInference": null
+}
