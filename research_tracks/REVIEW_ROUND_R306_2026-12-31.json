@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R306",
+  "base": "937f7a95ae2e5c7f259eba35d3c7baee9e4c14f8",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE216_SCM2_TOY_CONTEXT_WINDOW_POLICY_REVISION_NAMESPACE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE216_SCM2_TOY_CONTEXT_WINDOW_POLICY_REVISION_NAMESPACE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE392_DASSANENA_PANHA_PUREJATA_ENTRY_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE392_DASSANENA_PANHA_PUREJATA_ENTRY_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE385_PARITY_THIRTY_FOURTH_CORRECTION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE385_PARITY_THIRTY_FOURTH_CORRECTION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R306_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R306_2026-12-31.json",
+    "scripts/qgr008_phase392.mjs",
+    "scripts/qgr008g_phase216_context_window_policy_revision_namespace.mjs",
+    "scripts/qgr009_phase385_thirty_fourth_correction.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
