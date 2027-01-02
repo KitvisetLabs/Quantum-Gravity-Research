@@ -1,0 +1,5 @@
+# QGR-009 original A — fortieth correction
+
+Parent R317 6fefbe0e6a2eead70d0d9c61970a709a37c465a3; subtract 1465195257303319336668488959721/(48239864614087244084529856512j^40). Exact residual (-84685303501158931123750869955176j-67398981835952689486750492147166)/(48239864614087244084529856512j^40 T), T=46+96j+48j². Negative for j≥1; 10000 exact checks. Pure arithmetic. Next j41 limit.
+
+[Result](QGR-009_PHASE397_PARITY_FORTIETH_CORRECTION_2026-12-31.json), `node scripts/qgr009_phase397_fortieth_correction.mjs`; V8 checked.
