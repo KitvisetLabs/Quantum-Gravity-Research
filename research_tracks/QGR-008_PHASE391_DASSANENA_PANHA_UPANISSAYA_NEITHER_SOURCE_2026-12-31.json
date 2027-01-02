@@ -1,0 +1,40 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "object support declared",
+    "immediate support declared",
+    "natural support declared",
+    "condition lexical count",
+    "abbreviations",
+    "giving term"
+  ],
+  "rows": [
+    [
+      206,
+      "neither→neither",
+      true,
+      true,
+      true,
+      2,
+      4,
+      true
+    ],
+    [
+      207,
+      "neither→dassana",
+      true,
+      true,
+      true,
+      2,
+      4,
+      false
+    ]
+  ],
+  "empiricalInference": null
+}
