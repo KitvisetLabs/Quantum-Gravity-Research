@@ -1,0 +1,37 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "presence-condition lexical count",
+    "declared threefold",
+    "comparison",
+    "abbreviations",
+    "mind-origin matter"
+  ],
+  "rows": [
+    [
+      234,
+      "dassana→mixed",
+      1,
+      false,
+      false,
+      2,
+      true
+    ],
+    [
+      235,
+      "bhāvanā→bhāvanā",
+      0,
+      true,
+      true,
+      0,
+      false
+    ]
+  ],
+  "empiricalInference": null
+}
