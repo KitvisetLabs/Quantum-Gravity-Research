@@ -1,0 +1,34 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "coarising lexical count",
+    "elements term",
+    "mind-origin matter term",
+    "abbreviations"
+  ],
+  "rows": [
+    [
+      187,
+      "dassana+neither→neither",
+      2,
+      true,
+      true,
+      0
+    ],
+    [
+      188,
+      "bhāvanā+neither→neither",
+      2,
+      true,
+      true,
+      0
+    ]
+  ],
+  "empiricalInference": null
+}
