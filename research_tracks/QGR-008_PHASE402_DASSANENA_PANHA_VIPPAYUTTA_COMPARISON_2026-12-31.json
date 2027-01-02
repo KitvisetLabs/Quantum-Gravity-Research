@@ -1,0 +1,38 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "condition lexical count",
+    "marked headings",
+    "explicit comparison",
+    "abbreviations"
+  ],
+  "rows": [
+    [
+      228,
+      "bhāvanā→neither",
+      1,
+      [],
+      true,
+      0
+    ],
+    [
+      229,
+      "neither→neither",
+      7,
+      [
+        "Sahajātā",
+        "Purejātaṁ",
+        "Pacchājātā"
+      ],
+      false,
+      2
+    ]
+  ],
+  "empiricalInference": null
+}

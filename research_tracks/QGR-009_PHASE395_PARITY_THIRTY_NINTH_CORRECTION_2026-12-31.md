@@ -1,0 +1,5 @@
+# QGR-009 original A — thirty-ninth correction
+
+Parent R315 85970e6348c8042715b1f42efaf6094c9f29e374; subtract −101401161594129936950043605395/(4019988717840603673710821376j^39). Exact residual (5860781029213277346673955838884j+4664453433329977099702005848170)/(4019988717840603673710821376j^39 T), T=46+96j+48j². Positive for j≥1; 10000 exact checks. Pure arithmetic. Next j40 limit.
+
+[Result](QGR-009_PHASE395_PARITY_THIRTY_NINTH_CORRECTION_2026-12-31.json), `node scripts/qgr009_phase395_thirty_ninth_correction.mjs`; V8 checked.
