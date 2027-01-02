@@ -1,0 +1,34 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "kamma lexical count",
+    "volition lexical count",
+    "associated aggregates",
+    "mind-origin matter"
+  ],
+  "rows": [
+    [
+      220,
+      "dassana→mixed",
+      2,
+      1,
+      true,
+      true
+    ],
+    [
+      221,
+      "bhāvanā→bhāvanā",
+      2,
+      1,
+      true,
+      false
+    ]
+  ],
+  "empiricalInference": null
+}
