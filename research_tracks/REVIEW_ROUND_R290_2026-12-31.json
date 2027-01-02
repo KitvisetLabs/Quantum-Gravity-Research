@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R290",
+  "base": "d18c4e2f72f7b9b0f91edef7a2f2b3c701220c19",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE200_SCM2_TOY_CONTEXT_ISSUER_EFFECTIVE_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE200_SCM2_TOY_CONTEXT_ISSUER_EFFECTIVE_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE376_DASSANENA_PANHA_ANANTARA_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE376_DASSANENA_PANHA_ANANTARA_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE369_PARITY_TWENTY_SIXTH_CORRECTION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE369_PARITY_TWENTY_SIXTH_CORRECTION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R290_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R290_2026-12-31.json",
+    "scripts/qgr008_phase376.mjs",
+    "scripts/qgr008g_phase200_context_issuer_effective_scope.mjs",
+    "scripts/qgr009_phase369_twenty_sixth_correction.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge/no rebase."
+}
