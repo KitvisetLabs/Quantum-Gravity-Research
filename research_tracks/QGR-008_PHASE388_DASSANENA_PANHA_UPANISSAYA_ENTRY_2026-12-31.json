@@ -1,0 +1,23 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "row": {
+    "segment": "201.1",
+    "condition": "upanissaya",
+    "direction": "dassana→dassana",
+    "declaredSubtypes": [
+      "ārammaṇa",
+      "anantara",
+      "pakati"
+    ],
+    "markedHeading": [
+      "Pakatūpanissayo"
+    ],
+    "lexicalCount": 2,
+    "abbreviationCount": 3
+  },
+  "empiricalInference": null
+}
