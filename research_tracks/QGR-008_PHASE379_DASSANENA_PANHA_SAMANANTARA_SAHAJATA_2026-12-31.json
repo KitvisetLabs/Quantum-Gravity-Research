@@ -1,0 +1,24 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "rows": [
+    [
+      "183.1",
+      "Samanantara",
+      "dassana→dassana",
+      "explicit comparison Anantara",
+      null
+    ],
+    [
+      "184.1",
+      "Sahajāta",
+      "dassana→dassana",
+      "declared count",
+      3
+    ]
+  ],
+  "empiricalInference": null
+}
