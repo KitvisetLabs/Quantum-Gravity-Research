@@ -1,0 +1,44 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "condition lexical labels",
+    "seven-question lexical count",
+    "abbreviations",
+    "marked headings"
+  ],
+  "rows": [
+    [
+      226,
+      [
+        "āhāra",
+        "indriya",
+        "jhāna",
+        "magga",
+        "sampayutta"
+      ],
+      2,
+      2,
+      []
+    ],
+    [
+      227,
+      [
+        "vippayutta",
+        "vippayutta",
+        "vippayutta"
+      ],
+      0,
+      0,
+      [
+        "Sahajātā",
+        "Pacchājātā"
+      ]
+    ]
+  ],
+  "empiricalInference": null
+}
