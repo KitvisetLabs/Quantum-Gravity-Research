@@ -1,0 +1,38 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "condition lexical count",
+    "marked headings",
+    "base term",
+    "abbreviations"
+  ],
+  "rows": [
+    [
+      230,
+      "neither→dassana",
+      2,
+      [
+        "purejātaṁ"
+      ],
+      true,
+      0
+    ],
+    [
+      231,
+      "neither→bhāvanā",
+      2,
+      [
+        "purejātaṁ"
+      ],
+      true,
+      0
+    ]
+  ],
+  "empiricalInference": null
+}
