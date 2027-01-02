@@ -53,6 +53,11 @@ Initial task definitions were migrated from [the former QGR lane in UQPU](https:
 Fork, create a focused branch, follow the handoff guide, and submit a pull request. Never commit secrets, private data or unlicensed material. Paid compute, external spending and hazardous physical experiments require explicit authorization and appropriate safety review.
 
 ## Cross-project integration: Quantum Gravity ↔ Propulsion
+> [!IMPORTANT]
+> **เป้าหมายหลักร่วม • เศรษฐกิจชุมชน เมืองใหม่ และอุตสาหกรรมแห่งอนาคต**  
+> จำกัดบทบาทสายแรงโน้มถ่วงควอนตัมไว้ที่การตรวจสมมติฐานร่วมกับงานขับเคลื่อน เปรียบเทียบกับคำอธิบายทางฟิสิกส์ที่มีอยู่ และไม่ถือว่าการผลิตทองคำหรือระบบขับดันไอออนเป็นหลักฐานของกลไกแรงโน้มถ่วงใหม่  
+> [แผนร่วมจากไร่สู่เมืองและเศรษฐกิจอวกาศ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [หลักฐานและข้อจำกัด](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/63e6f4612fe098f6b22dde5296b7b7591c6e979c/research/external-sources/2027-01-02-gold-fusion-photonics-and-propulsion.md)
+
 This project is the owner of quantum-gravity theory and evidence. Its engineering counterpart is [Contactless Propulsion Research](https://github.com/KitvisetLabs/Contactless-Propulsion-Research); [UQPU](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research) provides computational support. The shared research contract, bidirectional questions, evidence labels and safety gates are in [the integration bridge](integration/QUANTUM_GRAVITY_PROPULSION_BRIDGE.md). Quantum-gravity-to-propulsion mechanisms remain hypotheses unless quantitatively predicted and experimentally reproduced.
 
 
