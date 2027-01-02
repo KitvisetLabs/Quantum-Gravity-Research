@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-31",
+  "round": "R298",
+  "base": "42318cf9a033462187abbd5286dfaf4dd1066523",
+  "roundHead": "Git commit containing manifest",
+  "changedPaths": [
+    "README.md",
+    "research_tracks/QGR-008_G_PHASE208_SCM2_TOY_CONTEXT_NAMESPACE_ISSUER_EFFECTIVE_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_G_PHASE208_SCM2_TOY_CONTEXT_NAMESPACE_ISSUER_EFFECTIVE_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-008_PHASE384_DASSANENA_PANHA_NISSAYA_SCOPE_2026-12-31.json",
+    "research_tracks/QGR-008_PHASE384_DASSANENA_PANHA_NISSAYA_SCOPE_2026-12-31.md",
+    "research_tracks/QGR-009_PHASE377_PARITY_THIRTIETH_CORRECTION_2026-12-31.json",
+    "research_tracks/QGR-009_PHASE377_PARITY_THIRTIETH_CORRECTION_2026-12-31.md",
+    "research_tracks/QGR_PARALLEL_HANDOFF_R298_2026-12-31.md",
+    "research_tracks/REVIEW_ROUND_R298_2026-12-31.json",
+    "scripts/qgr008_phase384.mjs",
+    "scripts/qgr008g_phase208_context_namespace_issuer_effective_scope.mjs",
+    "scripts/qgr009_phase377_thirtieth_correction.mjs"
+  ],
+  "expectedCount": 12,
+  "review": "Non-force existing branch, no merge/no rebase."
+}

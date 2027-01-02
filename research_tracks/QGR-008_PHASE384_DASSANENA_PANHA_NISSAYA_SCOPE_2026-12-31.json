@@ -1,0 +1,37 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "threefold declared",
+    "support condition lexical count",
+    "abbreviations",
+    "eye/base lexical pair",
+    "body/base lexical pair"
+  ],
+  "rows": [
+    [
+      193,
+      "bhāvanā→bhāvanā",
+      true,
+      0,
+      0,
+      false,
+      false
+    ],
+    [
+      194,
+      "neither→neither",
+      false,
+      1,
+      10,
+      true,
+      true
+    ]
+  ],
+  "empiricalInference": null
+}
