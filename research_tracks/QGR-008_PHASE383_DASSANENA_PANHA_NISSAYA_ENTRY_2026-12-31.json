@@ -1,0 +1,34 @@
+{
+  "source": {
+    "revision": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "blob": "5011a9eebab3e034daef13852dde13c4117fd2fb",
+    "rights": "ancient Pāli PD, derived metadata"
+  },
+  "columns": [
+    "segment",
+    "direction",
+    "mutual condition lexical count",
+    "support condition lexical count",
+    "abbreviations",
+    "threefold declared"
+  ],
+  "rows": [
+    [
+      191,
+      "neither→neither",
+      3,
+      0,
+      9,
+      false
+    ],
+    [
+      192,
+      "dassana→dassana",
+      0,
+      1,
+      0,
+      true
+    ]
+  ],
+  "empiricalInference": null
+}
