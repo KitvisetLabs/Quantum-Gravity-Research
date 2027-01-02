@@ -1,5 +1,15 @@
 # AI-Assisted Quantum Gravity Research
 
+> [!IMPORTANT]
+> **บารมีจากความสำรวม • หลักสำคัญสูงสุดด้านจริยธรรมงานวิจัย**
+>
+> สำรวมกาย วาจา ใจ ลดความสำคัญตน ไม่เบียดเบียนหรือครอบงำผู้ที่ทักท้วงเรา
+>
+> **ถ้าผู้ร่วมงานใหม่พบตัวอย่างที่หักล้างสมการของหัวหน้าทีม ทีมจะให้ตรวจซ้ำและบันทึกเครดิตอย่างไร**
+>
+> [จากลมหายใจถึงภาวะผู้นำในโลกาธิบดี](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/ce5336f71b13d75cc9b5037b291c381f8ad69db2/PHILOSOPHY/PARAMI_FROM_BREATH_TO_LEADERSHIP_2027-01-02.md) · [สันติภาพจุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/33c912aefe45aedc663bcebbfacb6231352db575/RESEARCH/P008_PEACE_DECISIONS_2027-01-02.md) · [วิธีใช้กับงานวิจัยและแบบบันทึก](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
+
 > **หลักจริยธรรมสำคัญสูงสุดข้ามโครงการ** • [บารมีจากความสำรวมและการลดความสำคัญตน](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) · [สันติภาพ P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) · [กรอบวิจัยร่วม](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)
 >
 > ในการวิจัยมานะและอนัตตา ให้ตรวจข้อโต้แย้งโดยไม่ยึดฐานะผู้เสนอ บันทึกผลที่หักล้างแบบจำลอง และแยกวิบากในคัมภีร์ออกจากแรงหรือพลังงานที่วัดได้
