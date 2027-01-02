@@ -1,0 +1,93 @@
+{
+  "expected": {
+    "issuer": "toy-I",
+    "start": 10,
+    "end": 20,
+    "revision": 1,
+    "unit": "toy-tick",
+    "origin": "toy-origin-A",
+    "originVersion": 1,
+    "originNamespace": "toy-ns",
+    "nsIssuer": "toy-NI",
+    "nsIssuerVersion": 1,
+    "versionScope": "toy-local",
+    "scopeRevision": 1,
+    "scopeRevisionNamespace": "toy-rev-ns",
+    "scopeNamespaceIssuer": "toy-sni",
+    "scopeNamespaceIssuerRevision": 1,
+    "issuerRevisionNamespace": "toy-in",
+    "revisionNamespaceIssuer": "toy-rni",
+    "revisionNamespaceIssuerVersion": 1,
+    "effectiveScope": "toy-effective",
+    "effectiveScopeVersion": 1,
+    "effectiveScopeVersionNamespace": "toy-esvn",
+    "effectiveScopeNamespaceIssuer": "toy-esni",
+    "effectiveScopeNamespaceIssuerVersion": 1,
+    "effectiveScopeIssuerVersionNamespace": "toy-esivn",
+    "effectiveScopeIssuerVersionNamespaceIssuer": "toy-esivni",
+    "effectiveScopeIssuerVersionNamespaceIssuerVersion": 1,
+    "issuerVersionEffectiveScope": "toy-ives",
+    "issuerVersionScopeRevision": 1,
+    "issuerVersionScopeRevisionNamespace": "toy-ivsrn",
+    "scopeRevisionNamespaceIssuer": "toy-srni",
+    "scopeRevisionNamespaceIssuerVersion": 1,
+    "issuerVersionWindowStart": 10,
+    "issuerVersionWindowEnd": 20,
+    "issuerWindowEndpointPolicy": "left-closed-right-open",
+    "issuerWindowPolicyRevision": 1,
+    "issuerWindowPolicyRevisionNamespace": "toy-iwprn",
+    "issuerWindowPolicyNamespaceIssuer": "toy-iwpni",
+    "issuerWindowPolicyNamespaceIssuerRevision": 1,
+    "windowPolicyIssuerRevisionScope": "toy-wpirs",
+    "windowPolicyIssuerScopeRevision": 1,
+    "windowPolicyIssuerScopeRevisionNamespace": "toy-wpisrn"
+  },
+  "checks": [
+    {
+      "id": "start",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inside",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongRevisionNamespace",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missingRevisionNamespace",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "typedRevisionNamespace",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongVersion",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "end",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
