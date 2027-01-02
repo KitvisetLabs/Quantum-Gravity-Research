@@ -1,0 +1,72 @@
+{
+  "expected": {
+    "issuer": "toy-I",
+    "start": 10,
+    "end": 20,
+    "revision": 1,
+    "unit": "toy-tick",
+    "origin": "toy-origin-A",
+    "originVersion": 1,
+    "originNamespace": "toy-ns",
+    "nsIssuer": "toy-NI",
+    "nsIssuerVersion": 1,
+    "versionScope": "toy-local",
+    "scopeRevision": 1,
+    "scopeRevisionNamespace": "toy-rev-ns",
+    "scopeNamespaceIssuer": "toy-sni",
+    "scopeNamespaceIssuerRevision": 1,
+    "issuerRevisionNamespace": "toy-in",
+    "revisionNamespaceIssuer": "toy-rni",
+    "revisionNamespaceIssuerVersion": 1,
+    "effectiveScope": "toy-effective",
+    "effectiveScopeVersion": 1
+  },
+  "checks": [
+    {
+      "id": "start",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "inside",
+      "pass": true,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongScopeVersion",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "missingScopeVersion",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "typedScopeVersion",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "wrongVersion",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    },
+    {
+      "id": "end",
+      "pass": false,
+      "actualOutcome": null,
+      "acceptedEvidence": false
+    }
+  ],
+  "independentMeasurementCount": 0,
+  "sourceIdentity": null,
+  "entityEvidence": null,
+  "communicationEvidence": null
+}
